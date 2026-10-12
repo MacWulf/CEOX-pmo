@@ -1,0 +1,62 @@
+# CEOX PMO architecture (experimental)
+
+## Rationale
+
+The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has useful behaviors: discover before questions, evidence-based conformance, idempotent backlog placement, typed contracts, parent/child readiness, AC testing, and human-controlled advancement. The old Linear-specific labels, Project/Initiative objects, exact statuses and MCP calls do **not** belong in a reusable CEOX/Jira skillset.
+
+## Layers
+
+```text
+ User intent
+     |
+ Company PMO core (agreements, proof, gates)
+     |
+ Project profile resolver (target Jira PMO meta issue)
+     |
+ +--------------------------+
+ | ceox-business-analyst    |
+ | ceox-ticket-architect    |
+ | ceox-ticket-writer       |
+ +--------------------------+
+     |
+ ceox-jira-governance (Jira adapter and guardrails)
+     |
+ Live target-project Jira metadata + actual MCP tools
+```
+
+Business Analyst shapes the brief; Ticket Architect places and decomposes; Ticket Writer composes type-specific bodies and previews writes; Governance resolves workflow, field, label, and permission reality. The profile resolver applies to **any authorized project** with different workflow mappings without silently copying PMOS's current states.
+
+## Data contracts
+
+1. **Brief:** project, source, context, business value, current/desired states, scope, candidate `AC-n`, NFR relevance, decisions and gaps.
+2. **Proposed ticket graph:** local ID, native Jira type, parent and explicit issue links, label intent, source, AC references, coverage plan, semantic stage, readiness.
+3. **Body proposal:** type-specific Markdown, evidence/source, `MISSING:`, test scenarios, test-execution status separate from test design.
+4. **Mutation plan:** exact issue identifiers and operations, before/after, required authorization, risk and rollback approach.
+5. **Execution result:** actual Jira keys and verified fields, tool errors/partial writes, no fabricated outcomes.
+
+## Important Jira distinctions
+
+- Jira project is the container; Epic/Story/Task/Bug/Subtask are actual work types.
+- Bug can be linked to Story/AC but is **not a native Story child**.
+- Test Case is a Story's **Subtask labelled `test-case`**; no separate type.
+- Blocked uses `blocked` label + reason, not a mandatory new status.
+- Hierarchy can create closure conditions, but Jira may not natively enforce them. Agents must validate/execute supported transitions; no inference from status list to transition legality.
+- A Story can be drafted without fully approved ACs, but is not **Ready** without evidence and test coverage.
+- A target project's custom field schema and optional quality gates must be discovered.
+
+## Design constraints
+
+No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before mutation; explicit approval at quality gates. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
+
+## Risks under evaluation
+
+- Agent does not actually choose repository-local skill when a global legacy skill exists.
+- Label registry concurrency and duplicate meaning.
+- Misclassified defect or missing source requirement.
+- Incomplete AC → scenario traceability.
+- New child in Done parent without supported reopen transition.
+- Writing Jira comments/status with only project-level statuses (not issue transitions).
+- Unapproved or fabricated custom field ID.
+- Partial failure after parent/subtask or registry writes.
+
+Mitigate through real tool discovery, verification reads, negative tests, and reporting partial writes.
