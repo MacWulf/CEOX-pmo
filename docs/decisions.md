@@ -2,22 +2,7 @@
 
 ## Accepted by owner (implementation must respect)
 
-| Area | Decision |
-| --- | --- |
-| Native types | Epic, Story, Task, Bug, Subtask for the initial CEOX model. |
-| Test Case | Story child **Subtask** with `test-case` label; no separate Test Case type. Every Story needs Test Case coverage. |
-| AC coverage | Happy/edge/negative for each AC when meaningful; justify N/A when inapplicable. |
-| Organization | Do not create a Task per development team; work is separated by projects instead. |
-| Bug | Must have traceable originating context; missing legacy documentation must be repaired, not ignored. Bug fix requires retest. |
-| Done ancestry | New open required child invalidates Done on parent and relevant ancestors; reopen where legitimate and supported. |
-| Status behavior | Automatic work-start/continuation and safety reopen are intended; advancement across stage gates is confirmation-controlled. |
-| QA | Require separate `In Testing` in target configured workflow; QA failed loops back to development with comment. |
-| Blocked | `blocked` label plus explanatory text; custom field under consideration. |
-| Design | Label, not separate work type. |
-| UAT/security/review/approval | Optional and per-project; no mandatory universal statuses. |
-| Labels | Common base + per-project meta issue registry. Before adding a new label, check for equivalent and register it if needed. |
-| Ticket contents | Strongly differentiated contract by type, to be revised and evaluated. |
-| Knowledge base | Confluence is not used. |
+The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
 
 ## Verified current environment
 
@@ -26,6 +11,18 @@
 - Current workflow **To Do / In Progress / Done** only. No `In Testing` and no assumed automatic QA fail transition.
 - [PMOS-1](https://ceox-team.atlassian.net/browse/PMOS-1) is the project policy/label registry; [PMOS-2–6](https://ceox-team.atlassian.net/browse/PMOS-2) track implementation and experiments.
 - Original source: `MacWulf/teleprompter-pmo` on `master`; this repository is a **new adaptation**, not an automatic mirror.
+
+### Sandbox workflow proposal — not installed or universal
+
+Development context: [PMOS-4](https://ceox-team.atlassian.net/browse/PMOS-4). The earlier skill reference mixed the verified three-state snapshot above with this candidate:
+
+```text
+To Do -> In Specification -> In Development
+-> Ready to Test -> In Testing
+-> Ready to Demo -> Waiting for Deployment -> Done
+```
+
+The sequence is a sandbox design proposal, not an installed transition graph or a default for another project. Actual status names, board mappings, gate selections and per-issue transitions must be read from the requested target.
 
 ## Proposed, not yet approved/implemented
 
@@ -39,5 +36,20 @@
 - Jira-side field or workflow changes in PMOS; no UI/admin operations performed by this repository.
 
 ## Change discipline
+
+### 2026-10-12 — authorized audit remediation, not policy acceptance
+
+- Owner requested Bug registration for the ten audit findings and asked to fix the meta-ticket case first. Bugs [PMOS-19–28](https://ceox-team.atlassian.net/issues/?jql=project%20%3D%20PMOS%20AND%20key%20%3E%3D%20PMOS-19%20AND%20key%20%3C%3D%20PMOS-28) were created under PMOS-2 with native `Relates` links to their documented requirement context. No new labels, issue types or workflow configuration were introduced.
+- [PMOS-20](https://ceox-team.atlassian.net/browse/PMOS-20) is the first repair: the previous instruction only said to discover a meta ticket, with a PMOS-specific example. The local candidate now defines target identity validation, pointer precedence, bounded discovery, ambiguity/incomplete results and write blocking. BA, Architect and Writer share that protocol. Meta acquisition no longer embeds a sandbox issue key.
+- Existing accepted project isolation, own-project registry, no-invention and approval invariants remain the authority. Exact resolver limits and diagnostics are a repair candidate; they have not been promoted to an accepted company policy. The issue-body contract remains proposal v0.1.
+- [PMOS-19](https://ceox-team.atlassian.net/browse/PMOS-19) now has a local instruction repair: the remaining sandbox workflow snapshots, backlog routing, approval-ticket references and illustrative issue key were removed from skill resources. Sandbox context remains in this register/evaluation evidence; company core has its own project-independent resource. BA no longer requires the development repository's AGENTS file. Source/version conflict handling remains PMOS-21; broader packaging remains PMOS-28.
+- Local implementation branch: `codex/pmos-20-meta-profile-resolution`. Verification evidence and remaining retest scope are recorded in [evaluation](evaluation-plan.md#meta-resolution-repair--2026-10-12-pmos-20). Bug closure and quality-gate advancement require explicit owner approval.
+
+### 2026-10-12 — separate requested experimentation from Governance
+
+- Owner explicitly requested a separate experiment Story and removal of experimentation from general Governance. [PMOS-31](https://ceox-team.atlassian.net/browse/PMOS-31) records the requested capability; its direct `test-case` child [PMOS-32](https://ceox-team.atlassian.net/browse/PMOS-32) contains planned coverage. Story registration is not implementation or permission to execute experiments.
+- Governance's section is now `Failure handling and change evidence`. The experiment sentence was removed; authorized-change evidence and project permission isolation remain. Its discovery description now covers workflow/policy compliance.
+- The required labels/fields reference also contained A/B execution instructions. Those were moved to the development evaluation plan; the runtime reference now checks the target profile's blocker storage and actual schema, reporting unresolved configuration without automatically choosing/provisioning a field.
+- This owner-approved separation changes general Governance scope. The detailed experiment workflow, routing, plan schema and metrics in PMOS-31 remain proposals for development. No new experiment skill or automatic routing was installed.
 
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.

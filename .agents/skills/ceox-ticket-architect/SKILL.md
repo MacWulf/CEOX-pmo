@@ -9,7 +9,7 @@ Adapt the original Teleprompter `ticket-architect` **intent → evidence → pla
 
 ## Steps
 
-1. **Scope.** Resolve the target Jira project, project profile/meta issue and actual available work types/statuses. Never infer write authorization for DT or another project from the PMOS experiment.
+1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile permits a sourced draft with gaps, not profile-dependent writes. Authorization applies only to the requested target.
 2. **Conformance.** Compare the request to documented expectations, existing ACs, shipped code/behavior, and future plans. Distinguish documented behavior, implementation evidence and proposals. Missing legacy documentation is a **documentation-gap task**, not license to invent an AC or a fake Story.
 3. **Placement and deduplication.** Search current Jira work before drafting. Prefer updating an existing appropriate issue and linking related work over duplicating it. Propose new Epic only if none fits; require approval for material scope additions.
 4. **Decompose.** Native five types only:

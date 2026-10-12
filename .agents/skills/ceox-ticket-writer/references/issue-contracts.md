@@ -1,4 +1,4 @@
-# Jira issue-body contracts — PROPOSAL v0.1 (PMOS-3)
+# Jira issue-body contracts — PROPOSAL v0.1
 
 **Important:** This is a *working hypothesis for testing*, not an approved company-wide final schema. Firm user decisions (mandatory Story tests, types, bug traceability, etc.) are non-negotiable; the exact section matrix and field placement remain experiments.
 
@@ -103,7 +103,7 @@ Out: ...
 - [ ] AC-2: ...
 
 ## Test coverage
-- AC-1 → TC-1 (Subtask, proposed / PMOS-123 once created)
+- AC-1 → TC-1 (proposed Subtask; substitute its actual target-project key after creation)
 - AC-2 → TC-2 (...)
 
 ## Dependencies
@@ -144,4 +144,4 @@ Result: NOT RUN
 <linked Story(ies) and other affected issues>
 ```
 
-The detailed matrix should be revised only after PMOS A/B tests and explicit PMOS-3 acceptance.
+The detailed matrix should be revised only after applicable A/B evaluation and explicit acceptance by the designated contract owner. Evaluation and acceptance references must come from the authorized work context, not a fixed sandbox ticket.

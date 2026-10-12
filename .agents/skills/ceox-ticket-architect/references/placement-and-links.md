@@ -10,7 +10,7 @@
 ## Native Jira parent graph
 
 ```text
-Jira Software project: PMOS or another identified project
+Verified target Jira project
  └─ Epic
     ├─ Story
     │   └─ Subtask (including test-case labelled Subtasks)

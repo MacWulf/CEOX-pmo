@@ -1,23 +1,10 @@
 # Workflow semantics and safe Jira transitions
 
-## Current verified PMOS reality (2026-10-12)
+## Resolve the target workflow
 
-PMOS board 101 uses exactly:
-- `To Do` (unstarted)
-- `In Progress` (in progress)
-- `Done` (done)
+Read the target project's actual issue types, statuses and board mappings. For each proposed issue move, read that issue's allowed transitions for the calling user. A project's status list does not prove an edge exists or is authorized.
 
-Issue types: Epic, Story, Task, Bug, Subtask. **No `In Testing` status exists yet**. Do not transition to a fictional status or present a QA fail loop as installed.
-
-## Target workflow (PROPOSAL for PMOS-4)
-
-```text
-To Do -> In Specification -> In Development
--> Ready to Test -> In Testing
--> Ready to Demo -> Waiting for Deployment -> Done
-```
-
-This is a **candidate**. Exact stages, transition edges, Done semantics, and optional gate branches require design, human approval, admin permissions and a fresh Jira read. Do not automatically enforce a seven/eight-state sequence on another project. Bug workflow must allow a fix to enter/re-enter testing and stay visible on its board; avoid unmapped statuses.
+Keep proposed stages and installed states separate. Exact transition edges, Done semantics and optional gate branches require the target profile, owner approval where needed, actual permissions and a fresh Jira read. Do not enforce a fixed status sequence from a development example. Bug workflow must support entering/re-entering testing and visibility on its board; report missing capabilities rather than inventing them.
 
 ## Generic semantic stages
 

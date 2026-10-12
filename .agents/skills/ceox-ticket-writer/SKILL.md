@@ -19,11 +19,11 @@ Issue type, title, target project/profile, stable local key, context, source/evi
 4. Test-case Subtask is linked to its **Story native parent** and carries the `test-case` label. Test design is not test execution: keep planned vs executed evidence separate.
 5. A Bug includes originating context, expected vs actual, reproducibility (or observed non-repro), environment, evidence, and **mandatory retest**. Legacy missing specification gets a documentation-remediation proposal.
 6. A `blocked` label requires a blocker reason; a special custom field may only be used if governance has verified it exists. Design content uses `design` label.
-7. The contracts are **proposed experimental v0.1** until PMOS-3 acceptance. Treat them as candidate templates, not company-approved mandatory Jira field configuration.
+7. The contracts are **proposed experimental v0.1** until explicitly accepted by the designated contract owner. Treat them as candidate templates, not company-approved mandatory Jira field configuration. Read the target profile's accepted contract restrictions; do not use a development project's ticket as another project's approval gate.
 
 ## Jira write flow (never skip)
 
-1. Read live target project, existing issue(s), applicable meta registry, issue types, create/edit fields and permitted transitions from Jira. If Jira tooling is absent, **stop at preview**.
+1. Resolve the target site's project and its own meta registry through governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition); read existing issues, issue types, create/edit fields and permitted transitions. If tooling or a validated profile is unavailable, **stop at preview** and record the resolution gap.
 2. Perform idempotence check by issue key, semantic identity and matching source—not title alone. Identify update vs create; avoid duplicate subtask/test-case generation on rerun.
 3. Output an exact dry-run table: issue create/update, key or provisional ID, issue type, parent, labels, field changes, AC/test coverage, links, status intent, and risks.
 4. Obtain **explicit approval** to write unless already clearly present in the current user request for these exact changes. A permission to edit ticket bodies does not implicitly authorize status moves or other projects.

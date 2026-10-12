@@ -26,6 +26,10 @@ The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has u
 
 Business Analyst shapes the brief; Ticket Architect places and decomposes; Ticket Writer composes type-specific bodies and previews writes; Governance resolves workflow, field, label, and permission reality. The profile resolver applies to **any authorized project** with different workflow mappings without silently copying PMOS's current states.
 
+All four skills route meta acquisition through the same [target-bound resolution protocol](../.agents/skills/ceox-jira-governance/references/project-profile.md#profile-acquisition): explicit pointer, approved target configuration, then bounded target-project search. Native site/project membership and policy content must be verified. Missing, ambiguous or incomplete resolution permits sourced drafts but blocks profile-dependent writes. This is an instruction-level candidate, not an executable resolver service or Jira automation.
+
+The shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md) lives inside the Governance skill resources. Runtime skills do not load sandbox history from the repository decision register or depend on its AGENTS file. The development project's status snapshot, workflow proposal and issue references belong in repository evidence; target policy and write scope are resolved independently. The four skills still form a cooperating bundle; standalone deployment remains a separate packaging concern.
+
 ## Data contracts
 
 1. **Brief:** project, source, context, business value, current/desired states, scope, candidate `AC-n`, NFR relevance, decisions and gaps.

@@ -47,4 +47,4 @@ QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to d
 
 ## Contract changes
 
-If readiness criteria require a new custom field, project-specific transition or data migration, raise it in PMOS-3/4/5; do not auto-install new fields or change workflow solely to satisfy a draft checklist.
+If readiness criteria require a new custom field, project-specific transition or data migration, propose a change in the authorized target project's appropriate existing work item or a scoped new item. Verify placement and write authorization first; do not route it to a fixed development backlog or auto-install fields/workflow solely to satisfy a draft checklist.

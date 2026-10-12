@@ -15,7 +15,7 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 
 ## Workflow
 
-1. Identify the proposed **target Jira project**; if unclear, work offline and mark project resolution as pending. Never default to PMOS for production requests. Read that project's meta issue if available, including its project-specific labels, methodology, scope and optional approval gates. PMOS-1 is the current experimental policy, not a globally mandated location.
+1. Identify the proposed **target Jira site and project**; if unclear, work offline and mark project resolution as pending. Use governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition) to resolve that project's own meta issue and read its labels, methodology, scope and approval gates. Unresolved profiles permit sourced drafts with explicit gaps, not profile-dependent Jira writes.
 2. Research local sources before questioning: relevant repository docs, applicable code/specification, Jira backlog and existing AC, product history, and targeted external references when justified. Keep source facts separate from assumptions. No Confluence requirement.
 3. Establish **what is known, uncertain and needs a decision**; look for stakeholder roles, current vs desired behavior, affected users, observable success, exclusions, constraints and risks.
 4. Ask **one focused question at a time** when answers are essential; converge in **up to three major rounds** rather than endless interview. Do not re-ask answered questions. If enough context exists, produce the brief immediately.
@@ -39,4 +39,4 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 
 Do not create implementation Tasks or Test Cases in this phase. The architect/writer handle those and ensure mandatory AC coverage.
 
-Read [discovery](references/discovery.md) when shaping interviews. Follow the repository-wide [AGENTS.md](../../../AGENTS.md), especially permission boundaries.
+Read [discovery](references/discovery.md) when shaping interviews. Respect applicable host/repository instructions and the agreed [company core](../ceox-jira-governance/references/company-core.md), especially permission boundaries. A skill's development repository does not supply the target project's runtime policy.
