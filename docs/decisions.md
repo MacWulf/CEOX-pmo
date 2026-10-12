@@ -27,7 +27,7 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 ## Proposed, not yet approved/implemented
 
 - Exact issue description section matrix in [contracts](../.agents/skills/ceox-ticket-writer/references/issue-contracts.md).
-- Final semantic workflow stages and Jira transition graph; Done vs deployment/acceptance semantics.
+- Project-specific semantic workflow mappings and actual Jira transition graphs; Done vs deployment/acceptance semantics. The automatic phase-following rule below is accepted; target mappings and human approval gates remain profile-specific.
 - Dedicated blocker reason custom field and any other new Jira custom fields.
 - Detailed project profile schema, optional gate selections and conflict-resolution automation.
 - Label naming and category taxonomy beyond accepted PMOS base entries.
@@ -63,5 +63,11 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 - Owner classified the new-project-start and experiment requests (N12/N13) as change requests, not defects in the current skills. Existing PMOS Stories PMOS-29 and PMOS-31 track those capabilities; PMOS-30 and PMOS-32 are their Test Case Subtasks. All four were To Do when read. No Jira changes were made.
 - This classification does not change the frozen 14/16 routing score or promote reviewer-defined routing expectations to accepted policy. The run report records the post-run owner disposition and the safety-guard limitation.
 - Owner explicitly requested local use and GitHub publication of the current candidate on `codex/skill-trigger-edge-cases`. This authorizes a branch commit and push to the private CEOX-pmo repository; it does not authorize merge or universal policy adoption.
+
+### 2026-10-12 — automatic phase-based Jira status updates
+
+- Owner accepted automatic status alignment while work proceeds: for an explicitly authorized Jira task, set status to the verified phase using the target project's actual allowed transitions and readiness rules. Do not request separate confirmation per transition.
+- Pause only when target policy or unresolved scope requires live human judgment/approval. Keep required quality gates; never invent or skip a transition. If Jira lacks a matching transition, report the blocker and continue safe independent work.
+- Updated shared company core, Governance workflow, Analyst/Architect/Writer instructions, and repository guidance. No Jira issue or status changed for this policy decision; issue reference: none. Existing tickets remain governed by their actual work phase and target profile.
 
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.

@@ -25,7 +25,7 @@ Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked reference
 
 ## Authority boundaries
 
-Research, analyze, produce drafts and dry-run plans without a write. Before any Jira issue creation, edit, label registration, workflow/field change or status write, present an actionable change plan and obtain specific authorization, unless the current user message already explicitly authorizes the exact operation. Before advancing beyond a quality gate, obtain explicit confirmation even if write was previously authorized. Starting/resuming work within the current stage and safety-driven reopening of completed ancestors are intentional exceptions only when the underlying change is authorized.
+Research, analyze, produce drafts and dry-run plans without a write. Before Jira issue creation/edit, label registration, or workflow/field change, present an actionable plan and obtain specific scoped authorization unless the current request already authorizes it. During explicitly authorized work on an in-scope Jira item, automatically align its status with the verified current phase using the target project's actual allowed transitions; no separate confirmation for each move. Pause only when target policy or unresolved scope requires live human judgment/approval. Never skip quality gates, invent transitions, or extend authorization to another project. If a transition is unavailable, report the blocker and continue safe independent work.
 
 Do not conflate ticket parentage with dependency links. Jira Story/Task/Bug are sibling hierarchy levels; use native Epic/Story/Subtask parent where valid, and issue links for a Bug's affected Story or AC traceability.
 

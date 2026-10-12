@@ -11,7 +11,7 @@ These owner-approved invariants are shared across the CEOX skills. This file con
 | Organization | Do not create a Task per development team; work is separated by projects instead. |
 | Bug | Traceable documented expectation and owning context; repair missing legacy documentation without inventing requirements. A fixed Bug requires retest before close. |
 | Done ancestry | New open required child invalidates Done on its parent and relevant ancestors; reopen through actual supported transitions within authorized scope. |
-| Status behavior | Authorized work-start/continuation and safety reopening are intended. Advancement across quality gates requires explicit confirmation. |
+| Status behavior | During explicitly authorized work on an in-scope Jira item, automatically align its actual status with its verified current phase. Use the target project's actual allowed transitions and readiness rules. Do not request a second confirmation just for a status move. Pause only when live human judgment/approval or a missing scope decision is required; never skip a gate. |
 | QA | A separate `In Testing` phase is required in the configured target workflow. Its actual status/mapping and return transitions must be verified; failure returns to development with a reasoned comment when supported. Missing configuration is a gap, not permission to invent it. |
 | Blocked | `blocked` label plus explanatory text; a dedicated custom field remains a proposal. |
 | Design | `design` label, not a separate work type. |
@@ -19,6 +19,6 @@ These owner-approved invariants are shared across the CEOX skills. This file con
 | Labels | Common base semantics (`test-case`, `blocked`, `design`, `pmo-meta`) plus each project's own meta registry. Check semantic equivalents; register an authorized new entry before use. |
 | Ticket contents | Differentiated contracts by type. The detailed body matrix remains experimental until explicitly accepted. |
 | Knowledge base | No Confluence dependency. |
-| Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default; exact scoped authorization before writes, explicit confirmation at advancement gates. No merge without explicit approval. |
+| Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default. Issue content/configuration writes need exact scoped authorization. Status changes are authorized as part of explicitly authorized work on the named Jira scope and follow verified phase/readiness; no extra per-transition approval. Pause when target policy or unresolved judgment requires live human input. No cross-project scope. No merge without explicit approval. |
 
 This is a baseline snapshot, not an automatic policy synchronization mechanism. Owner decisions, baseline versions and conflicting project text must be reconciled explicitly; live Jira capability does not grant permission to weaken an accepted rule.

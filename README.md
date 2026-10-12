@@ -37,7 +37,7 @@ Codex discovers skills in `.agents/skills/` when the repository is opened as a t
 - Design work uses a label rather than a separate issue type.
 - UAT, Security Review, Code Review and Approval are project-specific optional gates.
 - Every project has a policy/label-registry meta issue; check it before proposing new project-specific labels. No Confluence dependency.
-- Starting/resuming a working stage may be automatic; declaring a stage complete / crossing a quality gate requires explicit confirmation. Never equate successful tool calls or green CI with acceptance.
+- During explicitly authorized work on an in-scope Jira item, skills automatically align status with the verified phase using actual target-project transitions. No per-transition confirmation. Pause when a live human decision/approval is required; never skip a gate or treat tool success/green CI as acceptance.
 
 ## What is implemented and what is not
 
@@ -55,4 +55,4 @@ See [architecture](docs/architecture.md), [decisions and unresolved points](docs
 4. In a new Codex session, explicitly call `$ceox-jira-governance` and ask for a **read-only PMOS profile audit**.
 5. Verify which skill files were actually read before permitting a Jira write.
 
-**Change control:** Jira metadata and live state take precedence over guessed transitions; read-only discovery is the default. Require explicit authorization before creation/edit, and an additional confirmation before advancing quality gates. No commits, pushes, merges or external-project changes unless the relevant action has been explicitly requested.
+**Change control:** Jira metadata and live state take precedence over guessed transitions; read-only discovery is the default. Require scoped authorization before issue content/configuration writes. In an authorized task, status follows verified phase without per-transition confirmation; target policy's human approval gates still apply. No commits, pushes, merges or external-project changes unless the relevant action has been explicitly requested.

@@ -2,7 +2,7 @@
 
 ## Rationale
 
-The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has useful behaviors: discover before questions, evidence-based conformance, idempotent backlog placement, typed contracts, parent/child readiness, AC testing, and human-controlled advancement. The old Linear-specific labels, Project/Initiative objects, exact statuses and MCP calls do **not** belong in a reusable CEOX/Jira skillset.
+The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has useful behaviors: discover before questions, evidence-based conformance, idempotent backlog placement, typed contracts, parent/child readiness, AC testing, and human decisions at required approval gates. The old Linear-specific labels, Project/Initiative objects, exact statuses and MCP calls do **not** belong in a reusable CEOX/Jira skillset.
 
 ## Layers
 
@@ -50,7 +50,7 @@ The shared [company core](../.agents/skills/ceox-jira-governance/references/comp
 
 ## Design constraints
 
-No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before mutation; explicit approval at quality gates. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
+No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before issue content/configuration writes. During explicitly authorized Jira work, status follows verified phase through actual transitions without per-move confirmation; target-policy human approval gates still apply. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
 
 ## Risks under evaluation
 

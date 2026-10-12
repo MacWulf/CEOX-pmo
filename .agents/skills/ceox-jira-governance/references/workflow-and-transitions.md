@@ -14,8 +14,10 @@ The profile maps these semantic stages to the project's **observed** Jira status
 
 ## Permissions and gates
 
-- **Starting / resuming** work from an unstarted state into an actual working state may be automatic **only within an already authorized work scope**; leave concise trace.
-- **Advancing** (declaring a stage complete / Ready for ... / Review / Done / crossing a skipped gate) requires explicit user confirmation, plus verified readiness. Destination labelled `In ...` does not override the rule if it skips a gate.
+- During explicitly authorized work on an in-scope Jira item, set its status to match the verified phase as work starts, resumes, or advances. Do not ask for separate approval for each status transition.
+- Before each move, verify the target project's policy, the issue's actual allowed transitions, and phase exit criteria. Move only to the status that represents the phase actually reached. Never skip or infer a gate from a status name such as `In ...`.
+- Advance through review, release, or Done when documented objective readiness is satisfied. Pause only when a live human decision, approval, or missing scope answer is required by the target policy or task. A required human gate remains in place; automation does not satisfy it.
+- If the transition or mapping is unavailable, report the exact blocker and continue safe independent work. Do not invent a status or transition.
 - A `blocked` label and reason is a truthful stop marker, without implying a new workflow status.
 - If Jira status drift is detected, surface the mismatch and proposed reconciliation before writing; do not assume a tool side effect should silently normalize it.
 - Reopen completed parents and ancestors when a newly created, authorized open child invalidates Done. This safety-directed correction is intended to happen without another stage-gate confirmation if genuine and supported; otherwise log a blocking inconsistency.
@@ -26,8 +28,8 @@ The profile maps these semantic stages to the project's **observed** Jira status
 2. Capture repro, environment/build, expected/actual and evidence in issue comment; create/link Bug only if authorized and non-duplicate.
 3. Find the correct **actual allowed transition** back to configured development working stage.
 4. Move only if supported and in authorized scope; otherwise report inability to represent failed QA truthfully.
-5. After correction, require new test execution and Bug retest. Propose further advance only after checks and owner confirmation.
+5. After correction, require new test execution and Bug retest. Advance automatically only after checks pass and the target policy has no remaining human decision gate.
 
 ## Done readiness
 
-Confirm all relevant ACs passed/approved per policy, test case results are present, blocking/required children completed, failed QA resolved, Bug retest passed, release conditions (if any) satisfied and no unresolved blocker. Explicit user confirmation is mandatory for Done. A tool success message or CI pass alone is not acceptance.
+Confirm all relevant ACs passed/approved per policy, test case results are present, blocking/required children completed, failed QA resolved, Bug retest passed, release conditions (if any) satisfied and no unresolved blocker. Set Done automatically when these conditions are evidenced and the target policy does not require live human acceptance. If human acceptance is required, stop at the relevant gate and request it. A tool success message or CI pass alone is not acceptance.

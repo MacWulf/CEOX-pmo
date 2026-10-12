@@ -31,7 +31,7 @@ Lead when the request needs Jira structure or coverage decisions. If type, place
 - Every Bug is tied to a verified expectation or an explicitly recorded gap to be repaired.
 - Every Story is paired with required test-case planning **before** it is declared ready.
 - A new open child under Done triggers a proposed, and when authorized and valid, automatic ancestor reopen. Fail closed if a required Jira transition is unavailable.
-- No blanket per-team Task, separate UXDesign type, separate TestCase type, artificial dependency, or automatic stage-gate advance.
+- No blanket per-team Task, separate UXDesign type, separate TestCase type, or artificial dependency. For explicitly authorized Jira work, route status handling through Governance and align status to verified phase/readiness; do not bypass a gate or pause for a status-only confirmation.
 - No issue creation to prove that planning works: draft-only unless explicitly authorized.
 
 See [placement and relationships](references/placement-and-links.md) and [readiness](references/requirements-and-readiness.md).

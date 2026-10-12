@@ -24,7 +24,7 @@ Lead for policy/metadata/transition decisions; support another skill when its re
 - `blocked` requires a detailed reason, detection date (if known), impact, owner if known and resolution/next check. Do not fake a custom blocker-reason field.
 - QA failure: link failing Test Case / AC / Bug if available, add reproducible comment and move back to the project's configured development state, **only using an existing authorized transition**. Bug retest mandatory before Done.
 - New open child beneath completed parent: reopen closed parent(s) using actual Jira transitions; if impossible, flag invariant violation and escalate instead of pretending success.
-- Working-state start/resumption can be automated inside authorized work scope. Crossing review/release/Done gates needs explicit confirmation; skip/bypass moves must be treated as advancement even when destination is an `In ...` state.
+- During explicitly authorized work on an in-scope Jira item, automatically align status with its verified current phase, including phase advancement, when actual transitions and readiness rules permit. Do not ask for separate approval for each move. Pause for live human judgment/approval required by target policy or an unresolved scope decision; never skip gates. If a transition is unavailable, report it and continue safe independent work.
 - Optional UAT / Security Review / Code Review / Approval are enabled only by project profile. Never assume a `Blocked` workflow status; prefer label/reason.
 
 ## Failure handling and change evidence

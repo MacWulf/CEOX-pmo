@@ -11,6 +11,7 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 
 - Trigger on a business problem, need, proposed process change or vague feature request that lacks usable scope.
 - A factual/status question is not an instruction to create Jira work. For defined requirements that need Jira placement/decomposition, proceed to **ceox-ticket-architect**. Plain implementation with established requirements belongs to the coding workflow; do not generate a Jira graph unless requested or required by the applicable project process.
+- When an existing Jira item is explicitly in scope for authorized work, keep its status aligned with the verified discovery/execution phase through **ceox-jira-governance**. Do not create an issue or change status merely because the user asks a factual question or discusses an idea.
 - For analysis-only requests, do not change Jira. Never treat intent to discuss as permission to create a ticket.
 
 ## Workflow
