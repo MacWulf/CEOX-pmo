@@ -1,0 +1,40 @@
+---
+name: ceox-ticket-writer
+description: Render CEOX Jira Epic, Story, Task, Bug and Subtask bodies according to type-specific contracts and create/update them only after a verified, explicit write gate. Includes Subtask test cases labelled test-case and AC-linked expected results. Use after ticket architecture or for improving existing ticket descriptions.
+---
+
+# CEOX Ticket Writer
+
+Consumes ticket graphs from `ceox-ticket-architect`; generates human-readable Jira descriptions and, **only if authorized**, executes idempotent Jira writes. This replaces old Linear `save_issue` and status behavior.
+
+## Input
+
+Issue type, title, target project/profile, stable local key, context, source/evidence, proposed AC, parent and issue links, dependencies, planned labels, status intent, and existing issue keys when available.
+
+## Authoring rules
+
+1. Read [issue-contracts](references/issue-contracts.md) for the applicable **five native types** and [test-case contract](references/test-case-contract.md) for `test-case` labelled Subtask.
+2. For required content: write sourced data or `MISSING: <exact missing fact>`. For optional content not relevant/known use `N/A`, or omit purely decorative sections. Do not invent customer quotes, user IDs, file paths, Jira field IDs or test outcomes.
+3. Preserve stable AC identifiers and traceable test case identifiers. Happy, edge and negative coverage per AC where meaningful; justify an unavailable variant with `N/A: <why>`.
+4. Test-case Subtask is linked to its **Story native parent** and carries the `test-case` label. Test design is not test execution: keep planned vs executed evidence separate.
+5. A Bug includes originating context, expected vs actual, reproducibility (or observed non-repro), environment, evidence, and **mandatory retest**. Legacy missing specification gets a documentation-remediation proposal.
+6. A `blocked` label requires a blocker reason; a special custom field may only be used if governance has verified it exists. Design content uses `design` label.
+7. The contracts are **proposed experimental v0.1** until PMOS-3 acceptance. Treat them as candidate templates, not company-approved mandatory Jira field configuration.
+
+## Jira write flow (never skip)
+
+1. Read live target project, existing issue(s), applicable meta registry, issue types, create/edit fields and permitted transitions from Jira. If Jira tooling is absent, **stop at preview**.
+2. Perform idempotence check by issue key, semantic identity and matching source—not title alone. Identify update vs create; avoid duplicate subtask/test-case generation on rerun.
+3. Output an exact dry-run table: issue create/update, key or provisional ID, issue type, parent, labels, field changes, AC/test coverage, links, status intent, and risks.
+4. Obtain **explicit approval** to write unless already clearly present in the current user request for these exact changes. A permission to edit ticket bodies does not implicitly authorize status moves or other projects.
+5. Create native parents before children, ensure required fields, then write links; collect actual returned keys. Re-read created items and verify issue types, parents, labels, fields and links. On failure, report partial success and exact IDs, never blindly recreate.
+6. Status changes follow `ceox-jira-governance`. Starting work can be free within authorized scope; **later-stage advancement and Done always require explicit confirmation**, verified readiness and actual transition availability.
+7. Never silently rewrite original ACs, existing requirements or business documents. Present a proposed change and obtain owner approval.
+
+## Output
+
+Draft: issue text per type + coverage matrix + unresolved MISSING + no-write notice.
+
+Write execution: actual Jira keys/links, verified changed values, skipped/failed actions, outstanding gates and test evidence.
+
+Read [contracts](references/issue-contracts.md) and [test-case contract](references/test-case-contract.md).

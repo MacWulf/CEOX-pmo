@@ -1,0 +1,34 @@
+# CEOX PMO – repository instructions for Codex
+
+This repository is the **CEOX PMO experiment**, NOT the old Teleprompter/Linear PMO. Its authorized Jira sandbox is [PMOS](https://ceox-team.atlassian.net/browse/PMOS-1). Do not silently extend PMOS-only permissions to DT or other Jira projects.
+
+## Skill routing
+
+For requirements discovery use **ceox-business-analyst**. For ticket placement/decomposition and test coverage use **ceox-ticket-architect**. For structured ticket bodies and proposed writes use **ceox-ticket-writer**. For Jira metadata, project policies, labels, fields, workflow, and transition checks use **ceox-jira-governance**.
+
+Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked references as needed. These repository-local CEOX skills take precedence for CEOX work. Do **not** invoke legacy Jira/Linear skills even if globally installed. If a global instruction makes the skill source ambiguous, disclose the conflict and explicitly load the repository-local skill rather than claiming it is isolated.
+
+## Baseline constraints
+
+- Read-only Jira inspection is the default. Read the **target project's** own PMO meta issue before proposing or making changes. PMOS-1 applies to PMOS; it is **not** a universal substitute for another project's meta issue.
+- No made-up Jira statuses, transitions, field IDs, issue types, customers, source files, business requirements, links, issue keys or AC results. Confirm facts using available tools. No Confluence dependency.
+- Retain: every Story gets at least one `test-case` **Subtask**; every AC receives happy/edge/negative coverage where meaningful, with justified N/A for impossible or irrelevant variants.
+- Jira issue types: Epic, Story, Task, Bug, Subtask. Design work uses a `design` label; no dedicated Design or Test Case type.
+- Every Bug links to a documented expectation and has evidence; missing legacy requirements create documentation work, not fictitious requirements. A fixed Bug needs a retest before close.
+- Open child work under a Done parent requires reopening the parent and relevant ancestors; use real Jira transitions only.
+- `blocked` label requires a blocker reason. No assumed custom blocker field until verified. Failed QA goes back to development with a reasoned comment when that transition is configured.
+- Distinguish semantic phases from concrete Jira statuses. PMOS presently has only To Do, In Progress, Done. **In Testing is planned, not installed.**
+- Do not create a Task per development team. Optional gates (UAT / Security / Code Review / Approval) depend on project profile.
+- Treat `docs/decisions.md` as the decision register; proposed issue-body contracts are **experimental** until approved.
+
+## Authority boundaries
+
+Research, analyze, produce drafts and dry-run plans without a write. Before any Jira issue creation, edit, label registration, workflow/field change or status write, present an actionable change plan and obtain specific authorization, unless the current user message already explicitly authorizes the exact operation. Before advancing beyond a quality gate, obtain explicit confirmation even if write was previously authorized. Starting/resuming work within the current stage and safety-driven reopening of completed ancestors are intentional exceptions only when the underlying change is authorized.
+
+Do not conflate ticket parentage with dependency links. Jira Story/Task/Bug are sibling hierarchy levels; use native Epic/Story/Subtask parent where valid, and issue links for a Bug's affected Story or AC traceability.
+
+No pushes, merges, rebases of shared branches, or changes in other repositories without explicit request. Keep proposals and execution evidence separate; green checks alone do not constitute product acceptance.
+
+## Local verification
+
+Run `python scripts/validate_repo.py` after modifying skill structure. For Codex setup and skill conflicts consult `docs/local-codex-setup.md`; never store tokens or local absolute paths in version control. Report which skills actually loaded and which Jira tools were available.
