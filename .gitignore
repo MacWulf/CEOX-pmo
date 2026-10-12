@@ -1,0 +1,17 @@
+# Local machine, secrets and user-specific Codex configuration
+.codex/config.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# Local test reports; publish only scrubbed, deliberately reviewed evidence
+evaluation-results/
