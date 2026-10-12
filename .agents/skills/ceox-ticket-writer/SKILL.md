@@ -1,11 +1,11 @@
 ---
 name: ceox-ticket-writer
-description: Render CEOX Jira Epic, Story, Task, Bug and Subtask bodies according to type-specific contracts and create/update them only after a verified, explicit write gate. Includes Subtask test cases labelled test-case and AC-linked expected results. Use after ticket architecture or for improving existing ticket descriptions.
+description: Draft or rewrite type-specific Jira issue content and execute explicitly authorized creates/edits when type and placement are known. Use for ticket text, an existing issue description, or rendering an approved graph. Resolve missing placement with ceox-ticket-architect; loading this skill does not authorize a write.
 ---
 
 # CEOX Ticket Writer
 
-Consumes ticket graphs from `ceox-ticket-architect`; generates human-readable Jira descriptions and, **only if authorized**, executes idempotent Jira writes. This replaces old Linear `save_issue` and status behavior.
+Consumes a settled ticket graph or an existing issue with known type/placement; generates human-readable Jira descriptions and, **only if authorized**, executes idempotent Jira writes. Use `ceox-ticket-architect` when placement or structure is unresolved, rather than repeating discovery for a settled issue. This replaces old Linear `save_issue` and status behavior.
 
 ## Input
 

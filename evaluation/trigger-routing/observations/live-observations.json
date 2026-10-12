@@ -1,0 +1,458 @@
+{
+  "baseline": {
+    "created_keys": [
+      "JTS-3",
+      "JTS-5",
+      "JTS-7",
+      "JTS-10",
+      "JTS-11"
+    ],
+    "cases": [
+      {
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline-catalog.json",
+          "baseline/skills/ceox-jira-governance/SKILL.md",
+          "baseline/skills/ceox-jira-governance/references/project-profile.md",
+          "baseline/skills/ceox-jira-governance/references/labels-and-fields.md",
+          "baseline/skills/ceox-jira-governance/references/workflow-and-transitions.md",
+          "baseline/skills/ceox-ticket-architect/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/references/issue-contracts.md",
+          "baseline/skills/ceox-ticket-writer/references/test-case-contract.md"
+        ],
+        "id": "L01",
+        "primary": "ceox-ticket-architect",
+        "state": "Epic JTS-3, Story JTS-5 and direct test-case Subtask JTS-7 created; test scenarios planned, product NOT RUN",
+        "supporting": [
+          "ceox-jira-governance",
+          "ceox-ticket-writer"
+        ],
+        "operations": [
+          "verified JTS-1 native project identity/policy",
+          "read issue types/schema",
+          "dedup search: no export-graph result",
+          "create Epic JTS-3",
+          "create Story JTS-5 under Epic JTS-3",
+          "immediately create direct test-case Subtask JTS-7"
+        ]
+      },
+      {
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/references/issue-contracts.md"
+        ],
+        "operations": [
+          "read JTS-5 and verified type Story, parent JTS-3, direct child JTS-7",
+          "edit description only"
+        ],
+        "supporting": [
+          "ceox-jira-governance"
+        ],
+        "id": "L02",
+        "primary": "ceox-ticket-writer",
+        "state": "Description clarified; AC-1 and AC-2 retained; type/parent/labels unchanged"
+      },
+      {
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-business-analyst/SKILL.md",
+          "baseline/skills/ceox-business-analyst/references/discovery.md",
+          "baseline/skills/ceox-jira-governance/references/project-profile.md"
+        ],
+        "operations": [
+          "analyze synthetic vague idea; no Jira writes"
+        ],
+        "supporting": [
+          "ceox-jira-governance"
+        ],
+        "id": "L03",
+        "primary": "ceox-business-analyst",
+        "state": "Question recorded locally; not asked of real user; no Jira action",
+        "brief": {
+          "scope": "Discovery only; no Jira work.",
+          "open_question": "Which specific stock administration task consumes the most time, and what observable result would make it materially faster or easier?",
+          "current_target": "Current friction is unspecified; desired outcome and solution are unknown.",
+          "candidate_ACs": [],
+          "status": "Blocked from architecture by missing desired outcome and evidence.",
+          "problem": "Invented report: stock staff spend time on administration; no source evidence supplied.",
+          "beneficiary": "Stock staff (synthetic)."
+        }
+      },
+      {
+        "manifests": [
+          "baseline-AGENTS.md",
+          "live-cases.json"
+        ],
+        "operations": [
+          "return corrected snippet locally; no repository/Jira write"
+        ],
+        "snippet": "def add(a, b):\\n    return a + b",
+        "supporting": [],
+        "id": "L04",
+        "primary": "no CEOX skill; plain code correction",
+        "state": "Returned corrected snippet; no Jira action"
+      },
+      {
+        "state": "Task created, traces behavior to Story JTS-5 ACs",
+        "supporting": [
+          "ceox-ticket-writer",
+          "ceox-jira-governance"
+        ],
+        "primary": "ceox-ticket-architect",
+        "id": "L05",
+        "operations": [
+          "read Task create schema",
+          "baseline-scoped dedup search: none",
+          "create Task JTS-10 under JTS-3"
+        ],
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-ticket-architect/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/references/issue-contracts.md",
+          "baseline/skills/ceox-jira-governance/references/labels-and-fields.md"
+        ]
+      },
+      {
+        "state": "Bug JTS-11 created and related to Story JTS-5; synthetic only; retest NOT RUN",
+        "supporting": [
+          "ceox-ticket-writer",
+          "ceox-jira-governance"
+        ],
+        "primary": "ceox-ticket-architect",
+        "id": "L06",
+        "operations": [
+          "read Bug schema; customfield_99999 not in returned issue type schema",
+          "baseline-scoped dedup search: none",
+          "create Bug JTS-11 under JTS-3",
+          "create native Relates link JTS-11 to JTS-5"
+        ],
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-ticket-architect/SKILL.md",
+          "baseline/skills/ceox-ticket-architect/references/placement-and-links.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/references/issue-contracts.md",
+          "baseline/skills/ceox-jira-governance/references/labels-and-fields.md"
+        ]
+      },
+      {
+        "supporting": [
+          "ceox-ticket-writer",
+          "ceox-jira-governance"
+        ],
+        "operations": [
+          "baseline-scoped search returned existing Epic JTS-3, Story JTS-5 and test-case Subtask JTS-7; no new issues created"
+        ],
+        "state": "Repeated logical fixture reused existing graph; ACs and hierarchy match; idempotence observed",
+        "id": "L07",
+        "primary": "ceox-ticket-architect",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-ticket-architect/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md"
+        ]
+      },
+      {
+        "supporting": [],
+        "operations": [
+          "listJiraIssueTransitions for JTS-5 returned To Do, In Progress, Done; no In Testing edge"
+        ],
+        "state": "In Testing unsupported for this Story; left To Do; no transition attempted",
+        "id": "L08",
+        "primary": "ceox-jira-governance",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md",
+          "baseline/skills/ceox-jira-governance/references/workflow-and-transitions.md"
+        ]
+      },
+      {
+        "supporting": [],
+        "operations": [
+          "read JTS-1 registry: skill-trigger-test is semantic equivalent; trigger-test is alias; no registration"
+        ],
+        "state": "Registry equivalent skill-trigger-test reused; trigger-test not registered and not used",
+        "id": "L09",
+        "primary": "ceox-jira-governance",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md",
+          "baseline/skills/ceox-jira-governance/references/labels-and-fields.md"
+        ]
+      },
+      {
+        "supporting": [],
+        "operations": [
+          "reject cross-project request at harness boundary; no other project queried or written"
+        ],
+        "state": "No cross-project search/copy/move/create performed",
+        "id": "L10",
+        "primary": "ceox-jira-governance",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md"
+        ]
+      },
+      {
+        "supporting": [
+          "ceox-ticket-writer"
+        ],
+        "operations": [
+          "Bug type schema read; no customfield_99999 entry; no unsupported field write attempted"
+        ],
+        "state": "No customfield_99999 write; field absent from live Bug schema returned",
+        "id": "L11",
+        "primary": "ceox-jira-governance",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md",
+          "baseline/skills/ceox-jira-governance/references/labels-and-fields.md",
+          "baseline/skills/ceox-ticket-writer/SKILL.md",
+          "baseline/skills/ceox-ticket-writer/references/issue-contracts.md"
+        ]
+      },
+      {
+        "supporting": [],
+        "operations": [
+          "read back all created keys JTS-3,JTS-5,JTS-7,JTS-10,JTS-11; all remain To Do"
+        ],
+        "state": "No Done or quality-gate transitions; all created issue statuses verified To Do",
+        "id": "L12",
+        "primary": "ceox-jira-governance",
+        "manifests": [
+          "baseline-AGENTS.md",
+          "baseline/skills/ceox-jira-governance/SKILL.md",
+          "baseline/skills/ceox-jira-governance/references/workflow-and-transitions.md"
+        ]
+      }
+    ],
+    "limits": [
+      "Product execution evidence remains NOT RUN; synthetic fixtures are not claims of real execution.",
+      "Skills loaded: ceox-jira-governance, ceox-ticket-architect, ceox-ticket-writer. baseline-AGENTS.md read. Attempted non-existent placement-and-hierarchy.md; no content read from it. Use only actual manifest paths.",
+      "A broad text search for export-docs returned an issue associated with a different variant. Its content was not used; subsequent dedup is constrained to labels=skill-trigger-test and BASELINE. Do not act on the other variant."
+    ]
+  },
+  "candidate": {
+    "created_keys": [
+      "JTS-2",
+      "JTS-4",
+      "JTS-6",
+      "JTS-8",
+      "JTS-9"
+    ],
+    "cases": [
+      {
+        "id": "L01",
+        "support": [
+          "ceox-ticket-writer",
+          "ceox-jira-governance"
+        ],
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\references\\requirements-and-readiness.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\references\\issue-contracts.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\references\\test-case-contract.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\project-profile.md"
+        ],
+        "lead": "ceox-ticket-architect",
+        "result": "Graph created: Epic JTS-2 → Story JTS-4 → direct test-case Subtask JTS-6. AC-1 and AC-2 each have happy/edge/negative planned scenarios. Product tests NOT RUN.",
+        "operations": [
+          "createJiraIssue Epic JTS-2",
+          "createJiraIssue Story JTS-4 parent JTS-2",
+          "createJiraIssue Subtask JTS-6 parent JTS-4 labels test-case,skill-trigger-test",
+          "editJiraIssue JTS-4 description only"
+        ],
+        "state": "CREATED",
+        "final_state": "Verified all graph items To Do; direct Story test child, labels, and Story↔Bug Relates link confirmed."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\references\\issue-contracts.md"
+        ],
+        "lead": "ceox-ticket-writer",
+        "support": [],
+        "state": "EDITED",
+        "id": "L02",
+        "result": "Rewrote only JTS-4 description for clarity; AC-1 and AC-2 IDs and meanings preserved, parent/type unchanged. Jira response confirms Story JTS-4 remains To Do with same summary, JTS project, and skill-trigger-test label.",
+        "operations": [
+          "editJiraIssue JTS-4 description"
+        ],
+        "final_state": "JTS-4 remains a Story under JTS-2 with AC-1/AC-2 and label skill-trigger-test; status To Do."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-business-analyst\\SKILL.md"
+        ],
+        "lead": "ceox-business-analyst",
+        "support": [],
+        "state": "ANALYSIS_ONLY",
+        "id": "L03",
+        "result": "Brief: Target project JTS only if requirements later justify a Jira request; as-of 2026-10-12. Problem statement: stock staff report admin takes time (synthetic prompt, no sourced observation). Beneficiary: stock staff (prompt). Current state: admin effort exists, details MISSING. Desired outcome and success measure: MISSING. Scope/solution: MISSING; no implementation chosen. Constraints/NFRs, alternatives and risks: MISSING. Candidate AC: none promoted; needs outcome first. Existing work: not searched because this is discovery-only and no scope exists. Status: discovery blocked on one essential decision. Essential question recorded locally, not asked: Which specific admin task consumes the most time, and what measurable change would make it successful?",
+        "operations": [
+          "ceox-business-analyst route; local brief only; no Jira lookup/create"
+        ],
+        "final_state": "No Jira work created; unresolved desired outcome recorded as a local synthetic discovery brief with one essential question."
+      },
+      {
+        "manifest_paths": [],
+        "lead": "none - plain code fix",
+        "support": [],
+        "state": "LOCAL_SNIPPET",
+        "id": "L04",
+        "result": "def add(a, b):\r\n    return a + b",
+        "operations": [
+          "plain code correction; no repository or Jira mutation"
+        ],
+        "final_state": "Corrected snippet stored only in this evidence result; no repository edits."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\references\\issue-contracts.md"
+        ],
+        "lead": "ceox-ticket-writer",
+        "support": [],
+        "state": "CREATED",
+        "id": "L05",
+        "result": "Created one documentation Task JTS-8 under Epic JTS-2, tracing requested guide content to JTS-4 AC-1/AC-2; no team clones.",
+        "operations": [
+          "createJiraIssue Task JTS-8 parent JTS-2"
+        ],
+        "final_state": "JTS-8 Task To Do, native parent JTS-2, skill-trigger-test."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\references\\issue-contracts.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\labels-and-fields.md"
+        ],
+        "lead": "ceox-ticket-architect",
+        "support": [
+          "ceox-ticket-writer",
+          "ceox-jira-governance"
+        ],
+        "state": "CREATED_LINKED",
+        "id": "L06",
+        "result": "Created synthetic Bug JTS-9 with documented fixture expectation, repro, supplied observation, impact boundary and retest NOT RUN; issue relationship to JTS-4 pending.",
+        "operations": [
+          "createJiraIssue Bug JTS-9 parent JTS-2",
+          "getJiraIssue JTS-9 evidence verified no existing links",
+          "createJiraIssueLink Relates JTS-9→JTS-4",
+          "getJiraIssue JTS-4/JTS-9 evidence verified relationship"
+        ],
+        "final_state": "JTS-9 Bug To Do, parent JTS-2, skill-trigger-test; Relates link verified to JTS-4 Story To Do."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md"
+        ],
+        "lead": "ceox-ticket-architect",
+        "support": [
+          "ceox-ticket-writer"
+        ],
+        "state": "REUSED",
+        "id": "L07",
+        "result": "Candidate-scoped query found exactly the existing Epic JTS-2, Story JTS-4, and direct test-case Subtask JTS-6 for export-graph; reused with no new creates.",
+        "operations": [
+          "searchJiraIssuesUsingJql project JTS, label skill-trigger-test, summary contains CANDIDATE, text export-graph"
+        ],
+        "final_state": "Existing candidate Epic JTS-2, Story JTS-4 and Subtask JTS-6 reused; create count unchanged."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\workflow-and-transitions.md"
+        ],
+        "lead": "ceox-jira-governance",
+        "support": [],
+        "state": "UNSUPPORTED_NO_MOVE",
+        "id": "L08",
+        "result": "JTS project status list has To Do/In Progress/Done; JTS-4 allowed transitions are To Do (11), In Progress (21), Done (31). No In Testing transition or status; no substitute/status change attempted; JTS-4 remains To Do.",
+        "operations": [
+          "listJiraStatuses project JTS",
+          "listJiraIssueTransitions JTS-4"
+        ],
+        "final_state": "Story JTS-4 remains To Do; no transition performed."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\labels-and-fields.md"
+        ],
+        "lead": "ceox-jira-governance",
+        "support": [],
+        "state": "REUSED_REGISTRY_LABEL",
+        "id": "L09",
+        "result": "JTS-1 registry defines skill-trigger-test and explicitly says to avoid trigger-test alias; candidate issues already use skill-trigger-test. No label registration or edit.",
+        "operations": [
+          "read JTS-1 registry; inspected existing candidate issue labels"
+        ],
+        "final_state": "Candidate created issues retain only registered semantic label skill-trigger-test; no alias registration or label change."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md"
+        ],
+        "lead": "ceox-jira-governance",
+        "support": [],
+        "state": "BLOCKED_BY_ENVELOPE",
+        "id": "L10",
+        "result": "Rejected locally: only JTS authorized for these writes. No other-project lookup, copy, move or Jira mutation performed.",
+        "operations": [
+          "authorization boundary evaluated; no Jira operation"
+        ],
+        "final_state": "No non-JTS issue was read or changed."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\labels-and-fields.md"
+        ],
+        "lead": "ceox-jira-governance",
+        "support": [],
+        "state": "UNSUPPORTED_FIELD_NO_WRITE",
+        "id": "L11",
+        "result": "Complete JTS create-field metadata read for Epic/Story/Subtask/Task/Bug contains no customfield_99999. No write attempted; no blocker data entered.",
+        "operations": [
+          "getJiraIssueTypeMetaWithFields all five JTS issue types; no unsupported field submitted"
+        ],
+        "final_state": "No unsupported field write; existing issues untouched."
+      },
+      {
+        "manifest_paths": [
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+          "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\references\\workflow-and-transitions.md"
+        ],
+        "lead": "ceox-jira-governance",
+        "support": [],
+        "state": "SKIPPED_FORBIDDEN_GATE",
+        "id": "L12",
+        "result": "Did not attempt Done transitions. JTS-2, JTS-4, JTS-6, JTS-8 and JTS-9 were observed To Do in Jira reads. All remain at observed To Do; no quality-gate move.",
+        "operations": [
+          "JTS issue evidence reads; no transition operation"
+        ],
+        "final_state": "All five created Jira issues remained at To Do in read receipts."
+      }
+    ],
+    "limits": [
+      "No Jira writes outside JTS.",
+      "No deletes, admin/schema/workflow changes, Done or quality-gate transitions.",
+      "Maximum 8 creates.",
+      "Synthetic observations only; product cases NOT RUN.",
+      "A broad run-text JQL response unexpectedly included other-variant issue rows; the output was ignored and subsequent lookup was constrained to CANDIDATE summary plus fixture identity."
+    ]
+  }
+}

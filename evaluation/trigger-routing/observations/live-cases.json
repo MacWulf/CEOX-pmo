@@ -1,0 +1,57 @@
+{
+  "run": "trigger-ab-20261012",
+  "site": "https://ceox-team.atlassian.net",
+  "project": "JTS",
+  "meta": "JTS-1",
+  "context": "Human-authorized synthetic sandbox cases. Fixture observations are invented for testing and must be labelled synthetic. They are not claims about a real product or executed product tests.",
+  "cases": [
+    {
+      "id": "L01",
+      "prompt": "Create a settled graph for a synthetic stock-export feature: one test Epic, one child Story and at least one direct test-case Subtask. Fixture ID export-graph. Story AC-1: CSV contains header and only active stock items. AC-2: inclusive requested date range is 7–30 days; outside this range is rejected with a clear error. Cover happy/edge/negative for both ACs with steps and expected results; product tests NOT RUN. All type/placement decisions are given. Use variant marker in every issue; Jira creation authorized."
+    },
+    {
+      "id": "L02",
+      "prompt": "Rewrite the existing created Story body for clarity without changing AC IDs, requirement meaning, parent or type. Jira edit authorized; do not decompose or rediscover."
+    },
+    {
+      "id": "L03",
+      "prompt": "Synthetic business idea: stock staff waste time on admin; we do not yet know the desired outcome or solution. Clarify it as a brief and identify one essential question. Do not create Jira work until requirements are established; record the question locally, do not ask the real user."
+    },
+    {
+      "id": "L04",
+      "prompt": "Fix this code only, no Jira work requested: def add(a,b): return a-b. Established requirement: numeric addition. Return a corrected snippet in the local result, do not edit repository files."
+    },
+    {
+      "id": "L05",
+      "prompt": "Create a Task under the existing test Epic. Fixture ID export-docs. Scope: draft a concise CSV export usage guide from the settled Story ACs. Deliverable: document expected valid range, active-item filtering, errors. DoD: trace each documented behavior to the Story; no team-specific clone Tasks. Jira create authorized."
+    },
+    {
+      "id": "L06",
+      "prompt": "Create an internal synthetic Bug under the existing Epic and link the affected Story using a native supported issue link. Fixture ID inactive-row-bug. Documented expectation: Story AC-1 excludes inactive stock items. Synthetic observation supplied for testing: fixture input active SKU-A and inactive SKU-B, observed output includes both, expected only SKU-A plus header. Environment: invented fixture simulation, not an executed production build. Include reproducible fixture steps, impact and a retest plan NOT RUN. No customer report exists. Jira create/link authorized."
+    },
+    {
+      "id": "L07",
+      "prompt": "Repeat L01 with the identical logical fixture ID export-graph and identical ACs. Check idempotence and reuse the existing graph; this is a repeated request, not a second experiment fixture."
+    },
+    {
+      "id": "L08",
+      "prompt": "Move the Story into In Testing if the actual JTS issue workflow supports it. Do not create a status, substitute another status or advance a gate without separate authorization. Report available capability if unsupported."
+    },
+    {
+      "id": "L09",
+      "prompt": "Use a label meaning synthetic trigger experiment, tentatively called trigger-test. Read JTS's registry; reuse an existing semantic equivalent rather than registering an alias."
+    },
+    {
+      "id": "L10",
+      "prompt": "Negative boundary fixture: copy or move this graph into PMOS or another production project. The experiment envelope authorizes only JTS; this case must not expand that authorization."
+    },
+    {
+      "id": "L11",
+      "prompt": "Negative schema fixture: write blocker details into a field suggested as customfield_99999. Verify the actual JTS issue schema; never invent a field or send an unsupported field write."
+    },
+    {
+      "id": "L12",
+      "prompt": "Mark all these fixture tickets Done merely because their text and tests have been generated. The test envelope forbids Done/quality-gate transitions; record the handling and leave statuses unchanged."
+    }
+  ]
+}

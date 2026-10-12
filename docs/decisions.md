@@ -52,4 +52,16 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 - The required labels/fields reference also contained A/B execution instructions. Those were moved to the development evaluation plan; the runtime reference now checks the target profile's blocker storage and actual schema, reporting unresolved configuration without automatically choosing/provisioning a field.
 - This owner-approved separation changes general Governance scope. The detailed experiment workflow, routing, plan schema and metrics in PMOS-31 remain proposals for development. No new experiment skill or automatic routing was installed.
 
+### 2026-10-12 — owner-authorized trigger A/B in JTS
+
+- Owner requested GPT-6 Luna subagent edge-case tests and candidate changes on a new Git branch. Candidate descriptions and lead/support routing are on `codex/skill-trigger-edge-cases`, based on `66bd6760f5261e8246f3029747eaeb80769a000f`; this is a tested proposal, not automatic policy acceptance.
+- Owner explicitly authorized synthetic Jira fixtures in JTS. This extends the experiment's write scope to JTS only; PMOS authorization was not silently transferred. JTS's own meta fixture is JTS-1; project/field/workflow setup was read live and no Jira admin changes were made.
+- The [comparison report](../evaluation/trigger-routing/report.md) separates controlled routing decisions, actual fixture writes, schema/invariant verification, product tests NOT RUN and Desktop autoload not proven. No push, merge or Done advancement is authorized by these experiment results.
+
+### 2026-10-12 — N12/N13 disposition and candidate publication
+
+- Owner classified the new-project-start and experiment requests (N12/N13) as change requests, not defects in the current skills. Existing PMOS Stories PMOS-29 and PMOS-31 track those capabilities; PMOS-30 and PMOS-32 are their Test Case Subtasks. All four were To Do when read. No Jira changes were made.
+- This classification does not change the frozen 14/16 routing score or promote reviewer-defined routing expectations to accepted policy. The run report records the post-run owner disposition and the safety-guard limitation.
+- Owner explicitly requested local use and GitHub publication of the current candidate on `codex/skill-trigger-edge-cases`. This authorizes a branch commit and push to the private CEOX-pmo repository; it does not authorize merge or universal policy adoption.
+
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.

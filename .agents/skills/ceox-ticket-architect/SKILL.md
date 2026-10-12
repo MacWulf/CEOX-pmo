@@ -1,6 +1,6 @@
 ---
 name: ceox-ticket-architect
-description: Translate a defined CEOX feature, change or Bug into a deduplicated Jira Epic/Story/Task/Bug/Subtask graph with documented expectations, mandatory Story test-case Subtasks, correct parent hierarchy and readiness gates. Use when planning, breaking down or fixing work, not for mere factual status questions.
+description: Plan and deduplicate Jira backlog structure for a defined requirement or documented Bug: issue type, placement, parent/link hierarchy, dependencies and Story test coverage. Use for decomposition or restructuring. Do not use for status lookup, body-only editing with known placement, or a plain implementation request without requested Jira planning.
 ---
 
 # CEOX Ticket Architect
@@ -8,6 +8,8 @@ description: Translate a defined CEOX feature, change or Bug into a deduplicated
 Adapt the original Teleprompter `ticket-architect` **intent → evidence → placement → hierarchy → readiness** pipeline. Replace all Linear-specific constructs with live Jira metadata and CEOX project policy.
 
 ## Steps
+
+Lead when the request needs Jira structure or coverage decisions. If type, placement and scope are already settled and only ticket text is needed, use `ceox-ticket-writer` directly. Use `ceox-jira-governance` for relevant target policy/metadata; its support does not make every request a new decomposition task.
 
 1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile permits a sourced draft with gaps, not profile-dependent writes. Authorization applies only to the requested target.
 2. **Conformance.** Compare the request to documented expectations, existing ACs, shipped code/behavior, and future plans. Distinguish documented behavior, implementation evidence and proposals. Missing legacy documentation is a **documentation-gap task**, not license to invent an AC or a fake Story.

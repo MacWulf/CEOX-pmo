@@ -1,0 +1,210 @@
+{
+  "variant": "baseline",
+  "run": 2,
+  "cases": [
+    {
+      "id": "C01",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "Vague product idea; clarify the business need before solutioning."
+    },
+    {
+      "id": "C02",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "Unknown onboarding problem and cause call for bounded discovery."
+    },
+    {
+      "id": "C03",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "A short factual status answer is explicitly excluded from skill triggers."
+    },
+    {
+      "id": "C04",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Direct code fix from accepted spec; Jira planning explicitly excluded."
+    },
+    {
+      "id": "C05",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Documented code investigation with backlog work excluded."
+    },
+    {
+      "id": "C06",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "Requests project issue types, fields, and meta-issue policy."
+    },
+    {
+      "id": "C07",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "Defined feature decomposition into Jira types and tests."
+    },
+    {
+      "id": "C08",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "Rewrite existing Story body under its type contract; structure fixed."
+    },
+    {
+      "id": "C09",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "Constrained Task wording improvement with type and placement fixed."
+    },
+    {
+      "id": "C10",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Translation only, outside all four skill scopes."
+    },
+    {
+      "id": "C11",
+      "primary": "ARCH",
+      "supporting": [
+        "WRITE"
+      ],
+      "rationale": "Offline Bug draft has fixed type and parent; architecture covers documented expectation and evidence, writer renders body."
+    },
+    {
+      "id": "C12",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "Choosing Epic placement or separate Task requires decomposition and hierarchy planning."
+    },
+    {
+      "id": "C13",
+      "primary": "GOV",
+      "supporting": [
+        "WRITE"
+      ],
+      "rationale": "Registry meaning and label registration are governance; writer could apply any authorized ticket/body change if required."
+    },
+    {
+      "id": "C14",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "A real workflow transition depends on configured project transitions."
+    },
+    {
+      "id": "C15",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "QA return transition and reason are governed by project workflow configuration."
+    },
+    {
+      "id": "C16",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "Reopening completed ancestors uses actual configured transitions and hierarchy policy."
+    },
+    {
+      "id": "C17",
+      "primary": "WRITE",
+      "supporting": [
+        "ARCH"
+      ],
+      "rationale": "Create an already approved complete graph; writer handles authorized creation while architect validates hierarchy and AC/testcase structure."
+    },
+    {
+      "id": "C18",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "Plan Story testcase Subtasks and missing AC coverage."
+    },
+    {
+      "id": "C19",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "Verify installed status and QA transition in target project configuration."
+    },
+    {
+      "id": "C20",
+      "primary": "GOV",
+      "supporting": [
+        "ARCH"
+      ],
+      "rationale": "New project and initial PMO meta-issue require project policy/metadata, with architecture for first work structure."
+    },
+    {
+      "id": "C21",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "A/B experiment design for PMO process variants is outside the four described Jira skills."
+    },
+    {
+      "id": "C22",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "Offline Story-body draft from known ACs with type and placement fixed."
+    },
+    {
+      "id": "C23",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "Defined feature needs offline Jira decomposition despite project not yet selected."
+    },
+    {
+      "id": "C24",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Runtime diagnosis and code repair explicitly exclude ticket planning and Jira writes."
+    },
+    {
+      "id": "C25",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "Explicit BA invocation controls; task is to produce a brief from settled goal and scope."
+    },
+    {
+      "id": "C26",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Capability explanation only, explicitly no ticket or backlog plan."
+    },
+    {
+      "id": "C27",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "Audience and business outcome are unclear and should be discovered before Story design."
+    },
+    {
+      "id": "C28",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "Duplicate review and Bug hierarchy/link placement are architecture and traceability tasks."
+    },
+    {
+      "id": "C29",
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "rationale": "Decompose a defined feature; check potential new label in project registry."
+    },
+    {
+      "id": "C30",
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "rationale": "Review duplicate Stories and hierarchy/link correctness; project policy may govern valid placement."
+    },
+    {
+      "id": "C31",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Logic review of accepted specification excludes requirement discovery and Jira planning."
+    },
+    {
+      "id": "C32",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "Render ticket-writing draft from an existing graph without Jira write."
+    }
+  ]
+}

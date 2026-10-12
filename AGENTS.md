@@ -6,6 +6,8 @@ This repository is the **CEOX PMO experiment**, NOT the old Teleprompter/Linear 
 
 For requirements discovery use **ceox-business-analyst**. For ticket placement/decomposition and test coverage use **ceox-ticket-architect**. For structured ticket bodies and proposed writes use **ceox-ticket-writer**. For Jira metadata, project policies, labels, fields, workflow, and transition checks use **ceox-jira-governance**.
 
+Choose the lead from the requested result: missing business requirements → Analyst; unresolved Jira structure/coverage → Architect; text or execution of a settled graph → Writer; policy/metadata/status decision → Governance. Load supporting skills only for necessary decisions. A settled description edit does not require fresh discovery/decomposition. A plain code fix or factual lookup does not require Jira planning. Explicit skill requests remain honored while preserving supplied requirements and write gates. A handoff is an instruction to load the needed skill, not proof that it automatically ran. New-project bootstrap and experimentation are separately requested capabilities; Governance may supply metadata without initiating them.
+
 Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked references as needed. These repository-local CEOX skills take precedence for CEOX work. Do **not** invoke legacy Jira/Linear skills even if globally installed. If a global instruction makes the skill source ambiguous, disclose the conflict and explicitly load the repository-local skill rather than claiming it is isolated.
 
 ## Baseline constraints

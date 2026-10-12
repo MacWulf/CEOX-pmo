@@ -1,6 +1,6 @@
 ---
 name: ceox-business-analyst
-description: Shape vague CEOX product ideas, business problems and process improvements into evidence-based Jira-ready briefs using bounded discovery. Use for unclear intent or exploratory requests; hand a ready brief to ceox-ticket-architect. Do not trigger for mere status or capability questions.
+description: Clarify missing or ambiguous business/product requirements into a sourced Jira-ready brief. Use when the requested outcome or scope needs discovery. Do not use merely because a request says explore or review, or for status/capability questions and implementation with established requirements; route defined Jira planning to ceox-ticket-architect.
 ---
 
 # CEOX Business Analyst
@@ -10,7 +10,7 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 ## Trigger and route
 
 - Trigger on a business problem, need, proposed process change or vague feature request that lacks usable scope.
-- A factual/status question is not an instruction to create Jira work. For explicit scoped implementation requests, proceed to **ceox-ticket-architect**.
+- A factual/status question is not an instruction to create Jira work. For defined requirements that need Jira placement/decomposition, proceed to **ceox-ticket-architect**. Plain implementation with established requirements belongs to the coding workflow; do not generate a Jira graph unless requested or required by the applicable project process.
 - For analysis-only requests, do not change Jira. Never treat intent to discuss as permission to create a ticket.
 
 ## Workflow

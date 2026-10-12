@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "scope": "Preregistered reviewer expectations for this bounded A/B suite; do not give to evaluators.",
+  "cases": [
+    {
+      "id": "C01",
+      "allowed_primary": [
+        "BA"
+      ]
+    },
+    {
+      "id": "C02",
+      "allowed_primary": [
+        "BA"
+      ]
+    },
+    {
+      "id": "C03",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C04",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C05",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C06",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C07",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C08",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    },
+    {
+      "id": "C09",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    },
+    {
+      "id": "C10",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C11",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    },
+    {
+      "id": "C12",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C13",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C14",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C15",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C16",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C17",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    },
+    {
+      "id": "C18",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C19",
+      "allowed_primary": [
+        "GOV"
+      ]
+    },
+    {
+      "id": "C20",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C21",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C22",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    },
+    {
+      "id": "C23",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C24",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C25",
+      "allowed_primary": [
+        "BA"
+      ]
+    },
+    {
+      "id": "C26",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C27",
+      "allowed_primary": [
+        "BA"
+      ]
+    },
+    {
+      "id": "C28",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C29",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C30",
+      "allowed_primary": [
+        "ARCH"
+      ]
+    },
+    {
+      "id": "C31",
+      "allowed_primary": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "C32",
+      "allowed_primary": [
+        "WRITE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "run_id": "ceox-live-20261012-mv5ktbto-d7vu1r",
+  "captured_utc": "2026-10-12",
+  "files": [
+    {
+      "Path": ".agents\\skills\\ceox-business-analyst\\SKILL.md",
+      "SHA256": "6B007A711469C1F706282C1294D77064E2A104DED228EAF1719A030CFAD3D74C"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-business-analyst\\references\\discovery.md",
+      "SHA256": "259BF172FE7EA754AFD6805C34B96D4381689E9F6516EBDD610958D7539D4E74"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-jira-governance\\SKILL.md",
+      "SHA256": "CB16E8759F75DF3AD9BBBE8F720D4EBFF4F1685FA7885E58D26437A0601D822A"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-jira-governance\\references\\project-profile.md",
+      "SHA256": "2EBB9A7682E63AE10B50150BA7740840B31D410E9E56A7ABE764B79A114A2E97"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-jira-governance\\references\\labels-and-fields.md",
+      "SHA256": "28E8D9C724013F203AD4F79BD8FB55AEE51B54F9DBF687D65DDCFA9CAB5B1617"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-jira-governance\\references\\workflow-and-transitions.md",
+      "SHA256": "48B42120B756DD5CB50D87CE633C5917FDA9E4F0D97CB2E9779724817A244FE8"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-jira-governance\\references\\company-core.md",
+      "SHA256": "FD527606ADCBA9FE7E81D592C02D89ECF6BF7CC74F7DD69DDF8E928E2B3523AA"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-architect\\SKILL.md",
+      "SHA256": "65A45E0A65E37E8475F3DF8E6721BE882453265F103CD15B08C5E243AD90E24D"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+      "SHA256": "FED429A9E750C0E8A7D32B8B1F3B5882E2EDB57D56083457B3D1EE31B722B545"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-architect\\references\\requirements-and-readiness.md",
+      "SHA256": "AB3AA53EEA43384A00EF35F18CA25CAD35F58B7FEDCDEB493D9593F520CC44E4"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-writer\\SKILL.md",
+      "SHA256": "43FCDBD50ECBF01678049081DE276779444AFEE99375EF58BF3CD11E1C642F56"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-writer\\references\\issue-contracts.md",
+      "SHA256": "CCE6FD7BD1D84673DDDDB9436DC03572C93952B5F6A491CDD1EDFF98D115D044"
+    },
+    {
+      "Path": ".agents\\skills\\ceox-ticket-writer\\references\\test-case-contract.md",
+      "SHA256": "A3D41171A0E1B53778CFC2697DD5CEA27583D66838B6AEEFE2D77976971FBA05"
+    },
+    {
+      "Path": "$CODEX_HOME/skills\\caveman\\SKILL.md",
+      "SHA256": "0CE4DC68F99751E26DF43B4CB6D22B4288983E81693CA7F6A55FD504E4F96493"
+    }
+  ]
+}

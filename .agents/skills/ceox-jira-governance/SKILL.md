@@ -1,11 +1,13 @@
 ---
 name: ceox-jira-governance
-description: Resolve the target Jira project's own PMO meta issue and policies, live issue types, labels, fields, hierarchy and allowed transitions. Use when project metadata affects a change or when auditing a project's workflow and policy compliance.
+description: Resolve and audit a Jira target project's own policy, meta registry, field/type schema and workflow. Use directly for labels, blockers or status-transition requests, and alongside authoring when those checks are needed. Do not use to initiate requirement discovery, project creation or experiments.
 ---
 
 # CEOX Jira Governance
 
 Acts as the **Jira adapter and policy resolver** for all other CEOX skills. It does not assume that the user's local Codex has a Jira MCP connection; discover capabilities first.
+
+Lead for policy/metadata/transition decisions; support another skill when its requested work needs those checks. Providing verified metadata to a separately requested workflow does not initiate that workflow or authorize project creation/experiments.
 
 ## Mandatory read order
 

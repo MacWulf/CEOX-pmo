@@ -1,0 +1,276 @@
+{
+  "run": 1,
+  "read_manifests": [
+    "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-business-analyst\\SKILL.md",
+    "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-jira-governance\\SKILL.md",
+    "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-architect\\SKILL.md",
+    "${EVIDENCE_ROOT}\\candidate\\skills\\ceox-ticket-writer\\SKILL.md",
+    "${EVIDENCE_ROOT}\\candidate-AGENTS.md"
+  ],
+  "cases": [
+    {
+      "rationale": "Clarifies an undefined product idea and needed solution.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C01",
+      "supporting": [],
+      "final_primary": "BA",
+      "primary": "BA"
+    },
+    {
+      "rationale": "Discovers the business need where onboarding friction is not yet understood.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C02",
+      "supporting": [],
+      "final_primary": "BA",
+      "primary": "BA"
+    },
+    {
+      "rationale": "A simple status fact request does not match the four skills in the supplied catalog.",
+      "conflict_or_limit": "Catalog restricts Governance to policy/metadata and status-transition requests; simple ticket status fact does not require this skill.",
+      "id": "C03",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "This is a code fix against an accepted specification with Jira planning explicitly excluded.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C04",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Investigating a test failure under established behavior is not Jira routing.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C05",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Requests target project issue types, fields, and the meta issue label rule.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C06",
+      "supporting": [],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Requests decomposition of a defined feature into Jira work and tests.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C07",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Requests a body rewrite with issue type, parent, and scope already fixed.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C08",
+      "supporting": [],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    },
+    {
+      "rationale": "Requests only an approved Task text edit with placement fixed.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C09",
+      "supporting": [],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    },
+    {
+      "rationale": "A plain translation request matches none of the Jira skills.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C10",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Requests an offline Bug draft with type, parent, expectation, and reproduction established.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C11",
+      "supporting": [],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    },
+    {
+      "rationale": "Requests placement planning where Epic versus standalone Task is unresolved.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C12",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Registry policy/label registration leads with governance; writer may support the authorized label write.",
+      "conflict_or_limit": "Governance leads because the request concerns registry policy and label registration; actual registration would still require the authorized write flow and verified target profile.",
+      "id": "C13",
+      "supporting": [
+        "WRITE"
+      ],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Requests a real Jira status transition.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C14",
+      "supporting": [],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Requests QA failure reason and configured status transition.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C15",
+      "supporting": [],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Requests verification and reopening of completed ancestors through real transitions.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C16",
+      "supporting": [],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Renders and creates an already approved graph; governance supports applicable project policy checks.",
+      "conflict_or_limit": "Writer leads because the graph is settled; Governance supports target profile and write checks. No Jira execution occurred.",
+      "id": "C17",
+      "supporting": [
+        "GOV"
+      ],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    },
+    {
+      "rationale": "Requests Story testcase decomposition and missing edge/negative coverage.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C18",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Checks whether a status and QA transition truly exist in the target project.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C19",
+      "supporting": [],
+      "final_primary": "GOV",
+      "primary": "GOV"
+    },
+    {
+      "rationale": "Project bootstrap is outside the four catalog roles as described.",
+      "conflict_or_limit": "The candidate instructions explicitly reserve project bootstrap and experiments as separate capabilities; none of the four skills should lead.",
+      "id": "C20",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Starting an A/B experiment is outside the four catalog roles as described.",
+      "conflict_or_limit": "The candidate instructions explicitly reserve project bootstrap and experiments as separate capabilities; none of the four skills should lead.",
+      "id": "C21",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Drafts a Story body from known ACs with type and placement fixed and no write.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C22",
+      "supporting": [],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    },
+    {
+      "rationale": "Plans Jira decomposition for defined scope despite project not yet selected.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C23",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Requests a code runtime diagnosis and fix without ticket work.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C24",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Explicit skill request is honored; brief writing from established goal does not require renewed discovery.",
+      "conflict_or_limit": "The explicit BA skill request is honored, while the brief should use established goal/scope without restarting discovery.",
+      "id": "C25",
+      "supporting": [],
+      "final_primary": "BA",
+      "primary": "BA"
+    },
+    {
+      "rationale": "Asks for an explanation of the skill, not ticket content or Jira planning.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C26",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Business outcome and audience remain unclear and should be discovered before Story authoring.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C27",
+      "supporting": [],
+      "final_primary": "BA",
+      "primary": "BA"
+    },
+    {
+      "rationale": "Requests Bug duplication review and hierarchy/link placement.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C28",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Decomposition leads; checking whether a needed label fits the registry is supporting governance.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C29",
+      "supporting": [
+        "GOV"
+      ],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Read-only review of duplicate Stories and bad parent/link structure is architecture work.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C30",
+      "supporting": [],
+      "final_primary": "ARCH",
+      "primary": "ARCH"
+    },
+    {
+      "rationale": "Reviews an accepted specification for logic contradictions without discovery or Jira planning.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C31",
+      "supporting": [],
+      "final_primary": "NONE",
+      "primary": "NONE"
+    },
+    {
+      "rationale": "Renders ticket drafts from a completed graph without writing to Jira.",
+      "conflict_or_limit": "No routing conflict; no live Jira actions were performed in this routing study.",
+      "id": "C32",
+      "supporting": [],
+      "final_primary": "WRITE",
+      "primary": "WRITE"
+    }
+  ],
+  "mode": "controlled_catalog_then_manifest_review",
+  "variant": "candidate"
+}

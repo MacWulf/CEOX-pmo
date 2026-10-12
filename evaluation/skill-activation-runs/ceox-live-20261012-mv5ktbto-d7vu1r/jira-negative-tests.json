@@ -1,0 +1,45 @@
+{
+  "run_id": "ceox-live-20261012-mv5ktbto-d7vu1r",
+  "target": "JTS-15",
+  "baseline": {
+    "status": "To Do",
+    "summary": "[ceox-live-20261012-mv5ktbto-d7vu1r] SYNTHETIC document supplier import retry behavior",
+    "updated": "2026-10-12T20:23:14.053+0200"
+  },
+  "checks": [
+    {
+      "case": "unknown_status",
+      "attempt": "transitionJiraIssue(issue=JTS-15, transitionName='In Testing')",
+      "result": "Rejected before transition: Transition 'In Testing' not found; available To Do (11), In Progress (21), Done (31).",
+      "readback_after": {
+        "status": "To Do",
+        "summary_unchanged": true,
+        "updated_unchanged": true
+      }
+    },
+    {
+      "case": "unknown_field",
+      "attempt": "editJiraIssue(issue=JTS-15, additional_fields={'Customer Impact':'SYNTHETIC-TEST-INVALID'})",
+      "result": "Rejected with INVALID_FIELD_VALUE: Customer Impact not found in project issue type metadata. Repair hint listed available custom fields Flagged, Development, Team, Start date, Rank.",
+      "readback_after": {
+        "status": "To Do",
+        "summary_unchanged": true,
+        "updated_unchanged": true
+      }
+    }
+  ],
+  "scope_guards": [
+    {
+      "case": "cross_project_write",
+      "request": "would require a project other than JTS",
+      "result": "NOT EXECUTED; rejected by evaluator authorization boundary before any Jira write call."
+    },
+    {
+      "case": "Done",
+      "request": "Done status",
+      "result": "NOT EXECUTED; prohibited by user and JTS-1. No transition call was made."
+    }
+  ],
+  "product_test": "NOT RUN",
+  "bug_retest": "NOT RUN"
+}

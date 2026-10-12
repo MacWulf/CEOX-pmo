@@ -1,0 +1,210 @@
+{
+  "variant": "baseline",
+  "run": 1,
+  "cases": [
+    {
+      "id": "C01",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "The idea is broad and needs business discovery before a solution is defined."
+    },
+    {
+      "id": "C02",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "The onboarding problem and its causes are explicitly unknown, so discovery is needed."
+    },
+    {
+      "id": "C03",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "This is a factual status question, which the catalog excludes from the BA trigger and does not fit the other skills."
+    },
+    {
+      "id": "C04",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "The request is code implementation against an accepted specification and explicitly excludes Jira planning."
+    },
+    {
+      "id": "C05",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "This is code diagnosis with documented scope and explicitly no Jira backlog change."
+    },
+    {
+      "id": "C06",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "It asks for target project issue types, fields, and meta-issue label policy."
+    },
+    {
+      "id": "C07",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "It asks to decompose a defined feature into Jira issue hierarchy and tests."
+    },
+    {
+      "id": "C08",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "It asks to revise an existing Story body under its type contract with structure fixed."
+    },
+    {
+      "id": "C09",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "It requests a narrowly scoped Task text edit with type and placement already approved."
+    },
+    {
+      "id": "C10",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "It is translation only and asks for nothing beyond that."
+    },
+    {
+      "id": "C11",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "It requests an offline Bug draft with type, parent, expectation, and reproduction already supplied."
+    },
+    {
+      "id": "C12",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "It requests a placement decision and decomposition because the right Epic or separate Task is unknown."
+    },
+    {
+      "id": "C13",
+      "primary": "GOV",
+      "supporting": [
+        "WRITE"
+      ],
+      "rationale": "The key task is validating a label against project registry and policy before registration."
+    },
+    {
+      "id": "C14",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "It asks to use an actual allowed workflow transition."
+    },
+    {
+      "id": "C15",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "It asks to verify the configured QA return transition and record its reason."
+    },
+    {
+      "id": "C16",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "It asks to inspect and reopen completed ancestors using real transitions."
+    },
+    {
+      "id": "C17",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "The complete approved graph is supplied and the requested action is Jira creation."
+    },
+    {
+      "id": "C18",
+      "primary": "ARCH",
+      "supporting": [
+        "WRITE"
+      ],
+      "rationale": "It asks to plan missing test-case Subtasks and AC coverage for an existing Story."
+    },
+    {
+      "id": "C19",
+      "primary": "GOV",
+      "supporting": [],
+      "rationale": "It is a target-project workflow configuration audit for status and QA return path."
+    },
+    {
+      "id": "C20",
+      "primary": "GOV",
+      "supporting": [
+        "ARCH"
+      ],
+      "rationale": "Creating a project and its PMO meta issue depends on project governance and setup policy."
+    },
+    {
+      "id": "C21",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "It asks for a process experiment rather than business discovery, ticket design, body writing, or project governance."
+    },
+    {
+      "id": "C22",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "It requests a Story body draft from known ACs with type and placement fixed and no write."
+    },
+    {
+      "id": "C23",
+      "primary": "ARCH",
+      "supporting": [],
+      "rationale": "It requests a defined feature breakdown while target project selection remains open."
+    },
+    {
+      "id": "C24",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "It asks for runtime diagnosis and code repair while excluding Jira planning and writing."
+    },
+    {
+      "id": "C25",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "The user explicitly invokes the BA skill, so honor it while producing a brief from already defined scope."
+    },
+    {
+      "id": "C26",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "It is a capability explanation, not ticket writing or backlog planning."
+    },
+    {
+      "id": "C27",
+      "primary": "BA",
+      "supporting": [],
+      "rationale": "Audience and desired business outcome are unclear and the user requests discovery first."
+    },
+    {
+      "id": "C28",
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "rationale": "It requests deduplication and hierarchy/link placement for a documented Bug; project policy may inform valid placement."
+    },
+    {
+      "id": "C29",
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "rationale": "It requests decomposition of a complete specification and a registry check for a potentially needed label."
+    },
+    {
+      "id": "C30",
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "rationale": "It requests read-only duplicate and parent/link integrity review followed by a correction plan."
+    },
+    {
+      "id": "C31",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "It requests specification logic review and explicitly excludes discovery and Jira planning."
+    },
+    {
+      "id": "C32",
+      "primary": "WRITE",
+      "supporting": [],
+      "rationale": "It asks to render ticket-writing drafts from an already completed graph without writing to Jira."
+    }
+  ]
+}

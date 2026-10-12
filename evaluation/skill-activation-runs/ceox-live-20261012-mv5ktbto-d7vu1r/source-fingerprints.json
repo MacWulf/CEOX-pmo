@@ -1,0 +1,44 @@
+{
+  "run_id": "ceox-live-20261012-mv5ktbto-d7vu1r",
+  "branch": "codex/skill-trigger-edge-cases",
+  "head": "66bd6760f5261e8246f3029747eaeb80769a000f",
+  "tree": "b51104eb2800b267d7b1ea93eb97c8f690335dbc",
+  "status": [
+    " M .agents/skills/ceox-business-analyst/SKILL.md",
+    " M .agents/skills/ceox-jira-governance/SKILL.md",
+    " M .agents/skills/ceox-ticket-architect/SKILL.md",
+    " M .agents/skills/ceox-ticket-writer/SKILL.md",
+    " M AGENTS.md",
+    " M docs/decisions.md",
+    " M docs/evaluation-plan.md",
+    "?? evaluation/",
+    "?? scripts/score_trigger_routing.py",
+    "?? tests/"
+  ],
+  "hashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4F5220BCA4F73EE72265DB620C7BA1AC335E284E075256A7BD6E1A513EF0661A"
+    },
+    {
+      "path": "docs\\decisions.md",
+      "sha256": "9CDC343F7F658CC17FBFE35DC40AB0CB3B4079472822CFFF6A18824377811D4D"
+    },
+    {
+      "path": "docs\\evaluation-plan.md",
+      "sha256": "7125C282A374934882A61D4B519546F9CD35ABEED95E1D3DB19C270207AC3FF4"
+    },
+    {
+      "path": "evaluation\\trigger-routing\\cases.json",
+      "sha256": "4316E2A350E55F46542A2A6347AC38D93D87D671970674BCEE5AC9AA325B1481"
+    },
+    {
+      "path": "evaluation\\trigger-routing\\expectations.json",
+      "sha256": "BC646A51B3FCC0A4C6A437B20497F92B0779D0686C5AF223207CE91981246CD9"
+    },
+    {
+      "path": "evaluation\\trigger-routing\\report.md",
+      "sha256": "64779A915F9FC8C81307ED443A0BB62AEC3DD3DC405084EC4EE8D54148157847"
+    }
+  ]
+}
