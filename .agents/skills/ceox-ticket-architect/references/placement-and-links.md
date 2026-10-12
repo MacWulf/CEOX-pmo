@@ -1,0 +1,58 @@
+# Placement, native Jira hierarchy and traceability
+
+## Evidence-first intake
+
+1. Search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work.
+2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
+3. If an existing canonical ticket fits, reuse and propose update, rather than creating a duplicate.
+4. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
+
+## Native Jira parent graph
+
+```text
+Jira Software project: PMOS or another identified project
+ └─ Epic
+    ├─ Story
+    │   └─ Subtask (including test-case labelled Subtasks)
+    ├─ Task
+    │   └─ Subtask
+    └─ Bug
+        └─ Subtask
+```
+
+A standard-level Bug is a **sibling type** of Story, not a Story's native subtask. Link it to each affected Story with supported issue-link relationships and cite the impacted `AC-n` in the Bug body. If no relevant documented expectation exists for a legacy bug, propose a documentation gap Task and reference observed evidence; never invent a fictitious Story just to provide a parent.
+
+**Logical home vs Jira-native parent:** every Bug must have a defensible owning context. It can have a valid Epic native parent where available and related/blocks issue links to affected Story(ies). Missing parent or spec remains `MISSING:` and stops readiness, but must not be hidden by invalid Jira parent requests.
+
+## Dependencies
+
+Native parentage is **logical closure**: an open required child means its parent cannot truthfully remain Done. This policy can be implemented by agent reconciliation, not by assuming Jira automatically enforces it.
+
+Separate `blocks` edges represent genuine cross-ticket prerequisites only: one deliverable is consumed by another, foundation before dependent work, decision before execution, and actual test defect before acceptance. Avoid cycles and false sequential dependencies. `relates to` is an association, not a blocker; do not assert completion is impossible unless warranted.
+
+No per-development-team clone Tasks. If one implementation crosses boundaries, write a single Task or split by separable deliverables, not organization chart.
+
+## New child beneath Done
+
+Given an explicitly authorized child creation, re-read parent and ancestors. If they are Done and contain newly opened required work:
+1. Detect actual available transition back to an appropriate **working** stage.
+2. Reopen parents/ancestors as necessary **without additional stage-gate confirmation**, and log why; this safety correction is an intended policy.
+3. If reopening is unavailable or unsafe, **do not claim completion of the invariant**; surface an inconsistent state, affected keys and blocker. Do not skip a gate or make up a Jira transition.
+4. An unrelated later change or duplicate must not reopen the wrong parent. Establish relation first.
+
+## Graph preview requirements
+
+| Field | Meaning |
+| --- | --- |
+| `local_key` | Stable graph identifier for dry-run |
+| `type` | Jira native type |
+| `parent` | Existing/proposed native parent |
+| `source` | Verifiable input evidence |
+| `ac_refs` | Original Story AC IDs impacted |
+| `links` | Explicit relates/blocks/duplicates references |
+| `labels` | Only validated company/project registry labels |
+| `readiness` | Ready / Not ready + missing facts |
+| `semantic_stage` | Plan stage, *not* fabricated Jira status |
+| `proposed_action` | Reuse, edit or create (not yet executed) |
+
+Create no new work or relationships as a side effect of analysis.

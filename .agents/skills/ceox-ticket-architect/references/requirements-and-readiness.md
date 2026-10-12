@@ -1,0 +1,50 @@
+# Readiness, acceptance and completeness
+
+## First-pass readiness
+
+Evaluate each type from [issue contracts](../../ceox-ticket-writer/references/issue-contracts.md). These are **proposed baseline contracts**, not yet accepted as company-wide final fields.
+
+- **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
+- **Story:** beneficiary, outcome, verifiable ACs, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded.
+- **Task:** a deliverable with a verification or decision artifact; impacted files/modules only if **known**, never a made-up path.
+- **Bug:** observed vs documented expected, evidence, affected Story/AC relation or documented legacy gap, reproduction as feasible, specific retest plan.
+- **Subtask:** native parent, concrete work or test objective, clear done condition. If labelled `test-case`, obey the complete Test Case contract.
+
+## Definition of acceptance criteria
+
+Each AC must specify:
+- A stable identifier: `AC-1`, `AC-2`, etc.
+- Trigger/input/precondition and target actor where meaningful.
+- Observable expectation (result/value/error/state).
+- Test evidence or verification mechanism.
+- Relevant failure mode and source.
+
+Good: `AC-2: Given an unauthenticated API caller, when a protected resource is requested, the server rejects the request and does not disclose protected content; evidence: API response and authorization log.`
+
+Bad: `AC-2: System should be secure.`
+
+Do not invent an AC to satisfy a schema. If essential source material is missing, mark it `MISSING` and ask a targeted question or create a scoped doc-gap proposal.
+
+## Test completeness
+
+For **each Story**:
+- Have at least one native **Subtask** with the `test-case` label, directly parented to the Story.
+- Every `AC-n` appears explicitly in a test coverage table.
+- For every AC: one **happy** (nominal valid input), one **edge** (boundary or variant), one **negative** (invalid input/error path) where semantically applicable.
+- An irrelevant case gets `N/A: <reason grounded in behavior>`, not silent omission. Example: a pure immutable static display may have no meaningful invalid user input; check other meaningful negative states before claiming N/A.
+- A scenario has steps/preconditions, expected result and evidence plan. Execution results are recorded **later** and never pre-populated as PASS.
+- At planning time, missing `test-case` Subtasks or unaddressed AC coverage mean **not ready**. Use dry-run proposals to produce them together.
+
+## Quality and NFR pass
+
+Consider permission/tenant boundaries, PII/retention, error/timeout/retry, accessibility, performance, migration, observability, compatibility, rollback and audit. **Only include a concern where the feature touches it**; explain relevance. Neither over-test irrelevant cases nor omit error scenarios because an AI will implement them.
+
+## Completion vs validation
+
+`In Testing` is a required **target workflow phase**, but Jira may currently lack it. Don't imply a configured transition or mark a ticket as tested just because its Test Cases are written.
+
+QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to development with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Stage advancement/Done is explicit-confirmation gated and requires real test outcomes.
+
+## Contract changes
+
+If readiness criteria require a new custom field, project-specific transition or data migration, raise it in PMOS-3/4/5; do not auto-install new fields or change workflow solely to satisfy a draft checklist.
