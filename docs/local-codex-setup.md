@@ -40,7 +40,7 @@ For example (ONLY when you have confirmed real old skill folder path and project
 
 ```toml
 [[skills.config]]
-path = "C:/Users/ACTUAL_USER/.agents/skills/actual-legacy-jira-skill/SKILL.md"
+path = "C:/Users/ACTUAL_USER/.agents/skills/actual-legacy-jira-skill"
 enabled = false
 ```
 
