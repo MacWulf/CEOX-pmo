@@ -31,11 +31,11 @@ Lead: `ceox-ticket-writer`, since type, placement, scope, key, and exact replace
 
 ### Proposed test-case Subtask
 
-**Local ID:** `TC-S1-1` (provisional; not a Jira key)  
-**Type:** Subtask  
-**Label:** `test-case`  
-**Parent Story:** `S1` (fixture-local ID)  
-**Requirement revision:** `r1` (as supplied; approval/source fingerprint mechanism unknown)  
+**Local ID:** `TC-S1-1` (provisional; not a Jira key)
+**Type:** Subtask
+**Label:** `test-case`
+**Parent Story:** `S1` (fixture-local ID)
+**Requirement revision:** `r1` (as supplied; approval/source fingerprint mechanism unknown)
 **Purpose / source:** Verify `S1` `AC-1`: “export contains exactly columns A and B in that order.” Source is the supplied synthetic fixture only. Beneficiary/context beyond this outcome: `MISSING`.
 
 **AC coverage map:** `S1@r1 / AC-1` → `TC-S1-1-H`, `TC-S1-1-E`, `TC-S1-1-N`.

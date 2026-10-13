@@ -22,5 +22,17 @@
     "original_sha256": "9f9aa7495a263b138081d78bd4eafbfaf6086a322344eb2854182369603623a7",
     "normalized_sha256": "bb8b49dd6b2cfc8de1f6a5ec3759c23556ed78f8d3fb24f39d9fa1256c584e7e",
     "change": "Global skill source path normalized; tool outcomes unchanged."
+  },
+  {
+    "file": "luna-reproduce-initial.md",
+    "original_sha256": "abeb53936d883616b04ea22aff2d01baf14bf0a1f9309305dad57aece247212c",
+    "normalized_sha256": "aeae8b206e81b831cbe1e237c6a9f4bc94e2a1664b02dfc17775aeb9d4e862cf",
+    "change": "Trailing Markdown whitespace normalized; substantive response text and line numbers unchanged. Original committed in b352766."
+  },
+  {
+    "file": "luna-reproduce.md",
+    "original_sha256": "a12c9a8c2cba7081288420c4a873b1a4c81475b86105330c73d3f43768307540",
+    "normalized_sha256": "3c9a0f7705681c3561f95b3fc5af4f24ef82a7b02ac5415095176c83f21ffb62",
+    "change": "Trailing Markdown whitespace normalized; substantive response text and line numbers unchanged. Original committed in b352766."
   }
 ]
