@@ -90,3 +90,7 @@ Update this file after owner decisions, noting: date, issue reference, before/af
 # Package 2 candidate repairs — 2026-10-13
 
 Owner-authorized PMOS-22–27/44–45 repairs separate draft, native creation and development checks; clarify optional Bug parents, conditional customer data and content notation; preserve revision-scoped evidence; add design/triage semantics. Detailed body matrix is proposal v0.2, not accepted company-wide policy. PMOS-7/8 are context: final matrix activation remains a real owner gate. No fields or issue types provisioned by this source change.
+
+## Package 3 discovery repairs — 2026-10-13
+
+PMOS-34/35 add proportionate sourced preparation and authorized portable living question records, with pending asked state, answer provenance and preserved contradiction history. Stakeholder discovery is removed; supplied beneficiaries remain usable. No automatic prep-ticket/document write or new platform requirement.
