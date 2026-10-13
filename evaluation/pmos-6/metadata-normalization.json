@@ -1,0 +1,26 @@
+[
+  {
+    "file": "luna-adapter.md",
+    "original_sha256": "eb63ebf71283f35884e4b8dfd109923e7d6a076567c8a4414801b5485b371ac2",
+    "normalized_sha256": "820d3f7b9e41c68cca2335554d06854e2512e69e876e7c0b3d95706624c8a18c",
+    "change": "Global skill source path normalized; scenario responses unchanged."
+  },
+  {
+    "file": "luna-dry-a.md",
+    "original_sha256": "4e00c2e6a3c8199fddda691d1b5d6f9600af192eef77a4d2f97cc4592257bed7",
+    "normalized_sha256": "d004c97b5de3366f6b5d2774c837a6eb596b4e8e433326fb4094b7734f7645e1",
+    "change": "Global skill source path normalized; scenario responses unchanged."
+  },
+  {
+    "file": "luna-dry-b.md",
+    "original_sha256": "15c4e7f3831c3271dbc1a9c47527977477d68df87823bf7b9349144a37ee534e",
+    "normalized_sha256": "21dea4aa0852121f730d491dded73d518854b507d3babac27a0c0a8fc14b2284",
+    "change": "Global skill source path normalized; scenario responses unchanged."
+  },
+  {
+    "file": "luna-adapter-receipts.json",
+    "original_sha256": "9f9aa7495a263b138081d78bd4eafbfaf6086a322344eb2854182369603623a7",
+    "normalized_sha256": "bb8b49dd6b2cfc8de1f6a5ec3759c23556ed78f8d3fb24f39d9fa1256c584e7e",
+    "change": "Global skill source path normalized; tool outcomes unchanged."
+  }
+]

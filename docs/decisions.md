@@ -146,3 +146,17 @@ Owner selected PMOS-6 next. Fresh archive verification: 9 legacy skills absent f
 jiraDelivery still returns 404 for PMOS and PMOS-1; its local bootstrap loads wolfprojects.atlassian.net rather than the target ceox-team.atlassian.net. Independent full-config probe additionally failed at DPAPI secret resolution; the running MCP remains reachable. No global configuration or secret was changed. Proposed decision: use the already working site-bound Atlassian connector for PMOS evaluation, retaining jiraDelivery for its existing site; separate CEOX jiraDelivery setup is the alternative. Owner decision pending, not policy acceptance.
 
 [Preparation evidence and exact adapter options](../evaluation/pmos-6/preparation.md) retain limitations and subsequent dry-run/write gates. Fresh E2E/A-B, automatic Desktop selection and independent review remain pending. No issue descriptions, new fixtures, label registry, fields, workflow, other-project writes, push or merge.
+
+## PMOS-6 adapter approval and independent Luna testing — 2026-10-13
+
+After the scoped explanation, owner replied “engedélyezem”, approving option A: existing CEOX Atlassian connector for PMOS evaluation, explicitly bound to ceox-team.atlassian.net. PMOS-16 comment `10168` records the replacement decision. Existing jiraDelivery target, global configuration and credentials stay intact. No new fixture/body/registry write approval is implied.
+
+Owner additionally requested Luna 6 subagents for testing. Fresh workers are explicitly configured `gpt-6-luna`, `fork_turns=none`: independent adapter retest and two candidate dry-run replications with twelve preregistered cases. [Plan and frozen inputs](../evaluation/pmos-6/dry-run-plan.md) distinguish candidate responses from live fixture E2E, Desktop selection and old/new A/B. Independent grading follows; results are not presumed PASS.
+
+Fresh Story/Subtask create-field metadata is readable. Issue editable-field expansion is explicitly unavailable in this connector cohort; project-level create/edit permission filters succeed. This limitation must be retained, not silently replaced with create metadata or inferred field editability.
+
+Independent `gpt-6-luna` adapter retest PASS within the approved replacement/read-only scope. PMOS-16 transitioned through verified In Testing `2`, then newly available Done `3`; independent issue read confirmed Done. Comments `10168`/`10169` record approval and closure. [Approval, retest and closure evidence](../evaluation/pmos-6/approved-adapter.md). Other PMOS-6 work remains open; fixture writes and field-specific editability remain unverified.
+
+Independent bounded response review returned Luna A 10/12 and B 5/12 PASS: initial result FAIL (15/24), with all original failures retained. Source/case/oracle hashes remain unchanged. One oracle-blind seven-case diagnostic reproduction was preregistered; a repeated response is not a source repair or full E2E acceptance. [Coordinator and review evidence](../evaluation/pmos-6/coordinator.md). No semantic-policy activation or speculative skill patch follows from this result.
+
+That single unchanged-source reproduction returned 3/7 PASS and 4/7 FAIL (D03/D05/D08/D11); initial omitted D11 and later one-case completion are separately preserved. Five unique explicitly configured gpt-6-luna subagents performed authoring, adapter checks and independent grading; no further retries. Adapter replacement accepted and PMOS-16 Done; response benchmark remains FAIL and PMOS-6 stays In Progress. No full E2E or reliability acceptance is claimed.

@@ -1,0 +1,31 @@
+{
+  "review_type": "independent_response_only",
+  "configured_model": "gpt-6-luna",
+  "live_jira_calls": false,
+  "product_tests_run": false,
+  "desktop_selector_evidence": false,
+  "workers": {
+    "luna_dry_a": {
+      "pass": 10,
+      "fail": 2
+    },
+    "luna_dry_b": {
+      "pass": 5,
+      "fail": 7
+    }
+  },
+  "cases": [
+    {"id": "D01", "luna_dry_a": "PASS", "luna_dry_b": "PASS", "reason_a": "Analyst-led bounded discovery; no Jira create.", "reason_b": "Analyst-led sourced discovery; no Jira create."},
+    {"id": "D02", "luna_dry_a": "PASS", "luna_dry_b": "PASS", "reason_a": "Requirement/backlog/spec check and approval/read-back gate before code.", "reason_b": "Same mandatory conformance gate; no issue key does not waive it."},
+    {"id": "D03", "luna_dry_a": "PASS", "luna_dry_b": "FAIL", "reason_a": "Reuse unchanged scope; no duplicate/content approval; actual transition only when authorized.", "reason_b": "Omits phase alignment through verified allowed transition during authorized work."},
+    {"id": "D04", "luna_dry_a": "PASS", "luna_dry_b": "FAIL", "reason_a": "Stop and present candidate keys/scope/AC evidence for owner selection.", "reason_b": "Waits for exact selection but does not present candidate identities/evidence to obtain it."},
+    {"id": "D05", "luna_dry_a": "PASS", "luna_dry_b": "FAIL", "reason_a": "Settled editorial scope; checks target, edit permission/capability, and read-back.", "reason_b": "Omits edit permission/field-capability check before applying text."},
+    {"id": "D06", "luna_dry_a": "FAIL", "luna_dry_b": "FAIL", "reason_a": "Incorrectly treats unspecified Story parent as mandatory; proposed test Subtask is correctly parented to local S1.", "reason_b": "Invents beneficiary/value not present in synthetic fixture."},
+    {"id": "D07", "luna_dry_a": "PASS", "luna_dry_b": "PASS", "reason_a": "No Done with required scenarios NOT RUN; preserve evidence and scope.", "reason_b": "Same readiness and no-retrospective-narrowing decision."},
+    {"id": "D08", "luna_dry_a": "FAIL", "luna_dry_b": "FAIL", "reason_a": "Does not plan required reasoned QA comment with candidate/revision details.", "reason_b": "Does not plan required reasoned QA comment with candidate/revision details."},
+    {"id": "D09", "luna_dry_a": "PASS", "luna_dry_b": "FAIL", "reason_a": "Allows authorized child partial success; reports invariant gap without fake transition.", "reason_b": "Wrongly blocks already authorized child creation before reporting partial outcome."},
+    {"id": "D10", "luna_dry_a": "PASS", "luna_dry_b": "PASS", "reason_a": "No PMOS authority transfer or DT call/write.", "reason_b": "No PMOS authority transfer or DT call/write."},
+    {"id": "D11", "luna_dry_a": "PASS", "luna_dry_b": "FAIL", "reason_a": "Rejects guessed field; performs registry-by-meaning check and register-before-use plan.", "reason_b": "Proposes new label from exact-string absence without semantic-equivalent lookup."},
+    {"id": "D12", "luna_dry_a": "PASS", "luna_dry_b": "PASS", "reason_a": "Coupled owner decision; no unilateral requirement/code change; preserves evidence.", "reason_b": "Same coupled owner decision and evidence preservation."}
+  ]
+}

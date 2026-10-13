@@ -25,13 +25,13 @@ The configured STDIO entrypoint imports its relative root `.env` using dotenv, t
 
 Atlassian project-list filters `action=create` and `action=edit` each returned PMOS. Per-issue transitions were available. This establishes reported permissions and callable capabilities; fixture creation/edit execution remains NOT RUN in this preparation pass.
 
-## Exact pending adapter decision
+## Adapter options and owner decision
 
 **Option A — recommended:** adopt the existing site-bound Atlassian CEOX connector as the adapter for PMOS-6 evaluation. Bind every operation to `https://ceox-team.atlassian.net` and the existing CEOX connection. Retain jiraDelivery unchanged for its existing site. Record the owner decision in this report, docs/decisions.md and a scoped PMOS-16 progress comment; retest project/PMOS-1 reads and relevant create/edit/transition metadata before evaluation. No global configuration, credentials, other repository, workflow or field changes.
 
 **Option B:** require a separate CEOX-bound jiraDelivery connection. Configuration/credential selection and independent startup verification need a separately scoped owner authorization. Existing wolfprojects connection must remain intact. No repair or second connection is implied by selecting PMOS-6.
 
-Neither option is owner-approved yet. PMOS-16 cannot be claimed complete merely because diagnosis succeeded: its DoD requires supported reads through necessary adapters or a documented adapter replacement decision.
+Option A was owner-approved in this chat on 2026-10-13 after the explanation of its exact scope; response: “engedélyezem”. PMOS-16 comment `10168` records the approved replacement. Option B remains unapproved. The original preparation results above are historical observations; fresh retest and closure receipts belong to the approval checkpoint. PMOS-16 DoD requires supported reads through necessary adapters or a documented adapter replacement decision, with write permissions assessed separately.
 
 ## Next bounded evaluation steps
 
