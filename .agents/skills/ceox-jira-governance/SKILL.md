@@ -37,3 +37,6 @@ On a detected instruction conflict use [shared conflict escalation](references/c
 - Log before/after for authorized Jira changes, real issue keys, skipped actions and failed operations. Authorization for one project does not authorize writes to another project.
 
 Read [project profile resolution](references/project-profile.md), [workflow and transitions](references/workflow-and-transitions.md), and [labels and fields](references/labels-and-fields.md).
+# Lifecycle reconciliation
+
+For authorized work starts/material progress, pauses/resumes, failed QA and Done invalidated by new child or changed acceptance, read [lifecycle reconciliation](references/lifecycle-reconciliation.md) alongside workflow transitions. Resolve type/remaining-work phase and actual per-issue transitions; no invented fallback or repeated status confirmation.

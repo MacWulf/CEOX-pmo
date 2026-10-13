@@ -102,3 +102,7 @@ PMOS-39/40/42/48 add portable graph/identity records, coupled old/new requiremen
 ## Package 5 deliverability — 2026-10-13
 
 PMOS-36/37/38 restore graph-wide value/deliverable coverage, orphan detection and proportionate slicing. Platform reach uses existing evidence and one nonblocking question; explicit single-platform scope stays bounded. No team Task quotas, mandatory Story count, invented counterpart platform or weakened Story testing.
+
+## Package 6 lifecycle candidate — 2026-10-13
+
+PMOS-41/43/46/47 add changed-acceptance reopening, type/remaining-work landing, pause vs dependency distinctions and concise progress traces. Native PMOS workflow publication is a separate concrete owner gate: [minimal proposal](../evaluation/package-repairs/p6/pmos-workflow-plan.md). Until published/read back, In Testing remains unavailable in PMOS. JTS has its own installed mapping and broad testing authorization; its controls do not prove PMOS native configuration.

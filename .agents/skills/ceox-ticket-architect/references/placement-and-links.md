@@ -35,6 +35,8 @@ No per-development-team clone Tasks. If one implementation crosses boundaries, w
 
 ## New child beneath Done
 
+Use [lifecycle reconciliation](../../ceox-jira-governance/references/lifecycle-reconciliation.md) to select each ancestor's phase from its type/remaining work. Approved unfinished AC/DoD changes can also invalidate Done without any new child; editorial-only changes do not.
+
 Given an explicitly authorized child creation, re-read parent and ancestors. If they are Done and contain newly opened required work:
 1. Detect actual available transition back to an appropriate **working** stage.
 2. Reopen parents/ancestors as necessary **without additional stage-gate confirmation**, and log why; this safety correction is an intended policy.

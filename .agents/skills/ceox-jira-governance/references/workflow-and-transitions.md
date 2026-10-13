@@ -24,6 +24,8 @@ The profile maps these semantic stages to the project's **observed** Jira status
 
 ## QA failure loop
 
+For completion invalidated by new child/changed acceptance, type-aware ancestor landing, deliberate pause and progress trace, apply [lifecycle reconciliation](lifecycle-reconciliation.md). No additional status-confirmation gate; actual human gates remain.
+
 1. Record observed failure against `AC-n` and specific test case (test case result FAIL).
 2. Capture repro, environment/build, expected/actual and evidence in issue comment; create/link Bug only if authorized and non-duplicate.
 3. Find the correct **actual allowed transition** back to configured development working stage.
