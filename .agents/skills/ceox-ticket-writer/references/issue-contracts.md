@@ -1,11 +1,11 @@
-# Jira issue-body contracts — PROPOSAL v0.1
+# Jira issue-body contracts — PROPOSAL v0.2
 
 **Important:** This is a *working hypothesis for testing*, not an approved company-wide final schema. Firm user decisions (mandatory Story tests, types, bug traceability, etc.) are non-negotiable; the exact section matrix and field placement remain experiments.
 
 ## Common rendering rules
 
 - Required section, known: put the sourced text. Required and unknown: `MISSING: <specific missing item>`; not Ready.
-- Conditional section, irrelevant: `N/A: <brief reason>`. Optional irrelevant: omit.
+- Conditional section: include when its explicit condition applies; essential but unknown relevant data is `MISSING`. When a meaningful exclusion needs explanation use `N/A: <brief reason>`. Optional irrelevant sections are omitted, not filled with routine N/A boilerplate.
 - Keep Jira **summary**, **description**, **labels**, **parent**, **links**, and configured native fields separate. Do not duplicate the whole Jira status, priority or assignee inside the body unless preserving provenance is necessary.
 - At authoring time, provenance should show source URL/key, as-of date, author/decision owner if known. No invented metadata.
 - Before writes, discover project-specific custom fields; NEVER fabricate field IDs or treat a Markdown heading as proof of a Jira custom field.
@@ -13,7 +13,9 @@
 
 ## Matrix
 
-R = required; C = conditional if applicable; – = should not be used as a routine section.
+R = required semantic content, allowed to combine into readable sections. C = include only under the conditions below. – = omit routinely; exceptional relevant content may be explained. None of these symbols means forbidden. Forbidden content: fabricated facts/results/fields, invalid hierarchy, unauthorized scope or policy edits. Do not confuse absence of a routine heading with a prohibition.
+
+C conditions: source when work depends on external/parent context; value when not evident from the deliverable; scope when boundaries matter; evidence when an observation or verification claim is made; technical paths only when known and relevant; design for substantive UI/design-dependent work; delivery/rollback only when deployment or migration is in scope; links when actual owning/affected/prerequisite relationships exist; questions/risks when unresolved and material. Test cases require scenario expectations/evidence plans; actual observation is conditional on execution. A required relationship can be proposed in a draft; it is not a persisted link until read-back. See [three readiness checks](../../ceox-ticket-architect/references/readiness-and-revision.md).
 
 | Section | Epic | Story | Task | Bug | Subtask | Test case Subtask |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -48,10 +50,9 @@ Required:
 - **Context / source and boundaries**.
 - **Acceptance Criteria:** uniquely identifiable `AC-n`, verifiable, source-backed, not guessed.
 - **Test coverage:** each `AC-n` references corresponding `test-case` Subtask(s); draft references can use stable local IDs until real Jira keys exist. Never claim that coverage exists merely because text says it does.
-- **Dependencies / blockers** when real.
-Conditional: technical notes, design link, rollout, reliability/security/performance considerations that are actually relevant.
+Conditional: dependencies/blockers when real; technical notes, design link, rollout, reliability/security/performance considerations that are actually relevant.
 
-A Story is **not ready** while tests are absent/unclear, but a Story may be created in specification stage while incomplete (explicit MISSING).
+A Story's complete proposed coverage can be draft-ready before native children exist. Schema-valid authorized Story creation precedes child creation. Development readiness requires the actual approved Story and read-back native test-case children with complete coverage. Partial creation is not development-ready; follow [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md).
 
 ## Task
 
@@ -71,11 +72,10 @@ Required:
 - **Observed/actual and expected behavior:** differentiate verified expected from assumed behavior; if no spec exists, write `MISSING: verified expected behavior` and link documentation-remediation work.
 - **Reproduction/observation:** reproducible steps or why intermittent/non-repro; environment/context.
 - **Evidence:** logs, screenshots, tests, reports where available; report missing evidence transparently.
-- **Impact/severity and triage** if backed by data; avoid invented severity.
 - **Repair acceptance and post-fix retest plan**, with actual result left `NOT RUN`.
 - **Links:** directly reference each affected Story and impacted AC; use valid Jira issue links rather than invalid Story-as-parent.
 
-A customer quote and customer ID are required **only when there actually is a customer report**, not for internal/automated/legacy bugs. Personal data must not be pasted unnecessarily.
+Conditional: evidenced impact/severity; applicable triage and report-shape details from [design and Bug semantics](design-and-bug-semantics.md); sourced diagnosis/fix guidance if known. A customer report requires a traceable source, not a mandatory quote or identifier. Quote/customer ID only when known, relevant and appropriate; anonymous reports remain valid. Do not invent or unnecessarily copy personal data.
 
 Bug Done requires completed fix, successful retest and the project's close gate.
 
@@ -107,7 +107,7 @@ Out: ...
 - AC-2 → TC-2 (...)
 
 ## Dependencies
-<actual linked issues or N/A>
+<include only actual relevant dependencies; omit when none>
 
 ## Open questions
 - MISSING: ...
@@ -144,4 +144,4 @@ Result: NOT RUN
 <linked Story(ies) and other affected issues>
 ```
 
-The detailed matrix should be revised only after applicable A/B evaluation and explicit acceptance by the designated contract owner. Evaluation and acceptance references must come from the authorized work context, not a fixed sandbox ticket.
+Authorized drafting may revise this versioned candidate before evaluation/acceptance, recording rationale and evidence. Testing a proposal does not activate it as company-wide policy. Final acceptance/activation, or a change to an already accepted contract, requires the designated owner's scoped decision. Evaluation and acceptance references come from the authorized target context, not a fixed sandbox ticket.

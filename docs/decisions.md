@@ -87,3 +87,6 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 - [Package plan/evidence](../evaluation/package-repairs/plan.md) separates structural checks, actual independent behavior and runtime metadata. Completion requires issue-specific retest evidence.
 
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.
+# Package 2 candidate repairs — 2026-10-13
+
+Owner-authorized PMOS-22–27/44–45 repairs separate draft, native creation and development checks; clarify optional Bug parents, conditional customer data and content notation; preserve revision-scoped evidence; add design/triage semantics. Detailed body matrix is proposal v0.2, not accepted company-wide policy. PMOS-7/8 are context: final matrix activation remains a real owner gate. No fields or issue types provisioned by this source change.

@@ -2,6 +2,8 @@
 
 ## First-pass readiness
 
+Apply [draft, creation, development readiness and revision evidence](readiness-and-revision.md). Evaluate the named check, not an undifferentiated Ready flag.
+
 Evaluate each type from [issue contracts](../../ceox-ticket-writer/references/issue-contracts.md). These are **proposed baseline contracts**, not yet accepted as company-wide final fields.
 
 - **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
@@ -33,7 +35,7 @@ For **each Story**:
 - For every AC: one **happy** (nominal valid input), one **edge** (boundary or variant), one **negative** (invalid input/error path) where semantically applicable.
 - An irrelevant case gets `N/A: <reason grounded in behavior>`, not silent omission. Example: a pure immutable static display may have no meaningful invalid user input; check other meaningful negative states before claiming N/A.
 - A scenario has steps/preconditions, expected result and evidence plan. Execution results are recorded **later** and never pre-populated as PASS.
-- At planning time, missing `test-case` Subtasks or unaddressed AC coverage mean **not ready**. Use dry-run proposals to produce them together.
+- At draft planning, require complete proposed coverage and direct child plans. Actual persisted children are required for development readiness, not before schema-valid parent creation. Unaddressed coverage remains not ready for either check.
 
 ## Quality and NFR pass
 

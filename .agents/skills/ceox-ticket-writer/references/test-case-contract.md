@@ -4,6 +4,8 @@
 
 ## Creation logic
 
+Use [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md) for draft vs persisted checks, issue-scoped AC/scenario IDs and current-vs-historical results. Record the actual tested requirement revision and candidate; changed expectations cannot inherit historical PASS.
+
 1. Load Story `AC-n` list with source and version/as-of; if the Story lacks ACs, the tests are not ready and must not invent them.
 2. Search existing Story subtasks labelled `test-case`; reuse/update matching cases and distinguish AC additions from unchanged coverage. Do not duplicate on rerun.
 3. Produce at least one Test Case for each Story. It may contain multiple scenarios and ACs, but all coverage must be visible, explicit, maintainable and independently executable. Split large suites into multiple Subtasks by coherent behavior.

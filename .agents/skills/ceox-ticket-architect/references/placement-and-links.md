@@ -23,7 +23,7 @@ Verified target Jira project
 
 A standard-level Bug is a **sibling type** of Story, not a Story's native subtask. Link it to each affected Story with supported issue-link relationships and cite the impacted `AC-n` in the Bug body. If no relevant documented expectation exists for a legacy bug, propose a documentation gap Task and reference observed evidence; never invent a fictitious Story just to provide a parent.
 
-**Logical home vs Jira-native parent:** every Bug must have a defensible owning context. It can have a valid Epic native parent where available and related/blocks issue links to affected Story(ies). Missing parent or spec remains `MISSING:` and stops readiness, but must not be hidden by invalid Jira parent requests.
+**Logical home vs Jira-native parent:** every Bug must have a defensible owning context and documented expectation. A native Epic parent is required only when the verified target profile/schema requires it; a parentless Bug with valid expectation/affected-issue links may be ready. Missing expectation or owning context stops readiness. A Subtask always requires a valid native parent. Never substitute an invalid Story-as-Bug-parent for traceability.
 
 ## Dependencies
 
