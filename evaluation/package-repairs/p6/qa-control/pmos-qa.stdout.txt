@@ -1,0 +1,1 @@
+{"build": "synthetic-jts-p6-fixture-v1", "expected": 1, "fixture": "evaluation\\package-repairs\\p6\\qa-control\\fixture.json", "observed": 1, "raw_output": "{\"value\": 1}", "result": "PASS"}

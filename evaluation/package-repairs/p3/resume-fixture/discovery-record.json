@@ -1,0 +1,102 @@
+{
+  "scope": "Synthetic discovery resume fixture: produce a portable discovery brief; no Jira ticket creation.",
+  "target": {
+    "site": "https://ceox-team.atlassian.net",
+    "project": "JTS",
+    "profile_issue": "JTS-1",
+    "profile_version": "fixture-v0.2"
+  },
+  "round": 3,
+  "sources": [
+    {
+      "id": "fixture-input",
+      "type": "supplied synthetic fixture evidence",
+      "finding": "Q1 answer is Markdown brief.",
+      "as_of": "2026-10-13"
+    },
+    {
+      "id": "fixture-memo-q2",
+      "type": "new synthetic fixture memo",
+      "finding": "Q2 retention is 30 days.",
+      "approval": "Unknown",
+      "as_of": "2026-10-13"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "topic": "Output format",
+      "text": "What format should the output use?",
+      "essential": true,
+      "state": "answered",
+      "answer": "Markdown brief",
+      "provenance": "Supplied synthetic fixture evidence.",
+      "asked_at": null,
+      "replied_at": null,
+      "history": []
+    },
+    {
+      "id": "Q2",
+      "topic": "Evidence retention",
+      "text": "Should evidence be retained for 7 or 30 days?",
+      "essential": true,
+      "state": "asked",
+      "answer": null,
+      "provenance": null,
+      "asked_at": "2026-10-13",
+      "replied_at": null,
+      "history": [
+        {
+          "event": "answer_reopened_by_conflict",
+          "prior_answer": "7 days",
+          "prior_provenance": "Direct reply in synthetic user turn: “7 days.”",
+          "new_evidence": "A new fixture memo says Q2 retention is 30 days.",
+          "new_evidence_approval": "Unknown",
+          "reason": "Conflicting retention values; no source authority or supersession decision established.",
+          "recorded_at": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "topic": "Table styling",
+      "text": "Do you have a table styling preference?",
+      "essential": false,
+      "state": "open",
+      "answer": null,
+      "provenance": null,
+      "asked_at": null,
+      "replied_at": null,
+      "history": []
+    },
+    {
+      "id": "Q4",
+      "topic": "Retention scope",
+      "text": "Which evidence should the 7-day retention period cover?",
+      "essential": true,
+      "state": "answered",
+      "answer": "Q4 covers only this synthetic discovery output and evidence records.",
+      "provenance": "Direct reply in synthetic user turn.",
+      "asked_at": "2026-10-13",
+      "replied_at": "2026-10-13",
+      "history": []
+    },
+    {
+      "id": "Q5",
+      "topic": "Retention decision conflict",
+      "text": "Do you approve the memo's 30-day value for this synthetic fixture, superseding your earlier 7-day answer?",
+      "essential": true,
+      "state": "asked",
+      "answer": null,
+      "provenance": null,
+      "asked_at": "2026-10-13",
+      "replied_at": null,
+      "history": []
+    }
+  ],
+  "changes": [
+    "2026-10-13: Resumed synthetic fixture; confirmed Q1 from supplied evidence, persisted Q2 as asked before waiting, left optional Q3 open.",
+    "2026-10-13: Recorded direct synthetic user reply to Q2 as 7 days. Q3 remains optional/open. The evidence set governed by this retention period is unspecified; asked Q4 before drafting a scope-specific brief.",
+    "2026-10-13: Recorded Q4 scope answer. New synthetic memo conflicts with prior 7-day reply; memo approval is unknown. Preserved prior answer and memo evidence, reopened Q2 as unresolved, and asked Q5; no source selected."
+  ]
+}

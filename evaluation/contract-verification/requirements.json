@@ -1,0 +1,52 @@
+{
+  "source_candidate": "87eb038d840b820ce3e4353786c427c5b8ba69b6",
+  "skill_tree": "2b36b338a7d24b423ae15553931954dd8f98fa6c",
+  "source": "Live Atlassian getJiraIssue, native project fields explicitly requested; 2026-10-13",
+  "issues": [
+    {
+      "key": "PMOS-3",
+      "id": "10247",
+      "project": {
+        "id": "10100",
+        "key": "PMOS",
+        "name": "PMO Skills Lab",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "status": "In Testing",
+      "updated": "2026-10-13T17:38:29.175+0200",
+      "summary": "Ticket-típusok és kötelező tartalmi szerződések megtervezése",
+      "description": "Epic, Story, Task, Bug és Subtask megengedett/kötelező tartalmi szekciói, AC megfogalmazás, hiányzó specifikáció kezelése. Test Case kizárólag Story alatti Subtask, kötelező `test-case` labellel. Minden Storyhoz Test Case; happy/edge/negative AC-lefedettség, ahol alkalmazható, egyébként indokolt N/A. Kimenet: validálható típusonkénti contract és példaticketek.\n\n---\n\n## Eredeti döntések és scope\n\nNatív Jira típusok: `Epic`, `Story`, `Task`, `Bug`, `Subtask`. Nincs önálló `UXDesign` és `TestCase` típus. Design = `design` címke. Minden Storyhoz kötelező **legalább egy Subtask +** `test-case` label; a Story minden `AC-n` azonosítójához happy, edge és negative szcenárió, ha alkalmazható, egyébként explicit N/A indok. Nem keletkezik klónozott Task minden fejlesztőcsapatra.\n\nA régi `teleprompter-pmo` hét logikai Linear-típusát és `compliance_matrix.md` követelményrendszerét át kell dolgozni; a `CEOX-pmo/.agents/skills/ceox-ticket-writer/references/issue-contracts.md` a **v0.1 javasolt** alap, nem végleges.\n\n## Típusonkénti contractok – döntendő részletek\n\n* **Epic:** üzleti/technológiai outcome, source, scope, mérhető cél, child work és kapcsolatok; Epicket nem szabad közvetlen monolit fejlesztési Taskként kezelni.\n* **Story:** szereplő/érték, scope, stabil `AC-1…n` ellenőrizhető Given-When-Then jellegű feltételek, valódi Test Case Subtask-hivatkozások, kockázatok, releváns NFR és függőségek.\n* **Task:** konkrét szállítandó eredmény, forrás, DoD/ellenőrzés. A technikai fájlnevek/modulok csak akkor kötelezőek, ha tényleg ismertek. Ide tartozhat design, kutatás, dokumentációpótlás, integráció, infrastruktúra.\n* **Bug:** source és érintett elvárás vagy dokumentációhiány, expected/actual, reprodukció, environment, evidence, impact, kapcsolódó Story/AC és linkek; kötelező fix utáni retest. Belső/legacy hibánál ügyfélidézet és ügyfélazonosító **nem követelhető meg**. Bug nem natív Story-gyermek.\n* **Subtask:** kötelező szülő, egyértelmű feladat/cél és DoD. Ha `test-case` label, speciális tesztcontract: AC coverage map, szcenáriók lépésekkel/expected outcome-mal, végrehajtási bizonyíték, NOT RUN/PASS/FAIL/BLOCKED állapot.\n\n## Elvégzendő\n\n1. Részletes required/conditional/forbidden tartalom- és mezőmátrix kialakítása típusonként; ne legyen általános jegybe öntött minden adat.\n2. AC ID-konvenció, forráshivatkozás és `MISSING` / `N/A` kezelési szabály.\n3. Story/TestCase számozás, egy Test Case több AC-ra vs több Test Case; változó AC és tesztkarbantartás; tesztterv vs eredmény szétválasztása.\n4. Az elfogadható test-coverage definíciója, példaspecifikációkkal és edge/negative N/A esetekkel.\n5. Legalább egy konzisztens példa mind az öt natív típusra (test-case Subtask külön példával); ellenpróbák nem megfelelő, hiányos jegyre.\n6. Ügyféljóváhagyás után szinkron a GitHub refekben és a meta döntésjegyben.\n\n**Elfogadási feltételek:** egy AI csak a jegy típusának megfelelő tartalmat ír; hiányos inputra nem talál ki tényt, explicit jelzi a hiányt; minden Story AC tesztelt vagy tervszinten lefedett, nincs csapatspecifikus duplikáció; a mátrix validált és explicit elfogadott."
+    },
+    {
+      "key": "PMOS-7",
+      "id": "10251",
+      "project": {
+        "id": "10100",
+        "key": "PMOS",
+        "name": "PMO Skills Lab",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "status": "In Testing",
+      "updated": "2026-10-13T17:38:22.967+0200",
+      "summary": "AC–Test Case contract: happy, edge, negative és indokolt N/A",
+      "description": "**Cél:** formalizálni a Story AC → test-case Subtask teljes lefedettségét. Elfogadott döntés: minden Storyhoz min. 1 Test Case, minden AC-hoz happy/edge/negative szcenárió, ahol értelmezhető.\n\n**Feladatok:** stabil `AC-n` és `TC-n-*` azonosítók; Subtask `test-case` label; native Story parent; Given/When/Then/Expected/Evidence; NOT RUN vs PASS/FAIL/BLOCKED; több AC egy testcase-ban; N/A ok ellenőrzése, tesztadat- és edge-case minta. Az input nélküli automatikus működésnél ne kényszeríts értelmetlen user inputot, de valós hibautat vizsgálj.\n\n**Done:** jó és hibás minták, coverage mátrix, regressziós tesztek (minden AC párosítva); a szerződés beépítve `ceox-ticket-writer/references/test-case-contract.md` és `ceox-ticket-architect` readiness szabályokba owner jóváhagyás után. Előkészítéskor nem keletkezhet hamis PASS."
+    },
+    {
+      "key": "PMOS-8",
+      "id": "10252",
+      "project": {
+        "id": "10100",
+        "key": "PMOS",
+        "name": "PMO Skills Lab",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "status": "In Testing",
+      "updated": "2026-10-13T17:38:26.315+0200",
+      "summary": "Bug-hierarchia, legacy specifikációpótlás és típusonkénti content-séma",
+      "description": "**Cél:** megalkotni a Bug/Defect és minden egyéb natív Jira ticket típus kötelező/megengedett leírását a korábbi `teleprompter-pmo` compliance_matrix újragondolásával.\n\n**Speciális eset:** a Bug nem natív Story-gyermek; Story/AC issue linkkel kapcsolódik a forráskövetelményhez. Legalább egy birtokló/érintett kontextus kell; ha legacy viselkedés feltárt, de nincs specifikáció, hozz létre jóváhagyott dokumentáció-pótlási munkát, ne fiktív Storyt. Internal bughoz ne legyen kötelező ügyfélidézet vagy user ID. Fix után retest.\n\n**Feladatok:** Epic, Story, Task, Bug, Subtask content-mátrix; required/conditional/not-applicable szekciók; `MISSING:` vs `N/A`; known-only module/path; design label; példa ticketek és ellenpéldák.\n\n**Done:** a típusmátrix explicit elfogadása, konzisztens példák, mismatch/legacy hiba tesztek; GitHub v0.1 javaslat módosítása csak bizonyított eredmény alapján."
+    }
+  ]
+}

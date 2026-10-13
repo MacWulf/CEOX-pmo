@@ -2,7 +2,7 @@
 
 ## Rationale
 
-The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has useful behaviors: discover before questions, evidence-based conformance, idempotent backlog placement, typed contracts, parent/child readiness, AC testing, and human-controlled advancement. The old Linear-specific labels, Project/Initiative objects, exact statuses and MCP calls do **not** belong in a reusable CEOX/Jira skillset.
+The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has useful behaviors: discover before questions, evidence-based conformance, idempotent backlog placement, typed contracts, parent/child readiness, AC testing, and human decisions at required approval gates. The old Linear-specific labels, Project/Initiative objects, exact statuses and MCP calls do **not** belong in a reusable CEOX/Jira skillset.
 
 ## Layers
 
@@ -26,10 +26,14 @@ The source [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) has u
 
 Business Analyst shapes the brief; Ticket Architect places and decomposes; Ticket Writer composes type-specific bodies and previews writes; Governance resolves workflow, field, label, and permission reality. The profile resolver applies to **any authorized project** with different workflow mappings without silently copying PMOS's current states.
 
+All four skills route meta acquisition through the same [target-bound resolution protocol](../.agents/skills/ceox-jira-governance/references/project-profile.md#profile-acquisition): explicit pointer, approved target configuration, then bounded target-project search. Native site/project membership and policy content must be verified. Missing, ambiguous or incomplete resolution permits sourced drafts but blocks profile-dependent writes. This is an instruction-level candidate, not an executable resolver service or Jira automation.
+
+The shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md) lives inside the Governance skill resources. Runtime skills do not load sandbox history from the repository decision register or depend on its AGENTS file. The development project's status snapshot, workflow proposal and issue references belong in repository evidence; target policy and write scope are resolved independently. The four skills still form a cooperating bundle; standalone deployment remains a separate packaging concern.
+
 ## Data contracts
 
 1. **Brief:** project, source, context, business value, current/desired states, scope, candidate `AC-n`, NFR relevance, decisions and gaps.
-2. **Proposed ticket graph:** local ID, native Jira type, parent and explicit issue links, label intent, source, AC references, coverage plan, semantic stage, readiness.
+2. **Proposed ticket graph:** [ceox-graph/1 handoff](../.agents/skills/ceox-ticket-architect/references/graph-handoff.md), including native hierarchy, genuine links, source/AC revisions, coverage, separate readiness checks, coupled amendments/reopen intent, questions, operation journal and verified local-to-real keys. Structural validation does not grant write authorization or development readiness.
 3. **Body proposal:** type-specific Markdown, evidence/source, `MISSING:`, test scenarios, test-execution status separate from test design.
 4. **Mutation plan:** exact issue identifiers and operations, before/after, required authorization, risk and rollback approach.
 5. **Execution result:** actual Jira keys and verified fields, tool errors/partial writes, no fabricated outcomes.
@@ -46,7 +50,7 @@ Business Analyst shapes the brief; Ticket Architect places and decomposes; Ticke
 
 ## Design constraints
 
-No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before mutation; explicit approval at quality gates. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
+No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before issue content/configuration writes. During explicitly authorized Jira work, status follows verified phase through actual transitions without per-move confirmation; target-policy human approval gates still apply. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
 
 ## Risks under evaluation
 

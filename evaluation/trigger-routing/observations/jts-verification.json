@@ -1,0 +1,237 @@
+{
+  "checks": [
+    {
+      "key": "JTS-1",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-2",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-3",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-4",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-5",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-6",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-7",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-8",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-9",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-10",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "key": "JTS-11",
+      "project": true,
+      "status": true,
+      "parent": true,
+      "registered_labels": true
+    },
+    {
+      "story": "JTS-4",
+      "direct_test": true,
+      "bug_link": true,
+      "planned_not_run": true
+    },
+    {
+      "story": "JTS-5",
+      "direct_test": true,
+      "bug_link": true,
+      "planned_not_run": true
+    }
+  ],
+  "issues": [
+    {
+      "key": "JTS-1",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Task",
+      "parent": null,
+      "status": "To Do",
+      "labels": [
+        "pmo-meta"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-2",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Epic",
+      "parent": null,
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-3",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Epic",
+      "parent": null,
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-4",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Story",
+      "parent": "JTS-2",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": [
+        "JTS-9"
+      ]
+    },
+    {
+      "key": "JTS-5",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Story",
+      "parent": "JTS-3",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": [
+        "JTS-11"
+      ]
+    },
+    {
+      "key": "JTS-6",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Subtask",
+      "parent": "JTS-4",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-7",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Subtask",
+      "parent": "JTS-5",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-8",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Task",
+      "parent": "JTS-2",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-9",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Bug",
+      "parent": "JTS-2",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": [
+        "JTS-4"
+      ]
+    },
+    {
+      "key": "JTS-10",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Task",
+      "parent": "JTS-3",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "JTS-11",
+      "project_id": "10101",
+      "project": "JTS",
+      "type": "Bug",
+      "parent": "JTS-3",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "related_keys": [
+        "JTS-5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"message\":\"Comment added to PMOS-1 successfully\",\"commentId\":\"10165\",\"body\":\"Contract v0.2 activation complete after explicit owner acceptance. Source 8f37fdaf3b1cc5b3c521687034cf780616d9abf7 published to codex/pmo-package-repairs and remote SHA matched local. Current PMOS-1 policy read-back verified; dated historical suffix preserved. Fresh complete native read confirms PMOS-7/8 then PMOS-3 Done via transition3; parent children checked first. Activation/closure evidence: evaluation/contract-verification/acceptance.md. Remaining program, supporting and Desktop E2E/automation work stays separate; synthetic JTS tests remain NOT RUN. Initial Jira read error recovered through fresh state; temporary validator dependency cleanup rejected as blocked by policy and retained. No global/other-project change or merge.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+    }
+  ],
+  "isError": false
+}

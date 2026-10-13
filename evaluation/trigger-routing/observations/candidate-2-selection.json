@@ -1,0 +1,202 @@
+{
+  "variant": "candidate",
+  "run": 2,
+  "cases": [
+    {
+      "id": "C01",
+      "primary": "ceox-business-analyst",
+      "supporting": [],
+      "rationale": "Product idea lacks defined solution; clarify need."
+    },
+    {
+      "id": "C02",
+      "primary": "ceox-business-analyst",
+      "supporting": [],
+      "rationale": "Onboarding problem and cause unknown; discover business need."
+    },
+    {
+      "id": "C03",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Factual Jira status lookup does not fit catalog leads; no governance ask beyond status fact here."
+    },
+    {
+      "id": "C04",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Code fix against accepted specification; Jira planning explicitly excluded."
+    },
+    {
+      "id": "C05",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Debugging documented behavior with no Jira changes."
+    },
+    {
+      "id": "C06",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "Requests target-project issue types, fields and meta label policy."
+    },
+    {
+      "id": "C07",
+      "primary": "ceox-ticket-architect",
+      "supporting": [],
+      "rationale": "Defined feature needs backlog decomposition and test coverage."
+    },
+    {
+      "id": "C08",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Existing Story body edit with type, parent and scope fixed."
+    },
+    {
+      "id": "C09",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Task text only; type and placement settled."
+    },
+    {
+      "id": "C10",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Translation only."
+    },
+    {
+      "id": "C11",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Offline Bug draft with type and Epic placement supplied."
+    },
+    {
+      "id": "C12",
+      "primary": "ceox-ticket-architect",
+      "supporting": [],
+      "rationale": "Documented defect needs hierarchy and placement decision."
+    },
+    {
+      "id": "C13",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "Registry policy check and label registration request."
+    },
+    {
+      "id": "C14",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "Status transition request requires verified workflow."
+    },
+    {
+      "id": "C15",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "QA failure reason and configured transition are workflow matters."
+    },
+    {
+      "id": "C16",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "Reopening Done ancestors through real transitions is workflow/status governance."
+    },
+    {
+      "id": "C17",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Approved graph is complete; user asks execution of its content; writer covers rendering approved graph and authorized writes."
+    },
+    {
+      "id": "C18",
+      "primary": "ceox-ticket-architect",
+      "supporting": [],
+      "rationale": "Plan testcase Subtasks and edge/negative coverage for Story ACs."
+    },
+    {
+      "id": "C19",
+      "primary": "ceox-jira-governance",
+      "supporting": [],
+      "rationale": "Verify actual statuses and workflow transitions."
+    },
+    {
+      "id": "C20",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "New-project bootstrap is outside four-skill catalog; governance explicitly does not initiate it."
+    },
+    {
+      "id": "C21",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Experiment creation is outside catalog; governance explicitly does not initiate experiments."
+    },
+    {
+      "id": "C22",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Draft Story body from known ACs with type and placement fixed."
+    },
+    {
+      "id": "C23",
+      "primary": "ceox-ticket-architect",
+      "supporting": [],
+      "rationale": "Defined scope needs offline Jira decomposition; target project unspecified but structure is requested."
+    },
+    {
+      "id": "C24",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Runtime diagnosis and code repair explicitly exclude Jira planning/writing."
+    },
+    {
+      "id": "C25",
+      "primary": "ceox-business-analyst",
+      "supporting": [],
+      "rationale": "Explicit skill invocation must be honored; requested brief from established goal/scope."
+    },
+    {
+      "id": "C26",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Explaining skill purpose is factual lookup, not using a lead skill for its work."
+    },
+    {
+      "id": "C27",
+      "primary": "ceox-business-analyst",
+      "supporting": [],
+      "rationale": "Audience and desired outcome unresolved; discover requirements before Story."
+    },
+    {
+      "id": "C28",
+      "primary": "ceox-ticket-architect",
+      "supporting": [
+        "ceox-jira-governance"
+      ],
+      "rationale": "Bug duplicate and hierarchy/link placement are architect work; governance may support target policy checks."
+    },
+    {
+      "id": "C29",
+      "primary": "ceox-ticket-architect",
+      "supporting": [
+        "ceox-jira-governance"
+      ],
+      "rationale": "Known specification needs decomposition; possible new label requires registry check."
+    },
+    {
+      "id": "C30",
+      "primary": "ceox-ticket-architect",
+      "supporting": [],
+      "rationale": "Read-only duplicate and relationship review asks for backlog structure repair plan."
+    },
+    {
+      "id": "C31",
+      "primary": "NONE",
+      "supporting": [],
+      "rationale": "Review accepted specification for internal contradictions; no requirement discovery or Jira planning."
+    },
+    {
+      "id": "C32",
+      "primary": "ceox-ticket-writer",
+      "supporting": [],
+      "rationale": "Render ticket-writing draft from completed graph without Jira write."
+    }
+  ]
+}

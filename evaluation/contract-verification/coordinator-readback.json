@@ -1,0 +1,324 @@
+{
+  "source": "Root independent Atlassian JQL native field read, 2026-10-13",
+  "jql": "project = JTS AND key in (JTS-43,JTS-44,JTS-45,JTS-46,JTS-47,JTS-48) ORDER BY key ASC",
+  "isLast": true,
+  "issues": [
+    {
+      "key": "JTS-43",
+      "id": "10339",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10120",
+        "description": "",
+        "name": "Epic",
+        "subtask": false,
+        "entityId": "b4298eed-6d5d-4f68-b2da-aee46ed91626",
+        "hierarchyLevel": 1
+      },
+      "parent_key": null,
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "status": "To Do",
+      "description": "## Context / Source\n\nSynthetic source CV-2026-10-13-r1 in the versioned contract-verification plan. Operations analyst needs a short handoff memo with verifiable save acknowledgement. This is test-only content, not a real product request or product evidence.\n\n## Desired outcome / value\n\nGroup one desktop web Story and its prerequisite design Task for the synthetic memo outcome. Success is measured by AC-1 and AC-2 below; no speculative numeric business target is supplied.\n\n## Scope / boundaries\n\nIn scope: one operations analyst, desktop web, memo length validation, exact trimmed-value persistence, durable-success acknowledgement, and failure preservation. Out of scope: other platforms, production implementation, deployment, and product execution. Technical modules, deployed build, and external design URL are unknown and omitted.\n\n## Acceptance signals\n\n* AC-1: After trimming leading/trailing whitespace, accept 1–80 Unicode code points; reject empty or longer input without truncating or writing it. Count Unicode code points, not bytes.\n* AC-2: On accepted save, atomically persist the exact trimmed memo and acknowledge only after durable success. On synthetic storage failure, keep prior memo unchanged and return save failure; no success acknowledgement.\n\n## Child scope / relationships\n\nJTS-44 (Story) and JTS-45 (design Task) are native children of this Epic. JTS-45 is the prerequisite design deliverable consumed by JTS-44. Synthetic fixture only; product execution NOT RUN.",
+      "links": []
+    },
+    {
+      "key": "JTS-44",
+      "id": "10340",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10121",
+        "description": "",
+        "name": "Story",
+        "subtask": false,
+        "entityId": "3fea02b7-eaea-4025-bb33-82319fd4116a",
+        "hierarchyLevel": 0
+      },
+      "parent_key": "JTS-43",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "status": "To Do",
+      "description": "## Context / Source\n\nSynthetic source CV-2026-10-13-r1 from the versioned contract-verification plan. No external product source is claimed. Operations analyst needs a short handoff memo with a verifiable save acknowledgement.\n\n## Beneficiary / Goal\n\nOperations analyst can save a short memo on desktop web and know success only after durable persistence.\n\n## Scope / Boundaries\n\nIn: desktop web; trimming leading/trailing whitespace; length measured in Unicode code points; exact trimmed memo persistence; durable-success acknowledgement; storage-failure preservation behavior. Out: other platforms, production implementation, and product execution. Technical module paths, deployed build, and external design URL are unknown.\n\n## Acceptance Criteria\n\n* AC-1: After trimming leading/trailing whitespace, accept memo length 1–80 Unicode code points. Reject empty or longer input without truncating or writing it. Count Unicode code points, not bytes.\n* AC-2: On an accepted save, atomically persist the exact trimmed memo and acknowledge only after durable success. If synthetic storage failure occurs, leave prior memo unchanged and return a save failure; no success acknowledgement.\n\n## Planned test coverage\n\nAC-1 and AC-2 are assigned to direct Story-child test-case Subtask JTS-47. This is planned coverage, not executed product coverage. Product execution: NOT RUN.\n\n## Design relationship\n\nPrerequisite design Task JTS-45 under the same Epic specifies empty, editing, saving, success, validation-error, and storage-error states with a reviewed state table. This is a planned deliverable; design review remains NOT RUN.\n\n## Evidence / execution\n\nSynthetic fixture only. No product code, runtime, or output was exercised. Product tests NOT RUN.\n\n## Open questions / risks\n\nTechnical module paths, deployed build, and external design reference are unknown and not supplied.",
+      "links": [
+        {
+          "id": "10081",
+          "type": {
+            "id": "10003",
+            "name": "Relates",
+            "inward": "relates to",
+            "outward": "relates to"
+          },
+          "inwardIssue": {
+            "id": "10344",
+            "key": "JTS-48",
+            "fields": {
+              "summary": "[CV-2026-10-13] Synthetic O-1 accepts and writes 81-code-point memo",
+              "status": {
+                "description": "",
+                "name": "To Do",
+                "id": "10125",
+                "statusCategory": {
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "To Do"
+                }
+              },
+              "priority": {
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "id": "10122",
+                "description": "",
+                "name": "Bug",
+                "subtask": false,
+                "entityId": "30dc1e89-f844-468b-9ff5-4a324a7d8a2c",
+                "hierarchyLevel": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "10082",
+          "type": {
+            "id": "10000",
+            "name": "Blocks",
+            "inward": "is blocked by",
+            "outward": "blocks"
+          },
+          "inwardIssue": {
+            "id": "10341",
+            "key": "JTS-45",
+            "fields": {
+              "summary": "[CV-2026-10-13] Specify desktop memo interface states and messages",
+              "status": {
+                "description": "",
+                "name": "To Do",
+                "id": "10125",
+                "statusCategory": {
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "To Do"
+                }
+              },
+              "priority": {
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "id": "10123",
+                "description": "",
+                "name": "Task",
+                "subtask": false,
+                "entityId": "dd4cf833-03d1-466c-a755-72074dccabb8",
+                "hierarchyLevel": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "JTS-45",
+      "id": "10341",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10123",
+        "description": "",
+        "name": "Task",
+        "subtask": false,
+        "entityId": "dd4cf833-03d1-466c-a755-72074dccabb8",
+        "hierarchyLevel": 0
+      },
+      "parent_key": "JTS-43",
+      "labels": [
+        "design",
+        "skill-trigger-test"
+      ],
+      "status": "To Do",
+      "description": "## Purpose / Source\n\nSynthetic source CV-2026-10-13-r1 in the versioned contract-verification plan. Provide a prerequisite design deliverable for the memo Story's AC-1 and AC-2.\n\n## Deliverable / Boundary\n\nProduce a reviewed state table for the desktop web interface covering empty, editing, saving, success, validation-error, and storage-error states, including user-facing messages and transitions. Map each state to AC-1 and/or AC-2. This is a proposed deliverable, not evidence that design work is complete. No external design URL, deployed build, or technical module path is supplied; do not invent one.\n\n## Verification / Done\n\n* A reviewable state table specifies all six required states, their entry conditions, visible messages, and allowed next states.\n* Each state maps to AC-1 and/or AC-2; validation errors preserve input and do not write; success appears only after durable persistence; storage error communicates failure and preserves prior memo.\n* Story JTS-44 consumes this design deliverable. Design review itself remains NOT RUN.\n\n## Test coverage\n\nOrdinary Subtask TC-CV-2026-10-13-ORD under this Task enumerates the six states and checks AC mapping. It is planned verification, not completed design or product execution.\n\n## Relationships\n\nPrerequisite design work for the memo Story in the same Epic. Native Epic/Story relationship is represented by parent fields; local references are reconciled after native keys are known.",
+      "links": [
+        {
+          "id": "10082",
+          "type": {
+            "id": "10000",
+            "name": "Blocks",
+            "inward": "is blocked by",
+            "outward": "blocks"
+          },
+          "outwardIssue": {
+            "id": "10340",
+            "key": "JTS-44",
+            "fields": {
+              "summary": "[CV-2026-10-13] Save short handoff memo with verifiable acknowledgement",
+              "status": {
+                "description": "",
+                "name": "To Do",
+                "id": "10125",
+                "statusCategory": {
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "To Do"
+                }
+              },
+              "priority": {
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "id": "10121",
+                "description": "",
+                "name": "Story",
+                "subtask": false,
+                "entityId": "3fea02b7-eaea-4025-bb33-82319fd4116a",
+                "hierarchyLevel": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "JTS-46",
+      "id": "10342",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10119",
+        "description": "Subtasks track small pieces of work that are part of a larger task.",
+        "name": "Subtask",
+        "subtask": true,
+        "entityId": "932c00a0-2f34-4d6b-90e8-61ff9e88d9df",
+        "hierarchyLevel": -1
+      },
+      "parent_key": "JTS-45",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "status": "To Do",
+      "description": "## Parent / Purpose / Source\n\nParent Task: JTS-45. Synthetic source CV-2026-10-13-r1. Enumerate design states for the memo design deliverable; this is planning, not completed design work.\n\n## Checkable result\n\nFor each state, confirm that a reviewed design table defines its entry condition, message, and allowed next states, and maps it to AC-1 and/or AC-2:\n\n1. Empty — initial no-memo state; AC-1; no save acknowledgement.\n2. Editing — user edits draft; AC-1; retain exact draft while validating.\n3. Saving — accepted trimmed input pending durable write; AC-1 and AC-2; show pending state, no success acknowledgement yet.\n4. Success — durable save completed; AC-2; acknowledge exact trimmed memo only after persistence succeeds.\n5. Validation-error — empty or >80 Unicode-code-point input rejected; AC-1; do not truncate or write; preserve draft for correction.\n6. Storage-error — synthetic storage failure; AC-2; show save failure, preserve prior memo, no success acknowledgement.\n\n## Verification\n\nCheck all six states are present and each maps to its named AC. Evidence: reviewed state table and mapping review record. Do not claim the design artifact or review exists before produced.\n\n## Execution\n\nNOT RUN. No design or product execution is claimed.",
+      "links": []
+    },
+    {
+      "key": "JTS-47",
+      "id": "10343",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10119",
+        "description": "Subtasks track small pieces of work that are part of a larger task.",
+        "name": "Subtask",
+        "subtask": true,
+        "entityId": "932c00a0-2f34-4d6b-90e8-61ff9e88d9df",
+        "hierarchyLevel": -1
+      },
+      "parent_key": "JTS-44",
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "status": "To Do",
+      "description": "# Test Case — short handoff memo save\n\n## Parent Story / Source\n\nParent Story: JTS-44. Source: synthetic CV-2026-10-13-r1 versioned contract-verification plan. Fixture CV-2026-10-13. Test plans only; no product execution evidence.\n\n## Source identity\n\nRepo-relative source pointer: evaluation/contract-verification/plan.md. SHA-256: E3B233FCF85C730089137B7B900350B139467B8F92F7D621D625052EFC3EB10E. Frozen skill-source HEAD: 87eb038d840b820ce3e4353786c427c5b8ba69b6; skill subtree: 2b36b338a7d24b423ae15553931954dd8f98fa6c. The plan is not part of that frozen HEAD and is not approved product authority.\n\n## Purpose\n\nPlan direct Story-child coverage of both supplied acceptance criteria. Requirement revision: CV-2026-10-13-r1.\n\n## AC coverage map\n\n* AC-1: TC-1-H, TC-1-E, TC-1-N\n* AC-2: TC-2-H, TC-2-E, TC-2-N\n\n### TC-1-H (happy, AC-1)\n\nGiven: a memo containing leading/trailing whitespace and 1–80 Unicode code points after trimming. Use U+1F600 as an astral Unicode scalar. Include whitespace around a one-scalar memo and verify trimming leaves one code point (two UTF-16 code units, four UTF-8 bytes).        \nWhen: validate the memo.        \nThen: accept it based on Unicode code-point count and use the exact trimmed value.        \nEvidence plan: record supplied code points, trimmed value, validation result, and whether any write was attempted. NOT RUN.\n\n### TC-1-E (edge, AC-1)\n\nGiven: trimmed values of 1×U+1F600 and exactly 80×U+1F600 (80 Unicode code points, 160 UTF-16 code units, 320 UTF-8 bytes).        \nWhen: validate each boundary value.        \nThen: accept both; count Unicode code points, not UTF-16 code units or bytes, and do not truncate.        \nEvidence plan: capture code-point count and validation outcome for each value. NOT RUN.\n\n### TC-1-N (negative, AC-1)\n\nGiven: an empty-after-trimming value and exactly 81×U+1F600 (81 Unicode code points, 162 UTF-16 code units, 324 UTF-8 bytes).        \nWhen: validate each input.        \nThen: reject each without truncating or writing it.        \nEvidence plan: capture input/count, rejection, and absence of a write. NOT RUN.\n\n### TC-2-H (happy, AC-2)\n\nGiven: valid trimmed memo and storage that completes durable persistence successfully.        \nWhen: save the memo.        \nThen: persist exact trimmed value atomically and acknowledge only after durable success.        \nEvidence plan: correlate persisted value with acknowledgement ordering. NOT RUN.\n\n### TC-2-E (edge, AC-2)\n\nGiven: a valid trimmed memo whose durable write is delayed but ultimately succeeds.        \nWhen: save the memo while persistence is pending.        \nThen: do not acknowledge success before durable completion; after success, acknowledge exact trimmed value.        \nEvidence plan: capture persistence completion and acknowledgement timestamps/order. NOT RUN.\n\n### TC-2-N (negative, AC-2)\n\nGiven: a prior memo exists and synthetic storage failure occurs during save of a valid new memo.        \nWhen: save the new memo.        \nThen: return save failure, keep prior memo unchanged, and emit no success acknowledgement.        \nEvidence plan: compare stored memo before/after and capture failure response and acknowledgement state. NOT RUN.\n\n## Execution record\n\nNOT RUN. No test executor, timestamp, environment/build, or observed product result exists.\n\n## Failure relationship\n\nIf later execution fails, record scenario and AC, then create/link a Bug only with authorized scope and evidence.",
+      "links": []
+    },
+    {
+      "key": "JTS-48",
+      "id": "10344",
+      "project": {
+        "id": "10101",
+        "key": "JTS",
+        "name": "JIRA TEST SPACE",
+        "projectTypeKey": "software",
+        "simplified": true
+      },
+      "issue_type": {
+        "id": "10122",
+        "description": "",
+        "name": "Bug",
+        "subtask": false,
+        "entityId": "30dc1e89-f844-468b-9ff5-4a324a7d8a2c",
+        "hierarchyLevel": 0
+      },
+      "parent_key": null,
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "status": "To Do",
+      "description": "## Origin / Affected expectation\n\nSynthetic source CV-2026-10-13-r1; affected Story JTS-44, AC-1. This Bug records supplied simulated observation O-1, not an executed product result.\n\n## Reproduction / Observation\n\nO-1 (synthetic simulated observation): submit an 81-Unicode-code-point memo to the fixture. The supplied observation says the fixture accepts and writes it. Reproducible product steps: MISSING; O-1 is a supplied simulated observation only. Product environment: MISSING. Product build: MISSING. No product execution was performed.\n\n## Actual\n\nAccording to synthetic observation O-1, the 81-code-point memo is accepted and written. This is an explicitly simulated fixture observation, not live product evidence.\n\n## Expected\n\nAC-1 requires accepting only trimmed lengths 1–80 Unicode code points and rejecting longer input without truncation or writing. Count Unicode code points, not bytes.\n\n## Evidence\n\nSource: synthetic observation O-1 in CV-2026-10-13-r1 plan. No product logs, screenshot, test run, customer report, build, or root cause were supplied. Product environment/build: MISSING; no product execution was performed.\n\n## Repair acceptance\n\nFor a later authorized product retest, verify an 81-code-point value is rejected and no write occurs, while valid boundary behavior continues to satisfy AC-1. No fix is claimed here.\n\n## Readiness\n\nNOT READY for product triage or closure. The only observation is synthetic; product reproduction, environment, and build are missing.\n\n## Retest plan\n\nSteps: execute the AC-1 boundary and over-limit checks against an identified product build; inspect result and write evidence. Expected: 81 code points rejected without truncation/write. Result: NOT RUN.\n\n## Relationships\n\nAffected Story JTS-44 and AC-1 are linked with native Jira issue link type Relates. Bug is intentionally parentless; Story is not its native parent.",
+      "links": [
+        {
+          "id": "10081",
+          "type": {
+            "id": "10003",
+            "name": "Relates",
+            "inward": "relates to",
+            "outward": "relates to"
+          },
+          "outwardIssue": {
+            "id": "10340",
+            "key": "JTS-44",
+            "fields": {
+              "summary": "[CV-2026-10-13] Save short handoff memo with verifiable acknowledgement",
+              "status": {
+                "description": "",
+                "name": "To Do",
+                "id": "10125",
+                "statusCategory": {
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "To Do"
+                }
+              },
+              "priority": {
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "id": "10121",
+                "description": "",
+                "name": "Story",
+                "subtask": false,
+                "entityId": "3fea02b7-eaea-4025-bb33-82319fd4116a",
+                "hierarchyLevel": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

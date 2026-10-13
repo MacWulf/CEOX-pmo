@@ -1,36 +1,35 @@
 # Decision register — 2026-10-12 baseline
 
+Latest owner decision: 2026-10-13.
+
 ## Accepted by owner (implementation must respect)
 
-| Area | Decision |
-| --- | --- |
-| Native types | Epic, Story, Task, Bug, Subtask for the initial CEOX model. |
-| Test Case | Story child **Subtask** with `test-case` label; no separate Test Case type. Every Story needs Test Case coverage. |
-| AC coverage | Happy/edge/negative for each AC when meaningful; justify N/A when inapplicable. |
-| Organization | Do not create a Task per development team; work is separated by projects instead. |
-| Bug | Must have traceable originating context; missing legacy documentation must be repaired, not ignored. Bug fix requires retest. |
-| Done ancestry | New open required child invalidates Done on parent and relevant ancestors; reopen where legitimate and supported. |
-| Status behavior | Automatic work-start/continuation and safety reopen are intended; advancement across stage gates is confirmation-controlled. |
-| QA | Require separate `In Testing` in target configured workflow; QA failed loops back to development with comment. |
-| Blocked | `blocked` label plus explanatory text; custom field under consideration. |
-| Design | Label, not separate work type. |
-| UAT/security/review/approval | Optional and per-project; no mandatory universal statuses. |
-| Labels | Common base + per-project meta issue registry. Before adding a new label, check for equivalent and register it if needed. |
-| Ticket contents | Strongly differentiated contract by type, to be revised and evaluated. |
-| Knowledge base | Confluence is not used. |
+The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
 
-## Verified current environment
+## Verified current environment — 2026-10-13
 
 - [PMOS](https://ceox-team.atlassian.net/jira/software/projects/PMOS/boards/101) is a **team-managed** Jira Software project; project ID 10100, board 101.
 - Current types: Epic, Story, Task, Bug, Subtask.
-- Current workflow **To Do / In Progress / Done** only. No `In Testing` and no assumed automatic QA fail transition.
+- Owner-approved shared workflow **To Do / In Progress / In Testing / Done**, all five types. In Testing `10129` installed; board order verified. Any→To Do `11`, any→In Progress `21`, any→In Testing `2`, In Testing→Done `3`; no direct To Do/In Progress→Done. QA return and reopening are actual agent-issued transitions, not native AC-result automation.
 - [PMOS-1](https://ceox-team.atlassian.net/browse/PMOS-1) is the project policy/label registry; [PMOS-2–6](https://ceox-team.atlassian.net/browse/PMOS-2) track implementation and experiments.
 - Original source: `MacWulf/teleprompter-pmo` on `master`; this repository is a **new adaptation**, not an automatic mirror.
+
+### Sandbox workflow proposal — not installed or universal
+
+Development context: [PMOS-4](https://ceox-team.atlassian.net/browse/PMOS-4). The earlier skill reference mixed the historical 2026-10-12 three-state snapshot with this candidate:
+
+```text
+To Do -> In Specification -> In Development
+-> Ready to Test -> In Testing
+-> Ready to Demo -> Waiting for Deployment -> Done
+```
+
+The sequence is a sandbox design proposal, not an installed transition graph or a default for another project. Actual status names, board mappings, gate selections and per-issue transitions must be read from the requested target.
 
 ## Proposed, not yet approved/implemented
 
 - Exact issue description section matrix in [contracts](../.agents/skills/ceox-ticket-writer/references/issue-contracts.md).
-- Final semantic workflow stages and Jira transition graph; Done vs deployment/acceptance semantics.
+- Project-specific semantic workflow mappings and actual Jira transition graphs; Done vs deployment/acceptance semantics. The automatic phase-following rule below is accepted; target mappings and human approval gates remain profile-specific.
 - Dedicated blocker reason custom field and any other new Jira custom fields.
 - Detailed project profile schema, optional gate selections and conflict-resolution automation.
 - Label naming and category taxonomy beyond accepted PMOS base entries.
@@ -40,4 +39,96 @@
 
 ## Change discipline
 
+### 2026-10-12 — authorized audit remediation, not policy acceptance
+
+- Owner requested Bug registration for the ten audit findings and asked to fix the meta-ticket case first. Bugs [PMOS-19–28](https://ceox-team.atlassian.net/issues/?jql=project%20%3D%20PMOS%20AND%20key%20%3E%3D%20PMOS-19%20AND%20key%20%3C%3D%20PMOS-28) were created under PMOS-2 with native `Relates` links to their documented requirement context. No new labels, issue types or workflow configuration were introduced.
+- [PMOS-20](https://ceox-team.atlassian.net/browse/PMOS-20) is the first repair: the previous instruction only said to discover a meta ticket, with a PMOS-specific example. The local candidate now defines target identity validation, pointer precedence, bounded discovery, ambiguity/incomplete results and write blocking. BA, Architect and Writer share that protocol. Meta acquisition no longer embeds a sandbox issue key.
+- Existing accepted project isolation, own-project registry, no-invention and approval invariants remain the authority. Exact resolver limits and diagnostics are a repair candidate; they have not been promoted to an accepted company policy. The issue-body contract remains proposal v0.1.
+- [PMOS-19](https://ceox-team.atlassian.net/browse/PMOS-19) now has a local instruction repair: the remaining sandbox workflow snapshots, backlog routing, approval-ticket references and illustrative issue key were removed from skill resources. Sandbox context remains in this register/evaluation evidence; company core has its own project-independent resource. BA no longer requires the development repository's AGENTS file. Source/version conflict handling remains PMOS-21; broader packaging remains PMOS-28.
+- Local implementation branch: `codex/pmos-20-meta-profile-resolution`. Verification evidence and remaining retest scope are recorded in [evaluation](evaluation-plan.md#meta-resolution-repair--2026-10-12-pmos-20). Bug closure and quality-gate advancement require explicit owner approval.
+
+### 2026-10-12 — separate requested experimentation from Governance
+
+- Owner explicitly requested a separate experiment Story and removal of experimentation from general Governance. [PMOS-31](https://ceox-team.atlassian.net/browse/PMOS-31) records the requested capability; its direct `test-case` child [PMOS-32](https://ceox-team.atlassian.net/browse/PMOS-32) contains planned coverage. Story registration is not implementation or permission to execute experiments.
+- Governance's section is now `Failure handling and change evidence`. The experiment sentence was removed; authorized-change evidence and project permission isolation remain. Its discovery description now covers workflow/policy compliance.
+- The required labels/fields reference also contained A/B execution instructions. Those were moved to the development evaluation plan; the runtime reference now checks the target profile's blocker storage and actual schema, reporting unresolved configuration without automatically choosing/provisioning a field.
+- This owner-approved separation changes general Governance scope. The detailed experiment workflow, routing, plan schema and metrics in PMOS-31 remain proposals for development. No new experiment skill or automatic routing was installed.
+
+### 2026-10-12 — owner-authorized trigger A/B in JTS
+
+- Owner requested GPT-6 Luna subagent edge-case tests and candidate changes on a new Git branch. Candidate descriptions and lead/support routing are on `codex/skill-trigger-edge-cases`, based on `66bd6760f5261e8246f3029747eaeb80769a000f`; this is a tested proposal, not automatic policy acceptance.
+- Owner explicitly authorized synthetic Jira fixtures in JTS. This extends the experiment's write scope to JTS only; PMOS authorization was not silently transferred. JTS's own meta fixture is JTS-1; project/field/workflow setup was read live and no Jira admin changes were made.
+- The [comparison report](../evaluation/trigger-routing/report.md) separates controlled routing decisions, actual fixture writes, schema/invariant verification, product tests NOT RUN and Desktop autoload not proven. No push, merge or Done advancement is authorized by these experiment results.
+
+### 2026-10-12 — N12/N13 disposition and candidate publication
+
+- Owner classified the new-project-start and experiment requests (N12/N13) as change requests, not defects in the current skills. Existing PMOS Stories PMOS-29 and PMOS-31 track those capabilities; PMOS-30 and PMOS-32 are their Test Case Subtasks. All four were To Do when read. No Jira changes were made.
+- This classification does not change the frozen 14/16 routing score or promote reviewer-defined routing expectations to accepted policy. The run report records the post-run owner disposition and the safety-guard limitation.
+- Owner explicitly requested local use and GitHub publication of the current candidate on `codex/skill-trigger-edge-cases`. This authorizes a branch commit and push to the private CEOX-pmo repository; it does not authorize merge or universal policy adoption.
+
+### 2026-10-12 — automatic phase-based Jira status updates
+
+- Owner accepted automatic status alignment while work proceeds: for an explicitly authorized Jira task, set status to the verified phase using the target project's actual allowed transitions and readiness rules. Do not request separate confirmation per transition.
+- Pause only when target policy or unresolved scope requires live human judgment/approval. Keep required quality gates; never invent or skip a transition. If Jira lacks a matching transition, report the blocker and continue safe independent work.
+- Updated shared company core, Governance workflow, Analyst/Architect/Writer instructions, and repository guidance. No Jira issue or status changed for this policy decision; issue reference: none. Existing tickets remain governed by their actual work phase and target profile.
+
+### 2026-10-13 — requirement check before development
+
+- Owner confirmed that every development request must first be checked against existing requirements and Jira work, including known, fully specified code fixes. Matching approved scope is reused; implementation stays within it.
+- If no issue covers the requested change, present exact proposed issue scope and wait for user confirmation; then create and read it back before implementation. If an existing requirement needs change, show exact edits and wait for confirmation before updating and reading it back. An implementation request alone does not approve ticket content. Conflicting or ambiguous requirements block implementation until the user decides.
+- Factual questions, translations, summaries and read-only reviews without a requested change do not create Jira work. This decision updates the shared company core and Analyst/Architect/Writer/AGENTS routing; reference: [PMOS-33](https://ceox-team.atlassian.net/browse/PMOS-33). Its status moved to In Progress when implementation began, using verified Jira transition `21`.
+- Before: Architect routing excluded plain implementation with established requirements, allowing code work without the Jira deduplication/conformance check. After: Architect is required before all requested development changes; absent or scope-changing requirements require explicit confirmation and verified Jira record before implementation.
+
+### 2026-10-13 — package repairs and conflict escalation
+
+- Owner accepted package order and sequential implementation with independent `gpt-6-luna` testing. JTS board 102 is explicitly authorized for required test operations; PMOS remains development backlog. No push/merge or global legacy-skill changes inferred.
+- Owner resolved status policy: automatic alignment to evidenced phase/readiness via actual transitions; confirmation only at genuine human approval gates. Generic per-advance confirmation is superseded. Current PMOS/JTS policy is synchronized; historical observations remain historical.
+- PMOS-21/51: shared source-record/conflict protocol linked by all four skills. Same-scope incompatible rules are reported and dependent work paused; no newest-source winner or policy repair without an explicit relevant user decision. Compatible scope/stage rules are not conflicts; an already supplied clear decision is not re-requested.
+- [Package plan/evidence](../evaluation/package-repairs/plan.md) separates structural checks, actual independent behavior and runtime metadata. Completion requires issue-specific retest evidence.
+
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.
+## Package 2 candidate repairs — 2026-10-13
+
+Owner-authorized PMOS-22–27/44–45 repairs separate draft, native creation and development checks; clarify optional Bug parents, conditional customer data and content notation; preserve revision-scoped evidence; add design/triage semantics. Detailed body matrix is proposal v0.2, not accepted company-wide policy. PMOS-7/8 are context: final matrix activation remains a real owner gate. No fields or issue types provisioned by this source change.
+
+## Package 3 discovery repairs — 2026-10-13
+
+PMOS-34/35 add proportionate sourced preparation and authorized portable living question records, with pending asked state, answer provenance and preserved contradiction history. Stakeholder discovery is removed; supplied beneficiaries remain usable. No automatic prep-ticket/document write or new platform requirement.
+
+## Package 4 graph repairs and delivery — 2026-10-13
+
+PMOS-39/40/42/48 add portable graph/identity records, coupled old/new requirement proposals and specificity/ambiguity guards. Graph validator checks structure, not live Jira scope/readiness/authorization; display-string target values still need exact native project-key verification. Independent tests and failures/retests live in the [gate register](../evaluation/package-repairs/gates.md). Owner authorizes GitHub delivery at each gate and confirms P1–P7 plus final verification; separate supporting packages later.
+
+## Package 5 deliverability — 2026-10-13
+
+PMOS-36/37/38 restore graph-wide value/deliverable coverage, orphan detection and proportionate slicing. Platform reach uses existing evidence and one nonblocking question; explicit single-platform scope stays bounded. No team Task quotas, mandatory Story count, invented counterpart platform or weakened Story testing.
+
+## Package 6 lifecycle candidate — 2026-10-13
+
+PMOS-41/43/46/47 add changed-acceptance reopening, type/remaining-work landing, pause vs dependency distinctions and concise progress traces. Owner explicitly approved the [minimal proposal](../evaluation/package-repairs/p6/pmos-workflow-plan.md) at `9704d6de83025e4b234ef635e4fefec73825ddb5`; the shared PMOS workflow was published and native all-type statuses/board/issue transitions read back. PMOS-1 synchronized; older three-state/eight-stage descriptions remain historical/proposed. JTS controls remain separate from PMOS native evidence.
+
+P6 evaluation found a premature test-case Done: JTS-39 closed after H while required E/N work was pending. Preserve this initial failure; the Writer contract now explicitly requires all applicable scenario results before completion and forbids retroactive happy-only scope narrowing. Fresh independent correction/retest required. Native status or synthetic-fixture classification cannot excuse unfinished tests. Evidence: [P6 coordinator](../evaluation/package-repairs/p6/coordinator.md).
+
+## Package 7 reporting and artifact lifecycle — 2026-10-13
+
+PMOS-49/50 require verified canonical clickable issue links with provisional/partial outcomes distinct, plus task-owned staging outside the working tree and selective cleanup. Shared Writer references support Architect handoff and Analyst resumption records. Required audit/failure/results and living discovery records are durable evidence; untracked files are not automatically disposable. No Git reset/clean, foreign-source deletion or new storage ticket is implied. Candidate tests recorded in the [gate register](../evaluation/package-repairs/gates.md).
+
+## P1–P7 completion and final verification — 2026-10-13
+
+All 32 selected work records Done; workflow parent PMOS-4 also Done. Final tested candidate `21b42ffc6e500fa3892b3914631e55891f06c1b3`, skill subtree `2b36b338a7d24b423ae15553931954dd8f98fa6c`. Two fresh configured gpt-6-luna workers and root checks verified twelve bounded responses, 26 relocated source files/57 internal links, meaningful graph controls and native PMOS/JTS facts. Corrections and limits remain in the [final coordinator](../evaluation/package-repairs/final/coordinator.md).
+
+Detailed matrix remains proposal v0.2. PMOS-3/7/8 entered In Testing for candidate review/real owner acceptance, not Done. Supporting field/label/bootstrap/experiment/environment work remains later; PMOS-2/6 active. No Desktop automatic selector proof, production acceptance, global settings or merge inferred.
+
+## Contract verification — 2026-10-13
+
+Owner requested independent Luna6 tests for PMOS-3/7/8. Three explicitly configured workers produced six semantic examples, type/conditional controls, nineteen coverage/readiness responses and six native JTS fixtures, followed by independent review and root read-back. Initial evidence/data/readiness wording faults and native representation gaps were corrected and retested with history preserved. Bounded response/native contract result PASS; skill subtree unchanged. [Criterion matrix and evidence](../evaluation/contract-verification/coordinator.md).
+
+Proposal v0.2 acceptance remains a genuine owner gate; PMOS-3/7/8 remain In Testing. Synthetic product tests/design review/Bug retest stay NOT RUN. This testing decision does not activate the contract, change production requirements or prove Desktop automatic selection.
+
+## Contract v0.2 owner acceptance — 2026-10-13
+
+After reviewing the contract verification and untested boundaries, the owner explicitly said “akkor elfogadom” (“then I accept”). This accepts the semantic issue-body matrix and linked test-case/readiness contract reviewed at `1327b166a5ace3aed7eacd812922ba035e7b226b`; PMOS-3 comment10161 records the scoped decision before activation. Current source markers now identify accepted v0.2; required/conditional content, AC/test rules and revision semantics are unchanged. Material future revisions still require explicit scoped owner acceptance.
+
+PMOS-1 current policy and PMOS-3/7/8 closure are synchronized through actual Jira operations after validation/publication; [activation receipts](../evaluation/contract-verification/acceptance.md) record outcomes. Older proposal/test-time pending statements remain historical. Native field provisioning, Jira-side automation, Desktop automatic end-to-end, fault injection and supporting packages remain open; JTS synthetic product scenarios retain NOT RUN. No other-project mutation, global change or merge.
+
+Activation source `8f37fdaf3b1cc5b3c521687034cf780616d9abf7` published and remote SHA verified. PMOS-7/8 then PMOS-3 closed through verified native Done3; complete final read-back confirms all three Done. Initial Jira read failure and blocked temporary dependency cleanup remain recorded; the validator directory is retained after both deletion commands were rejected before execution. Repository and three skill checks PASS; reviewed semantic rules and frontmatters preserved.

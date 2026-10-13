@@ -2,7 +2,7 @@
 
 ## Registry
 
-Agreed base labels for PMOS v0.1 (see PMOS-1):
+Common label semantics from the agreed [company core](company-core.md); resolve their registry entries in the target project's own meta issue:
 - `test-case`: only on **Subtask** directly parented to a Story. Test Case semantic contract and AC map required.
 - `blocked`: issue is blocked; must record explanatory reason. Blocked is an **orthogonal flag**, not necessarily a Jira workflow state.
 - `design`: indicates design work without introducing a Design issue type.
@@ -23,18 +23,12 @@ The definitive label catalog and any project-specific labels live in the **targe
 
 Prefer native fields when semantically correct: `summary`, `description`, `issuetype`, `parent`, `labels`, `priority`, `assignee`, `reporter`, `duedate` and issue links if the target project exposes them. Avoid mirroring native state as a redundant `Stage` label. Custom fields must be discovered **live** for the relevant project and work type, with correct create/edit values and permissions.
 
-**Blocked reason experimental design:**
+## Blocker reason storage
+
 - Required business content: reason, impact, next action, responsible party if known, unblock criterion.
-- Candidate A: structured section in `Description` (works with most projects).
-- Candidate B: dedicated Jira multi-line text custom field once provisioned and verified.
-- Candidate C: reasoned comment history plus a current-state field.
-- Never claim B exists unless Jira metadata confirms it. Evaluate A/B/C via PMOS-5 with completeness, edit-failure frequency, field clutter, LLM success and retrieval as metrics.
-
-## Field experiments
-
-Compare minimal native-field variant vs structured-field variant on **equivalent pre-registered cases**. Measure correct value placement, error/retry rate, missing required content, interpretation by AI, token cost, manual editing and audit. Avoid comparing different feature difficulty levels as though they were identical.
-
-Project profile may opt into more fields. Do not globally enforce PMOS experimental custom fields or clear existing unknown fields in other projects.
+- Use the target profile's documented storage and the issue type's verified field schema. A Description section is business content, not proof that a dedicated Jira field exists.
+- If storage is unresolved or incompatible with the actual schema, record the gap and propose a scoped configuration change; do not choose or provision a custom field automatically.
+- Project profile may opt into more fields. Do not apply one project's custom-field configuration to another project or clear existing unknown fields.
 
 ## Flagged vs blocked
 

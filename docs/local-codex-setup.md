@@ -55,7 +55,7 @@ The GitHub skill files contain **no credentials or embedded Jira MCP transport**
 Once connected, test only read operations:
 1. List/read PMOS project and its live issue types.
 2. Read [PMOS-1](https://ceox-team.atlassian.net/browse/PMOS-1) policy registry.
-3. Read board 101 statuses, expecting `To Do / In Progress / Done`.
+3. Read board 101 statuses; the verified 2026-10-13 snapshot is `To Do / In Progress / In Testing / Done`. Recheck current metadata; do not copy this mapping into another project.
 4. Report whether create/edit/transition APIs are available, without invoking them.
 
 If Jira connection is absent, skills must still function for **offline draft and dry-run** tasks, without claiming real-time verification.

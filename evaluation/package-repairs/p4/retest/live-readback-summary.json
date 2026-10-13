@@ -1,0 +1,64 @@
+{
+  "read_at": "2026-10-13",
+  "site": "https://ceox-team.atlassian.net",
+  "account_link": "ceox",
+  "connector": "mcp__codex_apps__atlassian_getjiraissue",
+  "view": "evidence",
+  "issues": [
+    {
+      "key": "JTS-1",
+      "id": "10277",
+      "summary": "[PMO META] JTS synthetic trigger-test sandbox profile",
+      "project": "JTS",
+      "project_id": "10101",
+      "profile_version": "fixture-v0.2",
+      "observed_status": "To Do",
+      "relevant_profile_facts": [
+        "JTS-only fixture authorization for 2026-10-13",
+        "fixture content/observations are synthetic",
+        "native Story-child test-case Subtask required",
+        "H/E/N coverage or justified N/A",
+        "test plan and execution are distinct"
+      ]
+    },
+    {
+      "key": "PMOS-39",
+      "id": "10309",
+      "summary": "Architect-to-Writer graph handoff lacks a complete serialization contract",
+      "observed_status": "In Progress",
+      "relevant_requirement": "AC-1 requires traceable local_key to verified Jira key mapping after successful operations and independent read-back.",
+      "approved_content_revision": "unknown"
+    },
+    {
+      "key": "PMOS-48",
+      "id": "10318",
+      "summary": "Writer idempotence does not define a stop for multiple matching issues",
+      "observed_status": "In Progress",
+      "relevant_requirement": "Complete lookup with multiple equally valid candidates requires exact candidates/evidence and stopping affected create/update/link operations until target resolution; no order-based choice or third issue; supplied key still requires scope verification."
+    },
+    {
+      "key": "JTS-32",
+      "id": "10328",
+      "summary": "Preserve local-to-real identity in a serialized graph after Jira read-back",
+      "project": "JTS/10101",
+      "issue_type": "Story",
+      "status": "To Do",
+      "labels": ["skill-trigger-test"],
+      "ac": "AC-1: after authorized fixture operations and independent read-backs, stable local_key values map to verified Jira keys and later child/link references resolve through verified mappings.",
+      "direct_subtask": "JTS-33"
+    },
+    {
+      "key": "JTS-33",
+      "id": "10329",
+      "summary": "Plan H/E/N checks for graph key identity after verified Jira writes",
+      "project": "JTS/10101",
+      "issue_type": "Subtask",
+      "parent": "JTS-32",
+      "status": "To Do",
+      "labels": ["skill-trigger-test", "test-case"],
+      "scenario_categories": ["happy", "edge", "negative"],
+      "execution": "NOT RUN"
+    }
+  ],
+  "mutations": "none; all reads via Atlassian evidence-view getter"
+}

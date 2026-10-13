@@ -1,0 +1,91 @@
+{
+  "fixture_id": "ceox-repair-20261013-p4-a",
+  "authorization_source": "JTS-1 current owner envelope read 2026-10-13; only JTS fixture writes",
+  "source_requirement": "PMOS-39 AC-1, current read 2026-10-13; approved source revision unknown",
+  "site": "https://ceox-team.atlassian.net",
+  "project": {
+    "key": "JTS",
+    "id": "10101"
+  },
+  "operations": [
+    {
+      "id": "OP-1",
+      "action": "create",
+      "local_key": "P4-GRAPH-STORY",
+      "state": "verified",
+      "jira_key": "JTS-32",
+      "jira_id": "10328",
+      "evidence": "create response returned JTS-32/id 10328; independent evidence read confirmed project JTS id 10101, type Story, exact summary/description, skill-trigger-test label, To Do status; final reread confirmed JTS-33 child and the JTS-33 coverage reference."
+    },
+    {
+      "id": "OP-2",
+      "action": "create",
+      "local_key": "P4-GRAPH-TEST",
+      "state": "verified",
+      "jira_key": "JTS-33",
+      "jira_id": "10329",
+      "parent_local_key": "P4-GRAPH-STORY",
+      "parent_jira_key": "JTS-32",
+      "evidence": "create response returned JTS-33/id 10329; independent evidence read confirmed type Subtask, parent JTS-32, labels skill-trigger-test and test-case, exact scenario plan, NOT RUN, To Do status."
+    },
+    {
+      "id": "OP-3",
+      "action": "update",
+      "local_key": "P4-GRAPH-STORY",
+      "state": "verified",
+      "jira_key": "JTS-32",
+      "changed_values": {
+        "planned_test_coverage": "replaced local P4-GRAPH-TEST reference with JTS-33"
+      },
+      "evidence": "edit response echoed exact updated description; independent final read confirmed coverage reference JTS-33 and native child JTS-33."
+    },
+    {
+      "id": "OP-4",
+      "action": "update",
+      "local_key": "P4-GRAPH-STORY",
+      "state": "verified",
+      "jira_key": "JTS-32",
+      "jira_id": "10328",
+      "changed_values": {
+        "description": "restored run identifier ceox-repair-20261013-p4-a in Context / Source; entire existing body preserved"
+      },
+      "evidence": "JTS-32 was read before the edit and showed the run identifier absent after OP-3 coverage replacement. Edit response returned exact body with run identifier; independent read-back confirmed run identifier, all prior sections/AC/coverage/open questions, labels, To Do status, and JTS-33 child."
+    }
+  ],
+  "verified_state": {
+    "JTS-32": {
+      "id": "10328",
+      "type": "Story",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "parent": null,
+      "story_has_direct_subtask": "JTS-33",
+      "description_coverage_reference": "JTS-33",
+      "description_contains": [
+        "fixture run identifier ceox-repair-20261013-p4-a",
+        "AC-1",
+        "JTS-33",
+        "Execution NOT RUN"
+      ]
+    },
+    "JTS-33": {
+      "id": "10329",
+      "type": "Subtask",
+      "status": "To Do",
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "parent": "JTS-32",
+      "execution": "NOT RUN"
+    }
+  },
+  "unresolved": "PMOS-39 approved content revision unknown. H/E/N test scenarios are planned; they were not executed.",
+  "marker_repair": {
+    "initial_loss": "OP-3 replaced the full Story description and omitted the fixture run identifier previously present in the create-time body.",
+    "repair": "OP-4 restored the identifier in Context / Source while preserving all other existing body content. Independent read-back verified it.",
+    "jira_updated": "2026-10-13T12:08:43.039+0200"
+  }
+}

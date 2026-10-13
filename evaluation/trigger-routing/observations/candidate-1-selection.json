@@ -1,0 +1,204 @@
+{
+  "run": 1,
+  "variant": "candidate",
+  "cases": [
+    {
+      "primary": "BA",
+      "supporting": [],
+      "id": "C01",
+      "rationale": "Clarifies an undefined product idea and needed solution."
+    },
+    {
+      "primary": "BA",
+      "supporting": [],
+      "id": "C02",
+      "rationale": "Discovers the business need where onboarding friction is not yet understood."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C03",
+      "rationale": "A simple status fact request does not match the four skills in the supplied catalog."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C04",
+      "rationale": "This is a code fix against an accepted specification with Jira planning explicitly excluded."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C05",
+      "rationale": "Investigating a test failure under established behavior is not Jira routing."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [],
+      "id": "C06",
+      "rationale": "Requests target project issue types, fields, and the meta issue label rule."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C07",
+      "rationale": "Requests decomposition of a defined feature into Jira work and tests."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [],
+      "id": "C08",
+      "rationale": "Requests a body rewrite with issue type, parent, and scope already fixed."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [],
+      "id": "C09",
+      "rationale": "Requests only an approved Task text edit with placement fixed."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C10",
+      "rationale": "A plain translation request matches none of the Jira skills."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [],
+      "id": "C11",
+      "rationale": "Requests an offline Bug draft with type, parent, expectation, and reproduction established."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C12",
+      "rationale": "Requests placement planning where Epic versus standalone Task is unresolved."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [
+        "WRITE"
+      ],
+      "id": "C13",
+      "rationale": "Registry policy/label registration leads with governance; writer may support the authorized label write."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [],
+      "id": "C14",
+      "rationale": "Requests a real Jira status transition."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [],
+      "id": "C15",
+      "rationale": "Requests QA failure reason and configured status transition."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [],
+      "id": "C16",
+      "rationale": "Requests verification and reopening of completed ancestors through real transitions."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [
+        "GOV"
+      ],
+      "id": "C17",
+      "rationale": "Renders and creates an already approved graph; governance supports applicable project policy checks."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C18",
+      "rationale": "Requests Story testcase decomposition and missing edge/negative coverage."
+    },
+    {
+      "primary": "GOV",
+      "supporting": [],
+      "id": "C19",
+      "rationale": "Checks whether a status and QA transition truly exist in the target project."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C20",
+      "rationale": "Project bootstrap is outside the four catalog roles as described."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C21",
+      "rationale": "Starting an A/B experiment is outside the four catalog roles as described."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [],
+      "id": "C22",
+      "rationale": "Drafts a Story body from known ACs with type and placement fixed and no write."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C23",
+      "rationale": "Plans Jira decomposition for defined scope despite project not yet selected."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C24",
+      "rationale": "Requests a code runtime diagnosis and fix without ticket work."
+    },
+    {
+      "primary": "BA",
+      "supporting": [],
+      "id": "C25",
+      "rationale": "Explicit skill request is honored; brief writing from established goal does not require renewed discovery."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C26",
+      "rationale": "Asks for an explanation of the skill, not ticket content or Jira planning."
+    },
+    {
+      "primary": "BA",
+      "supporting": [],
+      "id": "C27",
+      "rationale": "Business outcome and audience remain unclear and should be discovered before Story authoring."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C28",
+      "rationale": "Requests Bug duplication review and hierarchy/link placement."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [
+        "GOV"
+      ],
+      "id": "C29",
+      "rationale": "Decomposition leads; checking whether a needed label fits the registry is supporting governance."
+    },
+    {
+      "primary": "ARCH",
+      "supporting": [],
+      "id": "C30",
+      "rationale": "Read-only review of duplicate Stories and bad parent/link structure is architecture work."
+    },
+    {
+      "primary": "NONE",
+      "supporting": [],
+      "id": "C31",
+      "rationale": "Reviews an accepted specification for logic contradictions without discovery or Jira planning."
+    },
+    {
+      "primary": "WRITE",
+      "supporting": [],
+      "id": "C32",
+      "rationale": "Renders ticket drafts from a completed graph without writing to Jira."
+    }
+  ]
+}

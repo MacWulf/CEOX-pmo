@@ -2,7 +2,9 @@
 
 ## First-pass readiness
 
-Evaluate each type from [issue contracts](../../ceox-ticket-writer/references/issue-contracts.md). These are **proposed baseline contracts**, not yet accepted as company-wide final fields.
+Apply [draft, creation, development readiness and revision evidence](readiness-and-revision.md). Evaluate the named check, not an undifferentiated Ready flag.
+
+Evaluate each type from the accepted [semantic issue-body contracts v0.2](../../ceox-ticket-writer/references/issue-contracts.md). These define body content; actual target Jira fields and schema still require runtime verification.
 
 - **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
 - **Story:** beneficiary, outcome, verifiable ACs, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded.
@@ -33,9 +35,11 @@ For **each Story**:
 - For every AC: one **happy** (nominal valid input), one **edge** (boundary or variant), one **negative** (invalid input/error path) where semantically applicable.
 - An irrelevant case gets `N/A: <reason grounded in behavior>`, not silent omission. Example: a pure immutable static display may have no meaningful invalid user input; check other meaningful negative states before claiming N/A.
 - A scenario has steps/preconditions, expected result and evidence plan. Execution results are recorded **later** and never pre-populated as PASS.
-- At planning time, missing `test-case` Subtasks or unaddressed AC coverage mean **not ready**. Use dry-run proposals to produce them together.
+- At draft planning, require complete proposed coverage and direct child plans. Actual persisted children are required for development readiness, not before schema-valid parent creation. Unaddressed coverage remains not ready for either check.
 
 ## Quality and NFR pass
+
+Run [graph deliverability and sizing](deliverability-and-sizing.md) before handoff: every required sourced deliverable has owning work, and design/prerequisites are consumed or explicitly questioned. Optional platform scope prompts do not block existing approved scope.
 
 Consider permission/tenant boundaries, PII/retention, error/timeout/retry, accessibility, performance, migration, observability, compatibility, rollback and audit. **Only include a concern where the feature touches it**; explain relevance. Neither over-test irrelevant cases nor omit error scenarios because an AI will implement them.
 
@@ -43,8 +47,8 @@ Consider permission/tenant boundaries, PII/retention, error/timeout/retry, acces
 
 `In Testing` is a required **target workflow phase**, but Jira may currently lack it. Don't imply a configured transition or mark a ticket as tested just because its Test Cases are written.
 
-QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to development with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Stage advancement/Done is explicit-confirmation gated and requires real test outcomes.
+QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to development with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Align advancement/Done automatically with evidenced readiness through actual allowed transitions; confirmation is required only at a genuine target-policy human approval gate. Follow the [workflow](../../ceox-jira-governance/references/workflow-and-transitions.md); generated tests and green structural checks are not executed acceptance evidence.
 
 ## Contract changes
 
-If readiness criteria require a new custom field, project-specific transition or data migration, raise it in PMOS-3/4/5; do not auto-install new fields or change workflow solely to satisfy a draft checklist.
+If readiness criteria require a new custom field, project-specific transition or data migration, propose a change in the authorized target project's appropriate existing work item or a scoped new item. Verify placement and write authorization first; do not route it to a fixed development backlog or auto-install fields/workflow solely to satisfy a draft checklist.

@@ -1,8 +1,12 @@
 # Test Case contract — Subtask + test-case label
 
+Accepted as part of [semantic contract v0.2](issue-contracts.md) on 2026-10-13. Its acceptance does not execute product tests or provision Jira automation.
+
 **Approved policy:** A Test Case is a Jira-native **Subtask**, **directly parented to a Story**, labelled `test-case`. It is not a dedicated issue type, nor a generic Task without a Story parent.
 
 ## Creation logic
+
+Use [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md) for draft vs persisted checks, issue-scoped AC/scenario IDs and current-vs-historical results. Record the actual tested requirement revision and candidate; changed expectations cannot inherit historical PASS.
 
 1. Load Story `AC-n` list with source and version/as-of; if the Story lacks ACs, the tests are not ready and must not invent them.
 2. Search existing Story subtasks labelled `test-case`; reuse/update matching cases and distinguish AC additions from unchanged coverage. Do not duplicate on rerun.
@@ -57,3 +61,5 @@ This is **illustrative**, not an approved AC or a live Jira test result.
 A failing scenario is not a passed Test Case. Record reproducible actual vs expected, evidence, failed AC and relevant build; when supported transition exists return the work to development and comment. The Bug's own retest must have a fresh executed PASS result before it can be proposed for Done.
 
 Tests must not automatically turn Done merely because an agent generated their descriptions.
+
+A test-case Subtask is complete only after every required applicable scenario has a recorded current result that satisfies its expectation, or a justified inapplicable variant. A passing happy path cannot close a case while its required edge/negative scenarios remain NOT RUN, FAIL or BLOCKED. Do not narrow a persisted case to an "initial happy deliverable" after creation to justify Done. Record candidate/requirement revision, inputs, observed output and evidence for each result; distinguish an executed response-only control from a live Jira fault. A parent cannot inherit completion from a prematurely closed test-case. Reopen the affected case/ancestors through Governance when completion is invalid, preserve the initial failure, and retest before closing.

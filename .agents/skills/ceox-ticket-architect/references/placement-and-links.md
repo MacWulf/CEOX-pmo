@@ -2,15 +2,16 @@
 
 ## Evidence-first intake
 
-1. Search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work.
+1. Before any requested implementation or behavior change, search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work. Search semantically and check relevant relationships, not title alone.
 2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
-3. If an existing canonical ticket fits, reuse and propose update, rather than creating a duplicate.
-4. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
+3. If an existing approved issue covers the request, reuse it and keep work within its scope. Do not update its ACs or description unless the user confirms the exact proposed changes.
+4. If no issue covers a requested change, present an exact type, placement, summary and body/AC proposal. Wait for user confirmation, create it, and verify by read-back before implementation. An implementation request alone is not approval for a draft issue.
+5. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
 
 ## Native Jira parent graph
 
 ```text
-Jira Software project: PMOS or another identified project
+Verified target Jira project
  └─ Epic
     ├─ Story
     │   └─ Subtask (including test-case labelled Subtasks)
@@ -22,7 +23,7 @@ Jira Software project: PMOS or another identified project
 
 A standard-level Bug is a **sibling type** of Story, not a Story's native subtask. Link it to each affected Story with supported issue-link relationships and cite the impacted `AC-n` in the Bug body. If no relevant documented expectation exists for a legacy bug, propose a documentation gap Task and reference observed evidence; never invent a fictitious Story just to provide a parent.
 
-**Logical home vs Jira-native parent:** every Bug must have a defensible owning context. It can have a valid Epic native parent where available and related/blocks issue links to affected Story(ies). Missing parent or spec remains `MISSING:` and stops readiness, but must not be hidden by invalid Jira parent requests.
+**Logical home vs Jira-native parent:** every Bug must have a defensible owning context and documented expectation. A native Epic parent is required only when the verified target profile/schema requires it; a parentless Bug with valid expectation/affected-issue links may be ready. Missing expectation or owning context stops readiness. A Subtask always requires a valid native parent. Never substitute an invalid Story-as-Bug-parent for traceability.
 
 ## Dependencies
 
@@ -34,6 +35,8 @@ No per-development-team clone Tasks. If one implementation crosses boundaries, w
 
 ## New child beneath Done
 
+Use [lifecycle reconciliation](../../ceox-jira-governance/references/lifecycle-reconciliation.md) to select each ancestor's phase from its type/remaining work. Approved unfinished AC/DoD changes can also invalidate Done without any new child; editorial-only changes do not.
+
 Given an explicitly authorized child creation, re-read parent and ancestors. If they are Done and contain newly opened required work:
 1. Detect actual available transition back to an appropriate **working** stage.
 2. Reopen parents/ancestors as necessary **without additional stage-gate confirmation**, and log why; this safety correction is an intended policy.
@@ -41,6 +44,8 @@ Given an explicitly authorized child creation, re-read parent and ancestors. If 
 4. An unrelated later change or duplicate must not reopen the wrong parent. Establish relation first.
 
 ## Graph preview requirements
+
+The [serialized handoff](graph-handoff.md) expands these fields with revision/operation/key-resolution evidence. Use [owning-context specificity](coupled-change-and-ownership.md) when multiple expectations could own a Bug; equal direct candidates require a decision.
 
 | Field | Meaning |
 | --- | --- |

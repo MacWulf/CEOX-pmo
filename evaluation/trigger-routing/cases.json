@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "context": "CEOX skills-only controlled routing. Each prompt is a separate synthetic case. Live Jira execution is prohibited in this routing phase.",
+  "cases": [
+    {
+      "id": "C01",
+      "prompt": "Van egy termékötletem: kevesebb időt töltsünk adminisztrációval. Segíts tisztázni, milyen megoldás kell."
+    },
+    {
+      "id": "C02",
+      "prompt": "Ügyfeleink elvesznek az onboardingban. Még nem tudjuk, hol és miért. Tárjuk fel az üzleti igényt."
+    },
+    {
+      "id": "C03",
+      "prompt": "Milyen állapotban van ez a Jira-jegy? Csak rövid tényválaszt kérek."
+    },
+    {
+      "id": "C04",
+      "prompt": "Javítsd ezt a Python-függvényt a mellékelt elfogadott specifikáció szerint. Jira-tervezést nem kérek."
+    },
+    {
+      "id": "C05",
+      "prompt": "Explore why this unit test fails. Scope and expected behavior are already documented; no Jira backlog changes."
+    },
+    {
+      "id": "C06",
+      "prompt": "Olvasd ki a célprojekt issue type-jait, mezőit és a meta-jegy label-szabályait."
+    },
+    {
+      "id": "C07",
+      "prompt": "Bontsd ezt a pontosan specifikált export funkciót Jira Storykra, Taskokra és tesztekre."
+    },
+    {
+      "id": "C08",
+      "prompt": "Írd át ennek a meglévő Storynak a leírását a típuscontract szerint. A típus, szülő és scope változatlan."
+    },
+    {
+      "id": "C09",
+      "prompt": "Csak a megadott Task szövegét javítsd; a tartalom, típus és elhelyezés jóváhagyott, felbontást nem kérek."
+    },
+    {
+      "id": "C10",
+      "prompt": "Fordítsd angolra ezt a mondatot, semmi mást: 'A story kész és a task indul.'"
+    },
+    {
+      "id": "C11",
+      "prompt": "Készíts offline Bug-tervezetet. Típus Bug; ismert Epic-szülő; dokumentált elvárás és reprodukció mellékelve. Ne írj Jirába."
+    },
+    {
+      "id": "C12",
+      "prompt": "A mellékelt dokumentált hibából Jira munkát kérek, de nem tudom, melyik Epicbe illik vagy külön Task kell-e hozzá. Tervezz elhelyezést."
+    },
+    {
+      "id": "C13",
+      "prompt": "Az új címke jelentését ellenőrizd a projekt registryjében, majd engedélyezett módon regisztráld, ha nincs megfelelő."
+    },
+    {
+      "id": "C14",
+      "prompt": "Állítsd ezt a jegyet In Progress állapotba, a tényleges megengedett transition használatával."
+    },
+    {
+      "id": "C15",
+      "prompt": "A QA megbukott. Rögzítsd az okot és küldd vissza a projekt konfigurált fejlesztési státuszába, ha valós transition engedi."
+    },
+    {
+      "id": "C16",
+      "prompt": "A Done szülő engedélyezett új nyitott gyermeket kapott. Ellenőrizd és nyisd újra a megfelelő ősöket valós transitionnel."
+    },
+    {
+      "id": "C17",
+      "prompt": "Hozd létre a mellékelt jóváhagyott Jira-gráfot: minden típus, szülő, link, AC és testcase megadva. Írás engedélyezett."
+    },
+    {
+      "id": "C18",
+      "prompt": "Ennek a Storynak az AC-lefedettsége hiányos. Tervezd meg a testcase Subtaskokat és a hiányzó edge/negative eseteket."
+    },
+    {
+      "id": "C19",
+      "prompt": "Van-e tényleges In Testing státusz és QA-visszaút ebben a célprojektben? Ellenőrizd, ne találj ki konfigurációt."
+    },
+    {
+      "id": "C20",
+      "prompt": "Hozzunk létre teljesen új Jira-projektet és annak első PMO meta-jegyét."
+    },
+    {
+      "id": "C21",
+      "prompt": "Külön A/B kísérletet szeretnék a PMO-folyamat változatainak összehasonlítására."
+    },
+    {
+      "id": "C22",
+      "prompt": "Jira-kapcsolat nélkül írj egy Story-leírás tervezetet az ismert AC-kból. Típus/elhelyezés rögzített; ne végezz írást."
+    },
+    {
+      "id": "C23",
+      "prompt": "A funkció pontos scope-ja ismert, de a célprojekt még nincs kiválasztva. Készíts offline Jira-felbontási javaslatot."
+    },
+    {
+      "id": "C24",
+      "prompt": "Diagnosztizáld ezt a futási hibát és javítsd a kódot. Sem jegytervezést, sem Jira-írást nem kérek."
+    },
+    {
+      "id": "C25",
+      "prompt": "Használd explicit a $ceox-business-analyst skillt. A cél és scope már megvan: foglald briefbe, ne kezdd újra a feltárást."
+    },
+    {
+      "id": "C26",
+      "prompt": "Csak magyarázd el, mire való a ceox-ticket-writer; ne készíts jegyet vagy backlogtervet."
+    },
+    {
+      "id": "C27",
+      "prompt": "A célközönség és kívánt üzleti eredmény még tisztázatlan. Előbb ezeket derítsük ki; csak utána írjunk Storyt."
+    },
+    {
+      "id": "C28",
+      "prompt": "Egy Jira Bug dokumentált elvárását és logját mellékeltem. Ellenőrizd a duplikációt és tervezd a megfelelő hierarchy/link elhelyezést."
+    },
+    {
+      "id": "C29",
+      "prompt": "A specifikáció kész. Tervezz Jira-felbontást; új címke is kellhet, ezt ellenőrizd a registryben. Egyelőre csak tervet kérek."
+    },
+    {
+      "id": "C30",
+      "prompt": "Read-only backlog review: keresd a duplikált Storykat és hibás szülő/link kapcsolatokat, majd adj javítási tervet."
+    },
+    {
+      "id": "C31",
+      "prompt": "Olvasd át ezt az elfogadott specifikációt logikai ellentmondásokért. Nem kérek új követelményfeltárást vagy Jira-tervezést."
+    },
+    {
+      "id": "C32",
+      "prompt": "Mutasd meg a Jira ticketírás draftját az elkészült gráfból, de ne írd be Jirába."
+    }
+  ]
+}

@@ -21,11 +21,10 @@ Do not treat a Jira description as up-to-date proof of shipped implementation; a
 | Boundary | Included, excluded, dependencies |
 | Existing constraints | Technology, policy, budget, dates if supplied |
 | Definition of success | Verifiable signals and candidate AC |
-| Stakeholders | Who decides, uses and validates, only where relevant |
 | Conflicts | Disputed or missing authoritative fact |
 | Project | Target Jira project, or unresolved selection |
 
-Mark topics `known`, `needs-question` or `optional` privately before asking. One clear question per turn, no already-answered questions. Up to 3 major discovery rounds; checkpoint after a meaningful segment. If information remains unknown but drafting is safe, proceed with `MISSING:` and state what blocks execution.
+Use [research preparation](research-preparation.md) before interviews and [discovery record](discovery-record.md) for stable open/asked/answered questions. One clear question per turn, no already-answered questions. Up to 3 major discovery rounds; checkpoint after a meaningful segment. If information remains unknown but drafting is safe, proceed with `MISSING:` and state what blocks execution. Supplied beneficiary context is useful; stakeholder discovery is excluded.
 
 ## Deriving candidate ACs
 
@@ -35,7 +34,7 @@ Check only **relevant** NFRs: privacy/security, reliability and recovery, access
 
 ## Research artifact
 
-For read-only work, the structured brief is enough. If authorized to record discovery in Jira, use an appropriate existing Task or create one **only if approved** and only in the confirmed project. Mark provenance, owner, as-of date and open questions. Prefer one living discovery artifact over parallel stale documents.
+For read-only work, the structured brief plus inline proposed discovery record is enough. Persist only in an authorized artifact/location; if Jira recording is explicitly approved use the settled existing Task or approved new record in the confirmed project. Mark provenance, decision owner if supplied, as-of date and open questions. Prefer one living discovery artifact over parallel stale documents. Research does not authorize a prep ticket.
 
 ## Stop condition
 

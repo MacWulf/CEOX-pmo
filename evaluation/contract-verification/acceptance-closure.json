@@ -1,0 +1,165 @@
+{
+  "activation_source": "8f37fdaf3b1cc5b3c521687034cf780616d9abf7",
+  "scope": "Owner-accepted PMOS-3/7/8; verified child-first native closure, initial failure preserved",
+  "receipts": [
+    {
+      "key": "PMOS-7",
+      "confirmedTransitionOutput": {
+        "transitionId": 3,
+        "statusName": "Done"
+      },
+      "history": "Initial child-first pass closed PMOS-7 successfully. Subsequent getJiraIssue PMOS-8 returned an error; helper emitted only 'Error: Jira call failed' and discarded nested cause. Cause is unclassified, not inferred as timeout/permission/absence. Fresh state read precedes continuation."
+    },
+    {
+      "key": "PMOS-8",
+      "before": {
+        "description": "",
+        "name": "In Testing",
+        "id": "10129",
+        "statusCategory": {
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "In Progress"
+        }
+      },
+      "childrenBefore": [],
+      "allowedTransition": {
+        "id": "3",
+        "name": "Done",
+        "to": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "hasScreen": false,
+        "isAvailable": true
+      },
+      "comment": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Comment added to PMOS-8 successfully\",\"commentId\":\"10163\",\"body\":\"Explicit owner acceptance of reviewed v0.2 recorded in PMOS-3 comment10161. Local source and PMOS-1 synchronized; GitHub activation commit 8f37fdaf3b1cc5b3c521687034cf780616d9abf7 published and remote SHA verified. Evidence: https://github.com/MacWulf/CEOX-pmo/blob/8f37fdaf3b1cc5b3c521687034cf780616d9abf7/evaluation/contract-verification/acceptance.md . Repository and three Skill Creator checks PASS; reviewed semantic/test/revision rules preserved. Independent bounded Luna6 verification remains evidence. Human acceptance gate satisfied. Remaining E2E/automation/supporting tests and JTS synthetic NOT RUN remain unchanged. Initial PMOS-8 read error was followed by fresh state verification; already Done child7 was preserved. Temporary dependency deletion rejected before execution; directory retained.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+          }
+        ],
+        "isError": false
+      },
+      "move": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue PMOS-8 transitioned successfully\",\"transitionId\":3,\"statusName\":\"Done\"}}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "key": "PMOS-3",
+      "before": {
+        "description": "",
+        "name": "In Testing",
+        "id": "10129",
+        "statusCategory": {
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "In Progress"
+        }
+      },
+      "childrenBefore": [
+        {
+          "id": "10251",
+          "key": "PMOS-7",
+          "fields": {
+            "summary": "AC–Test Case contract: happy, edge, negative és indokolt N/A",
+            "status": {
+              "description": "",
+              "name": "Done",
+              "id": "10123",
+              "statusCategory": {
+                "id": 3,
+                "key": "done",
+                "colorName": "green",
+                "name": "Done"
+              }
+            },
+            "priority": {
+              "name": "High",
+              "id": "2"
+            },
+            "issuetype": {
+              "id": "10114",
+              "description": "Subtasks track small pieces of work that are part of a larger task.",
+              "name": "Subtask",
+              "subtask": true,
+              "entityId": "a5130445-cd0d-42a2-a775-8f485742ba95",
+              "hierarchyLevel": -1
+            }
+          }
+        },
+        {
+          "id": "10252",
+          "key": "PMOS-8",
+          "fields": {
+            "summary": "Bug-hierarchia, legacy specifikációpótlás és típusonkénti content-séma",
+            "status": {
+              "description": "",
+              "name": "Done",
+              "id": "10123",
+              "statusCategory": {
+                "id": 3,
+                "key": "done",
+                "colorName": "green",
+                "name": "Done"
+              }
+            },
+            "priority": {
+              "name": "High",
+              "id": "2"
+            },
+            "issuetype": {
+              "id": "10114",
+              "description": "Subtasks track small pieces of work that are part of a larger task.",
+              "name": "Subtask",
+              "subtask": true,
+              "entityId": "a5130445-cd0d-42a2-a775-8f485742ba95",
+              "hierarchyLevel": -1
+            }
+          }
+        }
+      ],
+      "allowedTransition": {
+        "id": "3",
+        "name": "Done",
+        "to": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "hasScreen": false,
+        "isAvailable": true
+      },
+      "comment": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Comment added to PMOS-3 successfully\",\"commentId\":\"10164\",\"body\":\"Explicit owner acceptance of reviewed v0.2 recorded in PMOS-3 comment10161. Local source and PMOS-1 synchronized; GitHub activation commit 8f37fdaf3b1cc5b3c521687034cf780616d9abf7 published and remote SHA verified. Evidence: https://github.com/MacWulf/CEOX-pmo/blob/8f37fdaf3b1cc5b3c521687034cf780616d9abf7/evaluation/contract-verification/acceptance.md . Repository and three Skill Creator checks PASS; reviewed semantic/test/revision rules preserved. Independent bounded Luna6 verification remains evidence. Fresh native child read confirms PMOS-7 and PMOS-8 Done before parent closure. Human acceptance gate satisfied. Remaining E2E/automation/supporting tests and JTS synthetic NOT RUN remain unchanged. Initial PMOS-8 read error was followed by fresh state verification; already Done child7 was preserved. Temporary dependency deletion rejected before execution; directory retained.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+          }
+        ],
+        "isError": false
+      },
+      "move": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue PMOS-3 transitioned successfully\",\"transitionId\":3,\"statusName\":\"Done\"}}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

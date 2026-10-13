@@ -1,0 +1,7 @@
+# Verified issue links and partial execution reports
+
+For each successfully created/updated issue, report a clickable Markdown link with the actual key as its label and `<verified-site-origin>/browse/<actual-key>` as its target. This is a format template, never a real issue URL. Resolve the canonical site origin from the verified target's resource identity, and the key from the successful operation plus native read-back; confirm site/project membership. A REST `self` URL or another site's origin is not the canonical browse link. Never derive a site from the skill's repository, copy a foreign URL, or invent a key.
+
+Separate executed results from proposed operations. Provisional graph IDs are plain code text, explicitly pending/local, with no live issue link. An operation that returned a key but whose read-back failed remains a returned key awaiting verification, not a verified created/updated outcome. Unknown outcomes require a fresh lookup before retry, not a fabricated link or duplicate create.
+
+On partial failure, link each verified successful issue, list the failed/skipped/pending operations and their actual known reasons, preserve the operation journal/key map and unresolved gates. Do not declare the whole graph complete, conceal failed children, or turn an uncreated placeholder into a real issue. Reused issues may also be linked after verification, without calling them newly created. Link formatting does not authorize a write or imply acceptance, readiness or a test PASS.
