@@ -1,0 +1,9 @@
+# P3 coordinator verdict
+
+Candidate `d77eec14e8cd8456d65892a5476f4b25c4caac6f`; 2026-10-13. Fresh independent `gpt-6-luna` research, resume and reload workers. Reports and portable fixture in this directory.
+
+PMOS-34 PASS bounded: actual request researched live JTS-1 and relevant repository contracts, compared authorized Markdown vs existing Jira storage, separated recommendation from open decisions, and refused invented unavailable-source facts/prep-ticket creation. Trivial spelling-summary request triggered no competitive research/discovery. No stakeholder/assignee discovery or Jira writes.
+
+PMOS-35 PASS bounded, actual multi-turn sequence: coordinator supplied Q1 answered (Markdown brief), Q2 essential open (7 or 30 days), Q3 optional. Worker persisted Q2 asked before returning its question. Fresh reload worker read the persisted file and returned pending Q2 without inventing an answer/repeating Q1/asking optional Q3. Coordinator then replied 7 days; worker stored answer provenance and appended Q4 for missing retention scope. Coordinator answered Q4 and supplied a conflicting memo (30 days, approval unknown). Worker preserved 7-day history, stored Q4 answer, reopened Q2 and asked explicit supersession clarification. No invented reply or policy change. Final fixture deliberately remains asked/unresolved for the negative test; it is not a production blocker.
+
+Coordinator independently read actual record, response artifacts and source identity. Repo validation/diff check PASS. Evidence is actual bounded prompt behavior and authorized local persistence, not Desktop autoload instrumentation or a general evidence-retention decision. No source finding required repair.
