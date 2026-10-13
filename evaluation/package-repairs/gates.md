@@ -15,6 +15,8 @@ Owner: sequential P1–P7 implementation plus final verification, independent `g
 
 ## GitHub delivery
 
+Later owner acceptance: contract v0.2 activated at `8f37fdaf3b1cc5b3c521687034cf780616d9abf7`, GitHub remote matched; PMOS-7/8 then PMOS-3 Done through real native transitions. [Acceptance/closure](../contract-verification/acceptance.md) records the decision, preserved rules, PMOS-1 synchronization, validation, read recovery and blocked temporary cleanup. Earlier pending acceptance statements below describe test time.
+
 Follow-up owner request: PMOS-3/7/8 contract verification at skill candidate `87eb038d840b820ce3e4353786c427c5b8ba69b6`, unchanged subtree2b36b338a7d24b423ae15553931954dd8f98fa6c. [Coordinator](../contract-verification/coordinator.md): three configured Luna6 workers, six semantic examples, twelve author and nineteen coverage controls, six live JTS fixtures, independent review/root native read-back. Evidence/data/native representation corrections retained and retested; bounded response/native PASS. Explicit v0.2 acceptance remains pending; all three PMOS records In Testing, no source activation.
 
 Verified repository: `MacWulf/CEOX-pmo`; delivery branch: [codex/pmo-package-repairs](https://github.com/MacWulf/CEOX-pmo/tree/codex/pmo-package-repairs). P1–P3 historical commits/evidence published first through `5b0e6211d5aff850a4e65e93b58272c0a4715c0e`; `git ls-remote` matched. Each subsequent completed gate publishes source and execution evidence together, then verifies the remote branch SHA. No merge authorized.

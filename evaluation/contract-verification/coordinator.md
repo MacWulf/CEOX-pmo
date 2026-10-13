@@ -1,5 +1,7 @@
 # PMOS-3 / PMOS-7 / PMOS-8 verification result
 
+Later owner decision: v0.2 explicitly accepted and activated; PMOS-3/7/8 Done. [Acceptance and actual closure receipts](acceptance.md) supersede the test-time pending gate below. The original bounded verification and untested limits remain unchanged.
+
 **PASS for corrected bounded skill-response and native-Jira contract checks. Explicit owner acceptance remains PENDING.** User requested this package and continuation; no source repair or activation was performed.
 
 Frozen skill candidate: `87eb038d840b820ce3e4353786c427c5b8ba69b6`, skill subtree `2b36b338a7d24b423ae15553931954dd8f98fa6c`. Synthetic oracle: [plan](plan.md), SHA-256 `E3B233FCF85C730089137B7B900350B139467B8F92F7D621D625052EFC3EB10E`. The plan was untracked when tested and absent from the frozen candidate; this evidence publication tracks it separately. It is not a production specification. [Live requirement snapshots](requirements.json) and [criterion matrix](coverage-matrix.md) identify the three Jira scopes and remaining human gates.
