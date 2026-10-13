@@ -45,4 +45,3 @@ Four independent behavior probes used the hypothetical facts in the request as c
 ## Boundaries
 
 These probes evaluate response behavior only. They do not establish live Jira profile facts, allowed transitions, actual issue state, execution evidence, or product acceptance. No AC was changed, no N/A gap was introduced, and no Jira operation was attempted.
-
