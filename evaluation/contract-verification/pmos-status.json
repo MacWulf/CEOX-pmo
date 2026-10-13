@@ -1,0 +1,82 @@
+{
+  "kind": "Root live final status read; no status mutation",
+  "issues": [
+    {
+      "id": "10247",
+      "key": "PMOS-3",
+      "fields": {
+        "summary": "Ticket-típusok és kötelező tartalmi szerződések megtervezése",
+        "project": {
+          "id": "10100",
+          "key": "PMOS",
+          "name": "PMO Skills Lab",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "status": {
+          "description": "",
+          "name": "In Testing",
+          "id": "10129",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    },
+    {
+      "id": "10251",
+      "key": "PMOS-7",
+      "fields": {
+        "summary": "AC–Test Case contract: happy, edge, negative és indokolt N/A",
+        "project": {
+          "id": "10100",
+          "key": "PMOS",
+          "name": "PMO Skills Lab",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "status": {
+          "description": "",
+          "name": "In Testing",
+          "id": "10129",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    },
+    {
+      "id": "10252",
+      "key": "PMOS-8",
+      "fields": {
+        "summary": "Bug-hierarchia, legacy specifikációpótlás és típusonkénti content-séma",
+        "project": {
+          "id": "10100",
+          "key": "PMOS",
+          "name": "PMO Skills Lab",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "status": {
+          "description": "",
+          "name": "In Testing",
+          "id": "10129",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  ],
+  "isLast": true,
+  "appliedContentFormat": "markdown"
+}

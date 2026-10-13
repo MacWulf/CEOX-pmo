@@ -118,3 +118,9 @@ PMOS-49/50 require verified canonical clickable issue links with provisional/par
 All 32 selected work records Done; workflow parent PMOS-4 also Done. Final tested candidate `21b42ffc6e500fa3892b3914631e55891f06c1b3`, skill subtree `2b36b338a7d24b423ae15553931954dd8f98fa6c`. Two fresh configured gpt-6-luna workers and root checks verified twelve bounded responses, 26 relocated source files/57 internal links, meaningful graph controls and native PMOS/JTS facts. Corrections and limits remain in the [final coordinator](../evaluation/package-repairs/final/coordinator.md).
 
 Detailed matrix remains proposal v0.2. PMOS-3/7/8 entered In Testing for candidate review/real owner acceptance, not Done. Supporting field/label/bootstrap/experiment/environment work remains later; PMOS-2/6 active. No Desktop automatic selector proof, production acceptance, global settings or merge inferred.
+
+## Contract verification — 2026-10-13
+
+Owner requested independent Luna6 tests for PMOS-3/7/8. Three explicitly configured workers produced six semantic examples, type/conditional controls, nineteen coverage/readiness responses and six native JTS fixtures, followed by independent review and root read-back. Initial evidence/data/readiness wording faults and native representation gaps were corrected and retested with history preserved. Bounded response/native contract result PASS; skill subtree unchanged. [Criterion matrix and evidence](../evaluation/contract-verification/coordinator.md).
+
+Proposal v0.2 acceptance remains a genuine owner gate; PMOS-3/7/8 remain In Testing. Synthetic product tests/design review/Bug retest stay NOT RUN. This testing decision does not activate the contract, change production requirements or prove Desktop automatic selection.

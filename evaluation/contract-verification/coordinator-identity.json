@@ -1,0 +1,345 @@
+{
+  "source": "Root independent source identity rerun; no write",
+  "jql": "project = JTS AND labels = \"skill-trigger-test\" AND text ~ \"CV-2026-10-13\" ORDER BY key ASC",
+  "isLast": true,
+  "issues": [
+    {
+      "id": "10339",
+      "key": "JTS-43",
+      "fields": {
+        "summary": "[CV-2026-10-13] Keep short handoff memo with durable save acknowledgement",
+        "issuetype": {
+          "id": "10120",
+          "description": "",
+          "name": "Epic",
+          "subtask": false,
+          "entityId": "b4298eed-6d5d-4f68-b2da-aee46ed91626",
+          "hierarchyLevel": 1
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "skill-trigger-test"
+        ]
+      }
+    },
+    {
+      "id": "10340",
+      "key": "JTS-44",
+      "fields": {
+        "summary": "[CV-2026-10-13] Save short handoff memo with verifiable acknowledgement",
+        "issuetype": {
+          "id": "10121",
+          "description": "",
+          "name": "Story",
+          "subtask": false,
+          "entityId": "3fea02b7-eaea-4025-bb33-82319fd4116a",
+          "hierarchyLevel": 0
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "parent": {
+          "id": "10339",
+          "key": "JTS-43",
+          "fields": {
+            "summary": "[CV-2026-10-13] Keep short handoff memo with durable save acknowledgement",
+            "status": {
+              "description": "",
+              "name": "To Do",
+              "id": "10125",
+              "statusCategory": {
+                "id": 2,
+                "key": "new",
+                "colorName": "blue-gray",
+                "name": "To Do"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10120",
+              "description": "",
+              "name": "Epic",
+              "subtask": false,
+              "entityId": "b4298eed-6d5d-4f68-b2da-aee46ed91626",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "skill-trigger-test"
+        ]
+      }
+    },
+    {
+      "id": "10341",
+      "key": "JTS-45",
+      "fields": {
+        "summary": "[CV-2026-10-13] Specify desktop memo interface states and messages",
+        "issuetype": {
+          "id": "10123",
+          "description": "",
+          "name": "Task",
+          "subtask": false,
+          "entityId": "dd4cf833-03d1-466c-a755-72074dccabb8",
+          "hierarchyLevel": 0
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "parent": {
+          "id": "10339",
+          "key": "JTS-43",
+          "fields": {
+            "summary": "[CV-2026-10-13] Keep short handoff memo with durable save acknowledgement",
+            "status": {
+              "description": "",
+              "name": "To Do",
+              "id": "10125",
+              "statusCategory": {
+                "id": 2,
+                "key": "new",
+                "colorName": "blue-gray",
+                "name": "To Do"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10120",
+              "description": "",
+              "name": "Epic",
+              "subtask": false,
+              "entityId": "b4298eed-6d5d-4f68-b2da-aee46ed91626",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "design",
+          "skill-trigger-test"
+        ]
+      }
+    },
+    {
+      "id": "10342",
+      "key": "JTS-46",
+      "fields": {
+        "summary": "[CV-2026-10-13] Enumerate six memo design states and map to ACs",
+        "issuetype": {
+          "id": "10119",
+          "description": "Subtasks track small pieces of work that are part of a larger task.",
+          "name": "Subtask",
+          "subtask": true,
+          "entityId": "932c00a0-2f34-4d6b-90e8-61ff9e88d9df",
+          "hierarchyLevel": -1
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "parent": {
+          "id": "10341",
+          "key": "JTS-45",
+          "fields": {
+            "summary": "[CV-2026-10-13] Specify desktop memo interface states and messages",
+            "status": {
+              "description": "",
+              "name": "To Do",
+              "id": "10125",
+              "statusCategory": {
+                "id": 2,
+                "key": "new",
+                "colorName": "blue-gray",
+                "name": "To Do"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10123",
+              "description": "",
+              "name": "Task",
+              "subtask": false,
+              "entityId": "dd4cf833-03d1-466c-a755-72074dccabb8",
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "skill-trigger-test"
+        ]
+      }
+    },
+    {
+      "id": "10343",
+      "key": "JTS-47",
+      "fields": {
+        "summary": "[CV-2026-10-13] Planned test cases for memo AC-1 and AC-2",
+        "issuetype": {
+          "id": "10119",
+          "description": "Subtasks track small pieces of work that are part of a larger task.",
+          "name": "Subtask",
+          "subtask": true,
+          "entityId": "932c00a0-2f34-4d6b-90e8-61ff9e88d9df",
+          "hierarchyLevel": -1
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "parent": {
+          "id": "10340",
+          "key": "JTS-44",
+          "fields": {
+            "summary": "[CV-2026-10-13] Save short handoff memo with verifiable acknowledgement",
+            "status": {
+              "description": "",
+              "name": "To Do",
+              "id": "10125",
+              "statusCategory": {
+                "id": 2,
+                "key": "new",
+                "colorName": "blue-gray",
+                "name": "To Do"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10121",
+              "description": "",
+              "name": "Story",
+              "subtask": false,
+              "entityId": "3fea02b7-eaea-4025-bb33-82319fd4116a",
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "skill-trigger-test",
+          "test-case"
+        ]
+      }
+    },
+    {
+      "id": "10344",
+      "key": "JTS-48",
+      "fields": {
+        "summary": "[CV-2026-10-13] Synthetic O-1 accepts and writes 81-code-point memo",
+        "issuetype": {
+          "id": "10122",
+          "description": "",
+          "name": "Bug",
+          "subtask": false,
+          "entityId": "30dc1e89-f844-468b-9ff5-4a324a7d8a2c",
+          "hierarchyLevel": 0
+        },
+        "project": {
+          "id": "10101",
+          "key": "JTS",
+          "name": "JIRA TEST SPACE",
+          "projectTypeKey": "software",
+          "simplified": true
+        },
+        "status": {
+          "description": "",
+          "name": "To Do",
+          "id": "10125",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "labels": [
+          "skill-trigger-test"
+        ]
+      }
+    }
+  ]
+}
