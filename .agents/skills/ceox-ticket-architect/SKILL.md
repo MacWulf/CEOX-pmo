@@ -25,7 +25,7 @@ Lead for every requested development/behavior change to verify existing requirem
 5. **AC matrix.** Give each AC stable IDs. Map every AC to happy/edge/negative scenarios **where applicable**, and explicit reasoned N/A for inapplicable cases. Avoid tautological or untestable criteria.
 6. **Hierarchy.** In standard Jira levels, an Epic can contain Stories, Tasks and Bugs; a Story/Task/Bug can contain Subtasks. A Bug is not a native child of a Story: link it by issue relationship to the affected Story/AC and use a valid parent, if available. Parent closure is logically blocked while necessary child work is open. Do not invent invalid parent edges.
 7. **Readiness.** Apply type-specific required data and project-specific NFR/review gates. Draft unresolved sections as `MISSING: reason` and mark not-ready rather than fabricating content.
-8. **Graph preview.** Produce `local_key, issue_type, title, parent, links, labels, ACs, test_case_coverage, initial_semantic_stage, missing_data, proposed_action`. Keep semantic stages distinct from real Jira status names.
+8. **Graph preview.** Use [portable graph handoff](references/graph-handoff.md), including local-to-real key mapping, operation journal, source/AC revisions, readiness, amendments, reopen intent and questions. Validate references/native hierarchy before Writer. For contradicted live requirements or Bug owner selection apply [coupled change and ownership](references/coupled-change-and-ownership.md).
 9. **Hand-off.** Pass the graph to `ceox-ticket-writer`; do not write Jira as part of architecture without explicit authorization. Coordinate with `ceox-jira-governance` for live metadata and registry checks.
 
 ## Required safety outcomes

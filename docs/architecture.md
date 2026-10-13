@@ -33,7 +33,7 @@ The shared [company core](../.agents/skills/ceox-jira-governance/references/comp
 ## Data contracts
 
 1. **Brief:** project, source, context, business value, current/desired states, scope, candidate `AC-n`, NFR relevance, decisions and gaps.
-2. **Proposed ticket graph:** local ID, native Jira type, parent and explicit issue links, label intent, source, AC references, coverage plan, semantic stage, readiness.
+2. **Proposed ticket graph:** [ceox-graph/1 handoff](../.agents/skills/ceox-ticket-architect/references/graph-handoff.md), including native hierarchy, genuine links, source/AC revisions, coverage, separate readiness checks, coupled amendments/reopen intent, questions, operation journal and verified local-to-real keys. Structural validation does not grant write authorization or development readiness.
 3. **Body proposal:** type-specific Markdown, evidence/source, `MISSING:`, test scenarios, test-execution status separate from test design.
 4. **Mutation plan:** exact issue identifiers and operations, before/after, required authorization, risk and rollback approach.
 5. **Execution result:** actual Jira keys and verified fields, tool errors/partial writes, no fabricated outcomes.

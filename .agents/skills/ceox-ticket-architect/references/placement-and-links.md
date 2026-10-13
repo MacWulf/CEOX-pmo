@@ -43,6 +43,8 @@ Given an explicitly authorized child creation, re-read parent and ancestors. If 
 
 ## Graph preview requirements
 
+The [serialized handoff](graph-handoff.md) expands these fields with revision/operation/key-resolution evidence. Use [owning-context specificity](coupled-change-and-ownership.md) when multiple expectations could own a Bug; equal direct candidates require a decision.
+
 | Field | Meaning |
 | --- | --- |
 | `local_key` | Stable graph identifier for dry-run |

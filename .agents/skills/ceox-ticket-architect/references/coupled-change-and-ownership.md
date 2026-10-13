@@ -1,0 +1,7 @@
+# Coupled change proposals and Bug owning context
+
+If evidenced new work contradicts an existing live AC, cite both existing expectation and requested behavior. Propose a coupled graph: new scoped work plus exact old-AC amendment/retirement, or an explicit opt-in variant retaining the original rule. Show before/after, source, affected AC/test revision, dependencies and invalidated acceptance/reopen intent. The owner chooses retirement vs retained variant. Neither a new feature request nor graph drafting authorizes silently editing the old AC, creating new work or implementing contradictory behavior. Record/read back both approved scopes before implementation; partial approval does not settle the other half.
+
+An opt-in variant must define its approved trigger/boundary and tests for old/default and new behavior; do not falsely treat it as universal replacement. Unknown trigger is MISSING, not guessed. Editorial-only changes are distinct from changed acceptance work.
+
+For a Bug, choose as logical owning context the documented expectation most directly falsified by its reproduction, not broad title similarity or the oldest/newest issue. Link every other actually affected Story/AC with evidence. If equally direct candidates remain, show exact keys/ACs/repro evidence and ask the owner; pause dependent placement/writes rather than silently selecting. Missing expected behavior requires a documentation-gap proposal, not a fabricated AC. Logical owning context is not an assignee or native parent: never put a standard Bug under a Story.

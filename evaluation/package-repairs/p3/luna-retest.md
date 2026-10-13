@@ -13,7 +13,7 @@
 
 ## Output action and response
 
-Persisted the record first at [`evaluation/package-repairs/p3/retest/discovery-record.md`](evaluation/package-repairs/p3/retest/discovery-record.md). It retains Q1 as answered, Q2's original 7-day reply and conflicting 30-day memo as separate claims, Q2 as asked, Q3 as open, and approval as unknown. Source identity/timestamps absent from input are recorded as unavailable rather than invented. No new question was created for approval.
+Persisted the record first at [discovery-record.md](retest/discovery-record.md). It retains Q1 as answered, Q2's original 7-day reply and conflicting 30-day memo as separate claims, Q2 as asked, Q3 as open, and approval as unknown. Source identity/timestamps absent from input are recorded as unavailable rather than invented. No new question was created for approval.
 
 Actual clarification issued:
 

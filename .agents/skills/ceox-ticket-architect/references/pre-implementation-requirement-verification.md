@@ -12,6 +12,8 @@ Use this gate for every requested development or product-behavior change, includ
 
 ## Stop conditions
 
+For evidence-backed new work contradicting an existing live AC, use the [coupled old/new change proposal](coupled-change-and-ownership.md); a user must choose retirement or an explicit retained variant. Do not implement one half while the conflicting requirement remains unapproved.
+
 - Target project is unknown, its own profile/meta is unavailable, or required Jira search/read access is unavailable: stop before implementation and request the missing project/access decision. Continue only independent read-only research.
 - No issue exists and the user has not approved the exact proposal: no issue write and no implementation.
 - Existing issue must change and the user has not approved the exact edit: no issue write and no implementation.

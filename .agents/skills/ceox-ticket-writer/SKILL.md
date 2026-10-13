@@ -13,6 +13,8 @@ On a detected instruction conflict use [shared conflict escalation](../ceox-jira
 
 Issue type, title, target project/profile, stable local key, context, source/evidence, proposed AC, parent and issue links, dependencies, planned labels, status intent, and existing issue keys when available.
 
+For multi-node work consume the Architect's [serialized graph](../ceox-ticket-architect/references/graph-handoff.md); validate it and preserve operation intent, unresolved decisions and verified local-to-real keys through execution. Multiple equally valid issue matches stop affected create/update/link work pending exact candidate selection; no arbitrary first match or third duplicate.
+
 ## Authoring rules
 
 1. Read [issue-contracts](references/issue-contracts.md) for the applicable **five native types** and [test-case contract](references/test-case-contract.md) for `test-case` labelled Subtask.
