@@ -26,9 +26,15 @@ Root fresh JTS-39 read showed Done, persisted H/E/N plan still NOT RUN, no resul
 
 PMOS-10 native QA return and fresh retest passed in [PMOS report](luna-pmos-qa.md). Root found its stdout pointer referred to an earlier JTS capture; a separate additional PMOS run was captured and comment `10128` corrected with explicit chronology. Root read the original/corrected comments; failure history retained. PMOS-4 comment `10133` and PMOS-10 comment `10134` record the scoped owner status-policy decision superseding older generic per-advance confirmation, without rewriting historical requirements.
 
-## Pending gate checks
+## Fresh completion retest and gate outcome
 
-Fresh test-case completion review/retest is pending. No P6 completion claimed by this draft. Prior worker source remained frozen; the completion clarification is a new candidate and requires its own fresh evaluation. Snapshot docs now reflect the explicitly approved and installed PMOS workflow.
+Clarification candidate `e28fdf95e38f2588b481893b5622348eb02e4f25`, tree `d95f040b9314f8a0d777a9112e0c408ecbd6d9ac`: two fresh independent Luna workers performed [completion probes](luna-completion-probes.md) and [live completion review](luna-completion.md). Probe B initially added unsupplied current-status/back-edge facts; root disqualified that result, preserved the fidelity failure, and obtained an exact-input retest without invented state/edges. Four final response cases pass within their hypothetical boundaries.
+
+Live reviewer reopened JTS-39 to Testing through actual `2`, recorded H/E plus bounded response-only N in comment `10135`, read back evidence, then closed it by `31`. JTS-40's actual comparison deliverable was completed, verified and closed through Testing. Story JTS-38 fresh current child/AC verification, Testing and Done are recorded in comments `10137/10138`; this establishes a new valid synthetic baseline. New required ordinary JTS-41 (`10337`) To Do child then invalidated that valid completion; actual `21` reopened JTS-38 In Progress. Root independently reread native hierarchy and comments: 38 In Progress, 39/40 Done, 41 To Do. [Comparison and valid retest](reopen-control/story-retest-analysis.md) preserves original invalid Done, intervening valid Done and final open state separately. Initial failure was due to unfinished persisted scenarios; the new guard clarifies existing completion expectations.
+
+P6 verdict: **PASS within the recorded instruction/response/native-fixture boundaries after repair and fresh retest**. Repo validation and diff whitespace pass. PMOS-9/10/11/41/43/46/47 may close through their actual Testing→Done edges; parent PMOS-4 may complete only after its required children are verified Done. No product PASS, Desktop automatic selector proof, live permission fault injection, or native AC-result automation claimed.
+
+Execution: root commented and closed 9/10/11/41/43/46/47 through their freshly available Done `3` edges; all returned Done. Parent4 native children 9/10/11 were independently reread Done before entering Testing `2`. The first parent Done operation reported an error; its underlying detail was not retained by the wrapper, so no cause is inferred. Fresh issue/edge reads confirmed parent4 still Testing and Done `3` available; the retry returned Done. No duplicate issue or blind status assumption.
 
 ## Evidence handling
 

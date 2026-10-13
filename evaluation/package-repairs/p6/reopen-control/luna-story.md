@@ -39,3 +39,17 @@ The test-case child status Done records completion of the synthetic initial H de
 ## Limitations
 
 No product code or PMOS policy/source record was changed. No fabricated product PASS or unavailable-transition failure is reported. Live Jira values above are independently observed native fields. The repository HEAD remained `9704d6de83025e4b234ef635e4fefec73825ddb5`; only this task-owned evidence artifact was added by this agent. Product tests remain NOT RUN.
+
+## Completion correction under frozen candidate e28fdf9
+
+The previous completion conclusion for JTS-39 is superseded. The frozen Writer test-case contract now explicitly requires every applicable scenario to have a current recorded result; a passing H case cannot justify closing while E/N remain unrun. Thus the original transition of JTS-39 to Done after H was premature, and the historical JTS-38 Done state built on that child completion was not a valid completed baseline. The event history above remains intact as history; it is not current acceptance evidence.
+
+On 2026-10-13 at candidate `e28fdf95e38f2588b481893b5622348eb02e4f25` (tree `d95f040b9314f8a0d777a9112e0c408ecbd6d9ac`), JTS-39 was moved by its actual transition `2` to In Testing. Fresh native checks and response-only N evaluation were recorded in Jira comment `10135`. H and E passed only as bounded synthetic fixture observations; N passed only as a hypothetical response control. The live JTS-38 transitions included `21` → In Progress, so no missing-edge fault was injected. JTS-39 was moved to Done by actual transition `31` only after this all-scenarios record was written and read back. Current JTS-39 status is Done; this does not establish product behavior or product PASS.
+
+At this audit checkpoint, JTS-38 was In Progress because ordinary child JTS-40 was still To Do. The earlier JTS-38 Done event is historical and not a valid completion baseline. JTS-40's follow-up analysis and later Story lifecycle sequence are recorded separately in `../story-retest-analysis.md`.
+
+## Later valid completion and final reopened state
+
+The comparative child JTS-40 analysis was completed and independently read back, then JTS-40 reached Done through actual transition `31`. With JTS-39 and JTS-40 both Done, fresh JTS-38 AC-1/children read-back supported a new synthetic completion; JTS-38 moved through actual `2` → In Testing and `31` → Done. This later Done is separate from and does not validate the original premature Done.
+
+After that valid checkpoint, unique ordinary child JTS-41 (id `10337`, marker `p6-story-valid-retest`) was created directly under JTS-38. Jira read-back showed JTS-41 To Do and JTS-38 still Done with JTS-39/JTS-40 Done. JTS-38's live transition list included `21` → In Progress; the Story was reconciled through that actual edge. Final native read-back: JTS-38 In Progress; JTS-39 Done; JTS-40 Done; JTS-41 To Do. JTS-41 remains open for its distinct status/source receipt. Product tests remain NOT RUN.
