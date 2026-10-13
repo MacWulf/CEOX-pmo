@@ -39,6 +39,8 @@ For **each Story**:
 
 ## Quality and NFR pass
 
+Run [graph deliverability and sizing](deliverability-and-sizing.md) before handoff: every required sourced deliverable has owning work, and design/prerequisites are consumed or explicitly questioned. Optional platform scope prompts do not block existing approved scope.
+
 Consider permission/tenant boundaries, PII/retention, error/timeout/retry, accessibility, performance, migration, observability, compatibility, rollback and audit. **Only include a concern where the feature touches it**; explain relevance. Neither over-test irrelevant cases nor omit error scenarios because an AI will implement them.
 
 ## Completion vs validation

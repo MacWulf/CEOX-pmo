@@ -98,3 +98,7 @@ PMOS-34/35 add proportionate sourced preparation and authorized portable living 
 ## Package 4 graph repairs and delivery — 2026-10-13
 
 PMOS-39/40/42/48 add portable graph/identity records, coupled old/new requirement proposals and specificity/ambiguity guards. Graph validator checks structure, not live Jira scope/readiness/authorization; display-string target values still need exact native project-key verification. Independent tests and failures/retests live in the [gate register](../evaluation/package-repairs/gates.md). Owner authorizes GitHub delivery at each gate and confirms P1–P7 plus final verification; separate supporting packages later.
+
+## Package 5 deliverability — 2026-10-13
+
+PMOS-36/37/38 restore graph-wide value/deliverable coverage, orphan detection and proportionate slicing. Platform reach uses existing evidence and one nonblocking question; explicit single-platform scope stays bounded. No team Task quotas, mandatory Story count, invented counterpart platform or weakened Story testing.
