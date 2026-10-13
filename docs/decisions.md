@@ -112,3 +112,9 @@ P6 evaluation found a premature test-case Done: JTS-39 closed after H while requ
 ## Package 7 reporting and artifact lifecycle — 2026-10-13
 
 PMOS-49/50 require verified canonical clickable issue links with provisional/partial outcomes distinct, plus task-owned staging outside the working tree and selective cleanup. Shared Writer references support Architect handoff and Analyst resumption records. Required audit/failure/results and living discovery records are durable evidence; untracked files are not automatically disposable. No Git reset/clean, foreign-source deletion or new storage ticket is implied. Candidate tests recorded in the [gate register](../evaluation/package-repairs/gates.md).
+
+## P1–P7 completion and final verification — 2026-10-13
+
+All 32 selected work records Done; workflow parent PMOS-4 also Done. Final tested candidate `21b42ffc6e500fa3892b3914631e55891f06c1b3`, skill subtree `2b36b338a7d24b423ae15553931954dd8f98fa6c`. Two fresh configured gpt-6-luna workers and root checks verified twelve bounded responses, 26 relocated source files/57 internal links, meaningful graph controls and native PMOS/JTS facts. Corrections and limits remain in the [final coordinator](../evaluation/package-repairs/final/coordinator.md).
+
+Detailed matrix remains proposal v0.2. PMOS-3/7/8 entered In Testing for candidate review/real owner acceptance, not Done. Supporting field/label/bootstrap/experiment/environment work remains later; PMOS-2/6 active. No Desktop automatic selector proof, production acceptance, global settings or merge inferred.
