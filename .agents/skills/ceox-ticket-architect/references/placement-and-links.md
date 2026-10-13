@@ -2,10 +2,11 @@
 
 ## Evidence-first intake
 
-1. Search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work.
+1. Before any requested implementation or behavior change, search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work. Search semantically and check relevant relationships, not title alone.
 2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
-3. If an existing canonical ticket fits, reuse and propose update, rather than creating a duplicate.
-4. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
+3. If an existing approved issue covers the request, reuse it and keep work within its scope. Do not update its ACs or description unless the user confirms the exact proposed changes.
+4. If no issue covers a requested change, present an exact type, placement, summary and body/AC proposal. Wait for user confirmation, create it, and verify by read-back before implementation. An implementation request alone is not approval for a draft issue.
+5. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
 
 ## Native Jira parent graph
 

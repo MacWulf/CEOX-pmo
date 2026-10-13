@@ -1,6 +1,6 @@
 ---
 name: ceox-ticket-architect
-description: Plan and deduplicate Jira backlog structure for a defined requirement or documented Bug: issue type, placement, parent/link hierarchy, dependencies and Story test coverage. Use for decomposition or restructuring. Do not use for status lookup, body-only editing with known placement, or a plain implementation request without requested Jira planning.
+description: Verify existing Jira requirements before any requested development or behavior change; plan and deduplicate backlog structure when issue placement, decomposition, hierarchy, dependencies or Story test coverage need decisions. Use even for fully specified implementation and bug-fix requests. Do not use for read-only factual questions, translations, summaries or reviews without a requested change.
 ---
 
 # CEOX Ticket Architect
@@ -9,11 +9,11 @@ Adapt the original Teleprompter `ticket-architect` **intent → evidence → pla
 
 ## Steps
 
-Lead when the request needs Jira structure or coverage decisions. If type, placement and scope are already settled and only ticket text is needed, use `ceox-ticket-writer` directly. Use `ceox-jira-governance` for relevant target policy/metadata; its support does not make every request a new decomposition task.
+Lead for every requested development/behavior change to verify existing requirements and approved scope before implementation, and for Jira structure or coverage decisions. Read [pre-implementation requirement verification](references/pre-implementation-requirement-verification.md) on every development request. If type, placement and scope are settled and only ticket text is needed, hand off ticket authoring to `ceox-ticket-writer` after the requirement check. Use `ceox-jira-governance` for relevant target policy/metadata; its support does not itself authorize a write.
 
-1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile permits a sourced draft with gaps, not profile-dependent writes. Authorization applies only to the requested target.
-2. **Conformance.** Compare the request to documented expectations, existing ACs, shipped code/behavior, and future plans. Distinguish documented behavior, implementation evidence and proposals. Missing legacy documentation is a **documentation-gap task**, not license to invent an AC or a fake Story.
-3. **Placement and deduplication.** Search current Jira work before drafting. Prefer updating an existing appropriate issue and linking related work over duplicating it. Propose new Epic only if none fits; require approval for material scope additions.
+1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile or unavailable required Jira access blocks implementation; record the gap and ask for the needed project/access decision. Authorization applies only to the requested target.
+2. **Conformance.** On every development request, compare the requested change to existing Jira issues and ACs, relevant specifications, shipped code/behavior and known future plans. Distinguish documented behavior, implementation evidence and proposals. Missing legacy documentation is a **documentation-gap task**, not license to invent an AC or a fake Story.
+3. **Placement and deduplication.** Search current Jira work before drafting or coding. Reuse a matching approved issue and keep implementation within its accepted scope. If no issue covers the requested change, prepare the exact issue proposal and wait for user confirmation; create it and verify by read-back before implementation. If an existing issue needs scope/AC/description changes, present exact proposed edits and wait for user confirmation before editing; verify edits before implementation. An implementation request alone is not approval for either write. Propose a new Epic only if none fits; require approval for material scope additions.
 4. **Decompose.** Native five types only:
    - Epic: meaningful outcome / initiative grouping.
    - Story: one independently testable capability with business value and verifiable ACs.
@@ -32,6 +32,6 @@ Lead when the request needs Jira structure or coverage decisions. If type, place
 - Every Story is paired with required test-case planning **before** it is declared ready.
 - A new open child under Done triggers a proposed, and when authorized and valid, automatic ancestor reopen. Fail closed if a required Jira transition is unavailable.
 - No blanket per-team Task, separate UXDesign type, separate TestCase type, or artificial dependency. For explicitly authorized Jira work, route status handling through Governance and align status to verified phase/readiness; do not bypass a gate or pause for a status-only confirmation.
-- No issue creation to prove that planning works: draft-only unless explicitly authorized.
+- No issue creation to prove that planning works. Confirmed existing issue scope may proceed without Jira content edits; new or scope-changing issue content requires exact user-approved proposal before implementation.
 
 See [placement and relationships](references/placement-and-links.md) and [readiness](references/requirements-and-readiness.md).

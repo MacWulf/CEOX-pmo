@@ -1,5 +1,7 @@
 # Decision register — 2026-10-12 baseline
 
+Latest owner decision: 2026-10-13.
+
 ## Accepted by owner (implementation must respect)
 
 The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
@@ -69,5 +71,12 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 - Owner accepted automatic status alignment while work proceeds: for an explicitly authorized Jira task, set status to the verified phase using the target project's actual allowed transitions and readiness rules. Do not request separate confirmation per transition.
 - Pause only when target policy or unresolved scope requires live human judgment/approval. Keep required quality gates; never invent or skip a transition. If Jira lacks a matching transition, report the blocker and continue safe independent work.
 - Updated shared company core, Governance workflow, Analyst/Architect/Writer instructions, and repository guidance. No Jira issue or status changed for this policy decision; issue reference: none. Existing tickets remain governed by their actual work phase and target profile.
+
+### 2026-10-13 — requirement check before development
+
+- Owner confirmed that every development request must first be checked against existing requirements and Jira work, including known, fully specified code fixes. Matching approved scope is reused; implementation stays within it.
+- If no issue covers the requested change, present exact proposed issue scope and wait for user confirmation; then create and read it back before implementation. If an existing requirement needs change, show exact edits and wait for confirmation before updating and reading it back. An implementation request alone does not approve ticket content. Conflicting or ambiguous requirements block implementation until the user decides.
+- Factual questions, translations, summaries and read-only reviews without a requested change do not create Jira work. This decision updates the shared company core and Analyst/Architect/Writer/AGENTS routing; reference: [PMOS-33](https://ceox-team.atlassian.net/browse/PMOS-33). Its status moved to In Progress when implementation began, using verified Jira transition `21`.
+- Before: Architect routing excluded plain implementation with established requirements, allowing code work without the Jira deduplication/conformance check. After: Architect is required before all requested development changes; absent or scope-changing requirements require explicit confirmation and verified Jira record before implementation.
 
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.

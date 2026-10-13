@@ -1,6 +1,6 @@
 ---
 name: ceox-business-analyst
-description: Clarify missing or ambiguous business/product requirements into a sourced Jira-ready brief. Use when the requested outcome or scope needs discovery. Do not use merely because a request says explore or review, or for status/capability questions and implementation with established requirements; route defined Jira planning to ceox-ticket-architect.
+description: Clarify missing or ambiguous business/product requirements into a sourced Jira-ready brief. Use when the requested outcome or scope needs discovery. Do not use merely because a request says explore or review, or for status/capability questions; route every requested development or behavior change to ceox-ticket-architect for requirement verification, including fully specified implementation requests.
 ---
 
 # CEOX Business Analyst
@@ -10,7 +10,7 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 ## Trigger and route
 
 - Trigger on a business problem, need, proposed process change or vague feature request that lacks usable scope.
-- A factual/status question is not an instruction to create Jira work. For defined requirements that need Jira placement/decomposition, proceed to **ceox-ticket-architect**. Plain implementation with established requirements belongs to the coding workflow; do not generate a Jira graph unless requested or required by the applicable project process.
+- A factual/status question, translation, summary, or read-only review is not an instruction to create Jira work. Once the outcome is clear enough to implement, hand off every development or behavior change to **ceox-ticket-architect** for the mandatory target-project requirement/specification check. Known requirements and plain code fixes are not exempt. Do not start implementation until an existing approved issue is confirmed in scope, or a new/changed issue is confirmed, recorded and read back.
 - When an existing Jira item is explicitly in scope for authorized work, keep its status aligned with the verified discovery/execution phase through **ceox-jira-governance**. Do not create an issue or change status merely because the user asks a factual question or discusses an idea.
 - For analysis-only requests, do not change Jira. Never treat intent to discuss as permission to create a ticket.
 

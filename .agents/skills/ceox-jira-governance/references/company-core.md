@@ -1,4 +1,4 @@
-# CEOX company PMO core — accepted baseline, 2026-10-12
+# CEOX company PMO core — accepted baseline, updated 2026-10-13
 
 These owner-approved invariants are shared across the CEOX skills. This file contains no target project identity, live Jira configuration or development backlog. Project policy comes from the verified target project's own meta issue; runtime capabilities must be read separately. A project profile may specialize the model without silently waiving these agreements. Record and resolve conflicts before affected writes.
 
@@ -10,6 +10,7 @@ These owner-approved invariants are shared across the CEOX skills. This file con
 | AC coverage | Happy/edge/negative for each AC when meaningful; justify N/A when inapplicable. Planned tests and executed results are separate evidence. |
 | Organization | Do not create a Task per development team; work is separated by projects instead. |
 | Bug | Traceable documented expectation and owning context; repair missing legacy documentation without inventing requirements. A fixed Bug requires retest before close. |
+| Requirement-first development | Before any requested development or product-behavior change, perform target-project Jira and relevant specification/AC checks, even when the fix is fully specified. Reuse a matching approved issue and stay within scope. If no issue covers the change, or existing scope must change, get user confirmation of the exact proposal, record it and read it back before implementation. Unresolved conflicts block implementation. Discussion-only, factual, translation, summary and review requests without a requested change do not create work. |
 | Done ancestry | New open required child invalidates Done on its parent and relevant ancestors; reopen through actual supported transitions within authorized scope. |
 | Status behavior | During explicitly authorized work on an in-scope Jira item, automatically align its actual status with its verified current phase. Use the target project's actual allowed transitions and readiness rules. Do not request a second confirmation just for a status move. Pause only when live human judgment/approval or a missing scope decision is required; never skip a gate. |
 | QA | A separate `In Testing` phase is required in the configured target workflow. Its actual status/mapping and return transitions must be verified; failure returns to development with a reasoned comment when supported. Missing configuration is a gap, not permission to invent it. |
@@ -19,6 +20,6 @@ These owner-approved invariants are shared across the CEOX skills. This file con
 | Labels | Common base semantics (`test-case`, `blocked`, `design`, `pmo-meta`) plus each project's own meta registry. Check semantic equivalents; register an authorized new entry before use. |
 | Ticket contents | Differentiated contracts by type. The detailed body matrix remains experimental until explicitly accepted. |
 | Knowledge base | No Confluence dependency. |
-| Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default. Issue content/configuration writes need exact scoped authorization. Status changes are authorized as part of explicitly authorized work on the named Jira scope and follow verified phase/readiness; no extra per-transition approval. Pause when target policy or unresolved judgment requires live human input. No cross-project scope. No merge without explicit approval. |
+| Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default. An implementation request alone does not authorize creating a draft issue or changing requirement content; issue content/configuration writes need exact scoped approval. Status changes are authorized as part of explicitly authorized work on the named Jira scope and follow verified phase/readiness; no extra per-transition approval. Pause when target policy or unresolved judgment requires live human input. No cross-project scope. No merge without explicit approval. |
 
 This is a baseline snapshot, not an automatic policy synchronization mechanism. Owner decisions, baseline versions and conflicting project text must be reconciled explicitly; live Jira capability does not grant permission to weaken an accepted rule.
