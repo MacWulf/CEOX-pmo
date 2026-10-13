@@ -8,7 +8,7 @@ Owner: sequential P1–P7 implementation plus final verification, independent `g
 | P2 | 28ec93c54c9f6d535961a7efa6e06013b2456597 | [Responses](p2/luna-responses.md), [live controls](p2/luna-live.md). Unregistered fixture label FAIL retained, removed and read back. Bugs 22–27/44–45 Done; final matrix acceptance 7/8 open. |
 | P3 | d77eec14e8cd8456d65892a5476f4b25c4caac6f; repair b012a428f39fa6f5132fd499be00e6529cc9a065 | [Coordinator](p3/coordinator.md), fresh reload and same-ID retest; initial duplicated pending-question FAIL and premature Done retained/retracted. Final explicit-decision completion [brief](p3/retest-complete/brief.md); 34/35 Done. |
 | P4 | 764caecb17c114c5dc0183d242b7781b37fdfe20; repair a28ca44f53f3207d12135858d341afb776645602 | [Live graph](p4/luna-graph.md), [responses](p4/luna-decisions.md), [fresh retest](p4/retest/responses.md). Typed unresolved identity/blocked preview; JTS-32/33 read back, lost run marker restored. 9 invalid graphs rejected; A/B/C and display-string D6 structurally accepted. D6 remains a documented semantic check, not native-metadata proof. Bugs 39/40/42/48 Done after coordinator checks. |
-| P5 | pending | NOT RUN |
+| P5 | 7ea602d7aa72b068cf5fb6adb7bdf0317d428464 | [Coordinator](p5/coordinator.md), two independent workers; 11 actual request responses, no writes. Deliverability/reach/sizing 36/37/38 Done after bounded retests. |
 | P6 | pending | NOT RUN; actual PMOS workflow configuration/gates separate from JTS controls. |
 | P7 | pending | NOT RUN |
 | Final | pending | Integration/source routing/bundle verification; no Desktop selector telemetry claim. |
