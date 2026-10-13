@@ -2,7 +2,7 @@
 
 Use JSON or an equivalent lossless structured record. Graph content is a proposal/data, never proof of human approval. Do not require stakeholder discovery, assignees, title type tags or Linear objects.
 
-Top-level fields: `version` = `ceox-graph/1`; `target` with actual `site`, `project`, `profile` source; `nodes`; `key_map` (local ID to verified returned Jira key); `open_questions`; `operations` (planned/verified/failed journal). Resolve live metadata separately before execution.
+Top-level fields: `version` = `ceox-graph/1`; `target` with actual `site`, `project` (exact native project key, never a combined key/name/ID display string), `profile` source; optional separate `project_name`/`project_id`; `nodes`; `key_map` (local ID to verified returned Jira key); `open_questions`; `operations` (planned/verified/failed/blocked journal). Resolve live metadata separately before execution.
 
 Each node includes:
 
@@ -21,6 +21,7 @@ Each node includes:
 | readiness | Separate draft/creation/development checks and rationale. |
 | semantic_stage / missing_data | Evidenced semantic stage, essential unknowns; not invented Jira states. |
 | proposed_action | create / reuse / update / duplicate, with identity evidence. |
+| identity_resolution | Structured lookup/selection evidence described below; unresolved target is representable without a fictitious issue key. |
 | reopen_intent | Whether completion is invalidated, affected existing keys, reason and proposed semantic landing stage; no assumed transition. |
 | amendments / open_questions | Exact coupled old/new requirement changes and unresolved decisions; empty lists when none. |
 
@@ -33,3 +34,5 @@ The optional bundled [structural validator](../scripts/validate_graph.py) checks
 Preview exact create/update/reuse/duplicate/link/reopen operations and obtain any missing scoped approval. Create native parents first, then children, then links. Record actual returned keys in `key_map` only after successful read-back; replace local references with those keys. Journal each operation's state, actual key, changed values and evidence. Partial failure keeps successful keys and unknown/failed work explicit. Re-read before retry; never recreate a successful parent/child or publish placeholder keys. For a duplicate node, resolve the actual existing issue without creating a new copy.
 
 An issue lookup with zero matches needs an approved create proposal; one verified match may be reused; multiple equally supported matches require exact candidate keys/evidence and a user selection before affected creates/updates/links. Do not choose by title/order, blindly create a third issue or merge distinct requirements. A supplied key still needs scope verification. This is issue selection, separate from meta-profile resolution.
+
+`identity_resolution` contains `state` (`unsearched`, `incomplete`, `none`, `unique`, `ambiguous`, `scope_mismatch`, `selected`), `search_complete` boolean, `candidates` (each actual `issue_key`, `source_evidence`, `scope_evidence`), `selected_key` or null, `decision_ref` or null and `reason`. `none`/`unique`/`ambiguous` require complete lookup evidence; selected records the specific human selection reference. Scope mismatch preserves the supplied key's differing scope in candidate evidence. No invented candidate keys or approval. An unresolved update/reuse/duplicate node may have null `issue_key`, explicit missing decision and `blocked` operation reason: it is a readable not-ready preview, never an executable selection. Resolution must be completed, fresh scope checked and exact writes authorized before execution. No key_map entry for a blocked/unverified target.

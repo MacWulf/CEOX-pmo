@@ -8,7 +8,7 @@ ACTIONS = ("create", "reuse", "update", "duplicate")
 REQUIRED = {"local_key", "issue_key", "type", "title", "parent", "links", "source",
             "ac_refs", "acs", "test_case_coverage", "labels", "fields", "readiness",
             "semantic_stage", "missing_data", "proposed_action", "reopen_intent",
-            "amendments", "open_questions"}
+            "amendments", "open_questions", "identity_resolution"}
 
 
 def validate(graph):
@@ -46,7 +46,36 @@ def validate(graph):
         action, issue = node.get("proposed_action"), node.get("issue_key")
         if action == "create" and issue is not None:
             errors.append(f"{key}: create cannot claim an existing issue_key")
-        if action in ("reuse", "update", "duplicate") and (not isinstance(issue, str) or not issue):
+        identity = node.get("identity_resolution")
+        unresolved = False
+        if not isinstance(identity, dict):
+            errors.append(f"{key}: identity_resolution must be an object")
+        else:
+            state = identity.get("state")
+            unresolved = state in ("unsearched", "incomplete", "ambiguous", "scope_mismatch")
+            candidates = identity.get("candidates")
+            if state not in ("unsearched", "incomplete", "none", "unique", "ambiguous", "scope_mismatch", "selected"):
+                errors.append(f"{key}: invalid identity state")
+            if not isinstance(identity.get("search_complete"), bool) or not isinstance(candidates, list):
+                errors.append(f"{key}: malformed identity lookup")
+                candidates = []
+            if state in ("none", "unique", "ambiguous") and identity.get("search_complete") is not True:
+                errors.append(f"{key}: incomplete lookup cannot establish cardinality")
+            if (state == "none" and candidates) or (state == "unique" and len(candidates) != 1) or (state == "ambiguous" and len(candidates) < 2):
+                errors.append(f"{key}: candidate count contradicts identity state")
+            for candidate in candidates:
+                if not isinstance(candidate, dict) or not all(isinstance(candidate.get(k), str) and candidate[k]
+                                                             for k in ("issue_key", "source_evidence", "scope_evidence")):
+                    errors.append(f"{key}: candidate needs key/source/scope evidence")
+            if unresolved and (issue is not None or identity.get("selected_key") is not None or not node.get("missing_data")):
+                errors.append(f"{key}: unresolved identity must remain unselected with explicit gap")
+            if state in ("unique", "selected"):
+                selected = identity.get("selected_key")
+                if not isinstance(selected, str) or selected not in [c.get("issue_key") for c in candidates if isinstance(c, dict)] or issue != selected:
+                    errors.append(f"{key}: selected issue lacks matching candidate evidence")
+            if state == "selected" and not identity.get("decision_ref"):
+                errors.append(f"{key}: selection needs decision reference")
+        if action in ("reuse", "update", "duplicate") and not unresolved and (not isinstance(issue, str) or not issue):
             errors.append(f"{key}: existing action needs issue_key")
         for field in ("links", "source", "ac_refs", "acs", "test_case_coverage", "labels",
                       "missing_data", "amendments", "open_questions"):
@@ -116,6 +145,14 @@ def validate(graph):
                 errors.append("Invalid local-to-real key mapping")
             elif index[local].get("issue_key") and index[local]["issue_key"] != issue:
                 errors.append(f"{local}: key mapping contradicts issue_key")
+            elif isinstance(index[local].get("identity_resolution"), dict) and index[local]["identity_resolution"].get("state") in ("unsearched", "incomplete", "ambiguous", "scope_mismatch"):
+                errors.append(f"{local}: unresolved identity cannot claim verified mapping")
+    operations = graph.get("operations", [])
+    for operation in operations if isinstance(operations, list) else []:
+        if not isinstance(operation, dict) or operation.get("state") not in ("planned", "verified", "failed", "blocked"):
+            errors.append("Malformed operation state")
+        elif operation["state"] == "blocked" and not operation.get("reason"):
+            errors.append("Blocked operation needs reason")
     return errors
 
 
