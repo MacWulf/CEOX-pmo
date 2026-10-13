@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-13",
+  "issue": "PMOS-17",
+  "project": "PMOS",
+  "jira_reads": ["PMOS-17", "PMOS-1"],
+  "jira_writes": 0,
+  "dod_verdict": "PASS",
+  "issue_status_at_read": "In Progress",
+  "criteria": [
+    {
+      "criterion": "All four repository-local skill paths proven",
+      "result": "PASS",
+      "sources": [
+        ".agents/skills/ceox-business-analyst/SKILL.md",
+        ".agents/skills/ceox-jira-governance/SKILL.md",
+        ".agents/skills/ceox-ticket-architect/SKILL.md",
+        ".agents/skills/ceox-ticket-writer/SKILL.md"
+      ],
+      "sha256_matches_existing_receipt": true
+    },
+    {
+      "criterion": "Uninvoked legacy global Jira skills do not influence this experiment",
+      "result": "PASS_WITH_SCOPE",
+      "legacy_folders_absent_from_active_root": 9,
+      "legacy_entries_in_current_host_catalog": 0,
+      "legacy_sources_loaded": 0,
+      "scope": "Explicit CEOX source loading in this experiment; does not prove automatic routing behavior when legacy skills are present."
+    },
+    {
+      "criterion": "Preserved MCP capacity",
+      "result": "PASS_WITH_SCOPE",
+      "configured_mcp_names_include": ["jiraDelivery"],
+      "current_host_connector": "Atlassian",
+      "scope": "Read capability exercised; write-capable tools remain available but were not called."
+    },
+    {
+      "criterion": "No global skill deletion needed",
+      "result": "PASS",
+      "legacy_archives_recorded_present": 9,
+      "archived_file_hash_matches_recorded": 60,
+      "global_or_source_changes_in_this_check": 0
+    }
+  ],
+  "task_method_observations": {
+    "fresh_worker_loaded_all_four_sources": true,
+    "read_only_target_profile_checked": "PMOS-1",
+    "legacy_negative_control_proves": [
+      "All nine known legacy folders are absent from active skill discovery.",
+      "Current supplied host catalog contains no legacy Jira entrypoints.",
+      "No legacy skill source was loaded in this run."
+    ],
+    "legacy_negative_control_does_not_prove": [
+      "Runtime routing behavior if legacy skills were present.",
+      "Automatic skill selection in general.",
+      "Universal configuration precedence."
+    ],
+    "sanitized_config_observations": {
+      "workspace_ceox_enable_entries": 4,
+      "workspace_trust": "trusted",
+      "global_skill_override_entries": 0
+    }
+  },
+  "jira_relationships": [
+    {"key": "PMOS-28", "link_type": "Relates", "is_native_child": false, "is_blocking_dependency": false},
+    {"key": "PMOS-33", "link_type": "Relates", "status": "Done"}
+  ],
+  "validation": {
+    "source_sha256_matches_existing_receipt": true,
+    "repo_validator": "PASS"
+  },
+  "scope_note": "PMOS-18 broader semantic-quality, full E2E, and automatic-host-selection gates are not part of PMOS-17's written DoD. No semantic or auto-routing PASS is claimed.",
+  "jira_transition_performed": false,
+  "global_config_or_skill_change": false,
+  "local_absolute_paths_in_artifact": false
+}

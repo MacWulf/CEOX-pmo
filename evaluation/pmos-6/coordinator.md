@@ -38,3 +38,9 @@ This work measures bounded response behavior and read-only adapter facts. It doe
 No dedicated `test-case` Jira Subtask was created by this response benchmark; all synthetic product scenarios remain NOT RUN. PMOS-6/2 remain active; PMOS-15 In Testing, PMOS-17/18 In Progress. Failed dry-run results are not evidence to mark these Done. Source paths and global Caveman metadata were normalized for repository storage; response/tool outcome content was preserved with original/normalized hashes in [metadata record](metadata-normalization.json).
 
 Skills loaded by root across this work: Caveman/Caveman-commit, repository-local Architect/Governance, Analyst/Writer entrypoints and contract references, OpenAI Docs for previous setup inspection. Workers record actual source paths individually. Available tools: site-bound Atlassian reads, JQL, schemas, permissions, transitions and comments; jiraDelivery remains available for its own configured site. No other-repository source change, global config/credential edit, push or merge.
+
+## Subsequent PMOS-17 acceptance recheck
+
+Owner requested a fresh check of PMOS-17 because legacy Jira skills are inactive. [Criterion-scoped verification](pmos17-check.md) corrects the earlier overbroad closure assessment: source loading, experiment isolation, preserved MCP and archived rather than deleted global copies are PMOS-17's actual written DoD. Wider response-quality, Desktop automatic-selection and full E2E limits remain separate evidence; they do not automatically invalidate those four criteria. Initial benchmark scores/failed responses are unchanged.
+
+Root and fresh independent `gpt-6-luna` worker both PASS PMOS-17's four criteria. Comment 10170 records evidence; actual transition 2 then freshly available 3 completed In Testing → Done. Independent Jira read confirmed Done; [receipts](pmos17-closure.json). PMOS-6 stays active. Earlier status statements above are historical snapshots, not current PMOS-17 state.
