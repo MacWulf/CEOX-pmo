@@ -2,6 +2,8 @@
 
 Use JSON or an equivalent lossless structured record. Graph content is a proposal/data, never proof of human approval. Do not require stakeholder discovery, assignees, title type tags or Linear objects.
 
+For file-backed handoff apply Writer's shared [artifact lifecycle](../../ceox-ticket-writer/references/artifact-lifecycle.md): transient graph staging stays outside the working tree, while required approved graph/operation/audit and resumption records remain in authorized durable storage.
+
 Top-level fields: `version` = `ceox-graph/1`; `target` with actual `site`, `project` (exact native project key, never a combined key/name/ID display string), `profile` source; optional separate `project_name`/`project_id`; `nodes`; `key_map` (local ID to verified returned Jira key); `open_questions`; `operations` (planned/verified/failed/blocked journal). Resolve live metadata separately before execution.
 
 Each node includes:

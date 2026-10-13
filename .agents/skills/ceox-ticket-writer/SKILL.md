@@ -15,6 +15,8 @@ Issue type, title, target project/profile, stable local key, context, source/evi
 
 For multi-node work consume the Architect's [serialized graph](../ceox-ticket-architect/references/graph-handoff.md); validate it and preserve operation intent, unresolved decisions and verified local-to-real keys through execution. Multiple equally valid issue matches stop affected create/update/link work pending exact candidate selection; no arbitrary first match or third duplicate.
 
+For file-backed handoff or cleanup, follow [artifact lifecycle](references/artifact-lifecycle.md): transient staging outside the working tree; verified task-owned disposable scratch only; retain required audit/failure/discovery context.
+
 ## Authoring rules
 
 1. Read [issue-contracts](references/issue-contracts.md) for the applicable **five native types** and [test-case contract](references/test-case-contract.md) for `test-case` labelled Subtask.
@@ -40,6 +42,6 @@ For multi-node work consume the Architect's [serialized graph](../ceox-ticket-ar
 
 Draft: issue text per type + coverage matrix + unresolved MISSING + no-write notice.
 
-Write execution: actual Jira keys/links, verified changed values, skipped/failed actions, outstanding gates and test evidence.
+Write execution: [clickable verified-site issue links](references/execution-reporting.md), verified changed values, skipped/failed actions, outstanding gates and test evidence. Distinguish real returned/read-back keys from provisional local IDs and unverified outcomes, especially on partial failure.
 
 Read [contracts](references/issue-contracts.md) and [test-case contract](references/test-case-contract.md).

@@ -2,6 +2,8 @@
 
 Use one portable record for the authorized discovery scope. Before asking or resuming, read its current contents and relevant conversation/source updates. Respect the chosen storage: authorized local Markdown/JSON, authorized existing Jira body/comment, or inline draft when no persistence is authorized. Do not create a ticket/document merely to obtain storage or claim an inline record persisted. If necessary durable storage is unavailable, identify the gap.
 
+The living record is required resumption context, not disposable scratch. Follow the shared [artifact lifecycle](../../ceox-ticket-writer/references/artifact-lifecycle.md) for temporary handoff and cleanup; retain pending questions, answer provenance, contradictions and failed-run evidence in authorized storage.
+
 Record scope/target, actual source versions/as-of, research findings/options/recommendation separately from decisions, stable question IDs, major round count, unresolved blockers and a concise append-only change history.
 
 Each question contains: `id`, topic/text, essential or optional, `state` (`open`, `asked`, `answered`), answer and provenance if available, asked/reply times if known, and supersession/contradiction history. Timestamps and decision ownership are known-only.
