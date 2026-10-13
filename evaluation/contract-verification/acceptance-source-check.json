@@ -1,0 +1,14 @@
+{
+  "reviewed_candidate": "1327b166a5ace3aed7eacd812922ba035e7b226b",
+  "issue_contract_rules_matrix_examples_unchanged": true,
+  "frontmatter_unchanged": {
+    "ceox-ticket-writer": true,
+    "ceox-ticket-architect": true,
+    "ceox-jira-governance": true,
+    "ceox-business-analyst": true
+  },
+  "test_case_and_revision_rules_unchanged": {
+    ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": true,
+    ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": true
+  }
+}

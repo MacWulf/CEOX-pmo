@@ -19,7 +19,7 @@ These owner-approved invariants are shared across the CEOX skills. This file con
 | Design | `design` label, not a separate work type. |
 | Optional gates | UAT, security, review and approval selections are per-project; no mandatory universal extra statuses. |
 | Labels | Common base semantics (`test-case`, `blocked`, `design`, `pmo-meta`) plus each project's own meta registry. Check semantic equivalents; register an authorized new entry before use. |
-| Ticket contents | Differentiated contracts by type. The detailed body matrix remains experimental until explicitly accepted. |
+| Ticket contents | Accepted [semantic issue-body contract v0.2](../../ceox-ticket-writer/references/issue-contracts.md), including linked test-case/readiness rules; owner accepted 2026-10-13. Native field provisioning and target-project authorization remain separate. Material baseline revisions need scoped owner acceptance before activation. |
 | Knowledge base | No Confluence dependency. |
 | Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default. An implementation request alone does not authorize creating a draft issue or changing requirement content; issue content/configuration writes need exact scoped approval. Status changes are authorized as part of explicitly authorized work on the named Jira scope and follow verified phase/readiness; no extra per-transition approval. Pause when target policy or unresolved judgment requires live human input. No cross-project scope. No merge without explicit approval. |
 

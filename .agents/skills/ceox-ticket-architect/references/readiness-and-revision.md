@@ -1,5 +1,7 @@
 # Draft, creation and development readiness; evidence revisions
 
+Accepted with [semantic contract v0.2](../../ceox-ticket-writer/references/issue-contracts.md) on 2026-10-13. Start readiness, completion evidence and native Jira capabilities remain separate checks.
+
 These are separate checks, not additional Jira statuses. Read the target project's accepted rules and actual create schema.
 
 1. **Draft-ready:** sourced scope and type-specific content, complete proposed Story AC coverage and at least one proposed direct `test-case` Subtask, stable local IDs, valid proposed relationships, all material unknowns identified. Proposed complete coverage can be ready for review without existing Jira children. An essential unresolved requirement remains not ready.

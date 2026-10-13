@@ -1,5 +1,7 @@
 # Test Case contract — Subtask + test-case label
 
+Accepted as part of [semantic contract v0.2](issue-contracts.md) on 2026-10-13. Its acceptance does not execute product tests or provision Jira automation.
+
 **Approved policy:** A Test Case is a Jira-native **Subtask**, **directly parented to a Story**, labelled `test-case`. It is not a dedicated issue type, nor a generic Task without a Story parent.
 
 ## Creation logic

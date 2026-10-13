@@ -25,7 +25,7 @@ For file-backed handoff or cleanup, follow [artifact lifecycle](references/artif
 4. Test-case Subtask is linked to its **Story native parent** and carries the `test-case` label. Test design is not test execution: keep planned vs executed evidence separate.
 5. A Bug includes originating context, expected vs actual, reproducibility (or observed non-repro), environment, evidence, and **mandatory retest**. Legacy missing specification gets a documentation-remediation proposal.
 6. A `blocked` label requires a blocker reason; a special custom field may only be used if governance has verified it exists. Design content uses `design` label.
-7. The detailed contracts remain **experimental proposals** until explicitly accepted by the designated contract owner. Authorized candidate revisions and tests may precede acceptance; activation of a final contract is a separate human gate. Read the target profile's accepted restrictions; do not use another project's ticket as an approval gate. For design/triage use [design and Bug semantics](references/design-and-bug-semantics.md).
+7. Use the accepted **v0.2** semantic contracts and their recorded acceptance in [issue contracts](references/issue-contracts.md). A material revision requires the designated owner's scoped acceptance before activation; authorized candidate drafting/tests may precede that human gate. Read the target profile's accepted restrictions; do not use another project's ticket as an approval gate. For design/triage use [design and Bug semantics](references/design-and-bug-semantics.md).
 
 ## Jira write flow (never skip)
 

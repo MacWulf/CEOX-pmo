@@ -4,7 +4,7 @@
 
 Apply [draft, creation, development readiness and revision evidence](readiness-and-revision.md). Evaluate the named check, not an undifferentiated Ready flag.
 
-Evaluate each type from [issue contracts](../../ceox-ticket-writer/references/issue-contracts.md). These are **proposed baseline contracts**, not yet accepted as company-wide final fields.
+Evaluate each type from the accepted [semantic issue-body contracts v0.2](../../ceox-ticket-writer/references/issue-contracts.md). These define body content; actual target Jira fields and schema still require runtime verification.
 
 - **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
 - **Story:** beneficiary, outcome, verifiable ACs, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded.

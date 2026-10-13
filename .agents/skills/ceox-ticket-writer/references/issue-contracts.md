@@ -1,6 +1,6 @@
-# Jira issue-body contracts — PROPOSAL v0.2
+# Jira issue-body contracts — accepted v0.2
 
-**Important:** This is a *working hypothesis for testing*, not an approved company-wide final schema. Firm user decisions (mandatory Story tests, types, bug traceability, etc.) are non-negotiable; the exact section matrix and field placement remain experiments.
+**Acceptance:** The owner explicitly accepted v0.2 on 2026-10-13 after reviewing the contract and verification bundle at `1327b166a5ace3aed7eacd812922ba035e7b226b`. This is the accepted CEOX semantic issue-body baseline, including the linked test-case and readiness/revision contracts. Native Jira field provisioning and each target project's policy/capabilities are separate checks; this acceptance does not create fields, waive gates or authorize writes to other projects.
 
 ## Common rendering rules
 
@@ -144,4 +144,4 @@ Result: NOT RUN
 <linked Story(ies) and other affected issues>
 ```
 
-Authorized drafting may revise this versioned candidate before evaluation/acceptance, recording rationale and evidence. Testing a proposal does not activate it as company-wide policy. Final acceptance/activation, or a change to an already accepted contract, requires the designated owner's scoped decision. Evaluation and acceptance references come from the authorized target context, not a fixed sandbox ticket.
+Material changes to this accepted baseline require a versioned proposal, evidence and the designated owner's scoped decision before activation. Authorized candidate drafting/testing may precede that decision; testing alone is not acceptance. Evaluation and acceptance references come from the authorized target context, not a fixed sandbox ticket.

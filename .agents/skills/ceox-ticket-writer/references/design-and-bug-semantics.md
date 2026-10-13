@@ -1,6 +1,6 @@
 # Design work and Bug triage content
 
-Apply these semantics to the five native issue types. They do not provision fields, labels or statuses. Exact section layout remains an experimental contract.
+Apply these semantics to the five native issue types under the accepted [semantic contract v0.2](issue-contracts.md). They do not provision fields, labels or statuses.
 
 ## Design-labelled work
 

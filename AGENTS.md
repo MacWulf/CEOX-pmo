@@ -22,7 +22,7 @@ Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked reference
 - `blocked` label requires a blocker reason. No assumed custom blocker field until verified. Failed QA goes back to development with a reasoned comment when that transition is configured.
 - Distinguish semantic phases from concrete Jira statuses. PMOS workflow verified on 2026-10-13: To Do, In Progress, In Testing, Done, all five types. Done is available only from In Testing; actual readiness/retest and human gates still apply. Query each target's own current metadata.
 - Do not create a Task per development team. Optional gates (UAT / Security / Code Review / Approval) depend on project profile.
-- Treat `docs/decisions.md` as the decision register; proposed issue-body contracts are **experimental** until approved.
+- Treat `docs/decisions.md` as the decision register. Semantic issue-body/test-case contract **v0.2 is owner-accepted** (2026-10-13); material future proposals remain experimental until explicitly approved.
 - Report genuine same-scope conflicts inside or between skills to the user with source evidence. Pause dependent work; no autonomous winner selection, policy repair or gate bypass. An explicit user decision can resolve the reported conflict only within its scope.
 
 ## Authority boundaries

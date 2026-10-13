@@ -1,6 +1,6 @@
 # CEOX PMO Skills Lab
 
-**Status: experimental baseline (2026-10-12).** A repository-local Codex skillset for Jira-backed, evidence-first project management. It adapts the useful discovery, architecture, and writing practices of the original [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) without copying its Linear-specific workflow into CEOX.
+**Status: PMO experiment; semantic issue-body/test-case contract v0.2 accepted (2026-10-13).** A repository-local Codex skillset for Jira-backed, evidence-first project management. It adapts the useful discovery, architecture, and writing practices of the original [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) without copying its Linear-specific workflow into CEOX.
 
 ## Links
 
@@ -41,9 +41,9 @@ Codex discovers skills in `.agents/skills/` when the repository is opened as a t
 
 ## What is implemented and what is not
 
-**Implemented here:** Codex discovery paths, named skills, baseline policies, issue-contract **candidates**, Jira adapter procedure, dry-run/write-gate rules and an evaluation plan.
+**Implemented here:** Codex discovery paths, named skills, baseline policies, owner-accepted [issue-body/test-case contract v0.2](.agents/skills/ceox-ticket-writer/references/issue-contracts.md), Jira adapter procedure, dry-run/write-gate rules and an evaluation plan.
 
-**Not yet universally verified:** Jira-side automation, Desktop host automatic skill selection, and ratification of the detailed proposed body matrix. PMOS is the development backlog. For the owner-authorized package repair run of 2026-10-13, JTS is the separate disposable test project; each project retains its own verified meta policy and runtime metadata. Bounded test evidence is not universal acceptance.
+**Not yet universally verified:** Jira-side automation, Desktop host automatic skill selection and full automatic end-to-end behavior. PMOS is the development backlog. For the owner-authorized package repair run of 2026-10-13, JTS is the separate disposable test project; each project retains its own verified meta policy and runtime metadata. Contract v0.2 acceptance does not certify these remaining capabilities or provision native fields.
 
 See [architecture](docs/architecture.md), [decisions and unresolved points](docs/decisions.md), [evaluation plan](docs/evaluation-plan.md), and [local Codex setup](docs/local-codex-setup.md).
 
