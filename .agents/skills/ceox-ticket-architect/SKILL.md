@@ -9,6 +9,8 @@ Adapt the original Teleprompter `ticket-architect` **intent → evidence → pla
 
 ## Steps
 
+On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.
+
 Lead for every requested development/behavior change to verify existing requirements and approved scope before implementation, and for Jira structure or coverage decisions. Read [pre-implementation requirement verification](references/pre-implementation-requirement-verification.md) on every development request. If type, placement and scope are settled and only ticket text is needed, hand off ticket authoring to `ceox-ticket-writer` after the requirement check. Use `ceox-jira-governance` for relevant target policy/metadata; its support does not itself authorize a write.
 
 1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile or unavailable required Jira access blocks implementation; record the gap and ask for the needed project/access decision. Authorization applies only to the requested target.

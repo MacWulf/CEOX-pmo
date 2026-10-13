@@ -31,7 +31,7 @@ Do not confuse project profile with project administrator authority. A permitted
 - Mandatory agreed global baseline: no invented requirements; five native types for current MVP; every Story gets `test-case` Subtask and AC coverage; bug traceability/retest; verified gates; qualified writes.
 - Project profile may specialize workflow mapping, optional UAT/security/review gates, issue field requirements, label registry and allowed transitions. Cannot silently waive an agreed universal rule.
 - Runtime Jira metadata determines **what API operations are possible**, not whether the operation is authorized.
-- Conflicts → fail closed; capture exact offending policy, Jira capability and proposed options.
+- Conflicts → apply [skill conflicts and source evidence](conflict-escalation.md): report exact contradictory sources/unknowns and affected operations to the user; pause those operations without selecting a winner. Preserve explicit approval/supersession evidence. A newer timestamp or live capability cannot resolve policy conflict on the agent's own authority.
 
 ## Shape of a normalized profile (placeholders, not a default)
 

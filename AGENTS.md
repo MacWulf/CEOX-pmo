@@ -23,6 +23,7 @@ Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked reference
 - Distinguish semantic phases from concrete Jira statuses. PMOS presently has only To Do, In Progress, Done. **In Testing is planned, not installed.**
 - Do not create a Task per development team. Optional gates (UAT / Security / Code Review / Approval) depend on project profile.
 - Treat `docs/decisions.md` as the decision register; proposed issue-body contracts are **experimental** until approved.
+- Report genuine same-scope conflicts inside or between skills to the user with source evidence. Pause dependent work; no autonomous winner selection, policy repair or gate bypass. An explicit user decision can resolve the reported conflict only within its scope.
 
 ## Authority boundaries
 

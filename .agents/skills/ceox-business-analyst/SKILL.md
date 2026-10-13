@@ -16,6 +16,8 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 
 ## Workflow
 
+On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.
+
 1. Identify the proposed **target Jira site and project**; if unclear, work offline and mark project resolution as pending. Use governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition) to resolve that project's own meta issue and read its labels, methodology, scope and approval gates. Unresolved profiles permit sourced drafts with explicit gaps, not profile-dependent Jira writes.
 2. Research local sources before questioning: relevant repository docs, applicable code/specification, Jira backlog and existing AC, product history, and targeted external references when justified. Keep source facts separate from assumptions. No Confluence requirement.
 3. Establish **what is known, uncertain and needs a decision**; look for stakeholder roles, current vs desired behavior, affected users, observable success, exclusions, constraints and risks.

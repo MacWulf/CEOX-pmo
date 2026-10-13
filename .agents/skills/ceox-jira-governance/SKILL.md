@@ -11,6 +11,8 @@ Lead for policy/metadata/transition decisions; support another skill when its re
 
 ## Mandatory read order
 
+On a detected instruction conflict use [shared conflict escalation](references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself. Record source/version/approval evidence; do not silently pick the newest source.
+
 1. Identify exact **Jira site and project** supplied by the user. Verify project existence and permissions; do not infer a target from this skill's development repository.
 2. Resolve and read the target project's own **PMO meta ticket** using [profile acquisition](references/project-profile.md#profile-acquisition). Validate site and native project identity, then read its registry, methodology, approvals and overrides. Missing, ambiguous, invalid or incomplete resolution blocks profile-dependent writes; sourced offline drafts may continue with the gap recorded. Never borrow another project's meta ticket.
 3. Query actual project issue types, fields and statuses; for a specific issue's move, read **that issue's allowed transitions**, not the project-wide status list. Read existing issue and links before any edit. Use names/IDs from the **target environment**.

@@ -43,7 +43,7 @@ Consider permission/tenant boundaries, PII/retention, error/timeout/retry, acces
 
 `In Testing` is a required **target workflow phase**, but Jira may currently lack it. Don't imply a configured transition or mark a ticket as tested just because its Test Cases are written.
 
-QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to development with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Stage advancement/Done is explicit-confirmation gated and requires real test outcomes.
+QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to development with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Align advancement/Done automatically with evidenced readiness through actual allowed transitions; confirmation is required only at a genuine target-policy human approval gate. Follow the [workflow](../../ceox-jira-governance/references/workflow-and-transitions.md); generated tests and green structural checks are not executed acceptance evidence.
 
 ## Contract changes
 

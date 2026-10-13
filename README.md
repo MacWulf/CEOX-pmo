@@ -43,7 +43,7 @@ Codex discovers skills in `.agents/skills/` when the repository is opened as a t
 
 **Implemented here:** Codex discovery paths, named skills, baseline policies, issue-contract **candidates**, Jira adapter procedure, dry-run/write-gate rules and an evaluation plan.
 
-**Not yet implemented/verified:** Jira custom fields or workflow edits, Jira-side automations, Codex-to-Jira tool connectivity on the user's computer, live end-to-end tests, and ratification of the proposed body contracts. PMOS is the only authorized sandbox; no other project is a test target.
+**Not yet universally verified:** Jira-side automation, Desktop host automatic skill selection, and ratification of the detailed proposed body matrix. PMOS is the development backlog. For the owner-authorized package repair run of 2026-10-13, JTS is the separate disposable test project; each project retains its own verified meta policy and runtime metadata. Bounded test evidence is not universal acceptance.
 
 See [architecture](docs/architecture.md), [decisions and unresolved points](docs/decisions.md), [evaluation plan](docs/evaluation-plan.md), and [local Codex setup](docs/local-codex-setup.md).
 

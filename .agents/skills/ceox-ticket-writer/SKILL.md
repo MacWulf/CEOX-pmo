@@ -9,6 +9,8 @@ Consumes a settled ticket graph or an existing issue with known type/placement; 
 
 ## Input
 
+On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.
+
 Issue type, title, target project/profile, stable local key, context, source/evidence, proposed AC, parent and issue links, dependencies, planned labels, status intent, and existing issue keys when available.
 
 ## Authoring rules

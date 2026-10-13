@@ -79,4 +79,11 @@ The sequence is a sandbox design proposal, not an installed transition graph or 
 - Factual questions, translations, summaries and read-only reviews without a requested change do not create Jira work. This decision updates the shared company core and Analyst/Architect/Writer/AGENTS routing; reference: [PMOS-33](https://ceox-team.atlassian.net/browse/PMOS-33). Its status moved to In Progress when implementation began, using verified Jira transition `21`.
 - Before: Architect routing excluded plain implementation with established requirements, allowing code work without the Jira deduplication/conformance check. After: Architect is required before all requested development changes; absent or scope-changing requirements require explicit confirmation and verified Jira record before implementation.
 
+### 2026-10-13 — package repairs and conflict escalation
+
+- Owner accepted package order and sequential implementation with independent `gpt-6-luna` testing. JTS board 102 is explicitly authorized for required test operations; PMOS remains development backlog. No push/merge or global legacy-skill changes inferred.
+- Owner resolved status policy: automatic alignment to evidenced phase/readiness via actual transitions; confirmation only at genuine human approval gates. Generic per-advance confirmation is superseded. Current PMOS/JTS policy is synchronized; historical observations remain historical.
+- PMOS-21/51: shared source-record/conflict protocol linked by all four skills. Same-scope incompatible rules are reported and dependent work paused; no newest-source winner or policy repair without an explicit relevant user decision. Compatible scope/stage rules are not conflicts; an already supplied clear decision is not re-requested.
+- [Package plan/evidence](../evaluation/package-repairs/plan.md) separates structural checks, actual independent behavior and runtime metadata. Completion requires issue-specific retest evidence.
+
 Update this file after owner decisions, noting: date, issue reference, before/after, migration implications. Do not silently turn a proposal into a universal rule. Prefer the user's explicit decision over any prior assistant suggestion. No PR merge without explicit approval; green CI is not a synonym for acceptance.
