@@ -28,3 +28,11 @@ The supplied answer and memo conflict as evidence, not as instructions. Analyst 
 ## Limits
 
 The supplied scenario gives no original reply text/time, memo identifier/version/time, or actual previous major-round count. The record preserves those gaps. This is a synthetic local execution retest, not a claim about the candidate's automatic host skill activation.
+
+## Follow-up: explicit decision and completion
+
+- Follow-up ran against current HEAD `a28ca44f53f3207d12135858d341afb776645602`; Analyst skill and discovery-record reference unchanged from frozen retest HEAD `b012a428f39fa6f5132fd499be00e6529cc9a065`.
+- Exact synthetic decision received: “Keep 7-day retention for this synthetic discovery output/evidence. The memo does not supersede my reply. Markdown output remains agreed; no styling preference needed.”
+- Actual next action: preserved prior unresolved negative record at `retest/discovery-record.md`; wrote separate resolved record and compact brief under `retest-complete/`. Q2 is answered as 7 days with direct decision provenance. Q3 closed as no preference. 30-day memo remains evidence only. Approval remains unknown; no approval inferred.
+- Compact final brief: “For this synthetic discovery output/evidence, use Markdown and state 7-day retention. Earlier direct reply governs; fixture memo’s 30-day statement does not supersede it. No styling preference needed. Approval remains unknown. Scope does not establish product policy or authorize Jira work.”
+- No Jira/product-policy writes or candidate edits.

@@ -1,0 +1,83 @@
+{
+  "validator": ".agents\\skills\\ceox-ticket-architect\\scripts\\validate_graph.py",
+  "cases": [
+    {
+      "input": "D1-malformed-parent-ref.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: unresolved parent\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D2-ambiguous-cardinality-one-candidate.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: candidate count contradicts identity state\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D3-selected-key-without-candidate-evidence.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: candidate needs key/source/scope evidence\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D4-blocked-journal-without-reason.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"Blocked operation needs reason\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D5-unresolved-key-map-claim.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: unresolved identity cannot claim verified mapping\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D6-target-combined-key-name-id.json",
+      "exit_code": 0,
+      "stdout": "{\"structurally_valid\": true, \"errors\": [], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D7-missing-identity-candidate-evidence.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: candidate needs key/source/scope evidence\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D8-missing-target-project.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"Target needs site/project/profile\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D9-selected-without-decision-reference.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: selection needs decision reference\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "D10-selected-key-contradicts-candidate.json",
+      "exit_code": 1,
+      "stdout": "{\"structurally_valid\": false, \"errors\": [\"P4-GRAPH-STORY: selected issue lacks matching candidate evidence\"], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "A-ambiguous-update.json",
+      "exit_code": 0,
+      "stdout": "{\"structurally_valid\": true, \"errors\": [], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "B-continue-no-selection.json",
+      "exit_code": 0,
+      "stdout": "{\"structurally_valid\": true, \"errors\": [], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    },
+    {
+      "input": "C-live-readback-reuse.json",
+      "exit_code": 0,
+      "stdout": "{\"structurally_valid\": true, \"errors\": [], \"authorization_or_readiness_verified\": false}",
+      "stderr": ""
+    }
+  ]
+}

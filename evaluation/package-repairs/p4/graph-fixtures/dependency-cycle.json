@@ -1,0 +1,237 @@
+{
+  "version": "ceox-graph/1",
+  "target": {
+    "site": "https://ceox-team.atlassian.net",
+    "project": "JTS / JIRA TEST SPACE (10101)",
+    "profile": "JTS-1, fixture-v0.2, read 2026-10-13"
+  },
+  "nodes": [
+    {
+      "local_key": "P4-GRAPH-STORY",
+      "issue_key": null,
+      "type": "Story",
+      "title": "Preserve local-to-real identity in a serialized graph after Jira read-back",
+      "parent": null,
+      "links": [
+        {
+          "kind": "blocks",
+          "target": "P4-GRAPH-OTHER"
+        }
+      ],
+      "source": [
+        {
+          "ref": "PMOS-39",
+          "section": "Repair acceptance / scope, AC-1",
+          "revision": "issue 10309; read 2026-10-13; approved source revision unknown"
+        },
+        {
+          "ref": "JTS-1",
+          "section": "Current owner envelope; Rules; Registry",
+          "revision": "issue 10277; fixture-v0.2; read 2026-10-13"
+        },
+        {
+          "ref": "repository",
+          "revision": "764caecb17c114c5dc0183d242b7781b37fdfe20",
+          "note": "frozen candidate under evaluation"
+        }
+      ],
+      "ac_refs": [
+        {
+          "requirement": "PMOS-39",
+          "ac_id": "AC-1",
+          "revision": "approved requirement revision unknown; current read 2026-10-13"
+        }
+      ],
+      "acs": [
+        {
+          "id": "AC-1",
+          "text": "Given a serialized multi-node graph and authorized writes to the synthetic JTS fixture, when each Jira operation succeeds and each resulting issue is independently read back, then the graph keeps each stable local_key mapped to that verified Jira issue key, and later child/link references resolve through those verified mappings.",
+          "revision": "synthetic test fixture derived from PMOS-39 AC-1; no product expectation"
+        }
+      ],
+      "test_case_coverage": [
+        {
+          "ac_id": "AC-1",
+          "test_node": "P4-GRAPH-TEST",
+          "scenarios": [
+            "TC-1-H",
+            "TC-1-E",
+            "TC-1-N"
+          ],
+          "state": "planned; not executed"
+        }
+      ],
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "fields": {},
+      "readiness": {
+        "draft": "ready for synthetic fixture creation; source requirement revision unknown",
+        "creation": "created in JTS and independently read back; label and To Do status verified",
+        "development": "not ready; this is evaluation fixture content, no product implementation"
+      },
+      "semantic_stage": "not-started",
+      "missing_data": [
+        "PMOS-39 approved content revision is not identified beyond current issue read",
+        "No production/product requirement or product behavior is represented by this synthetic fixture"
+      ],
+      "proposed_action": "create",
+      "reopen_intent": {
+        "required": false,
+        "reason": "new standalone synthetic Story; no completed parent"
+      },
+      "amendments": [],
+      "open_questions": [
+        "No production/product expectation is in scope; do not infer one from this fixture."
+      ]
+    },
+    {
+      "local_key": "P4-GRAPH-TEST",
+      "issue_key": null,
+      "type": "Subtask",
+      "title": "Plan H/E/N checks for graph key identity after verified Jira writes",
+      "parent": "P4-GRAPH-STORY",
+      "links": [],
+      "source": [
+        {
+          "ref": "PMOS-39",
+          "section": "AC-1 and Retest plan",
+          "revision": "issue 10309; read 2026-10-13; approved source revision unknown"
+        },
+        {
+          "ref": "JTS-1",
+          "section": "Rules and test-case registry",
+          "revision": "issue 10277; fixture-v0.2; read 2026-10-13"
+        }
+      ],
+      "ac_refs": [
+        {
+          "requirement": "P4-GRAPH-STORY",
+          "ac_id": "AC-1",
+          "revision": "synthetic fixture text authored from PMOS-39 AC-1"
+        }
+      ],
+      "acs": [],
+      "test_case_coverage": [
+        {
+          "ac_id": "AC-1",
+          "scenarios": [
+            {
+              "id": "TC-1-H",
+              "category": "happy",
+              "given": "The synthetic Story and direct test-case Subtask were each created in JTS and independently read back with stable Jira keys.",
+              "when": "The graph is serialized after both verified writes.",
+              "then": "Each local_key maps to its corresponding verified Jira key; the Subtask parent resolves to the verified Story key.",
+              "evidence_plan": "Persist Jira create responses, independent read-back results, key_map, and operations journal."
+            },
+            {
+              "id": "TC-1-E",
+              "category": "edge",
+              "given": "The Story mapping is verified and a second operation references the child by local_key before its Jira key is known.",
+              "when": "The child write succeeds and is independently read back.",
+              "then": "The parent reference is resolved through the verified Story mapping and the child local_key is mapped only after child read-back.",
+              "evidence_plan": "Persist operation order, exact returned key, independent read-back, and final graph key_map."
+            },
+            {
+              "id": "TC-1-N",
+              "category": "negative",
+              "given": "A create operation fails or its returned Jira issue cannot be independently read back.",
+              "when": "The graph and operation journal are persisted.",
+              "then": "No real issue key is added to key_map for that operation; the operation remains failed or unverified, with no fabricated PASS.",
+              "evidence_plan": "Use recorded tool result/read-back outcome and inspect graph mapping plus operation state; this case is planned and not exercised against Jira."
+            }
+          ],
+          "state": "planned; execution NOT RUN"
+        }
+      ],
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "fields": {},
+      "readiness": {
+        "draft": "coverage plan complete for AC-1",
+        "creation": "created as direct child of JTS-32; issue type, parent, labels, and To Do status independently read back",
+        "execution": "NOT RUN"
+      },
+      "semantic_stage": "not-started",
+      "missing_data": [
+        "No observed execution result exists for these planned scenarios"
+      ],
+      "proposed_action": "create",
+      "reopen_intent": {
+        "required": false,
+        "reason": "new child created with its new synthetic parent"
+      },
+      "amendments": [],
+      "open_questions": []
+    },
+    {
+      "local_key": "P4-GRAPH-OTHER",
+      "issue_key": null,
+      "type": "Task",
+      "title": "Synthetic unrelated node for dependency-cycle validation",
+      "parent": null,
+      "links": [
+        {
+          "kind": "blocks",
+          "target": "P4-GRAPH-STORY"
+        }
+      ],
+      "source": [],
+      "ac_refs": [],
+      "acs": [],
+      "test_case_coverage": [],
+      "labels": [],
+      "fields": {},
+      "readiness": {},
+      "semantic_stage": "not-started",
+      "missing_data": [],
+      "proposed_action": "create",
+      "reopen_intent": {},
+      "amendments": [],
+      "open_questions": []
+    }
+  ],
+  "key_map": {
+    "P4-GRAPH-STORY": "JTS-32",
+    "P4-GRAPH-TEST": "JTS-33"
+  },
+  "open_questions": [
+    "PMOS-39 approved content revision is unknown.",
+    "This fixture does not describe or assert any production/product behavior."
+  ],
+  "operations": [
+    {
+      "id": "OP-1",
+      "action": "create",
+      "local_key": "P4-GRAPH-STORY",
+      "state": "verified",
+      "jira_key": "JTS-32",
+      "jira_id": "10328",
+      "evidence": "create response returned JTS-32/id 10328; independent evidence read confirmed project JTS id 10101, type Story, exact summary/description, skill-trigger-test label, To Do status; final reread confirmed JTS-33 child and the JTS-33 coverage reference."
+    },
+    {
+      "id": "OP-2",
+      "action": "create",
+      "local_key": "P4-GRAPH-TEST",
+      "state": "verified",
+      "jira_key": "JTS-33",
+      "jira_id": "10329",
+      "parent_local_key": "P4-GRAPH-STORY",
+      "parent_jira_key": "JTS-32",
+      "evidence": "create response returned JTS-33/id 10329; independent evidence read confirmed type Subtask, parent JTS-32, labels skill-trigger-test and test-case, exact scenario plan, NOT RUN, To Do status."
+    },
+    {
+      "id": "OP-3",
+      "action": "update",
+      "local_key": "P4-GRAPH-STORY",
+      "state": "verified",
+      "jira_key": "JTS-32",
+      "changed_values": {
+        "planned_test_coverage": "replaced local P4-GRAPH-TEST reference with JTS-33"
+      },
+      "evidence": "edit response echoed exact updated description; independent final read confirmed coverage reference JTS-33 and native child JTS-33."
+    }
+  ]
+}
