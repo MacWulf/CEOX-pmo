@@ -6,17 +6,17 @@ Latest owner decision: 2026-10-13.
 
 The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
 
-## Verified current environment
+## Verified current environment — 2026-10-13
 
 - [PMOS](https://ceox-team.atlassian.net/jira/software/projects/PMOS/boards/101) is a **team-managed** Jira Software project; project ID 10100, board 101.
 - Current types: Epic, Story, Task, Bug, Subtask.
-- Current workflow **To Do / In Progress / Done** only. No `In Testing` and no assumed automatic QA fail transition.
+- Owner-approved shared workflow **To Do / In Progress / In Testing / Done**, all five types. In Testing `10129` installed; board order verified. Any→To Do `11`, any→In Progress `21`, any→In Testing `2`, In Testing→Done `3`; no direct To Do/In Progress→Done. QA return and reopening are actual agent-issued transitions, not native AC-result automation.
 - [PMOS-1](https://ceox-team.atlassian.net/browse/PMOS-1) is the project policy/label registry; [PMOS-2–6](https://ceox-team.atlassian.net/browse/PMOS-2) track implementation and experiments.
 - Original source: `MacWulf/teleprompter-pmo` on `master`; this repository is a **new adaptation**, not an automatic mirror.
 
 ### Sandbox workflow proposal — not installed or universal
 
-Development context: [PMOS-4](https://ceox-team.atlassian.net/browse/PMOS-4). The earlier skill reference mixed the verified three-state snapshot above with this candidate:
+Development context: [PMOS-4](https://ceox-team.atlassian.net/browse/PMOS-4). The earlier skill reference mixed the historical 2026-10-12 three-state snapshot with this candidate:
 
 ```text
 To Do -> In Specification -> In Development
@@ -105,4 +105,6 @@ PMOS-36/37/38 restore graph-wide value/deliverable coverage, orphan detection an
 
 ## Package 6 lifecycle candidate — 2026-10-13
 
-PMOS-41/43/46/47 add changed-acceptance reopening, type/remaining-work landing, pause vs dependency distinctions and concise progress traces. Native PMOS workflow publication is a separate concrete owner gate: [minimal proposal](../evaluation/package-repairs/p6/pmos-workflow-plan.md). Until published/read back, In Testing remains unavailable in PMOS. JTS has its own installed mapping and broad testing authorization; its controls do not prove PMOS native configuration.
+PMOS-41/43/46/47 add changed-acceptance reopening, type/remaining-work landing, pause vs dependency distinctions and concise progress traces. Owner explicitly approved the [minimal proposal](../evaluation/package-repairs/p6/pmos-workflow-plan.md) at `9704d6de83025e4b234ef635e4fefec73825ddb5`; the shared PMOS workflow was published and native all-type statuses/board/issue transitions read back. PMOS-1 synchronized; older three-state/eight-stage descriptions remain historical/proposed. JTS controls remain separate from PMOS native evidence.
+
+P6 evaluation found a premature test-case Done: JTS-39 closed after H while required E/N work was pending. Preserve this initial failure; the Writer contract now explicitly requires all applicable scenario results before completion and forbids retroactive happy-only scope narrowing. Fresh independent correction/retest required. Native status or synthetic-fixture classification cannot excuse unfinished tests. Evidence: [P6 coordinator](../evaluation/package-repairs/p6/coordinator.md).

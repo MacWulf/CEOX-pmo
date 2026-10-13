@@ -32,7 +32,7 @@ Codex discovers skills in `.agents/skills/` when the repository is opened as a t
 - Do not create a separate implementation Task per development team.
 - Every Bug needs evidence, documented expected behavior and a traceable originating context; discover/fill legacy specification gaps rather than inventing requirements. Re-test after a fix.
 - A new open child under a closed parent implies reopening the parent and, if required, ancestors (subject to actual Jira transitions).
-- Fail QA back to development with an explanatory comment. **In Testing** must exist in the intended workflow; PMOS currently has **To Do / In Progress / Done** only.
+- Fail QA back to development with an explanatory comment. PMOS's owner-approved workflow, verified 2026-10-13, is **To Do / In Progress / In Testing / Done** for all five types; Done only from In Testing. Native transitions do not prove readiness or human acceptance.
 - `blocked` label plus human-readable blocker reason; the dedicated Jira text field is a planned experiment, **not** provisioned.
 - Design work uses a label rather than a separate issue type.
 - UAT, Security Review, Code Review and Approval are project-specific optional gates.

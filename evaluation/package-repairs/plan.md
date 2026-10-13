@@ -1,6 +1,6 @@
 # Owner-authorized package repairs — 2026-10-13
 
-Baseline `ba3d386e55253335652b16fda1976eb2f27adcb5`; branch `codex/pmo-package-repairs`. Preserve unrelated untracked evidence. Local commits freeze candidates; no push or merge requested.
+Baseline `ba3d386e55253335652b16fda1976eb2f27adcb5`; branch `codex/pmo-package-repairs`. Preserve unrelated untracked evidence. Local commits freeze candidates; GitHub gate updates subsequently authorized. No merge requested.
 
 | Order | Scope |
 | --- | --- |
