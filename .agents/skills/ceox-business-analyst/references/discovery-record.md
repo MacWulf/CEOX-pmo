@@ -14,6 +14,8 @@ Ask the next essential open question only after checking answered and pending as
 
 Append newly discovered questions under new stable IDs; do not renumber existing entries. A new conflicting answer or material scope change preserves old answer/source and logs the reason for reopening/superseding the question. Mark the affected decision unresolved and ask the needed clarification; do not silently select a winner or overwrite history. Instruction conflicts follow the shared conflict escalation protocol.
 
+Reopening changes the existing question to `open`, then to `asked` only when its clarification is actually issued. Reuse its ID for clarification of the same underlying decision; append a new ID only for a genuinely different question. Keep at most one actively pending asked question; superseded prompts remain in history rather than as duplicate active entries.
+
 Minimal portable shape (example field names, not a new Jira field schema):
 
 ```json
