@@ -1,0 +1,11 @@
+# Final verification scope
+
+Owner selected P1–P7 plus final verification; separate label/field experiments, bootstrap, experimentation workflow and environment audit remain deferred. Final checks run after P7 gate, against a frozen final candidate with source subtree identity recorded. Evidence-only commits do not silently change tested skill content.
+
+1. Validate repository manifests/references and whitespace; record actual source hashes and cooperating four-skill subtree identity.
+2. Independently exercise the four-skill bundle from a separate task-owned location outside the working tree. Check relative references and the graph validator using meaningful valid/invalid existing controls. Structural validity does not prove project metadata, readiness or authorization. This is a relocation experiment, not a new universally approved packaging contract.
+3. Two fresh independent GPT-6 Luna workers return actual integrated responses covering target-bound policy, development-first requirements, discovery resumption, identity ambiguity/partial graphs, test completion, human gates, conflicts, verified links and scratch preservation. Provide hypothetical control facts separately from live metadata; no invented inputs or scores. Confirm actually opened repository/bundle source paths and available Jira tools.
+4. Root reviews responses/artifacts and final Jira status/hierarchy facts. Preserve failures, repair/retest any supported finding. A missing required permission/mapping or real source conflict stays explicit; no autonomous policy winner selection.
+5. Publish final evidence and gate register to GitHub; verify remote branch equals local delivery SHA. No merge or global environment changes.
+
+Boundaries: manually requested/actually read skills are verifiable; Codex Desktop automatic selector telemetry and global precedence/trust isolation are not instrumented. No product acceptance, native AC-result enforcement, new-project bootstrap, field/label A/B or environment repair is claimed. Experimental content-matrix acceptance is a genuine owner gate, independent of green checks. Required open work keeps parent programs active; final P1–P7 completion does not close all deferred backlog.

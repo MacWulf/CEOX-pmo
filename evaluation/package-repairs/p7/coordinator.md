@@ -1,0 +1,19 @@
+# P7 coordinator verification
+
+Approved scope: PMOS-49/50, own PMOS-1 policy and complete 52-row backlog read. P6 completed first. P7 source frozen at `db79160d0b755c7161653074596eea5b640f8883`; unrelated `evaluation/status-automation/` preserved. Both repair records entered In Progress through actual `21`, with truthful start comments `10148/10149`.
+
+Writer adds verified canonical clickable links with returned/read-back keys distinct from provisional IDs/unverified outcomes. Shared artifact lifecycle keeps transient staging outside the working tree, selective task-owned deletion, durable audit/failure/operation/discovery context. Architect and Analyst references share it. No stakeholder discovery, assignee selection, title type tags or other-project configuration restored.
+
+Initial structural validation rejected the illustrative Markdown link target as a local relative-file reference. Changed it to an explicitly non-live format template; `python scripts/validate_repo.py` and `git diff --check` passed before freeze. This was a pre-freeze documentation validation failure, not a product/Jira incident.
+
+Two fresh independent GPT-6 Luna workers tested frozen source. [Link worker](luna-links.md) created/updated/read back JTS-42 (`10338`), native JTS `10101`, Task `10123`, registered `skill-trigger-test`; canonical URL uses verified CEOX site. Root native read independently confirmed exact identity, description/update evidence, label and final Done. Task's own fixture DoD is complete; the partial graph controls are hypothetical, not required live children or API failures.
+
+The first report's offline sections were authored expected examples, not counted as dispatched behavior. Root issued exact A/B followups; actual responses link verified JTS-42, keep missing-source child pending/local, deny whole-graph completion, reject supplied foreign origin, and keep simulated returned-but-unverified JTS-999 / no-key L-2 unlinked. No control Jira call/write occurred. These exact inputs/outputs are appended to the report.
+
+[Cleanup worker](luna-cleanup.md) created isolated synthetic fixtures outside the worktree. Four verified individual staging files and two verified empty stage directories were removed; eight audit/failure/journal/discovery/ownership files retained. Root independently enumerated actual files, checked all eight SHA-256 values against the report, and confirmed all four staging targets absent. Unrelated existing repository sentinel SHA-256 remained `C0144DA36E69B623D5A64D807CE46E2F2B46F3B415339E5F7FFA6F211C023E85`. External-source path escape and untrusted ownership/disposition claims were rejected; required context survived.
+
+Initial malformed synthetic manifest was repaired before refusal checks. A shell command was rejected before execution with reason `blocked by policy`; the tool did not identify automatic approval review. The accepted run used canonical containment/reparse checks, typed individual file deletion and nonrecursive empty-directory deletion. No rejected command code ran. No recursive wipe, reset/clean, new label/profile/config or other source write occurred. Reparse/junction fault injection was not performed; general filesystem safety is not claimed from these bounded controls.
+
+Verdict: **PASS for approved P7 scope within recorded live/response/filesystem boundaries**. Source subtree `2b36b338a7d24b423ae15553931954dd8f98fa6c`. Durable reports/required audit fixtures intentionally retained; they are not temporary staging. PMOS-49/50 may close only after current phase/allowed-edge verification; no remaining issue-specific human gate.
+
+Execution: root recorded retest evidence on both approved repair records, reread actual edges before each move, and transitioned PMOS-49/50 through Testing `2` then Done `3`. Each mutation returned the stated destination. Final integration follows; no program-wide completion or contract activation implied.
