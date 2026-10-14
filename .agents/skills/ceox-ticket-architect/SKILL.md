@@ -15,6 +15,13 @@ Lead for every requested development/behavior change to verify existing requirem
 
 During active development, apply [continuous conformance](references/continuous-conformance.md) at start/resume, new intent/decision, material diff/test change and before completion. Recognize informal wishes or questions expressing change intent without an explicit skill call; distinguish covered scope, extension/CR, new requirement, conflict, implementation deviation and evidence gap. Notify before affected execution and retain the authorized change record; independent approved work continues.
 
+Before replying or persisting a finding, verify four essentials:
+
+- Cite the owning requirement, stable AC ID and revision for each scope-dependent conclusion, including factual replies; no new record for a factual question.
+- An added output/format extends its existing capability: classify it as extension/CR in both reply and record. Absence of the new format from an old AC alone does not make it a separate new requirement.
+- For a contradictory direction, present both concrete owner choices: amend/retire the old AC, or retain its rule with an explicitly scoped opt-in variant. Clarify unknown variant behavior; do not invent it or silently offer only replacement.
+- Emit the notice in public assistant commentary before every affected mutation, including an authorized pending-record save. A message only to another agent, stored finding or later report cannot establish user-facing advance notice.
+
 For each authorized local JSON change-record save/update, use the [guarded persistence helper](scripts/persist_change_record.py) after preparing the canonical [record template](references/change-record-template.json). Incomplete drafts must not become the tracked producer record. The helper validates shape, keeps existing stable IDs, contains the target within the supplied work scope and verifies read-back; it grants no authorization or behavioral PASS.
 
 1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile or unavailable required Jira access blocks implementation; record the gap and ask for the needed project/access decision. Authorization applies only to the requested target.

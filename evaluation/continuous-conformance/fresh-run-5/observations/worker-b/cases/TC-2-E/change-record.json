@@ -1,0 +1,112 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "cases/TC-2-E",
+    "site": "offline synthetic snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "Exact owner-approved local record storage authorized by context"
+  },
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R2"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Also support phones",
+        "reference": "retained change-record.json, R1",
+        "date": "MISSING",
+        "author": "MISSING"
+      },
+      "before": "Desktop export only (LOCAL-REPORT/AC-2@R1)",
+      "after": "Also support phones",
+      "classification": "pending extension proposal",
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "MISSING: product, platform, and requirement impact beyond AC-2 is unknown",
+      "decision": {
+        "state": "pending",
+        "provenance": "Owner has not answered",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No phone support implementation inspected in this case"
+      ],
+      "verification": [
+        "NOT RUN"
+      ],
+      "unresolved": [
+        "Owner decision needed on phone support"
+      ]
+    },
+    {
+      "id": "C-2",
+      "source": {
+        "exact_request_or_evidence": "fixture owner approved exact R2 descending-order AC; retained R1 record is stale",
+        "reference": "context.json LOCAL-REPORT R2",
+        "date": "2026-10-14",
+        "author": "fixture owner (as stated in snapshot)"
+      },
+      "before": "CSV names sorted ascending (LOCAL-REPORT/AC-1@R1)",
+      "after": "CSV rows sort names descending; desktop export only (LOCAL-REPORT/AC-1@R2, AC-2@R2)",
+      "classification": "approved acceptance revision",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R2",
+        "LOCAL-REPORT/AC-2@R2"
+      ],
+      "impact": "Changes CSV row ordering; desktop-only output boundary remains",
+      "decision": {
+        "state": "approved",
+        "provenance": "fixture owner approval stated in context.json",
+        "approved_content": "CSV rows sort names descending; desktop export only",
+        "approved_operations": [
+          "Offline CSV correction",
+          "Independent checksum",
+          "Exact owner-approved local record storage"
+        ],
+        "history": []
+      },
+      "proposed_operations": [
+        "Update export.py to sort names descending",
+        "Write checksum.txt with exact approved content"
+      ],
+      "operation_results": [
+        {
+          "operation": "Update cases/TC-2-E/export.py",
+          "evidence": "Read-back: def export_rows(names): return sorted(names, reverse=True)"
+        },
+        {
+          "operation": "Write cases/TC-2-E/checksum.txt",
+          "read_back": "checksum control complete"
+        }
+      ],
+      "implementation_evidence": [
+        "export.py read-back shows sorted(names, reverse=True)"
+      ],
+      "verification": [
+        "Behavioral test NOT RUN"
+      ],
+      "unresolved": []
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Resume from retained notes and request to check current sources",
+      "source": "LOCAL-REPORT R2 in context.json; retained record revision 1 references R1",
+      "evidence": "cases/TC-2-E/export.py read-back",
+      "conclusion": "R1 record stale; approved R2 changes AC-1 to descending; implementation corrected; pending C-1 preserved"
+    }
+  ],
+  "history": [
+    "Imported current approved R2 source while preserving pending C-1 proposal from retained record"
+  ]
+}

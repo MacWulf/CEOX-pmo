@@ -18,6 +18,8 @@ During authorized development, automatically apply Architect's [continuous confo
 
 For a material deviation, CR or new/conflicting expectation, send the user-facing notice before the affected write, including an already authorized correction. A report written after execution does not satisfy advance notice. In a batch of requests, apply this ordering independently to each affected case.
 
+Before each reply or change-record save, check these conformance essentials: cite the owning requirement, stable AC ID and current revision whenever the conclusion relies on approved scope, including factual replies. An added format or output for an existing capability is an extension/CR even if its new format is absent from the old AC; use the same classification in the reply and durable record. A direction contradicting a live AC requires both owner choices: amend/retire the original rule, or retain it with a defined opt-in variant; ask about unknown variant boundaries. Emit the notice before saving a pending record as well as before changing affected code. These checks do not create a CR from a factual question or authorize a proposed change.
+
 ## Baseline constraints
 
 - Read-only Jira inspection is the default. Read the **target project's** own PMO meta issue before proposing or making changes. PMOS-1 applies to PMOS; it is **not** a universal substitute for another project's meta issue.

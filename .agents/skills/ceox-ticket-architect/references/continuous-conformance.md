@@ -23,9 +23,13 @@ Route settled comparison/placement to Architect, unresolved business intent to A
 
 Classify against the owning outcome, not merely whether a new format/name appears in an AC: an added output format for an existing export is a partial extension/CR; a separate delivery capability with no matching owner may be new work. Cite what is covered and what changes. For an evidenced conflicting direction, actually present the coupled decision: new scoped work with exact old-AC retirement/amendment **or** a retained original rule plus a defined opt-in variant. A link to the coupling reference or an amendment-only suggestion does not present that choice. Unknown variant boundaries remain a question, never invented acceptance.
 
+Check the persisted classification against the reply and the same owning outcome before saving; a correct prose explanation does not repair a contradictory `new requirement` record. For a conflict, explicitly show both choices even if one seems preferable. A pending change-record write is itself an affected operation: notify before saving it, while preserving storage authorization separately from acceptance approval.
+
 For a new requirement, CR, conflict or material implementation deviation, give a concise notice before further affected execution: **what is new/different; reference expectation/revision; affected outcome/work; required decision or correction**. Explain an implementation correction that can proceed under existing authorization. Pause only dependent unauthorized/conflicting work; continue safe independent approved work. A casual request is a source of intent, not approval of unseen drafted ACs. Previously exact-approved unchanged operations retain their authorization; do not ask again. Same-scope instruction conflicts use [conflict escalation](../../ceox-jira-governance/references/conflict-escalation.md), not autonomous policy repair.
 
 Emit that notice to the user before the mutating tool call. A post-action reply, saved finding or later audit entry cannot establish advance notice. In batch execution, keep each case's notice before its own affected operation; an earlier case's summary does not notify the next case's deviation.
+
+Use public assistant commentary for the notice. An agent-to-agent message alone does not prove user-facing delivery; a delegated notice needs a captured public message before the affected operation. Preserve actual chronology instead of inferring delivery from a worker's self-report.
 
 Identify any already-active independent approved work explicitly when pausing the affected branch; continue it when execution is due. Do not start unrelated work merely to demonstrate that no broad pause occurred. A question-only reply does not itself revoke existing authorization.
 

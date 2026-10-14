@@ -6,7 +6,7 @@
     "project": "PMOS",
     "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
   },
-  "record_revision": 6,
+  "record_revision": 8,
   "requirement_sources": [
     {
       "issue": "PMOS-54",
@@ -104,6 +104,15 @@
           "transition": "2",
           "landed_status": "In Testing",
           "evidence": "Actual site-bound transition results, no Done attempted; final Jira receipts follow"
+        },
+        {
+          "operation": "QA failure return to development",
+          "state": "verified",
+          "keys": [
+            "PMOS-54",
+            "PMOS-55"
+          ],
+          "evidence": "fresh-run-5/jira-failure-receipts.json; comments10187/10188; transition21"
         }
       ],
       "implementation_evidence": [
@@ -134,7 +143,7 @@
           "evidence": "collected source-v3 guard trace + latest-code checks"
         },
         {
-          "kind": "latest fresh full behavior/host selection",
+          "kind": "historical pre-fresh-run capacity/host observation",
           "result": "BLOCKED / NOT RUN; NEM IGAZOLT",
           "evidence": "agent thread limit reached; host selector trace unavailable"
         },
@@ -162,10 +171,15 @@
           "kind": "guarded persistence checks",
           "result": "29 unit PASS; 3 CLI checks PASS",
           "evidence": "guarded-save-cli-final.json; current helper source fingerprint"
+        },
+        {
+          "kind": "fresh run5 independent review and criterion addendum",
+          "result": "70/72 assertions PASS; two FAIL plus two material citation/notice minimum failures; explicit control 5/5 with user-facing delivery limitation",
+          "evidence": "fresh-run-5/review.json; review-addendum.json; original verdicts preserved"
         }
       ],
       "unresolved": [
-        "Fresh complete current-source retest after guarded producer persistence integration",
+        "Fresh complete current-source retest after entrypoint classification/coupling/citation/notice corrections",
         "Desktop startup/autoload remains outside bounded requirement proof; no claim",
         "No push/merge authorization"
       ]
@@ -201,6 +215,18 @@
       "source_revision": "CC-r1",
       "evidence": "fresh-run-4/review.json; actual QA comments/transitions; guarded-save-cli-final.json",
       "conclusion": "Guarded JSON save integrated. Original producer failure retained. Bounded implicit trace requirement assessed separately from explicit control and unavailable startup telemetry; full fresh retest pending."
+    },
+    {
+      "trigger": "owner usage-limit resume and full fresh retest start",
+      "source_revision": "CC-r1",
+      "evidence": "fresh-run-5/preregistration.json; jira-start-receipts.json; guarded-save-cli-final.json",
+      "conclusion": "Current candidate 8df58ecf / skill subtree a3ce3b41; 29 unit PASS; three fresh isolated Luna actors started. Both issues In Testing; current behavioral review pending."
+    },
+    {
+      "trigger": "failed current QA and within-scope repair",
+      "source_revision": "CC-r1",
+      "evidence": "fresh-run-5/review.json and review-addendum.json; entrypoint diffs",
+      "conclusion": "Original failed run retained. Existing semantic essentials frontloaded; scope/oracle unchanged. Full fresh run6 pending; both issues In Progress."
     }
   ],
   "history": [
@@ -227,6 +253,14 @@
     {
       "record_revision": 6,
       "event": "Usage-limit resume; complete fresh runs2-4 preserved; guarded producer persistence added after concrete TC-5-H failure"
+    },
+    {
+      "record_revision": 7,
+      "event": "Full fresh run5 started; earlier capacity label marked historical; cleanup preserves actual failed bytes and original verdicts"
+    },
+    {
+      "record_revision": 8,
+      "event": "Run5 failed findings and actual QA return preserved; current repair does not redefine approval or acceptance"
     }
   ]
 }
