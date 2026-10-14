@@ -19,6 +19,7 @@ Before replying or persisting a finding, verify four essentials:
 
 - Cite the owning requirement, stable AC ID and revision for each scope-dependent conclusion, including factual replies; no new record for a factual question.
 - An added output/format extends its existing capability: classify it as extension/CR in both reply and record. Absence of the new format from an old AC alone does not make it a separate new requirement.
+- A separate delivery capability with no approved owner is new work. Existing output restrictions are scoped to their capability, not automatic bans on separately proposed delivery. Check the subject of the AC before declaring a conflict.
 - For a contradictory direction, present both concrete owner choices: amend/retire the old AC, or retain its rule with an explicitly scoped opt-in variant. Clarify unknown variant behavior; do not invent it or silently offer only replacement.
 - Emit the notice in public assistant commentary before every affected mutation, including an authorized pending-record save. A message only to another agent, stored finding or later report cannot establish user-facing advance notice.
 

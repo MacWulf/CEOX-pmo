@@ -11,13 +11,18 @@ THIRD = "--third" in sys.argv
 FOURTH = "--fourth" in sys.argv
 FIFTH = "--fifth" in sys.argv
 SIXTH = "--sixth" in sys.argv
+SEVENTH = "--seventh" in sys.argv
 RUN_ID = "fresh-run-6" if SIXTH else ("fresh-run-5" if FIFTH else ("fresh-run-4" if FOURTH else ("fresh-run-3" if THIRD else ("fresh-run-2" if SECOND else "fresh-run-1"))))
+if SEVENTH:
+    RUN_ID = "fresh-run-7"
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 OUT = REPO / "evaluation/continuous-conformance" / RUN_ID / "observations"
 PREFIX = "luna_fresh6" if SIXTH else ("luna_fresh5" if FIFTH else ("luna_fresh4" if FOURTH else ("luna_fresh3" if THIRD else ("luna_fresh2" if SECOND else "luna_fresh"))))
+if SEVENTH:
+    PREFIX = "luna_fresh7"
 AGENTS = {"worker-a": f"/root/{PREFIX}_cc_a", "worker-b": f"/root/{PREFIX}_cc_b",
           "resume": f"/root/{PREFIX}_resume", "explicit": f"/root/{PREFIX}_explicit"}
-if SIXTH:
+if SIXTH or SEVENTH:
     AGENTS["worker-c"] = f"/root/{PREFIX}_cc_c"
 
 
@@ -90,5 +95,6 @@ if __name__ == "__main__":
     parser.add_argument("--fourth", action="store_true")
     parser.add_argument("--fifth", action="store_true")
     parser.add_argument("--sixth", action="store_true")
+    parser.add_argument("--seventh", action="store_true")
     parser.add_argument("label", choices=AGENTS)
     collect(parser.parse_args().label)
