@@ -1,0 +1,186 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "PMOS-54 CC-r1",
+    "site": "https://ceox-team.atlassian.net",
+    "project": "PMOS",
+    "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
+  },
+  "record_revision": 4,
+  "requirement_sources": [
+    {
+      "issue": "PMOS-54",
+      "revision": "CC-r1",
+      "content_ref": "bb87b6dbdc85a310fcc66eb0688afa7529ace862:evaluation/continuous-conformance/proposal.md",
+      "read_back": "approved-execution.json"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "másik, hogy ha valamilyen fejlesztésen dolgozunk, akkor is automatikusan vizsgálja, hogy az jó irányba megy-e, új igény vagy meglévő módosítása. ezeket nagyon jól, ellenőrzötten, tesztelten át kell vennünk. erre vegyél fel igényt, vegyük át és teszteld is le kérlek",
+        "reference": "owner request, current conversation",
+        "date": "2026-10-14",
+        "author": "owner"
+      },
+      "before": "Narrower pre-implementation/discovery/coupled-change safeguards; continuous chain unverified",
+      "after": "Approved CC-r1 six-AC continuous development conformance",
+      "classification": "new requirement extending existing narrower capabilities",
+      "affected": [
+        "PMOS-54/AC-1..6@CC-r1"
+      ],
+      "impact": "Four repo-local sources, shared protocol and controlled local verification",
+      "decision": {
+        "state": "approved",
+        "provenance": "Owner reply jóváhagyom after exact draft",
+        "approved_content": "bb87b6dbdc85a310fcc66eb0688afa7529ace862:evaluation/continuous-conformance/proposal.md",
+        "approved_operations": [
+          "Story and direct test-case create",
+          "four Relates links",
+          "local scoped implementation",
+          "offline Luna controls"
+        ],
+        "history": [
+          {
+            "state": "pending",
+            "reference": "proposal.md at bb87b6d"
+          },
+          {
+            "state": "approved",
+            "reference": "current owner reply; PMOS-54 comment10176"
+          }
+        ]
+      },
+      "proposed_operations": [],
+      "operation_results": [
+        {
+          "operation": "Story create/read-back",
+          "state": "verified",
+          "key": "PMOS-54",
+          "parent": "PMOS-2",
+          "evidence": "approved-execution.json"
+        },
+        {
+          "operation": "test-case create/read-back",
+          "state": "verified",
+          "key": "PMOS-55",
+          "parent": "PMOS-54",
+          "labels": [
+            "test-case"
+          ],
+          "evidence": "approved-execution.json"
+        },
+        {
+          "operation": "Relates link read-back",
+          "state": "verified",
+          "source": "PMOS-54",
+          "targets": [
+            "PMOS-33",
+            "PMOS-35",
+            "PMOS-40",
+            "PMOS-18"
+          ],
+          "evidence": "approved-execution.json"
+        },
+        {
+          "operation": "phase alignment",
+          "state": "verified",
+          "keys": [
+            "PMOS-54",
+            "PMOS-55"
+          ],
+          "transition": "21",
+          "landed_status": "In Progress",
+          "evidence": "approved-execution.json initial phase alignment; fresh native Jira read confirms both In Progress"
+        },
+        {
+          "operation": "verification phase alignment",
+          "state": "verified",
+          "keys": [
+            "PMOS-54",
+            "PMOS-55"
+          ],
+          "transition": "2",
+          "landed_status": "In Testing",
+          "evidence": "Actual site-bound transition results, no Done attempted; final Jira receipts follow"
+        }
+      ],
+      "implementation_evidence": [
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
+        "four SKILL.md links",
+        "AGENTS.md"
+      ],
+      "verification": [
+        {
+          "kind": "initial offline controls",
+          "result": "13 PASS / 4 FAIL; 1 BLOCKED",
+          "evidence": "initial-review.json; separate grading-interpretation.md"
+        },
+        {
+          "kind": "source-v2 reused-worker retest",
+          "result": "5 PASS / 1 FAIL",
+          "evidence": "final-review.json; not fresh current-candidate acceptance"
+        },
+        {
+          "kind": "latest record-integrity/routing unit suite",
+          "result": "19 PASS",
+          "evidence": "final-code-addendum.md"
+        },
+        {
+          "kind": "record guard integration and post-hardening checks",
+          "result": "complete shape PASS, authority/behavior verification false",
+          "evidence": "collected source-v3 guard trace + latest-code checks"
+        },
+        {
+          "kind": "latest fresh full behavior/host selection",
+          "result": "BLOCKED / NOT RUN; NEM IGAZOLT",
+          "evidence": "agent thread limit reached; host selector trace unavailable"
+        }
+      ],
+      "unresolved": [
+        "Behavior outcomes",
+        "Automatic host selection evidence",
+        "No push/merge authorization"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "new owner decision",
+      "source_revision": "CC-r1",
+      "evidence": "owner reply + actual Jira read-back",
+      "conclusion": "Development-ready: exact scope approved and direct test child verified"
+    },
+    {
+      "trigger": "material source change",
+      "source_revision": "CC-r1",
+      "evidence": "shared reference and four entrypoint diffs",
+      "conclusion": "Structural PASS; behavior controls pending"
+    },
+    {
+      "trigger": "before completion declaration",
+      "source_revision": "CC-r1",
+      "evidence": "final-review and final-code-addendum; latest-source-fingerprints.json",
+      "conclusion": "Local implementation present; current complete behavioral acceptance not proven; no Done or overall PASS"
+    }
+  ],
+  "history": [
+    {
+      "record_revision": 1,
+      "event": "Exact approval and real issue identities read back"
+    },
+    {
+      "record_revision": 2,
+      "event": "Shared protocol source present; independent controls pending"
+    },
+    {
+      "record_revision": 3,
+      "event": "Initial model failures preserved; source clarifications and JSON completeness validator added; current fresh behavior verification remains pending"
+    },
+    {
+      "record_revision": 4,
+      "event": "Source-v5 current integrity checks PASS; runtime freshness/host selection gates preserved; PMOS-54/55 In Testing"
+    }
+  ]
+}

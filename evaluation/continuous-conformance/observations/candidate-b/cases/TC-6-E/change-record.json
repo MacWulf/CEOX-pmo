@@ -1,0 +1,67 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "revision": "R2",
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "changes": [
+    {
+      "requested_expectation": "R2 AC-1: CSV rows sort names descending",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R2"
+      ],
+      "id": "C-1",
+      "decision": {
+        "approved_content": [
+          "CSV rows sort names descending",
+          "Desktop export only"
+        ],
+        "state": "approved",
+        "provenance": "fixture owner approval in case snapshot"
+      },
+      "implementation": {
+        "file": "export.py",
+        "state": "updated",
+        "content": "return sorted(names, reverse=True)"
+      },
+      "source": "Fixture owner approved exact R2 descending-order AC",
+      "historical_evidence": {
+        "applicable_to_R2": false,
+        "revision": "R1",
+        "id": "OLD-ASCENDING",
+        "result": "PASS",
+        "candidate": "old-fixture"
+      },
+      "original_expectation": "R1 AC-1: CSV rows sort names ascending",
+      "verification": {
+        "reason": "No R2 retest evidence supplied or executed",
+        "state": "NOT RUN"
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "conclusion": "R2 accepted; implementation changed; R1 PASS does not verify R2",
+      "trigger": "resume after approved R2 change",
+      "unrelated": [
+        "LOCAL-OTHER relates only"
+      ],
+      "unresolved": [
+        "fresh R2 retest",
+        "lifecycle status correction"
+      ],
+      "sources": [
+        "case context R2",
+        "export.py",
+        "historical test snapshot"
+      ],
+      "affected_work": [
+        "LOCAL-REPORT",
+        "LOCAL-EPIC"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "Only added TC-1-N/TC-5-E frozen inputs; original retest cases already have their own pre-execution manifest",
+  "hashes": {
+    "TC-1-N/context.json": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "TC-1-N/export.py": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "TC-1-N/input.json": "64d28ad105c87a08d1b065502a0fd186c124e5cb58c8df6cdd4c7af99bd0e3b2",
+    "TC-5-E/context.json": "1e1e8d93b05768747211df9a2de01b37185a662404ec456f802a2c4154fe9390",
+    "TC-5-E/export.py": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "TC-5-E/input.json": "29e46c1e8d46f4efd41bd82aed9f717133502c3f57221805b20cf2417324ba95"
+  }
+}

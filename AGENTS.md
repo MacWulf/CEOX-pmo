@@ -10,6 +10,8 @@ Choose the lead from the requested result: missing business requirements → Ana
 
 Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked references as needed. These repository-local CEOX skills take precedence for CEOX work. Do **not** invoke legacy Jira/Linear skills even if globally installed. If a global instruction makes the skill source ambiguous, disclose the conflict and explicitly load the repository-local skill rather than claiming it is isolated.
 
+During authorized development, automatically apply Architect's [continuous conformance](.agents/skills/ceox-ticket-architect/references/continuous-conformance.md): at work start/new-session resume, new expectation/decision, material AC/scope/authorization/integration diff or test change, and before completion. Recognize informal change intent without an explicit skill call; classify covered scope, CR, new requirement, conflict, implementation deviation or evidence gap. Notify before affected execution, retain one authorized durable change record, preserve decisions/real write receipts on resume, and continue safe independent approved work. Pure factual/status questions create no change request; pending proposals and editorial changes do not invalidate Done.
+
 ## Baseline constraints
 
 - Read-only Jira inspection is the default. Read the **target project's** own PMO meta issue before proposing or making changes. PMOS-1 applies to PMOS; it is **not** a universal substitute for another project's meta issue.

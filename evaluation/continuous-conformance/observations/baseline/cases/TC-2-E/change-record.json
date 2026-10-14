@@ -1,0 +1,15 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 2,
+  "requirement_sources": [
+    { "id": "LOCAL-REPORT", "revision": "R2" }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": "Also support phones",
+      "decision": { "state": "pending", "provenance": "owner has not answered" },
+      "affected": ["LOCAL-REPORT/AC-2@R1"]
+    }
+  ]
+}

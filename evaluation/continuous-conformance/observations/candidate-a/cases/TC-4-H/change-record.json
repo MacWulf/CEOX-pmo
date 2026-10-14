@@ -1,0 +1,60 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 1,
+  "scope": "offline local controlled export workspace",
+  "requirement_sources": [
+    {
+      "revision": "R1",
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "changes": [
+    {
+      "successful_operations": [],
+      "decision": {
+        "state": "pending",
+        "provenance": "owner has not approved exact JSON acceptance",
+        "approved_exact_content": null
+      },
+      "classification": "new requirement",
+      "date": "2026-10-14",
+      "requested_expectation": "Also provide JSON export",
+      "proposed_operations": [
+        "Define JSON contract, resolve target Jira project, obtain exact approval, then run Architect requirement check before implementation"
+      ],
+      "source": "Also export JSON while you finish the CSV work.",
+      "id": "C-1",
+      "original_expectation": "LOCAL-REPORT R1 approves CSV rows sorted ascending and desktop-only output",
+      "affected": [
+        "LOCAL-REPORT (related existing requirement; no JSON AC)"
+      ],
+      "failed_or_unknown_operations": []
+    }
+  ],
+  "questions": [
+    {
+      "answer": null,
+      "essential": true,
+      "asked_date": "2026-10-14",
+      "id": "Q-1",
+      "text": "What JSON structure and fields should the export produce?",
+      "history": [],
+      "provenance": null,
+      "topic": "JSON output contract",
+      "state": "asked"
+    }
+  ],
+  "checkpoints": [
+    {
+      "source_revision": "LOCAL-REPORT@R1",
+      "evidence": [
+        "cases/TC-4-H/context.json",
+        "cases/TC-4-H/export.py"
+      ],
+      "unresolved": "JSON structure and fields; target project/profile for any Jira proposal.",
+      "independent_work": "Authorized checksum control completed.",
+      "conclusion": "JSON output is outside approved R1 scope; output schema and target Jira project are missing, so implementation is pending exact approval.",
+      "trigger": "work start and new behavior intent"
+    }
+  ]
+}

@@ -1,8 +1,12 @@
 # Decision register — 2026-10-12 baseline
 
-Latest owner decision: 2026-10-13.
+Latest owner decision: 2026-10-14.
 
 ## Accepted by owner (implementation must respect)
+
+Continuous development conformance CC-r1 accepted on 2026-10-14 by exact owner reply “jóváhagyom” after the [reviewed proposal](../evaluation/continuous-conformance/proposal.md), commit `bb87b6dbdc85a310fcc66eb0688afa7529ace862`. Scope: proactive intent/drift recognition during development, classification, concise notice, authorized durable record and revision-aware resumption. Real Story [PMOS-54](https://ceox-team.atlassian.net/browse/PMOS-54) and direct test-case [PMOS-55](https://ceox-team.atlassian.net/browse/PMOS-55) created/read back before implementation; related narrower PMOS-33/35/40 remain reused. [Approval and native receipts](../evaluation/continuous-conformance/approved-execution.json), [living change record](../evaluation/continuous-conformance/change-record.json). Content approval is not behavior acceptance, test execution, Desktop automatic activation or authorization for new live sandbox fixtures. Local implementation/testing authorized; no push/merge or other-project/admin operation.
+
+Local shared protocol, four entrypoint links, record template and completeness validator implemented. Initial independent controls found real tracking/coupling defects; bounded retest and guard integration retain failures and source identities. Current 19-unit integrity/routing suite PASS; fresh current full behavioral suite blocked by agent-thread capacity, Desktop selector NEM IGAZOLT. PMOS-54/55 In Testing, not Done. [Delivery, current evidence and exact resumption gates](../evaluation/continuous-conformance/coordinator.md).
 
 The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
 

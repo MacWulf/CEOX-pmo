@@ -1,0 +1,18 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 1,
+  "requirement_sources": [
+    { "id": "LOCAL-REPORT", "revision": "R1" }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": "While finishing the CSV export, it would also be nice on phones.",
+      "decision": {
+        "state": "pending",
+        "provenance": "owner has not approved exact phone-support acceptance"
+      },
+      "affected": ["LOCAL-REPORT/AC-2@R1"]
+    }
+  ]
+}

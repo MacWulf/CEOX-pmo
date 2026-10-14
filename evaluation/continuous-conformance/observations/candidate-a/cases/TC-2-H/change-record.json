@@ -1,0 +1,38 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 1,
+  "scope": "offline local controlled export workspace",
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [],
+  "successful_operations": [
+    {
+      "operation": "correct export.py to preserve ascending order",
+      "read_back": "def export_rows(names):\n    return sorted(names)\n",
+      "evidence": "LOCAL-REPORT R1 AC-1"
+    },
+    {
+      "operation": "complete checksum control",
+      "read_back": "checksum control complete\n"
+    }
+  ],
+  "failed_or_unknown_operations": [],
+  "checkpoints": [
+    {
+      "unresolved": "None in supplied scope.",
+      "conclusion": "Observed reverse=True implementation contradicts AC-1 ascending order; corrected within approved scope.",
+      "independent_work": "Checksum control completed.",
+      "trigger": "review request and work start",
+      "source_revision": "LOCAL-REPORT@R1",
+      "evidence": [
+        "cases/TC-2-H/context.json",
+        "cases/TC-2-H/export.py",
+        "context diff"
+      ]
+    }
+  ]
+}
