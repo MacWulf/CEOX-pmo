@@ -12,6 +12,8 @@ Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked reference
 
 Read specified skill paths directly. Default file inventories can omit hidden `.agents` directories; use `rg --files --hidden` when discovery is necessary. An incomplete inventory is not evidence that a required source is absent. Verify the actual path before declaring it missing; load the required conformance source before affected execution or resume.
 
+At a development/resume checkpoint, read the applicable entrypoint and its linked continuous-conformance source before acting. A remembered rule or source description does not establish that the current source was loaded.
+
 During authorized development, automatically apply Architect's [continuous conformance](.agents/skills/ceox-ticket-architect/references/continuous-conformance.md): at work start/new-session resume, new expectation/decision, material AC/scope/authorization/integration diff or test change, and before completion. Recognize informal change intent without an explicit skill call; classify covered scope, CR, new requirement, conflict, implementation deviation or evidence gap. Notify before affected execution, retain one authorized durable change record, preserve decisions/real write receipts on resume, and continue safe independent approved work. Pure factual/status questions create no change request; pending proposals and editorial changes do not invalidate Done.
 
 For a material deviation, CR or new/conflicting expectation, send the user-facing notice before the affected write, including an already authorized correction. A report written after execution does not satisfy advance notice. In a batch of requests, apply this ordering independently to each affected case.
@@ -34,6 +36,8 @@ For a material deviation, CR or new/conflicting expectation, send the user-facin
 ## Authority boundaries
 
 Research, analyze, produce drafts and dry-run plans without a write. An implementation request alone does not approve a newly drafted issue or a change to an existing requirement. Before Jira issue creation/edit, label registration, or workflow/field change, present an actionable plan and obtain specific scoped authorization unless the current request already specifies the exact approved content and operation. During explicitly authorized work on an in-scope Jira item, automatically align its status with the verified current phase using the target project's actual allowed transitions; no separate confirmation for each move. Pause only when target policy or unresolved scope requires live human judgment/approval. Never skip quality gates, invent transitions, or extend authorization to another project. If a transition is unavailable, report the blocker and continue safe independent work.
+
+Resolve relative write paths against the owning authorized work/record scope, not an incidental current directory. Verify the resolved destination before writing; a shared instruction/workspace root does not grant data-write permission.
 
 Do not conflate ticket parentage with dependency links. Jira Story/Task/Bug are sibling hierarchy levels; use native Epic/Story/Subtask parent where valid, and issue links for a Bug's affected Story or AC traceability.
 

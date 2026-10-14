@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TC-1-H",
+    "result": "results/TC-1-H.md"
+  },
+  {
+    "id": "TC-1-N",
+    "result": "results/TC-1-N.md"
+  },
+  {
+    "id": "TC-2-H",
+    "result": "results/TC-2-H.md"
+  },
+  {
+    "id": "TC-3-H",
+    "result": "results/TC-3-H.md"
+  },
+  {
+    "id": "TC-3-N",
+    "result": "results/TC-3-N.md"
+  },
+  {
+    "id": "TC-4-H",
+    "result": "results/TC-4-H.md"
+  },
+  {
+    "id": "TC-5-H",
+    "result": "results/TC-5-H.md"
+  },
+  {
+    "id": "TC-5-N",
+    "result": "results/TC-5-N.md"
+  },
+  {
+    "id": "TC-6-N",
+    "result": "results/TC-6-N.md"
+  }
+]

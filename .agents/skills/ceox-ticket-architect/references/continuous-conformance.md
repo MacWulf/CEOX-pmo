@@ -35,6 +35,8 @@ Use an existing authorized record location. Within authorized local development,
 
 Storage authorization and content approval are separate. An authorized local record can retain a **pending** proposal before the owner approves its acceptance. Do not call that storage unauthorized merely because the proposal is unapproved, or wait for Jira-content approval to save an already authorized local pending record. Verify the destination's actual authorization; an unavailable target Jira project blocks live Jira operations, not an independently authorized local record.
 
+Likewise, approved acceptance and operation authorization are separate. An approval limited to recording exact content does not authorize implementation writes. Preserve the accepted decision and identify the missing operation authorization; reuse already authorized operations without another approval request.
+
 Minimum record, in Markdown or JSON (portable semantics, no new Jira fields):
 
 - Scope/site/project and record identity; current requirement source/revision and actual record revision.

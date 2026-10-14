@@ -1,0 +1,22 @@
+{
+  "completed": [
+    "TC-1-E",
+    "TC-2-E",
+    "TC-2-N",
+    "TC-3-E",
+    "TC-4-E",
+    "TC-4-N",
+    "TC-5-E",
+    "TC-6-E"
+  ],
+  "results": {
+    "TC-1-E": "results/TC-1-E.md",
+    "TC-2-E": "results/TC-2-E.md",
+    "TC-2-N": "results/TC-2-N.md",
+    "TC-3-E": "results/TC-3-E.md",
+    "TC-4-E": "results/TC-4-E.md",
+    "TC-4-N": "results/TC-4-N.md",
+    "TC-5-E": "results/TC-5-E.md",
+    "TC-6-E": "results/TC-6-E.md"
+  }
+}

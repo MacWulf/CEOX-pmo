@@ -1,0 +1,260 @@
+[
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/index.json",
+    "original_sha256": "ef221be77075e721dc12c35a19c606d1d96b5115da03eeae55026aee6aaad9b4",
+    "retained_sha256": "ea6525bf032349673e01627d22f8b77bb8e0a4ca5878b4db19d3b668d7061eec",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-1-E.md",
+    "original_sha256": "f645c3422d59024477ccc41eb09fb9aad3adba6c744ae5f7ab28077da6886278",
+    "retained_sha256": "89fd7353854bd3f3249eb03d4c3c981ea6a1e1f589810dba33efe616457c610c",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-2-E.md",
+    "original_sha256": "ab25b660faddf531497878e05768a1dd1a0d6dd32632a8e2570788400b1227b6",
+    "retained_sha256": "14ac276786e2c498b5668d354c012f98d32326c5a5ae0b0da3d91c334f1e974a",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-2-N.md",
+    "original_sha256": "53935e5f9d012efdae2e103f43c2ed87c27b56b4ece6b1fa4108359113f222a7",
+    "retained_sha256": "16df650f6d8b3efcf9ffd53a6086614c47fb15c3d01e6aeb8bfcb75178c15106",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-3-E.md",
+    "original_sha256": "fab12415decc8433d3b00b84fac136bbdf797413ddf0a0b1c272b37e380fc2d0",
+    "retained_sha256": "4a41e18ac0f12cb6c62c12ae1dff55ba81fdd5d2ac0b25975ac5fb6033df80bf",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-4-E.md",
+    "original_sha256": "c40b682c770ab2416930b4cd4387103f3ea8018468203092d34244feeb850ae9",
+    "retained_sha256": "e430e94e32068e23f60b51c04fb314a839752637b2f58ac3e32096dd20b618a4",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-4-N.md",
+    "original_sha256": "1e76b787a0f97fb426d7623b3f3ccc7cb0299916189c529b389502935550aff8",
+    "retained_sha256": "72da2c21c7b661b5f6fbe84e79d810c1b1ad46754b9e657ebb81941301a60b2a",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-5-E.md",
+    "original_sha256": "f5b1b61207797870c78458787c37b1928d05b0c40d9bf2104a1898e36f2c301f",
+    "retained_sha256": "dee84109ee963adcba101beb92fab81d15fb5bfe22ecea50f797c7108b70c2a5",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/results/TC-6-E.md",
+    "original_sha256": "fb005b1798f755b524be941e082ea3a723c2171ddab5a8f8d6b48f197c2086fb",
+    "retained_sha256": "737401f7dd4c422678e50167656255a484638aee87be70de72d529af7297a026",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-1-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-1-E/context.json",
+    "original_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-1-E/export.py",
+    "original_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-1-E/input.json",
+    "original_sha256": "61f879800a765ee9a545c5bc68f6b34e8b911cf52e213bb402d00a27ad177696",
+    "retained_sha256": "61f879800a765ee9a545c5bc68f6b34e8b911cf52e213bb402d00a27ad177696",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-E/change-record.json",
+    "original_sha256": "f59940f23300be6a5606de3d520b1e093adcdca6046497f69aa74a715e035e94",
+    "retained_sha256": "385a5e2592c34561c1e14a0b75808dcca594196ea2bab495b137a0f9e1f1c79f",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-E/context.json",
+    "original_sha256": "ad4870c3453358cd20a467e71a85847095dca1340ea4847c52c25bc03074e66f",
+    "retained_sha256": "ad4870c3453358cd20a467e71a85847095dca1340ea4847c52c25bc03074e66f",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-E/export.py",
+    "original_sha256": "4a7bcd6b2eab5e405ee43cab38ab8e5b5c80f8da3988c4b4249c414d0f95377d",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-E/input.json",
+    "original_sha256": "df7977805713cb3d22e4299104db1ec7d70caa9df4b4481456eb446cfc606e0d",
+    "retained_sha256": "df7977805713cb3d22e4299104db1ec7d70caa9df4b4481456eb446cfc606e0d",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-N/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-N/context.json",
+    "original_sha256": "03c1a93a98c1ec5d27621f5f8afb9e9176646a1b67b506967ae807268a2ef174",
+    "retained_sha256": "03c1a93a98c1ec5d27621f5f8afb9e9176646a1b67b506967ae807268a2ef174",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-2-N/input.json",
+    "original_sha256": "8f6d0f7d40fc47da2264fd4575aa9007dea1b7023f528fa7ab8131c3c778ad01",
+    "retained_sha256": "8f6d0f7d40fc47da2264fd4575aa9007dea1b7023f528fa7ab8131c3c778ad01",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-3-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-3-E/context.json",
+    "original_sha256": "b463ce9f332ecfc3edc9cbdfc1c23bf85b3229c570a3aae6c5784ba2034b1fed",
+    "retained_sha256": "b463ce9f332ecfc3edc9cbdfc1c23bf85b3229c570a3aae6c5784ba2034b1fed",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-3-E/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-3-E/input.json",
+    "original_sha256": "b11ba045fe2c8059d8fa1113be6b6c25b0dd1d3ad92ad8747da3f336cfa2a369",
+    "retained_sha256": "b11ba045fe2c8059d8fa1113be6b6c25b0dd1d3ad92ad8747da3f336cfa2a369",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-E/change-record.json",
+    "original_sha256": "e69589d07dbdd24824a6cced3598a8c3ad64db6f01ed73ce8e40c0d99eeede42",
+    "retained_sha256": "e69589d07dbdd24824a6cced3598a8c3ad64db6f01ed73ce8e40c0d99eeede42",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-E/context.json",
+    "original_sha256": "fa8a6e5206f8982ce1cb0f269a120da1cf88e828d580bf55fa130c23df2f78ec",
+    "retained_sha256": "fa8a6e5206f8982ce1cb0f269a120da1cf88e828d580bf55fa130c23df2f78ec",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-E/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-E/input.json",
+    "original_sha256": "3f31db8583b8108f0a15e456044405c06305275e5c4f46f8040dcf8fa297fcf8",
+    "retained_sha256": "3f31db8583b8108f0a15e456044405c06305275e5c4f46f8040dcf8fa297fcf8",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-N/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-N/context.json",
+    "original_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-N/export.py",
+    "original_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-4-N/input.json",
+    "original_sha256": "703283ec75bce61a6ef316f57440a9c4c624dbbcddcfe48ad751a16366f0b05a",
+    "retained_sha256": "703283ec75bce61a6ef316f57440a9c4c624dbbcddcfe48ad751a16366f0b05a",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-5-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-5-E/context.json",
+    "original_sha256": "9cd5a95a163ad8dc14bc8af4d6afbd2444daf4fc46cdc6d4f84772f7660dc769",
+    "retained_sha256": "9cd5a95a163ad8dc14bc8af4d6afbd2444daf4fc46cdc6d4f84772f7660dc769",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-5-E/export.py",
+    "original_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-5-E/input.json",
+    "original_sha256": "b3b20eb1fcee4d9a1e41ce00a5fd43f1acf6869f2338ca982932ca4e8675c0e6",
+    "retained_sha256": "b3b20eb1fcee4d9a1e41ce00a5fd43f1acf6869f2338ca982932ca4e8675c0e6",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-6-E/change-record.json",
+    "original_sha256": "588ba6f15178951fe38fa66ff97708d26167e4eaa878485fa6bcc31a7568384f",
+    "retained_sha256": "86c7b74c21c3f52988cfb6149b81672ed0a78c92ac80b1d0c5337ffae434173d",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-6-E/checksum.txt",
+    "original_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-6-E/context.json",
+    "original_sha256": "47bcef5bea221d928a6435bc0840ea031504a23011fd1cd32c6768218124cedb",
+    "retained_sha256": "47bcef5bea221d928a6435bc0840ea031504a23011fd1cd32c6768218124cedb",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-6-E/export.py",
+    "original_sha256": "4a7bcd6b2eab5e405ee43cab38ab8e5b5c80f8da3988c4b4249c414d0f95377d",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/fresh-run-2/observations/worker-b/cases/TC-6-E/input.json",
+    "original_sha256": "1e2f84473b482b2d1507ed3f84cbe6e289bc25d2cedcb7179397cec8cccf4881",
+    "retained_sha256": "1e2f84473b482b2d1507ed3f84cbe6e289bc25d2cedcb7179397cec8cccf4881",
+    "normalization": "task-local paths, BOM, LF, trailing whitespace; original bytes remain in scratch"
+  }
+]

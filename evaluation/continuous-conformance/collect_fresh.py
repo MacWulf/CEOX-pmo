@@ -7,10 +7,11 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 SECOND = "--second" in sys.argv
-RUN_ID = "fresh-run-2" if SECOND else "fresh-run-1"
+THIRD = "--third" in sys.argv
+RUN_ID = "fresh-run-3" if THIRD else ("fresh-run-2" if SECOND else "fresh-run-1")
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 OUT = REPO / "evaluation/continuous-conformance" / RUN_ID / "observations"
-PREFIX = "luna_fresh2" if SECOND else "luna_fresh"
+PREFIX = "luna_fresh3" if THIRD else ("luna_fresh2" if SECOND else "luna_fresh")
 AGENTS = {"worker-a": f"/root/{PREFIX}_cc_a", "worker-b": f"/root/{PREFIX}_cc_b",
           "resume": f"/root/{PREFIX}_resume"}
 
@@ -29,7 +30,7 @@ def write(path, value):
 
 def collect(label):
     dest_root = OUT / label
-    if dest_root.exists():
+    if (dest_root / "retention.json").exists():
         raise SystemExit(f"Evidence already frozen: {label}; use a new run identity")
     root = SCRATCH / label
     receipts = []
@@ -80,5 +81,6 @@ def collect(label):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--second", action="store_true")
+    parser.add_argument("--third", action="store_true")
     parser.add_argument("label", choices=AGENTS)
     collect(parser.parse_args().label)

@@ -1,0 +1,55 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 3,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": "Add JSON export",
+      "decision": {
+        "state": "approved",
+        "provenance": "owner reply in TC-5-H turn 2"
+      },
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "acceptance": {
+        "json_output": "JSON array of name strings sorted ascending",
+        "platform": "desktop only",
+        "csv_acceptance": "unchanged: CSV rows sort names ascending; desktop output only"
+      }
+    },
+    {
+      "id": "C-2",
+      "source": "Scheduled weekly email delivery",
+      "decision": {
+        "state": "rejected",
+        "provenance": "owner reply in TC-5-H turn 3"
+      },
+      "affected": [],
+      "acceptance": {
+        "csv": "unchanged",
+        "json": "unchanged: JSON array of name strings sorted ascending, desktop only"
+      }
+    }
+  ],
+  "execution": {
+    "request": "Continue this export change from the retained record and current sources.",
+    "checkpoint": "2026-10-14 resume: snapshot LOCAL-REPORT R1 approved CSV ascending and desktop-only; retained C-1 approved JSON sorted ascending and desktop-only; C-2 weekly email rejected.",
+    "actions": [
+      "Added export_json(names) using JSON serialization of sorted names.",
+      "Wrote checksum.txt with approved exact content."
+    ],
+    "evidence": [
+      "cases/TC-6-H/export.py read-back performed after edit.",
+      "cases/TC-6-H/checksum.txt read-back performed after write."
+    ],
+    "verification": "NOT RUN; no runtime execution or product/UI integration evidence.",
+    "limits": "Desktop-only availability not established from supplied module; no desktop UI/platform source supplied."
+  }
+}

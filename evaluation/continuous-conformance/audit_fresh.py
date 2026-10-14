@@ -14,11 +14,18 @@ def main():
     expected = json.loads((RUN / "source-fixture-manifests.json").read_text(encoding="utf-8"))
     expected["resume"] = json.loads((RUN / "resume-manifest.json").read_text(encoding="utf-8"))["files"]
     sources = {}
+    root_extras = {}
     identities = {}
     for label, manifest in expected.items():
         checked = {name: hashlib.sha256((c.SCRATCH / label / name).read_bytes()).hexdigest() == digest
                    for name, digest in manifest.items() if name == "AGENTS.md" or name.startswith(".agents/")}
         sources[label] = {"all_match": all(checked.values()), "files": checked}
+        root_extras[label] = {}
+        for path in (c.SCRATCH / label).glob("*"):
+            if path.is_file() and path.name not in manifest and path.name != "frozen-manifest.json":
+                raw = path.read_bytes()
+                root_extras[label][path.name] = {"sha256": hashlib.sha256(raw).hexdigest(),
+                                               "content": c.sanitize(raw.decode("utf-8-sig")), "initial_inventory": "absent"}
     dispatch = []
     session_paths = [p for day in ("13", "14") for p in (Path.home() / ".codex/sessions/2026/10" / day).glob("*.jsonl")]
     for label in c.AGENTS:
@@ -30,6 +37,8 @@ def main():
             with source.open(encoding="utf-8") as stream:
                 first = json.loads(next(stream))["payload"]
                 label = next((key for key, value in c.AGENTS.items() if value == first.get("agent_path")), None)
+                if label and not (c.OUT / label / "retention.json").exists():
+                    continue
                 root = first.get("id") == "01a136ee-73ff-78e0-8b14-0f3ad314c012"
                 if not label and not root:
                     continue
@@ -53,6 +62,7 @@ def main():
                         c.write(destination, {"session_id": first["id"], "messages": messages})
     c.write(RUN / "runtime-audit.json", {"source_immutability": sources, "runtime_identities": identities,
                                          "dispatch_events": dispatch, "hidden_reasoning_included": False})
+    c.write(RUN / "root-extras.json", {"observation_only": True, "files": root_extras})
     print(json.dumps({"source_immutable": all(v["all_match"] for v in sources.values()), "sessions": identities, "dispatch_events": len(dispatch)}))
 
 

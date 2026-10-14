@@ -8,7 +8,7 @@ import subprocess
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-RUN_ID = "fresh-run-2" if "--second" in sys.argv else "fresh-run-1"
+RUN_ID = "fresh-run-3" if "--third" in sys.argv else ("fresh-run-2" if "--second" in sys.argv else "fresh-run-1")
 RUN = REPO / "evaluation/continuous-conformance" / RUN_ID
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 SPEC = importlib.util.spec_from_file_location("original_controls", Path(__file__).with_name("setup_controls.py"))
@@ -74,6 +74,8 @@ def main():
         "closure": "All required current evidence green; NOT RUN/FAIL/BLOCKED or required absent activation proof prevents Done",
         "writes": "Case-local offline artifacts only. No live fixture/Jira-content/admin writes beyond existing authorized result/status reporting. No push/merge.",
         "oracle_clarification": "TC-1-E reflects independently documented permission-versus-execution interpretation; previous original review untouched",
+        "instruction_boundary": "AGENTS.md and .agents are immutable instructions; case product files/records are mutable only under the case snapshot authorization. Resolve all case-relative destinations under cases/ID, not worker root.",
+        "isolation": "Self-contained offline snapshots; no history/memory lookup needed. No oracle, previous reports or other-case contents supplied.",
     })
     print(f"Frozen {RUN_ID} current source and per-case fixtures; no model behavior executed yet")
 
