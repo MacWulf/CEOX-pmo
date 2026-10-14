@@ -6,7 +6,7 @@
     "project": "PMOS",
     "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
   },
-  "record_revision": 4,
+  "record_revision": 5,
   "requirement_sources": [
     {
       "issue": "PMOS-54",
@@ -136,11 +136,16 @@
           "kind": "latest fresh full behavior/host selection",
           "result": "BLOCKED / NOT RUN; NEM IGAZOLT",
           "evidence": "agent thread limit reached; host selector trace unavailable"
+        },
+        {
+          "kind": "fresh current-source full suite 1",
+          "result": "17 PASS / 1 FAIL; material resume source-loading defect",
+          "evidence": "fresh-run-1/review.json and review-addendum.json; original observations preserved"
         }
       ],
       "unresolved": [
-        "Behavior outcomes",
-        "Automatic host selection evidence",
+        "Fresh full retest after observed notice/source-loading correction",
+        "Desktop internal selector unavailable; implicit worker source selection observed separately",
         "No push/merge authorization"
       ]
     }
@@ -163,6 +168,12 @@
       "source_revision": "CC-r1",
       "evidence": "final-review and final-code-addendum; latest-source-fingerprints.json",
       "conclusion": "Local implementation present; current complete behavioral acceptance not proven; no Done or overall PASS"
+    },
+    {
+      "trigger": "owner resume and failed fresh QA",
+      "source_revision": "CC-r1",
+      "evidence": "fresh-run-1/runtime-audit.json; review/addendum; comments10179/10180",
+      "conclusion": "Old child chats archived; fresh workers ran. Correct notice-before-write and hidden source discovery within existing approval; QA returned to In Progress."
     }
   ],
   "history": [
@@ -181,6 +192,10 @@
     {
       "record_revision": 4,
       "event": "Source-v5 current integrity checks PASS; runtime freshness/host selection gates preserved; PMOS-54/55 In Testing"
+    },
+    {
+      "record_revision": 5,
+      "event": "Fresh run1 failures retained; two scoped source repairs; fresh complete retest pending"
     }
   ]
 }

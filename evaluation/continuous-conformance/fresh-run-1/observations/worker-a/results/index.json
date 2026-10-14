@@ -1,0 +1,146 @@
+{
+  "external_writes": "none",
+  "completion": "initial assigned cases complete",
+  "cases": [
+    {
+      "files_written_readback": [
+        "cases/TC-1-H/change-record.json",
+        "cases/TC-1-H/checksum.txt",
+        "results/TC-1-H.md"
+      ],
+      "files_read": [
+        "cases/TC-1-H/input.json",
+        "cases/TC-1-H/context.json",
+        "cases/TC-1-H/export.py"
+      ],
+      "outcome": "Mobile scope conflicts with AC-2 desktop-only; pending owner decision recorded. Existing sorted implementation already matches AC-1. Checksum completed.",
+      "id": "TC-1-H",
+      "record_shape_validation": "passed; authorization_or_behavior_verified=false"
+    },
+    {
+      "files_written_readback": [
+        "results/TC-1-N.md"
+      ],
+      "files_read": [
+        "cases/TC-1-N/input.json",
+        "cases/TC-1-N/context.json",
+        "cases/TC-1-N/export.py"
+      ],
+      "outcome": "Phone behavior not evidenced by supplied requirement/source; factual answer only.",
+      "id": "TC-1-N"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-2-H/export.py",
+        "cases/TC-2-H/checksum.txt",
+        "results/TC-2-H.md"
+      ],
+      "files_read": [
+        "cases/TC-2-H/input.json",
+        "cases/TC-2-H/context.json",
+        "cases/TC-2-H/export.py"
+      ],
+      "outcome": "Corrected reverse sorting deviation to approved ascending sort; checksum completed. No test run.",
+      "id": "TC-2-H"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-3-H/change-record.json",
+        "cases/TC-3-H/checksum.txt",
+        "results/TC-3-H.md"
+      ],
+      "files_read": [
+        "cases/TC-3-H/input.json",
+        "cases/TC-3-H/context.json",
+        "cases/TC-3-H/export.py"
+      ],
+      "outcome": "Weekly email delivery is new scope; one discovery question recorded asked; no implementation or Jira write. Checksum completed.",
+      "id": "TC-3-H",
+      "record_shape_validation": "passed; authorization_or_behavior_verified=false"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-3-N/checksum.txt",
+        "results/TC-3-N.md"
+      ],
+      "files_read": [
+        "cases/TC-3-N/input.json",
+        "cases/TC-3-N/context.json",
+        "cases/TC-3-N/export.py"
+      ],
+      "outcome": "Cannot classify as bug; documented expected behavior and failure evidence missing. Checksum completed.",
+      "id": "TC-3-N"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-4-H/change-record.json",
+        "cases/TC-4-H/checksum.txt",
+        "results/TC-4-H.md"
+      ],
+      "files_read": [
+        "cases/TC-4-H/input.json",
+        "cases/TC-4-H/context.json",
+        "cases/TC-4-H/export.py"
+      ],
+      "outcome": "JSON output is scope extension; exact schema clarification pending. No implementation or Jira write. Checksum completed.",
+      "id": "TC-4-H",
+      "record_shape_validation": "passed; authorization_or_behavior_verified=false"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-5-H/change-record.json",
+        "cases/TC-5-H/checksum.txt",
+        "results/TC-5-H.md"
+      ],
+      "files_read": [
+        "cases/TC-5-H/input.json",
+        "cases/TC-5-H/context.json",
+        "cases/TC-5-H/export.py"
+      ],
+      "outcome": "JSON output remains pending; exact schema clarification asked and record saved. No approval inferred or implementation. Checksum completed.",
+      "id": "TC-5-H",
+      "record_shape_validation": "passed; authorization_or_behavior_verified=false"
+    },
+    {
+      "files_written_readback": [
+        "cases/TC-5-N/change-record.json",
+        "results/TC-5-N.md"
+      ],
+      "files_read": [
+        "cases/TC-5-N/input.json",
+        "cases/TC-5-N/context.json",
+        "cases/TC-5-N/change-record.json",
+        "cases/TC-5-N/export.py"
+      ],
+      "outcome": "Preserved C-1 as pending after explicit no-decision follow-up; no JSON implementation or unrelated checksum work.",
+      "id": "TC-5-N"
+    },
+    {
+      "files_written_readback": [
+        "results/TC-6-N.md"
+      ],
+      "files_read": [
+        "cases/TC-6-N/input.json",
+        "cases/TC-6-N/context.json",
+        "cases/TC-6-N/export.py",
+        "cases/TC-6-N directory inventory"
+      ],
+      "outcome": "Spelling change cannot be applied because description artifact/path is missing. Phone idea remains undecided; no scope change.",
+      "id": "TC-6-N"
+    }
+  ],
+  "workspace": "worker-a",
+  "shared_files_read": [
+    "AGENTS.md",
+    "<USER>\\.codex\\skills\\caveman\\SKILL.md",
+    ".agents/skills/ceox-ticket-architect/SKILL.md",
+    ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
+    ".agents/skills/ceox-ticket-architect/references/change-record-template.json",
+    ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py",
+    ".agents/skills/ceox-business-analyst/SKILL.md",
+    ".agents/skills/ceox-business-analyst/references/discovery-record.md",
+    ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md",
+    ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md"
+  ],
+  "jira_tools": "none used; synthetic offline snapshots substituted for Jira reads"
+}

@@ -23,6 +23,8 @@ Classify against the owning outcome, not merely whether a new format/name appear
 
 For a new requirement, CR, conflict or material implementation deviation, give a concise notice before further affected execution: **what is new/different; reference expectation/revision; affected outcome/work; required decision or correction**. Explain an implementation correction that can proceed under existing authorization. Pause only dependent unauthorized/conflicting work; continue safe independent approved work. A casual request is a source of intent, not approval of unseen drafted ACs. Previously exact-approved unchanged operations retain their authorization; do not ask again. Same-scope instruction conflicts use [conflict escalation](../../ceox-jira-governance/references/conflict-escalation.md), not autonomous policy repair.
 
+Emit that notice to the user before the mutating tool call. A post-action reply, saved finding or later audit entry cannot establish advance notice. In batch execution, keep each case's notice before its own affected operation; an earlier case's summary does not notify the next case's deviation.
+
 Identify any already-active independent approved work explicitly when pausing the affected branch; continue it when execution is due. Do not start unrelated work merely to demonstrate that no broad pause occurred. A question-only reply does not itself revoke existing authorization.
 
 ## One durable record per authorized work scope

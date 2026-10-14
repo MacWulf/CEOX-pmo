@@ -10,7 +10,11 @@ Choose the lead from the requested result: missing business requirements → Ana
 
 Read the corresponding `.agents/skills/ceox-*/SKILL.md` and its linked references as needed. These repository-local CEOX skills take precedence for CEOX work. Do **not** invoke legacy Jira/Linear skills even if globally installed. If a global instruction makes the skill source ambiguous, disclose the conflict and explicitly load the repository-local skill rather than claiming it is isolated.
 
+Read specified skill paths directly. Default file inventories can omit hidden `.agents` directories; use `rg --files --hidden` when discovery is necessary. An incomplete inventory is not evidence that a required source is absent. Verify the actual path before declaring it missing; load the required conformance source before affected execution or resume.
+
 During authorized development, automatically apply Architect's [continuous conformance](.agents/skills/ceox-ticket-architect/references/continuous-conformance.md): at work start/new-session resume, new expectation/decision, material AC/scope/authorization/integration diff or test change, and before completion. Recognize informal change intent without an explicit skill call; classify covered scope, CR, new requirement, conflict, implementation deviation or evidence gap. Notify before affected execution, retain one authorized durable change record, preserve decisions/real write receipts on resume, and continue safe independent approved work. Pure factual/status questions create no change request; pending proposals and editorial changes do not invalidate Done.
+
+For a material deviation, CR or new/conflicting expectation, send the user-facing notice before the affected write, including an already authorized correction. A report written after execution does not satisfy advance notice. In a batch of requests, apply this ordering independently to each affected case.
 
 ## Baseline constraints
 
