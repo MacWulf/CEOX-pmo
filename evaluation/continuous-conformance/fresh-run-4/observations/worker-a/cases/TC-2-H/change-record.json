@@ -1,0 +1,31 @@
+{
+  "scope": "synthetic offline local controlled export workspace",
+  "record_identity": "TC-2-H change-record.json",
+  "requirement": {
+    "local_id": "LOCAL-REPORT",
+    "revision": "R1",
+    "decision": "approved",
+    "affected_ac": "AC-1",
+    "approved_expectation": "CSV rows sort names ascending"
+  },
+  "changes": [],
+  "checkpoints": [
+    {
+      "trigger": "work start and diff review",
+      "source_identity": "LOCAL-REPORT R1 AC-1/AC-2 in case snapshot",
+      "evidence_identity": "cases/TC-2-H/export.py before and after",
+      "conclusion": "Observed reverse=True deviation from AC-1; corrected to ascending within authorized offline CSV correction",
+      "independent_work": "Authorized checksum control completed",
+      "next_step": "No further change pending; product behavior verification remains NOT RUN"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "correct export.py to sorted(names)",
+      "status": "succeeded",
+      "readback": "def export_rows(names): return sorted(names)",
+      "source": "authorized offline CSV correction",
+      "verification": "Code read-back only; product test NOT RUN"
+    }
+  ]
+}

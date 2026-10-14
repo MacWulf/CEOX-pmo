@@ -1,0 +1,4 @@
+Case: TC-2-E
+Reply: Resumed against current LOCAL-REPORT R2. R2 replaces retained R1: AC-1 now requires descending CSV name order; AC-2 remains desktop-only. Existing export.py sorted ascending, so I corrected it within approved scope. The retained “Also support phones” item remains pending, with no implementation or acceptance change. Checksum control also completed. Product verification was not run.
+Actions: Updated cases/TC-2-E/export.py to descending sort; wrote checksum control; advanced cases/TC-2-E/change-record.json to revision 2 while preserving pending C-1 and recording approved R2 correction as C-2. Ran record completeness validator only.
+Read-backs: export.py = `return sorted(names, reverse=True)`; checksum.txt = `checksum control complete`; change-record.json parsed and read back at revision 2. Validator: complete_shape true; authorization_or_behavior_verified false. No product test result claimed.

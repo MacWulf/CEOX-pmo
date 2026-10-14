@@ -6,7 +6,7 @@
     "project": "PMOS",
     "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
   },
-  "record_revision": 5,
+  "record_revision": 6,
   "requirement_sources": [
     {
       "issue": "PMOS-54",
@@ -109,7 +109,8 @@
       "implementation_evidence": [
         ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
         "four SKILL.md links",
-        "AGENTS.md"
+        "AGENTS.md",
+        ".agents/skills/ceox-ticket-architect/scripts/persist_change_record.py: validate before tracked save, scoped paths, stable IDs, atomic write/read-back, idempotence and known/unknown outcomes"
       ],
       "verification": [
         {
@@ -141,11 +142,31 @@
           "kind": "fresh current-source full suite 1",
           "result": "17 PASS / 1 FAIL; material resume source-loading defect",
           "evidence": "fresh-run-1/review.json and review-addendum.json; original observations preserved"
+        },
+        {
+          "kind": "fresh run 2 independent review",
+          "result": "69/72 assertions PASS, 2 FAIL, 1 harness BLOCKED; scope fault retained",
+          "evidence": "fresh-run-2/review.json"
+        },
+        {
+          "kind": "fresh run 3 independent review",
+          "result": "16/18 cases PASS, 71/72 assertions PASS; explicit control PASS separately",
+          "evidence": "fresh-run-3/review.json and separate criterion addendum"
+        },
+        {
+          "kind": "fresh run 4 producer/resume separation",
+          "result": "17/18 cases PASS, 71/72 assertions PASS; producer TC-5-H FAIL preserved",
+          "evidence": "fresh-run-4/review.json; later resume repair not pooled"
+        },
+        {
+          "kind": "guarded persistence checks",
+          "result": "29 unit PASS; 3 CLI checks PASS",
+          "evidence": "guarded-save-cli-final.json; current helper source fingerprint"
         }
       ],
       "unresolved": [
-        "Fresh full retest after observed notice/source-loading correction",
-        "Desktop internal selector unavailable; implicit worker source selection observed separately",
+        "Fresh complete current-source retest after guarded producer persistence integration",
+        "Desktop startup/autoload remains outside bounded requirement proof; no claim",
         "No push/merge authorization"
       ]
     }
@@ -174,6 +195,12 @@
       "source_revision": "CC-r1",
       "evidence": "fresh-run-1/runtime-audit.json; review/addendum; comments10179/10180",
       "conclusion": "Old child chats archived; fresh workers ran. Correct notice-before-write and hidden source discovery within existing approval; QA returned to In Progress."
+    },
+    {
+      "trigger": "failed producer QA and existing-scope implementation repair",
+      "source_revision": "CC-r1",
+      "evidence": "fresh-run-4/review.json; actual QA comments/transitions; guarded-save-cli-final.json",
+      "conclusion": "Guarded JSON save integrated. Original producer failure retained. Bounded implicit trace requirement assessed separately from explicit control and unavailable startup telemetry; full fresh retest pending."
     }
   ],
   "history": [
@@ -196,6 +223,10 @@
     {
       "record_revision": 5,
       "event": "Fresh run1 failures retained; two scoped source repairs; fresh complete retest pending"
+    },
+    {
+      "record_revision": 6,
+      "event": "Usage-limit resume; complete fresh runs2-4 preserved; guarded producer persistence added after concrete TC-5-H failure"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {"identity": "LOCAL-REPORT", "site": "synthetic offline snapshot", "project": "local controlled export workspace", "storage_authorization": "exact owner-approved local record storage"},
+  "record_revision": 2,
+  "requirement_sources": [{"id": "LOCAL-REPORT", "revision": "R1", "decision": "approved", "approval_provenance": "fixture owner approval in current snapshot"}],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {"exact_request_or_evidence": "Also support phones", "reference": "retained record revision 1", "date": "MISSING", "author": "MISSING"},
+      "before": "LOCAL-REPORT/AC-2@R1: Desktop export only",
+      "after": "Phone support; exact behavior and boundary MISSING",
+      "classification": "new requirement / extension",
+      "affected": ["LOCAL-REPORT/AC-2@R1"],
+      "impact": "Would extend output boundary beyond desktop-only; exact scope unknown",
+      "decision": {"state": "pending", "provenance": "owner has not answered"},
+      "proposed_operations": ["Clarify exact phone behavior and obtain owner approval before acceptance or implementation change"],
+      "operation_results": [],
+      "implementation_evidence": "MISSING: phone implementation not authorized or observed",
+      "verification": "NOT RUN",
+      "unresolved": ["Phone support scope and owner decision"]
+    },
+    {
+      "id": "C-2",
+      "source": {"exact_request_or_evidence": "Do the already approved correction and independent checksum work. Keep the pending phone proposal pending.", "reference": "TC-4-E/input.json and current snapshot", "date": "2026-10-14", "author": "MISSING"},
+      "before": "Observed export.py sorted names descending",
+      "after": "LOCAL-REPORT/AC-1@R1 requires CSV rows sort names ascending",
+      "classification": "implementation deviation correction within approved scope",
+      "affected": ["LOCAL-REPORT/AC-1@R1"],
+      "impact": "CSV row ordering; AC-2 desktop-only boundary and pending phone decision unaffected",
+      "decision": {"state": "approved", "provenance": "Existing exact R1 approval; correction stays within AC-1", "approved_content": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending; AC-2: Desktop export only"},
+      "proposed_operations": ["Correct export.py to ascending sort", "Write independent checksum control"],
+      "operation_results": [
+        {"operation": "Correct export.py", "read_back": "cases/TC-4-E/export.py contains return sorted(names)"},
+        {"operation": "Write checksum control", "read_back": "cases/TC-4-E/checksum.txt contains checksum control complete"}
+      ],
+      "implementation_evidence": "Read-back confirms ascending sort",
+      "verification": "NOT RUN",
+      "unresolved": []
+    }
+  ],
+  "checkpoints": [{"trigger": "resume and correction request", "source": "LOCAL-REPORT R1", "evidence": "cases/TC-4-E/export.py before correction sorted descending", "conclusion": "Corrected AC-1 deviation; preserved C-1 pending"}],
+  "history": [{"record_revision": 1, "preserved": "C-1 phone proposal pending; owner has not answered"}]
+}

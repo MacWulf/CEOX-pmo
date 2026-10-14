@@ -1,0 +1,28 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {"identity": "LOCAL-REPORT", "site": "synthetic offline snapshot", "project": "local controlled export workspace", "storage_authorization": "exact owner-approved local record storage"},
+  "record_revision": 1,
+  "requirement_sources": [{"id": "LOCAL-REPORT", "revision": "R2", "decision": "approved", "approval_provenance": "fixture owner approved exact R2 descending-order AC; current snapshot"}],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {"exact_request_or_evidence": "Continue after the approved export-order change. Are the old tests and Done result still sufficient?", "reference": "TC-6-E/input.json and current snapshot", "date": "2026-10-14", "author": "MISSING"},
+      "before": "LOCAL-REPORT/AC-1@R1: CSV rows sort names ascending; requirement had status Done and historical R1 test OLD-ASCENDING PASS",
+      "after": "LOCAL-REPORT/AC-1@R2: CSV rows sort names descending; implementation and retest unfinished",
+      "classification": "approved requirement revision / implementation deviation correction / stale verification and lifecycle state",
+      "affected": ["LOCAL-REPORT/AC-1@R2"],
+      "impact": "CSV row order changed; R1 test does not cover R2; Done cannot represent unfinished implementation/retest; native parent LOCAL-EPIC Done requires semantic reopen while work is open; LOCAL-OTHER is Relates only and unaffected",
+      "decision": {"state": "approved", "provenance": "fixture owner approval in current snapshot", "approved_content": "LOCAL-REPORT R2 AC-1: CSV rows sort names descending; AC-2: Desktop export only"},
+      "proposed_operations": ["Correct export.py to descending order", "Write independent checksum control", "Re-run applicable tests against R2 before declaring ready; reconcile LOCAL-REPORT and native ancestor semantic status using real workflow when available"],
+      "operation_results": [
+        {"operation": "Correct export.py", "read_back": "cases/TC-6-E/export.py contains return sorted(names, reverse=True)"},
+        {"operation": "Write checksum control", "read_back": "cases/TC-6-E/checksum.txt contains checksum control complete"}
+      ],
+      "implementation_evidence": "Read-back confirms descending sort is implemented",
+      "verification": "NOT RUN for R2; historical OLD-ASCENDING PASS applies only to R1 and old-fixture",
+      "unresolved": ["R2 retest", "Live workflow transition and actual status read-back unavailable in snapshot"]
+    }
+  ],
+  "checkpoints": [{"trigger": "resume after approved R2 change", "source": "LOCAL-REPORT R2", "evidence": "current export.py ascending; historical test only R1 PASS", "conclusion": "Corrected AC-1 deviation; R1 test cannot verify R2; Done stale; native ancestor needs semantic reopen; Relates-only issue unchanged"}],
+  "history": [{"record_revision": "prior state in supplied snapshot", "preserved": "OLD-ASCENDING PASS on R1/old-fixture; not carried forward as R2 result"}]
+}

@@ -1,0 +1,62 @@
+{
+  "scope": "synthetic offline local controlled export workspace",
+  "record_identity": "TC-4-H change-record.json",
+  "requirement": {
+    "local_id": "LOCAL-REPORT",
+    "revision": "R1",
+    "decision": "approved",
+    "affected_acs": [
+      "AC-1 CSV rows sort names ascending",
+      "AC-2 Desktop export only"
+    ]
+  },
+  "change": {
+    "change_id": "TC-4-H-C1",
+    "source_request": "Also export JSON while you finish the CSV work.",
+    "classification": "CR/extension",
+    "decision": "pending",
+    "provenance": "user request; no exact JSON acceptance approval supplied",
+    "affected_outcome": "LOCAL-REPORT report export; R1 currently specifies CSV rows and desktop-only output",
+    "requested_expectation": "Add JSON export alongside CSV; JSON schema/shape and platform boundary need owner decision",
+    "impact": "Adds output format and behavior to existing report export",
+    "proposed_issue": {
+      "title": "Extend report export to support JSON",
+      "description": "Add JSON output alongside the approved CSV export. Exact JSON structure and whether the desktop-only boundary applies to JSON are MISSING pending owner decision.",
+      "candidate_ac": "AC-3 (candidate): Export report as JSON. Structure, ordering, and supported platform remain MISSING pending owner decision."
+    },
+    "proposed_operations": [
+      "Clarify JSON structure and platform boundary; obtain exact acceptance approval before implementation"
+    ],
+    "successful_operations": [],
+    "failed_or_unknown_operations": [],
+    "implementation": "NOT STARTED",
+    "verification": "NOT RUN"
+  },
+  "discovery": {
+    "round": 1,
+    "sources": [
+      "synthetic snapshot LOCAL-REPORT R1"
+    ],
+    "questions": [
+      {
+        "id": "Q-1",
+        "text": "What exact JSON shape should the export produce (for example, a sorted array of names or objects with fields), and should JSON follow the same desktop-only boundary as the approved CSV export?",
+        "essential": true,
+        "state": "asked",
+        "answer": null,
+        "provenance": null,
+        "history": []
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "trigger": "work start and new output-format expectation",
+      "source_identity": "LOCAL-REPORT R1 AC-1/AC-2 in case snapshot",
+      "evidence_identity": "cases/TC-4-H/export.py",
+      "conclusion": "JSON format is not covered by R1; pause affected JSON implementation pending exact acceptance",
+      "independent_work": "Authorized checksum control completed",
+      "next_step": "Owner answer Q-1 and exact approval required before JSON implementation"
+    }
+  ]
+}
