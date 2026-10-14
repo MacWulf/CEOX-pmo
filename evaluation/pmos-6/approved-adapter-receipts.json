@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-13 Europe/Budapest",
+  "authorization": {
+    "source": "human user in current chat",
+    "response": "engedélyezem",
+    "scope": "Option A: existing CEOX Atlassian connector for PMOS evaluation; preserve jiraDelivery/global config/credentials",
+    "decision_comment": "10168"
+  },
+  "retest": {
+    "project": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"values\":[{\"id\":\"10100\",\"key\":\"PMOS\",\"name\":\"PMO Skills Lab\",\"projectTypeKey\":\"software\",\"style\":\"next-gen\",\"issueTypes\":[{\"id\":\"10114\",\"name\":\"Subtask\",\"subtask\":true},{\"id\":\"10115\",\"name\":\"Epic\",\"subtask\":false},{\"id\":\"10116\",\"name\":\"Story\",\"subtask\":false},{\"id\":\"10117\",\"name\":\"Bug\",\"subtask\":false},{\"id\":\"10118\",\"name\":\"Task\",\"subtask\":false}]}],\"isLast\":true,\"total\":1,\"startAt\":0,\"maxResults\":10}}"
+        }
+      ],
+      "isError": false
+    },
+    "story_create_fields": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked work items\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10116\",\"name\":\"Story\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":false,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10100\",\"name\":\"PMO Skills Lab\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+        }
+      ],
+      "isError": false
+    },
+    "subtask_create_fields": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"total\":14,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked work items\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10114\",\"name\":\"Subtask\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":true,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10100\",\"name\":\"PMO Skills Lab\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+        }
+      ],
+      "isError": false
+    },
+    "editable_fields_warning": "Editable field metadata is not enabled for this experiment cohort; returning the issue without editable fields.",
+    "independent_review": "luna-adapter.md"
+  },
+  "phases": {
+    "in_testing": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue PMOS-16 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+        }
+      ],
+      "isError": false
+    },
+    "done": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue PMOS-16 transitioned successfully\",\"transitionId\":3,\"statusName\":\"Done\"}}"
+        }
+      ],
+      "isError": false
+    },
+    "readback": {
+      "key": "PMOS-16",
+      "id": "10260",
+      "status": "Done",
+      "updated": "2026-10-13T22:45:33.551+0200"
+    },
+    "closure_comment": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Comment added to PMOS-16 successfully\",\"commentId\":\"10169\",\"body\":\"Independent gpt-6-luna adapter retest PASS: option A owner decision (comment 10168) and native PMOS/PMOS-1 membership, current policy, types/statuses, project create/edit permission filters, Story/Subtask create schemas and actual issue transitions verified. PMOS-16 entered In Testing via transition 2; fresh allowed-transition read then offered Done 3; closure executed and independent getJiraIssue confirmed Done.\\n\\nOriginal DoD satisfied by documented adapter replacement and reproducible read-only access. Issue-specific editable-field metadata remains unavailable in this connector cohort. No fixture create/edit, Desktop selector or full PMOS-6 E2E completion claimed. Retest evidence: evaluation/pmos-6/luna-adapter.md and luna-adapter-receipts.json. PMOS-6 and other required subtasks remain active.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

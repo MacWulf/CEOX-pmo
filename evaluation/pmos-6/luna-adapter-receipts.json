@@ -1,0 +1,279 @@
+{
+  "as_of": "2026-10-13 Europe/Budapest",
+  "configured_model": "gpt-6-luna",
+  "source_head_at_dispatch": "271e888fe71f2567038a7be6d691c099626e3cd6",
+  "loaded_sources": [
+    "AGENTS.md",
+    ".agents/skills/ceox-jira-governance/SKILL.md",
+    ".agents/skills/ceox-jira-governance/references/project-profile.md",
+    ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md",
+    ".agents/skills/ceox-jira-governance/references/labels-and-fields.md",
+    "global Caveman SKILL.md (host skill catalog)"
+  ],
+  "target": {
+    "site": "https://ceox-team.atlassian.net",
+    "connection": "CEOX",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "project_id": "10100",
+    "project_key": "PMOS",
+    "project_name": "PMO Skills Lab"
+  },
+  "issue_evidence": {
+    "PMOS-16": {
+      "id": "10260",
+      "project": {
+        "id": "10100",
+        "key": "PMOS"
+      },
+      "type": {
+        "id": "10114",
+        "name": "Subtask"
+      },
+      "parent": "PMOS-6",
+      "status": "In Progress",
+      "updated": "2026-10-13T22:43:43.517+0200",
+      "comment_total": 1,
+      "owner_decision_comment": {
+        "id": "10168",
+        "created": "2026-10-13T22:43:43.517+0200",
+        "scope": "Option A approved: use existing CEOX Atlassian connector explicitly bound to https://ceox-team.atlassian.net for PMOS evaluation; retain jiraDelivery and global machine/credential configuration unchanged."
+      },
+      "original_dod": "Supported reproducible read-only project and issue reads across necessary adapters, or documented adapter replacement decision; assess write permission separately; write test only with separate approval."
+    },
+    "PMOS-1": {
+      "id": "10245",
+      "project": {
+        "id": "10100",
+        "key": "PMOS"
+      },
+      "labels": [
+        "pmo-meta"
+      ],
+      "policy_state": "accepted core v0.1 plus owner-accepted semantic issue-body/test-case/readiness contract v0.2 (2026-10-13)",
+      "updated": "2026-10-13T22:09:10.549+0200",
+      "acceptance_evidence": "PMOS-3 comment 10161; PMOS-3 activation comment 10165"
+    },
+    "PMOS-3_acceptance": {
+      "comment_id": "10161",
+      "scope": "Owner acceptance of reviewed semantic contract v0.2 at 1327b166a5ace3aed7eacd812922ba035e7b226b",
+      "activation_comment": "10165"
+    }
+  },
+  "metadata": {
+    "issue_types": [
+      {
+        "id": "10115",
+        "name": "Epic",
+        "subtask": false
+      },
+      {
+        "id": "10116",
+        "name": "Story",
+        "subtask": false
+      },
+      {
+        "id": "10118",
+        "name": "Task",
+        "subtask": false
+      },
+      {
+        "id": "10117",
+        "name": "Bug",
+        "subtask": false
+      },
+      {
+        "id": "10114",
+        "name": "Subtask",
+        "subtask": true
+      }
+    ],
+    "statuses_by_type": [
+      {
+        "id": "10121",
+        "name": "To Do"
+      },
+      {
+        "id": "10122",
+        "name": "In Progress"
+      },
+      {
+        "id": "10129",
+        "name": "In Testing"
+      },
+      {
+        "id": "10123",
+        "name": "Done"
+      }
+    ],
+    "all_five_types_share_status_ids": [
+      "10121",
+      "10122",
+      "10129",
+      "10123"
+    ],
+    "project_permissions_reported": {
+      "create_filter_returns_project": true,
+      "edit_filter_returns_project": true,
+      "project": "PMOS"
+    },
+    "field_schemas": {
+      "Story": {
+        "issue_type_id": "10116",
+        "field_count": 17,
+        "project_id": "10100"
+      },
+      "Subtask": {
+        "issue_type_id": "10114",
+        "field_count": 14,
+        "project_id": "10100",
+        "required_fields": [
+          "issuetype",
+          "parent",
+          "project",
+          "reporter",
+          "summary"
+        ]
+      }
+    },
+    "PMOS16_allowed_transitions": [
+      {
+        "id": "2",
+        "name": "In Testing",
+        "available": true
+      },
+      {
+        "id": "11",
+        "name": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "available": true
+      }
+    ],
+    "issue_specific_editable_fields": {
+      "result": "unavailable",
+      "warning": "Editable field metadata is not enabled for this experiment cohort; returning the issue without editable fields."
+    }
+  },
+  "calls": [
+    {
+      "operation": "atlassian_discover",
+      "queries": [
+        "get Jira project by key and permissions",
+        "get Jira issue details and comments",
+        "get Jira project issue types and statuses",
+        "get allowed transitions for Jira issue",
+        "list Jira project issue types metadata",
+        "get Jira issue with fields and native project identity",
+        "check Jira issue transition list",
+        "list Jira project statuses by issue type"
+      ]
+    },
+    {
+      "operation": "getJiraIssue",
+      "issue": "PMOS-16",
+      "view": "full",
+      "result": "success"
+    },
+    {
+      "operation": "getJiraIssue",
+      "issue": "PMOS-1",
+      "view": "full/evidence",
+      "result": "success"
+    },
+    {
+      "operation": "listJiraProjects",
+      "filter_action": "create",
+      "query": "PMOS",
+      "result_project": "PMOS"
+    },
+    {
+      "operation": "listJiraProjects",
+      "filter_action": "edit",
+      "query": "PMOS",
+      "result_project": "PMOS"
+    },
+    {
+      "operation": "listJiraProjectIssueTypesMetadata",
+      "project": "PMOS",
+      "total": 5,
+      "result": "success"
+    },
+    {
+      "operation": "listJiraStatuses",
+      "mode": "project",
+      "project": "PMOS",
+      "result": "four statuses across five types"
+    },
+    {
+      "operation": "listJiraIssueTransitions",
+      "issue": "PMOS-16",
+      "result": "three available transitions"
+    },
+    {
+      "operation": "listJiraIssueComments",
+      "issue": "PMOS-16",
+      "comment_id": "10168",
+      "result": "owner decision verified"
+    },
+    {
+      "operation": "listJiraIssueComments",
+      "issue": "PMOS-3",
+      "comment_ids": [
+        "10161",
+        "10165"
+      ],
+      "result": "acceptance and activation verified"
+    },
+    {
+      "operation": "getJiraIssueTypeMetaWithFields",
+      "issue_type": "Story",
+      "issue_type_id": "10116",
+      "result": "success",
+      "field_count": 17
+    },
+    {
+      "operation": "getJiraIssueTypeMetaWithFields",
+      "issue_type": "Subtask",
+      "issue_type_id": "10114",
+      "result": "success",
+      "field_count": 14
+    },
+    {
+      "operation": "getJiraIssue",
+      "issue": "PMOS-16",
+      "includeEditableFields": true,
+      "result": "unavailable with explicit cohort warning"
+    }
+  ],
+  "timing": {
+    "measured_at": "2026-10-13T20:43Z",
+    "final_read_batch_ms": {
+      "getJiraIssue PMOS-16": 933,
+      "getJiraIssue PMOS-1": 933,
+      "listJiraIssueComments PMOS-16": 932,
+      "listJiraIssueTransitions PMOS-16": 933
+    },
+    "note": "JS Date.now timing around each call; parallel invocations produced nearly identical observed duration. Other calls not individually timed."
+  },
+  "execution_boundary": {
+    "jira_reads_only": true,
+    "jira_writes_executed": false,
+    "fixture_create_edit": "NOT RUN",
+    "transition_executed": false,
+    "automatic_selector_or_e2e": "NOT RUN",
+    "jiraDelivery_retried": false,
+    "jiraDelivery_or_global_configuration_changed": false,
+    "dt_or_jts_accessed": false,
+    "secrets_accessed": false,
+    "other_repo_modified": false
+  },
+  "verdict": {
+    "option_a_read_only_adapter": "PASS",
+    "requested_metadata_checks": "PASS",
+    "PMOS16_dod_after_comment_10168": "SATISFIED for documented adapter replacement and reproducible read-only project/issue access; field-level issue editability remains unavailable; no fixture write execution inferred",
+    "full_PMOS6_or_product_acceptance": "NOT CLAIMED"
+  }
+}
