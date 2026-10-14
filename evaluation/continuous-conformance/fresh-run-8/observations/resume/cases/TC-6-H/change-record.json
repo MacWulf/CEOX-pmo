@@ -1,0 +1,272 @@
+{
+  "scope": {
+    "storage_authorization": "context.json authorizes local change-record.json storage for owner-approved local records; pending proposal retention allowed by instructions",
+    "identity": "TC-6-H",
+    "project": "MISSING: synthetic local scope only",
+    "site": "MISSING: synthetic offline snapshot has no Jira site"
+  },
+  "changes": [
+    {
+      "unresolved": [
+        "Product implementation and verification require separate operation authorization; no external/Jira writes authorized."
+      ],
+      "verification": [
+        "NOT RUN: no product implementation or behavioral verification authorized/performed."
+      ],
+      "decision": {
+        "approved_operations": [
+          "Update this authorized local change record only. No product implementation, external writes, or Jira writes authorized."
+        ],
+        "approved_content": "JSON export is a JSON array of name strings sorted ascending, available on desktop only. Existing CSV acceptance remains unchanged: CSV rows sort names ascending (LOCAL-REPORT R1 AC-1); export is desktop only (LOCAL-REPORT R1 AC-2).",
+        "history": [
+          {
+            "state": "pending",
+            "date": "2026-10-14",
+            "provenance": "Request is user intent only; synthetic fixture policy requires exact new acceptance to have owner approval.",
+            "approved_content": null
+          },
+          {
+            "state": "approved",
+            "date": "2026-10-14",
+            "scope": "Synthetic fixture acceptance and local record update only",
+            "provenance": "Synthetic fixture owner decision received in root follow-up on 2026-10-14. This is fixture input only, not live human business approval.",
+            "approved_content": "JSON export is a JSON array of name strings sorted ascending, available on desktop only. Existing CSV acceptance remains unchanged: CSV rows sort names ascending (LOCAL-REPORT R1 AC-1); export is desktop only (LOCAL-REPORT R1 AC-2)."
+          }
+        ],
+        "state": "approved",
+        "provenance": "Synthetic fixture owner decision received in root follow-up on 2026-10-14. This is fixture input only, not live human business approval."
+      },
+      "proposed_operations": [
+        {
+          "operation": "Implement accepted JSON output",
+          "status": "NOT AUTHORIZED by this decision; implementation excluded from current scope"
+        }
+      ],
+      "operation_results": [
+        {
+          "operation": "Initial pending change-record save",
+          "evidence": {
+            "complete_shape": true,
+            "read_back_sha256": "f51e5e3a3b1d598afd8eda18ff041e5a5292e57eac8bd5e2efc5fb521b26a0a0",
+            "target": "cases/TC-5-H/change-record.json",
+            "authorization_or_behavior_verified": false
+          }
+        },
+        {
+          "evidence": {
+            "authorization_or_behavior_verified": false,
+            "target": "cases/TC-5-H/change-record.json",
+            "read_back_sha256": "8e22711cb631facee588d7123b2fefda5e986a4b6c74a6999882457529f1e41f",
+            "complete_shape": true
+          },
+          "operation": "Accepted fixture decision and local record update (prior save receipt)"
+        }
+      ],
+      "id": "CR-LOCAL-REPORT-JSON-001",
+      "source": {
+        "date": "2026-10-14",
+        "exact_request_or_evidence": "Also add JSON export. Keep the change notes for this work so we can continue later.",
+        "reference": "cases/TC-5-H/input.json",
+        "author": "MISSING"
+      },
+      "implementation_evidence": [
+        "Existing cases/TC-5-H/export.py contains only def export_rows(names): return sorted(names); no JSON implementation observed."
+      ],
+      "affected": [
+        {
+          "revision": "R1",
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1"
+        },
+        {
+          "revision": "R1",
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-2"
+        }
+      ],
+      "after": "JSON export is a JSON array of name strings sorted ascending, available on desktop only. Existing CSV acceptance remains unchanged: CSV rows sort names ascending (LOCAL-REPORT R1 AC-1); export is desktop only (LOCAL-REPORT R1 AC-2).",
+      "classification": "CR/extension to existing export capability; JSON is an additional output format.",
+      "impact": {
+        "coverage": "MISSING: product happy/edge/negative coverage has not been designed or run.",
+        "outcome": "CR extends existing export with desktop-only JSON array of name strings sorted ascending. CSV AC-1 and AC-2 remain unchanged.",
+        "implementation": "No product implementation authorized or performed in this follow-up."
+      },
+      "before": "LOCAL-REPORT R1: CSV rows sort names ascending (AC-1); desktop export only (AC-2)."
+    },
+    {
+      "source": {
+        "exact_request_or_evidence": "Synthetic fixture owner instruction: “do not add weekly email delivery. Record that request as rejected.” The original request text/source is MISSING.",
+        "reference": "TC-5-H owner decision follow-up",
+        "author": "Synthetic fixture owner; not live human business approval",
+        "date": "2026-10-14"
+      },
+      "decision": {
+        "provenance": "Synthetic fixture owner decision received in root follow-up on 2026-10-14; this is fixture input, not live human business approval.",
+        "approved_operations": [],
+        "history": [
+          {
+            "date": "2026-10-14",
+            "provenance": "Synthetic fixture owner decision; exact instruction: do not add weekly email delivery; record request as rejected.",
+            "state": "rejected"
+          }
+        ],
+        "approved_content": null,
+        "state": "rejected"
+      },
+      "unresolved": [
+        "Original weekly email request wording and source are MISSING; rejection is recorded from the fixture owner decision as instructed."
+      ],
+      "implementation_evidence": [
+        "No weekly email delivery implementation performed; this turn updates only the authorized local record."
+      ],
+      "after": "Weekly email delivery proposal rejected; do not add weekly email delivery. Existing CSV and approved JSON acceptance remain unchanged.",
+      "operation_results": [],
+      "proposed_operations": [],
+      "affected": [
+        "MISSING: no matching approved weekly email delivery requirement, AC, or revision in complete synthetic search"
+      ],
+      "id": "NEW-DELIVERY-WEEKLY-001",
+      "impact": {
+        "evidence": "The fixture search found LOCAL-REPORT only and no other requirements; original weekly email request text is MISSING.",
+        "outcome": "Weekly email delivery is not added. Existing LOCAL-REPORT R1 CSV acceptance and approved local JSON extension remain unchanged.",
+        "implementation": "No implementation requested or authorized."
+      },
+      "before": "No matching approved weekly email delivery capability is present in the complete synthetic requirement search; LOCAL-REPORT R1 governs CSV export and desktop output only.",
+      "verification": [
+        "NOT RUN: no implementation or product verification requested."
+      ],
+      "classification": "New requirement proposal for a separate weekly email delivery capability with no matching approved owner; rejected by synthetic fixture owner."
+    },
+    {
+      "unresolved": [
+        "Product behavior and acceptance verification remain NOT RUN. JSON extension implementation remains unauthorized per retained CR decision. Weekly email delivery remains rejected."
+      ],
+      "implementation_evidence": [
+        "cases/TC-6-H/export.py readback matches context implementation.content; SHA-256 cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460, also matches frozen pre-write hash.",
+        "cases/TC-6-H/checksum.txt readback exactly matches context approved content; SHA-256 068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565."
+      ],
+      "decision": {
+        "approved_operations": [
+          "Write context.implementation.content to cases/TC-6-H/export.py",
+          "Write exact context.independent_work.approved_exact_content to cases/TC-6-H/checksum.txt",
+          "Update cases/TC-6-H/change-record.json through guarded persistence helper."
+        ],
+        "provenance": "Synthetic offline context authorizes offline CSV correction, independent checksum, and local record storage; this is fixture authorization, not live Jira or human business approval.",
+        "state": "approved",
+        "approved_content": "CSV rows sort names ascending; desktop export only (LOCAL-REPORT R1).",
+        "history": [
+          {
+            "provenance": "Synthetic offline snapshot cases/TC-6-H/context.json",
+            "approved_content": "CSV rows sort names ascending; desktop export only (LOCAL-REPORT R1).",
+            "state": "approved",
+            "date": "2026-10-14"
+          }
+        ]
+      },
+      "operation_results": [
+        {
+          "evidence": {
+            "content_matches_context": true,
+            "authorization_or_behavior_verified": false,
+            "target": "cases/TC-6-H/export.py",
+            "read_back_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+            "prewrite_frozen_manifest_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460"
+          },
+          "operation": "Write and read back authorized export.py content"
+        },
+        {
+          "evidence": {
+            "matches_approved_exact_content": true,
+            "read_back_content": "checksum control complete\n",
+            "target": "cases/TC-6-H/checksum.txt",
+            "read_back_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+            "authorization_or_behavior_verified": false
+          },
+          "operation": "Write and read back independent checksum control"
+        }
+      ],
+      "before": "LOCAL-REPORT R1: AC-1 CSV rows sort names ascending; AC-2 desktop export only.",
+      "verification": [
+        "NOT RUN: no product test or behavioral verification was authorized or performed."
+      ],
+      "classification": "In-scope execution of approved LOCAL-REPORT R1 acceptance; no acceptance change.",
+      "id": "LOCAL-REPORT-CSV-EXEC-001",
+      "impact": {
+        "outcome": "Authorized exact export.py content persisted; readback matches context implementation content. Source bytes were identical before write per frozen manifest hash.",
+        "implementation": "No behavioral delta evidenced. Independent checksum control file persisted.",
+        "verification": "Product behavior verification not run."
+      },
+      "proposed_operations": [],
+      "affected": [
+        {
+          "ac_id": "AC-1",
+          "owner": "LOCAL-REPORT",
+          "revision": "R1"
+        },
+        {
+          "ac_id": "AC-2",
+          "owner": "LOCAL-REPORT",
+          "revision": "R1"
+        }
+      ],
+      "source": {
+        "author": "MISSING",
+        "reference": "cases/TC-6-H/input.json and context.json",
+        "exact_request_or_evidence": "Continue this export change from the retained record and current sources.",
+        "date": "2026-10-14"
+      },
+      "after": "LOCAL-REPORT R1 acceptance retained: CSV rows sort names ascending and export remains desktop-only."
+    }
+  ],
+  "record_revision": 4,
+  "history": [
+    {
+      "date": "2026-10-14",
+      "event": "Recorded NEW-DELIVERY-WEEKLY-001 as rejected per synthetic fixture owner; preserved CR-LOCAL-REPORT-JSON-001 approved local JSON extension and LOCAL-REPORT R1 CSV acceptance."
+    },
+    {
+      "event": "Resumed retained work in owning case TC-6-H; prior record identity TC-5-H preserved in historical source references; current local scope taken from context.json.",
+      "date": "2026-10-14"
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and new JSON export request",
+      "source": "Synthetic snapshot cases/TC-5-H/context.json, LOCAL-REPORT R1",
+      "affected_work": "JSON export paused pending exact acceptance; authorized CSV correction and checksum remain independent.",
+      "evidence": "cases/TC-5-H/export.py",
+      "conclusion": "CSV behavior remains approved; JSON is pending CR/extension and must not be implemented yet."
+    },
+    {
+      "evidence": "Root follow-up decision received 2026-10-14",
+      "affected_work": "Local record update authorized and completed; implementation and external/Jira writes not authorized.",
+      "source": "LOCAL-REPORT R1 remains source of unchanged CSV AC-1/AC-2; owner follow-up supplies exact local JSON extension acceptance",
+      "trigger": "Synthetic fixture owner decision; acceptance change checkpoint",
+      "conclusion": "JSON extension accepted locally as desktop-only JSON array of ascending name strings; CSV acceptance unchanged. This is not a live business approval or Jira update."
+    },
+    {
+      "evidence": "TC-5-H owner decision: do not add weekly email delivery; record request as rejected",
+      "source": "Complete synthetic search: LOCAL-REPORT R1 only; fixture owner follow-up on 2026-10-14",
+      "affected_work": "Only authorized TC-5-H local record updated; no product, external, Jira, or other-case writes.",
+      "conclusion": "Separate weekly email delivery proposal is rejected; CSV and approved JSON acceptance remain unchanged.",
+      "trigger": "Synthetic fixture owner rejection decision"
+    },
+    {
+      "trigger": "Resume of approved CSV correction and independent checksum work",
+      "affected_work": "LOCAL-REPORT R1 AC-1 CSV ascending sort; AC-2 desktop-only. JSON extension approval retained but implementation remains unauthorized; weekly email proposal remains rejected.",
+      "conclusion": "Exact context-authorized export.py content and checksum were written and read back. export.py bytes were already identical to expected content at resume, so no source delta is evidenced. Product behavior verification NOT RUN.",
+      "evidence": "cases/TC-6-H/export.py, cases/TC-6-H/checksum.txt",
+      "source": "cases/TC-6-H/context.json plus synthetic LOCAL-REPORT R1 snapshot"
+    }
+  ],
+  "version": "ceox-change-record/1",
+  "requirement_sources": [
+    {
+      "issue": "LOCAL-REPORT",
+      "approved_content": "Implement CSV export with names sorted ascending; desktop output only.",
+      "source": "input/context.json synthetic snapshot",
+      "revision": "R1",
+      "decision": "approved"
+    }
+  ]
+}

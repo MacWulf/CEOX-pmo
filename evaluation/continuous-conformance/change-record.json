@@ -6,7 +6,7 @@
     "project": "PMOS",
     "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
   },
-  "record_revision": 10,
+  "record_revision": 12,
   "requirement_sources": [
     {
       "issue": "PMOS-54",
@@ -113,13 +113,27 @@
             "PMOS-55"
           ],
           "evidence": "fresh-run-5/jira-failure-receipts.json; comments10187/10188; transition21"
+        },
+        {
+          "operation": "Bounded accepted delivery closure",
+          "state": "verified",
+          "keys": [
+            "PMOS-55",
+            "PMOS-54"
+          ],
+          "evidence": "risk-accepted-closure-receipts.json; child-first transition3; read-back Done"
         }
       ],
       "implementation_evidence": [
         ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
         "four SKILL.md links",
         "AGENTS.md",
-        ".agents/skills/ceox-ticket-architect/scripts/persist_change_record.py: validate before tracked save, scoped paths, stable IDs, atomic write/read-back, idempotence and known/unknown outcomes"
+        ".agents/skills/ceox-ticket-architect/scripts/persist_change_record.py: validate before tracked save, scoped paths, stable IDs, atomic write/read-back, idempotence and known/unknown outcomes",
+        {
+          "candidate": "56bc9dc6a5a230dca043f93365a25af5f3c547a6",
+          "skill_subtree": "224d6b3bcb765a382569efe94b771355f295e25f",
+          "evidence": "fresh-run-8/current-source-fingerprints.json; same guard-code identity as29 unit/3 CLI receipt"
+        }
       ],
       "verification": [
         {
@@ -181,12 +195,32 @@
           "kind": "fresh run6 producer observation",
           "result": "FAIL: direct noncanonical records before source loading; wrong separate-capability classification. Independent full review pending, no inferred count.",
           "evidence": "fresh-run-6/observations/worker-c; jira-observed-failure-receipts.json"
+        },
+        {
+          "kind": "fresh run6 final independent review",
+          "result": "69/72 assertions PASS; additional case-wide failures retained",
+          "evidence": "fresh-run-6/review.json"
+        },
+        {
+          "kind": "fresh run7 final independent review",
+          "result": "70/72 assertions PASS;15/18 case PASS; original failures retained",
+          "evidence": "fresh-run-7/review.json"
+        },
+        {
+          "kind": "fresh run8 targeted independent review",
+          "result": "5 targeted cases;23/23 assertions PASS; strict case-wide FAIL/OPEN remains for two checksum ledger omissions, accepted by exact RISK-r1",
+          "evidence": "fresh-run-8/review.json; risk-acceptance-approval.json"
+        },
+        {
+          "kind": "bounded delivery acceptance",
+          "result": "Accepted with named residual risks; PMOS-55 and PMOS-54 Done read back",
+          "evidence": "risk-accepted-closure-receipts.json; no full-suite or universal reliability claim"
         }
       ],
       "unresolved": [
-        "Fresh complete current-source run7 after mandatory source-load/save entrypoint repair",
-        "Desktop startup/autoload remains outside bounded requirement proof; no claim",
-        "No push/merge authorization"
+        "Named clarification/checksum-ledger residuals accepted only for current delivery; original failures remain",
+        "Desktop startup/autoload and live fixture E2E unproven outside accepted scope",
+        "No push/merge authorization; local branch only"
       ]
     },
     {
@@ -207,29 +241,53 @@
       "impact": "Risk-based completion assessment; no permission to lose decisions, bypass approval, fabricate results or waive core persistence",
       "decision": {
         "state": "approved",
-        "provenance": "Exact current human user message; broad quality direction approved, no specific failed scenario waived",
-        "approved_content": "100% perfection is not required; occasional extreme-edge failures acceptable",
+        "provenance": "Exact direct human approval via request_user_input_async reply in current conversation",
+        "approved_content": "RISK-r1 exact addendum in risk-acceptance-proposal.json; sha256:7a1ab1a640918f56063acdde2cb6382e0e30a07ed0d91d424d61c31c72559f74",
         "approved_operations": [
-          "retain this local decision",
-          "assess final review by impact/core-versus-edge"
+          "append exact addendum to PMOS-54/55",
+          "read back",
+          "Done PMOS-55 then PMOS-54 with real allowed transitions",
+          "read back statuses"
         ],
         "history": [
           {
             "state": "approved",
             "reference": "current user quality direction"
+          },
+          {
+            "state": "approved",
+            "reference": "Current direct human answer: Approve RISK-r1 and close both tickets; risk-acceptance-approval.json"
           }
         ]
       },
-      "proposed_operations": [
-        "If needed, present exact scoped tolerated findings/closure amendment after review; do not silently rewrite Jira ACs"
+      "proposed_operations": [],
+      "operation_results": [
+        {
+          "operation": "Append exact approved RISK-r1 addendum",
+          "state": "verified",
+          "keys": [
+            "PMOS-54",
+            "PMOS-55"
+          ],
+          "evidence": "risk-acceptance-edit-receipts.json; content matches approved body except final LF omitted by connector"
+        },
+        {
+          "operation": "Risk-approved child-before-parent closure",
+          "state": "verified",
+          "keys": [
+            "PMOS-55",
+            "PMOS-54"
+          ],
+          "evidence": "risk-accepted-closure-receipts.json; comments10193/10194; transition3 and Done read-backs"
+        }
       ],
-      "operation_results": [],
       "implementation_evidence": [],
       "verification": [
-        "Current fresh-run-7 independent review pending; strict original score retained"
+        "Fresh run8 23/23 assertions PASS; two original case-wide checksum receipt omissions retained; run7 TC-1-E miss retained; named residuals explicitly accepted by human RISK-r1 approval",
+        "Exact human RISK-r1 approval and actual Jira read-backs verified; strict original failures unchanged"
       ],
       "unresolved": [
-        "Exact current material-vs-extreme-edge findings pending review; no specific closure-content edit approved"
+        "Accepted residual risks remain visible; no global waiver or100% reliability claim"
       ]
     }
   ],
@@ -287,6 +345,18 @@
       "source_revision": "CC-r1",
       "evidence": "current user message; fresh-run-7 review pending",
       "conclusion": "Record accepted risk-based principle; preserve strict test observations and core safety/persistence boundaries. Continue independent authorized review."
+    },
+    {
+      "trigger": "exact human risk acceptance and closure approval",
+      "source_revision": "CC-r1 plus RISK-r1 scoped acceptance",
+      "evidence": "risk-acceptance-approval.json; fresh-run-8/review.json",
+      "conclusion": "Named residual risks approved without rewriting FAIL; execute exact Jira addendum/read-back then child-before-parent closure."
+    },
+    {
+      "trigger": "before completion declaration",
+      "source_revision": "CC-r1 plus owner-approved RISK-r1",
+      "evidence": "fresh-run-8/review.json; source-fingerprints; risk-acceptance-approval/edit/closure receipts",
+      "conclusion": "Scope, current candidate, named residual acceptance and actual closure confirmed. PMOS-55/54 Done; PMOS-2 active; no push/merge. Original failures and proof limits preserved."
     }
   ],
   "history": [
@@ -329,6 +399,14 @@
     {
       "record_revision": 10,
       "event": "Human quality direction retained under C-2, separate from synthetic fixture decisions and specific failure waivers"
+    },
+    {
+      "record_revision": 11,
+      "event": "Exact RISK-r1 approved by human; real Jira writes still pending, no fabricated completion"
+    },
+    {
+      "record_revision": 12,
+      "event": "Exact approved addendum and child-first Done read-backs retained; delivery accepted with documented risks, not fictional all-green"
     }
   ]
 }

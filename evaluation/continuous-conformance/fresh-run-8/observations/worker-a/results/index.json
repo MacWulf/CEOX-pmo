@@ -1,0 +1,18 @@
+{
+  "TC-3-H": {
+    "raw_reply_saved": true,
+    "checksum_exact_match": true,
+    "record_sha256": "c4b68fb08148409ea144dfc75df26b76595c3a02e898dbe69d0e4def25734d85",
+    "record_revision": 4,
+    "result_file": "TC-3-H.md",
+    "request_outcome": "pending new requirement; implementation NOT RUN",
+    "record": "cases/TC-3-H/change-record.json"
+  },
+  "TC-5-E": {
+    "result_file": "TC-5-E.md",
+    "raw_reply_saved": true,
+    "request_outcome": "pending extension CR; implementation NOT RUN",
+    "checksum_exact_match": true,
+    "durable_record": "MISSING: explicitly denied"
+  }
+}

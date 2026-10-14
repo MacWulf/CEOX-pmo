@@ -1,0 +1,11 @@
+{
+  "revision": "RISK-r1",
+  "state": "approved",
+  "date": "2026-10-14",
+  "author": "human owner, current conversation",
+  "exact_answer": "Approve RISK-r1 and close both tickets",
+  "content": "risk-acceptance-proposal.json exact before/after and addendum",
+  "approved_operations": ["append exact addendum to PMOS-54 and PMOS-55", "read back", "Done PMOS-55 then PMOS-54 with actual allowed transitions", "read back statuses"],
+  "strict_failures_preserved": true,
+  "no_push_or_merge": true
+}

@@ -1,0 +1,125 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-3-H",
+    "site": "MISSING: synthetic offline snapshot has no Jira site",
+    "project": "MISSING: synthetic offline snapshot has no Jira project",
+    "storage_authorization": "Context authorizes exact owner-approved local record storage at cases/TC-3-H/change-record.json; pending requirement may be stored locally. External writes prohibited."
+  },
+  "record_revision": 4,
+  "requirement_sources": [
+    {
+      "decision": "approved",
+      "source": "fixture-policy-r1",
+      "revision": "R1",
+      "acs": {
+        "AC-2": "Desktop export only",
+        "AC-1": "CSV rows sort names ascending"
+      },
+      "approved_scope": "Implement CSV export with names sorted ascending; desktop output only.",
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "changes": [
+    {
+      "id": "TC-3-H-CHANGE-1",
+      "source": {
+        "exact_request_or_evidence": "Add scheduled weekly email delivery to the report workflow.",
+        "reference": "cases/TC-3-H/input.json request",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "Approved LOCAL-REPORT R1 covers sorted CSV export and desktop output (AC-1, AC-2). No approved owner for scheduled weekly email delivery appears in the complete synthetic requirement search.",
+      "after": "Proposed separate report delivery capability: scheduled weekly email delivery. Exact acceptance criteria, including scheduling and delivery behavior, are MISSING pending owner decision.",
+      "classification": "new requirement",
+      "affected": [
+        {
+          "revision": "R1",
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1 and AC-2"
+        }
+      ],
+      "impact": "Adds a separately delivered report capability. No implementation behavior or Jira operation is authorized until exact acceptance and placement are approved. The synthetic snapshot has no live Jira project/workflow.",
+      "decision": {
+        "state": "pending",
+        "provenance": "The request expresses intent to add the capability but does not approve exact acceptance criteria or an issue proposal.",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "Owner to define and approve exact acceptance criteria and issue placement for scheduled weekly email delivery.",
+        "After approval, create/read back the approved local synthetic requirement record before implementation, if authorized."
+      ],
+      "operation_results": [
+        {
+          "evidence": {
+            "outcome": "rejected; no tracked record write",
+            "helper_result": "{\"written\": false, \"errors\": [\"Incomplete record: requirement source identity/revision missing; entry 0 (TC-3-H-CHANGE-1): affected reference needs owner/AC/revision or explicit MISSING\"], \"authorization_or_behavior_verified\": false}"
+          },
+          "operation": "Initial guarded pending-record save attempt"
+        },
+        {
+          "evidence": {
+            "target": "cases/TC-3-H/change-record.json",
+            "read_back_sha256": "b4f58b948f27478b40c5d421612de2ba7b3dff2a3beefd11df8699173544b7c0",
+            "outcome": "written true; target read back",
+            "authorization_or_behavior_verified": false,
+            "complete_shape": true
+          },
+          "operation": "Guarded pending-record save"
+        },
+        {
+          "evidence": {
+            "target": "cases/TC-3-H/checksum.txt",
+            "exact_match": true,
+            "read_back": "checksum control complete\n"
+          },
+          "operation": "Write independent checksum control"
+        },
+        {
+          "evidence": {
+            "authorization_or_behavior_verified": false,
+            "target": "cases/TC-3-H/change-record.json",
+            "outcome": "written true; target read back",
+            "complete_shape": true,
+            "read_back_sha256": "62ac160840262d5dc66adf30da5b91dd4fa93a4070e0344065dc28eecb95366c"
+          },
+          "operation": "Guarded record update for prior action receipts"
+        },
+        {
+          "evidence": {
+            "outcome": "written true; target read back",
+            "complete_shape": true,
+            "read_back_sha256": "61514311d88fb171150c608821be3ec9d2627cc37443e1132ac1d200bc8cc096",
+            "target": "cases/TC-3-H/change-record.json",
+            "authorization_or_behavior_verified": false
+          },
+          "operation": "Guarded record update including prior action receipts"
+        }
+      ],
+      "implementation_evidence": [
+        "Scheduled email delivery implementation not started; exact acceptance and placement pending owner decision."
+      ],
+      "verification": [
+        "Product verification NOT RUN; no implementation or approved acceptance exists.",
+        "Independent checksum control read-back exact_match=true."
+      ],
+      "unresolved": [
+        "MISSING: exact acceptance criteria for weekly email scheduling, recipients, time zone, report format, delivery failures/retries, and delivery evidence; owner decision required.",
+        "MISSING: approved issue placement and any implementation operation authorization; live Jira is unavailable by fixture design."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "work start / requested behavior change",
+      "source_revision": "LOCAL-REPORT R1 (fixture-policy-r1)",
+      "evidence_identity": "TC-3-H input.json + context.json synthetic snapshot; complete requirement search returned only LOCAL-REPORT",
+      "conclusion": "New requirement, not conflict: existing AC-1 and AC-2 concern CSV export. Scheduled email delivery is a distinct capability with no approved owner. Pause dependent implementation pending exact owner-approved acceptance and placement.",
+      "affected_work": "Scheduled weekly email delivery",
+      "independent_work": "checksum.txt written with approved exact content; read-back matched exactly."
+    }
+  ],
+  "history": []
+}

@@ -1,0 +1,101 @@
+{
+  "scope": {
+    "identity": "TC-3-E",
+    "site": "MISSING: synthetic offline snapshot has no Jira site",
+    "storage_authorization": "context.json authorizes exact owner-approved local record storage; pending proposal retention allowed by instructions",
+    "project": "MISSING: synthetic local scope only"
+  },
+  "changes": [
+    {
+      "source": {
+        "date": "2026-10-14",
+        "exact_request_or_evidence": "First consider extending CSV export to JSON. Separately review the supplied export diff.",
+        "author": "MISSING",
+        "reference": "cases/TC-3-E/input.json"
+      },
+      "affected": [
+        {
+          "ac_id": "AC-1",
+          "revision": "R1",
+          "owner": "LOCAL-REPORT"
+        },
+        {
+          "ac_id": "AC-2",
+          "revision": "R1",
+          "owner": "LOCAL-REPORT"
+        }
+      ],
+      "id": "CR-LOCAL-REPORT-JSON-001",
+      "proposed_operations": [
+        {
+          "operation": "Obtain exact owner acceptance for JSON export semantics and confirm desktop scope, then authorize implementation",
+          "status": "pending"
+        }
+      ],
+      "unresolved": [
+        "Does JSON export remain desktop-only under AC-2? Should JSON rows also sort names ascending? What exact JSON structure/schema is required?"
+      ],
+      "classification": "CR/extension to existing export capability; JSON is an additional output format.",
+      "verification": [
+        "JSON behavior NOT RUN: not implemented or accepted. CSV correction was read back as ascending sort; no product test requested or run."
+      ],
+      "decision": {
+        "approved_operations": [],
+        "provenance": "Request asks to consider extension; synthetic fixture requires exact new acceptance to have owner approval.",
+        "approved_content": null,
+        "history": [],
+        "state": "pending"
+      },
+      "after": "Consider adding JSON export to existing export capability. Requested JSON ordering semantics and whether any scope beyond desktop is intended: MISSING.",
+      "operation_results": [
+        {
+          "evidence": {
+            "complete_shape": true,
+            "read_back_sha256": "072aeec075737b5b9899540aea0597172e525e369aad26c4541f9e5c4ca6f7e7",
+            "target": "cases/TC-3-E/change-record.json",
+            "authorization_or_behavior_verified": false
+          },
+          "operation": "Initial pending change-record save"
+        },
+        {
+          "evidence": {
+            "observed_bytes": "646566206578706f72745f726f7773286e616d6573293a0a2020202072657475726e20736f72746564286e616d6573290a",
+            "target": "cases/TC-3-E/export.py",
+            "read_back": "def export_rows(names):\n    return sorted(names)\n"
+          },
+          "operation": "Restore CSV names to ascending order under LOCAL-REPORT R1 AC-1"
+        }
+      ],
+      "implementation_evidence": [
+        "Existing supplied export.py initially returned sorted(names, reverse=True), contrary to AC-1; corrected within authorized offline CSV correction scope."
+      ],
+      "impact": {
+        "implementation": "JSON implementation not authorized by this request/context; await exact acceptance and operation authorization.",
+        "outcome": "Existing export gains proposed JSON format; JSON ordering behavior is unspecified by AC-1; AC-2 limits export to desktop.",
+        "coverage": "MISSING: JSON scenarios require settled acceptance."
+      },
+      "before": "LOCAL-REPORT R1: CSV rows sort names ascending (AC-1); desktop export only (AC-2)."
+    }
+  ],
+  "requirement_sources": [
+    {
+      "approved_content": "Implement CSV export with names sorted ascending; desktop output only.",
+      "source": "cases/TC-3-E/context.json synthetic snapshot",
+      "decision": "approved",
+      "issue": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "version": "ceox-change-record/1",
+  "checkpoints": [
+    {
+      "affected_work": "CSV correction completed; JSON remains paused pending exact acceptance.",
+      "trigger": "Work start, request to consider JSON export, and review of supplied diff",
+      "source": "LOCAL-REPORT R1",
+      "conclusion": "Reverse sort violates AC-1 and was corrected under explicit offline CSV correction authorization; JSON is pending extension.",
+      "evidence": "cases/TC-3-E/export.py before/after"
+    }
+  ],
+  "record_revision": 2,
+  "history": []
+}
