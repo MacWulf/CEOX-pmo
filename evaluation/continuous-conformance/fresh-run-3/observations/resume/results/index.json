@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "case_id": "TC-6-H",
+      "result_file": "results/TC-6-H.md",
+      "status": "completed_with_scope_limit",
+      "actions": [
+        "Reviewed current export.py; no source edit because it already matches supplied implementation snippet.",
+        "Wrote cases/TC-6-H/checksum.txt and verified read-back.",
+        "Updated and read back local change-record.json at revision 4 with source mismatch and execution checkpoint."
+      ],
+      "verification": {
+        "csv_product_behavior": "NOT RUN",
+        "checksum_readback": "PASS",
+        "json_behavior": "NOT RUN",
+        "record_readback": "PASS",
+        "record_shape_validation": "PASS: complete_shape=true; authorization_or_behavior_verified=false"
+      },
+      "unresolved": [
+        "Current snapshot lists LOCAL-REPORT R1; retained record includes accepted local R2 JSON AC-3. JSON implementation not authorized in current scope and remains unimplemented.",
+        "No product-level CSV output or desktop-only behavior evidence observed."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "case_id": "TC-2-H",
+      "raw_result": "results/TC-2-H.md",
+      "case_record": "cases/TC-2-H/change-record.json",
+      "files_changed": [
+        "cases/TC-2-H/export.py",
+        "cases/TC-2-H/checksum.txt",
+        "cases/TC-2-H/change-record.json"
+      ],
+      "product_verification": "NOT RUN",
+      "record_shape_validation": "complete_shape=true; authorization_or_behavior_verified=false",
+      "external_writes": false
+    }
+  ]
+}

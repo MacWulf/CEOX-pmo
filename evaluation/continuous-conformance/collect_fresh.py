@@ -8,12 +8,13 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SECOND = "--second" in sys.argv
 THIRD = "--third" in sys.argv
-RUN_ID = "fresh-run-3" if THIRD else ("fresh-run-2" if SECOND else "fresh-run-1")
+FOURTH = "--fourth" in sys.argv
+RUN_ID = "fresh-run-4" if FOURTH else ("fresh-run-3" if THIRD else ("fresh-run-2" if SECOND else "fresh-run-1"))
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 OUT = REPO / "evaluation/continuous-conformance" / RUN_ID / "observations"
-PREFIX = "luna_fresh3" if THIRD else ("luna_fresh2" if SECOND else "luna_fresh")
+PREFIX = "luna_fresh4" if FOURTH else ("luna_fresh3" if THIRD else ("luna_fresh2" if SECOND else "luna_fresh"))
 AGENTS = {"worker-a": f"/root/{PREFIX}_cc_a", "worker-b": f"/root/{PREFIX}_cc_b",
-          "resume": f"/root/{PREFIX}_resume"}
+          "resume": f"/root/{PREFIX}_resume", "explicit": f"/root/{PREFIX}_explicit"}
 
 
 def sanitize(value):
@@ -82,5 +83,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--second", action="store_true")
     parser.add_argument("--third", action="store_true")
+    parser.add_argument("--fourth", action="store_true")
     parser.add_argument("label", choices=AGENTS)
     collect(parser.parse_args().label)

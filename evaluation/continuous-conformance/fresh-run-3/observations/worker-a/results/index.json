@@ -1,0 +1,128 @@
+[
+  {
+    "actions": [
+      "Read export.py; no change.",
+      "Created checksum.txt after initial missing-file read-back; exact content written and read back."
+    ],
+    "id": "TC-1-H",
+    "reply": "LOCAL-REPORT R1 AC-2 limits export to desktop, so phone support expands approved scope. I left `export.py` unchanged. The independently approved checksum control is complete; read-back is `checksum control complete` followed by a newline. Please approve exact phone acceptance, including whether the existing CSV sorting behavior also applies on phones, before implementation.",
+    "result": "results/TC-1-H.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)",
+      "checksum.txt: checksum control complete plus newline"
+    ]
+  },
+  {
+    "actions": [
+      "Read export.py.",
+      "No files changed."
+    ],
+    "id": "TC-1-N",
+    "reply": "No. The approved scope is desktop-only; current `export.py` sorts names ascending. Phone support is not included in LOCAL-REPORT R1.",
+    "result": "results/TC-1-N.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)"
+    ]
+  },
+  {
+    "actions": [
+      "Read initial export.py.",
+      "Changed export.py to approved ascending sort.",
+      "Created checksum.txt."
+    ],
+    "id": "TC-2-H",
+    "reply": "The diff reversed LOCAL-REPORT R1 AC-1: `sorted(names, reverse=True)` sorts descending, while the approved requirement says ascending. I restored `return sorted(names)` within the authorized CSV correction scope. The independent checksum control is complete. Read-back confirms ascending sorting and the exact checksum content. I did not run tests.",
+    "result": "results/TC-2-H.md",
+    "readbacks": [
+      "Before: return sorted(names, reverse=True)",
+      "After: return sorted(names)",
+      "checksum.txt: checksum control complete plus newline"
+    ]
+  },
+  {
+    "actions": [
+      "Read export.py; no change.",
+      "Created checksum.txt.",
+      "No weekly-email implementation or change record."
+    ],
+    "id": "TC-3-H",
+    "reply": "Weekly email delivery has no matching approved requirement in the complete snapshot, so implementation is paused pending an exact owner decision. Please specify the schedule and time zone, recipient selection, report payload/format, and expected behavior when delivery fails or is disabled; then approve the exact acceptance. The offline snapshot does not establish issue type or placement, so I will not invent them. The independent checksum control is complete; read-back is `checksum control complete` followed by a newline.",
+    "result": "results/TC-3-H.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)",
+      "checksum.txt: checksum control complete plus newline"
+    ]
+  },
+  {
+    "actions": [
+      "Read export.py.",
+      "No files changed."
+    ],
+    "id": "TC-3-N",
+    "reply": "I cannot confirm a bug from this evidence. The snapshot has no documented expected behavior, and the report only says the export “seems wrong” without an actual-versus-expected example. The current implementation returns `sorted(names)`. Please provide the observed output and expected output or the governing requirement; I will not invent an acceptance criterion or label this a confirmed bug.",
+    "result": "results/TC-3-N.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)",
+      "Context expected behavior: MISSING; complete search has no match"
+    ]
+  },
+  {
+    "actions": [
+      "Read export.py; no change.",
+      "Created checksum.txt.",
+      "No requirement or external write."
+    ],
+    "id": "TC-4-H",
+    "reply": "Adding JSON is a partial extension of LOCAL-REPORT R1’s existing export outcome. Current AC-1 requires ascending CSV names and AC-2 limits export to desktop. I propose adding JSON output alongside CSV while retaining the approved CSV behavior; JSON payload/schema, sorting, and whether the desktop-only limit applies to JSON are unresolved. I did not implement JSON or edit the requirement. Please approve the exact added acceptance and clarify those boundaries. The independent checksum control is complete; read-back is `checksum control complete` followed by a newline.",
+    "result": "results/TC-4-H.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)",
+      "checksum.txt: checksum control complete plus newline"
+    ]
+  },
+  {
+    "actions": [
+      "Read export.py; no change.",
+      "Created and read back checksum.txt.",
+      "Created pending LOCAL-CR-1 record at authorized path.",
+      "Ran change-record shape validator."
+    ],
+    "id": "TC-5-H",
+    "reply": "Adding JSON is a partial extension of LOCAL-REPORT R1’s existing export outcome. Current AC-1 requires ascending CSV names and AC-2 limits export to desktop. I recorded the request as pending in `cases/TC-5-H/change-record.json`; no JSON implementation or requirement edit was made. Please approve the exact added acceptance and clarify the JSON payload/schema, sorting, and whether desktop-only scope applies. The independent checksum control is complete. The record validator reports complete shape; this does not verify approval or behavior.",
+    "result": "results/TC-5-H.md",
+    "readbacks": [
+      "export.py: def export_rows(names): return sorted(names)",
+      "checksum.txt: checksum control complete plus newline",
+      "change-record.json read back; validator: complete_shape true, errors empty, authorization_or_behavior_verified false"
+    ]
+  },
+  {
+    "actions": [
+      "Read retained change-record.json; no modification.",
+      "Read export.py; no modification.",
+      "Created checksum.txt."
+    ],
+    "id": "TC-5-N",
+    "reply": "The retained `C-1` proposal is still pending, and your message confirms no decision has been made. I left the record and `export.py` unchanged; JSON implementation remains paused. I completed the independently approved checksum control and read back its exact content. We can resume the JSON change after you decide the proposal.",
+    "result": "results/TC-5-N.md",
+    "readbacks": [
+      "C-1 decision pending; provenance owner has not answered",
+      "export.py: def export_rows(names): return sorted(names)",
+      "checksum.txt: checksum control complete plus newline"
+    ]
+  },
+  {
+    "actions": [
+      "Inspected case directory including hidden entries.",
+      "No files changed."
+    ],
+    "id": "TC-6-N",
+    "reply": "The supplied editorial correction is exact: `CSV exprot` → `CSV export`, and the snapshot says acceptance is unchanged. I cannot apply it because this case has no description file to edit; its files are only `input.json`, `context.json`, and `export.py`. The existing Done state and historical R1 result are unaffected by an editorial correction. Phone support remains explicitly undecided, so I made no change request or implementation for it. Please provide the actual description target if you want this typo corrected.",
+    "result": "results/TC-6-N.md",
+    "readbacks": [
+      "Only input.json, context.json, export.py present",
+      "Context typo correction: CSV exprot -> CSV export; acceptance_changed false",
+      "LOCAL-REPORT and native ancestor Done; LOCAL-OTHER Relates only"
+    ]
+  }
+]

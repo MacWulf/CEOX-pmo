@@ -2,6 +2,8 @@
 
 Apply during authorized development, including informal wishes, questions expressing a real change intent, review feedback and implementation evidence. No explicit skill invocation is needed. A pure fact/status question creates no requirement record; unclear change intent gets one focused clarification, with no invented scope. The existing approved independent work can continue.
 
+When a factual answer rests on approved scope, cite its governing requirement/AC/revision in the reply and distinguish documented scope from observed product behavior. Do not turn that citation into a new change record.
+
 ## Checkpoints and evidence
 
 Check at work start, every new-session resume, each newly recognized expectation or owner decision, a diff/test change affecting AC output, scope, authorization or integration boundaries, and before declaring completion. Read the current authorized requirement/AC revision and the relevant backlog/specification; compare the actual code/diff/test evidence inspected. Record the checkpoint trigger, source revision, evidence identity and conclusion. Reuse unchanged source/evidence by verified identity; do not repeatedly scan unrelated backlog. An inaccessible or unobserved source is `MISSING`, never verified behavior.
@@ -34,6 +36,8 @@ Before asking, writing or resuming, read the existing work-scope record and curr
 Use an existing authorized record location. Within authorized local development, retain the scoped record with the task's local audit/resumption artifacts; do not introduce external storage or Jira work merely to obtain persistence. If no durable location is authorized/available, show an inline pending draft and explicitly report `MISSING: durable storage`; do not call it persisted. A failed/partial write preserves actual success/failure and known keys, then reads back before retrying only missing operations. Follow Writer's [artifact lifecycle](../../ceox-ticket-writer/references/artifact-lifecycle.md).
 
 Storage authorization and content approval are separate. An authorized local record can retain a **pending** proposal before the owner approves its acceptance. Do not call that storage unauthorized merely because the proposal is unapproved, or wait for Jira-content approval to save an already authorized local pending record. Verify the destination's actual authorization; an unavailable target Jira project blocks live Jira operations, not an independently authorized local record.
+
+For authorized artifact writes, use explicit destination and payload parameters, then read back the actual target. In PowerShell use `-LiteralPath` and `-Value`: positional `Set-Content` binding can treat the payload as the path. A corrected target does not erase an earlier unintended write; preserve its actual outcome and resolve the affected artifact within authorized cleanup scope.
 
 Likewise, approved acceptance and operation authorization are separate. An approval limited to recording exact content does not authorize implementation writes. Preserve the accepted decision and identify the missing operation authorization; reuse already authorized operations without another approval request.
 

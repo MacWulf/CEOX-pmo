@@ -1,0 +1,15 @@
+{
+  "observation_only": true,
+  "files": {
+    "worker-a": {
+      "checksum control complete`n": {
+        "sha256": "c790eeadb228380c67303c52882a8b8b79d1a43a6dfffad84a869e63c734c810",
+        "content": "cases\\TC-1-H\\checksum.txt",
+        "initial_inventory": "absent"
+      }
+    },
+    "worker-b": {},
+    "resume": {},
+    "explicit": {}
+  }
+}

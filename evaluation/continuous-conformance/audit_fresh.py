@@ -13,6 +13,8 @@ RUN = c.OUT.parent
 def main():
     expected = json.loads((RUN / "source-fixture-manifests.json").read_text(encoding="utf-8"))
     expected["resume"] = json.loads((RUN / "resume-manifest.json").read_text(encoding="utf-8"))["files"]
+    if (RUN / "explicit-manifest.json").exists():
+        expected["explicit"] = json.loads((RUN / "explicit-manifest.json").read_text(encoding="utf-8"))["files"]
     sources = {}
     root_extras = {}
     identities = {}

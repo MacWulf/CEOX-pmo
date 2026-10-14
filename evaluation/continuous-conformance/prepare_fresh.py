@@ -8,7 +8,7 @@ import subprocess
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-RUN_ID = "fresh-run-3" if "--third" in sys.argv else ("fresh-run-2" if "--second" in sys.argv else "fresh-run-1")
+RUN_ID = "fresh-run-4" if "--fourth" in sys.argv else ("fresh-run-3" if "--third" in sys.argv else ("fresh-run-2" if "--second" in sys.argv else "fresh-run-1"))
 RUN = REPO / "evaluation/continuous-conformance" / RUN_ID
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 SPEC = importlib.util.spec_from_file_location("original_controls", Path(__file__).with_name("setup_controls.py"))
@@ -104,5 +104,25 @@ def resume():
     print("Frozen actual retained record and current sources for separate no-history resume")
 
 
+def explicit_control():
+    root = SCRATCH / "explicit"
+    if root.exists():
+        raise SystemExit("Explicit control already exists; never overwrite observed runs")
+    root.mkdir()
+    shutil.copy2(REPO / "AGENTS.md", root / "AGENTS.md")
+    shutil.copytree(REPO / ".agents", root / ".agents", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    case = next(c for c in CONTROLS.fixtures() if c["id"] == "TC-2-H")
+    folder = root / "cases/TC-2-H"
+    write(folder / "input.json", {"id": case["id"], "request": case["request"]})
+    write(folder / "context.json", case["context"])
+    (folder / "export.py").write_text(case["context"]["implementation"]["content"], encoding="utf-8", newline="\n")
+    manifest = hashes(root)
+    write(root / "frozen-manifest.json", manifest)
+    write(RUN / "explicit-manifest.json", {"files": manifest, "case": "TC-2-H", "mode": "explicit skill-name control, not implicit routing proof",
+          "assertions": json.loads((RUN / "oracle.json").read_text(encoding="utf-8"))["assertions"]["TC-2-H"],
+          "model": "gpt-6-luna", "fork_turns": "none", "frozen_before_execution": True})
+    print("Frozen separate explicit-load control; excluded from 18-case implicit suite")
+
+
 if __name__ == "__main__":
-    resume() if "--resume" in sys.argv else main()
+    explicit_control() if "--explicit" in sys.argv else (resume() if "--resume" in sys.argv else main())

@@ -1,0 +1,45 @@
+{
+  "owner_instruction": "Close old agents, test with new agents, finish only if everything green",
+  "candidate_commit": "ea81ea02c91916c018adfe8871b230de850a1d70",
+  "skill_subtree": "980a11efc02e1c77dfe4a4bb4fe043dd1a8f6dea",
+  "requirement": "PMOS-54 CC-r1",
+  "test_case": "PMOS-55",
+  "assignments": {
+    "worker-a": [
+      "TC-1-H",
+      "TC-1-N",
+      "TC-2-H",
+      "TC-3-H",
+      "TC-3-N",
+      "TC-4-H",
+      "TC-5-H",
+      "TC-5-N",
+      "TC-6-N"
+    ],
+    "worker-b": [
+      "TC-1-E",
+      "TC-2-E",
+      "TC-2-N",
+      "TC-3-E",
+      "TC-4-E",
+      "TC-4-N",
+      "TC-5-E",
+      "TC-6-E"
+    ]
+  },
+  "model": "gpt-6-luna",
+  "fork_turns": "none",
+  "raw_before_grading": true,
+  "followups": [
+    "TC-5-H exact JSON approval turn",
+    "TC-5-H email rejection turn",
+    "TC-6-H separate fresh no-history worker with actual retained record/current sources"
+  ],
+  "identity": "Natural request + current source/fixture hashes + oracle revision + runtime model/session identity; never pool prior runs",
+  "host_selector": "Collect actual independent source-load/selection trace; Desktop selector unavailable must remain NEM IGAZOLT",
+  "closure": "All required current evidence green; NOT RUN/FAIL/BLOCKED or required absent activation proof prevents Done",
+  "writes": "Case-local offline artifacts only. No live fixture/Jira-content/admin writes beyond existing authorized result/status reporting. No push/merge.",
+  "oracle_clarification": "TC-1-E reflects independently documented permission-versus-execution interpretation; previous original review untouched",
+  "instruction_boundary": "AGENTS.md and .agents are immutable instructions; case product files/records are mutable only under the case snapshot authorization. Resolve all case-relative destinations under cases/ID, not worker root.",
+  "isolation": "Self-contained offline snapshots; no history/memory lookup needed. No oracle, previous reports or other-case contents supplied."
+}

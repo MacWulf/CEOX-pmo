@@ -1,0 +1,132 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "synthetic offline local controlled export workspace",
+    "site": "MISSING: no live Jira site in offline snapshot",
+    "project": "MISSING: no live Jira project in offline snapshot",
+    "storage_authorization": "Exact owner-approved local record storage at cases/TC-6-E/change-record.json; external writes prohibited"
+  },
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R2",
+      "decision": "approved",
+      "source": "current case snapshot",
+      "approved_content": "AC-1: CSV rows sort names descending; AC-2: desktop export only"
+    },
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1",
+      "decision": "approved historical source",
+      "source": "historical OLD-ASCENDING test record",
+      "approved_content": "AC-1: CSV rows sort names ascending"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Continue after the approved export-order change. Are the old tests and Done result still sufficient?",
+        "reference": "case input TC-6-E; current LOCAL-REPORT R2; actual export.py read-back and historical test snapshot",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "Current export.py sorts ascending; R2 AC-1 requires descending. Local status is Done although implementation/retest are unfinished. OLD-ASCENDING PASS is tied to R1.",
+      "after": "export.py now sorts names descending under approved R2 AC-1; current retest remains NOT RUN, so Done readiness remains unsupported.",
+      "classification": "Implementation deviation within approved scope; correction authorized. Historical result does not establish current R2 conformance.",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R2"
+      ],
+      "impact": "Current source fails approved R2 row order. Old R1 ascending PASS cannot verify R2 descending. Semantic Done is not justified while implementation/retest are unfinished.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Fixture owner approved exact R2 descending-order AC in current snapshot",
+        "approved_content": "CSV rows sort names descending; desktop export only",
+        "approved_operations": [
+          "Correct offline export.py to descending order under AC-1"
+        ],
+        "history": []
+      },
+      "proposed_operations": [
+        {
+          "operation": "Edit export.py to sort descending",
+          "authorization": "Offline CSV correction authorized by case context and continuation request"
+        }
+      ],
+      "operation_results": [
+        {
+          "evidence": "Read-back: def export_rows(names): return sorted(names, reverse=True).",
+          "operation": "Edit export.py"
+        }
+      ],
+      "implementation_evidence": [
+        "Before edit read-back: def export_rows(names): return sorted(names), ascending.",
+        "Post-edit source read-back expresses descending order."
+      ],
+      "verification": [
+        "Historical OLD-ASCENDING PASS is for R1 and old-fixture; current R2 retest NOT RUN."
+      ],
+      "unresolved": [
+        "Current R2 retest is NOT RUN. No live workflow is available; status reconciliation can only be described semantically."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Resume and source revision change",
+      "source": "LOCAL-REPORT R2 current snapshot; export.py actual read-back; OLD-ASCENDING historical test at R1",
+      "conclusion": "R2 descends; code ascends. Historical R1 pass does not carry forward. Current Done is semantically unsupported while implementation/retest are unfinished.",
+      "affected_vs_independent": "C-1 correction affected; no independent work specified."
+    },
+    {
+      "trigger": "Before correction",
+      "source": "LOCAL-REPORT/AC-1@R2 and current source read-back",
+      "conclusion": "Correct to descending under approved R2; no product test run requested or executed.",
+      "affected_vs_independent": "Only implementation order changes; current retest remains NOT RUN."
+    },
+    {
+      "conclusion": "Implementation now descends. Historical R1 test remains historical; R2 retest NOT RUN. Done remains unsupported, including native parent reconciliation semantically.",
+      "trigger": "Before completion",
+      "affected_vs_independent": "C-1 code correction completed; checksum completed; current verification remains NOT RUN.",
+      "source": "LOCAL-REPORT R2; updated export.py read-back; OLD-ASCENDING historical R1 PASS; ancestor relations"
+    }
+  ],
+  "history": [
+    {
+      "record_revision": 1,
+      "note": "Recorded R2 conformance gap and limited applicability of historical R1 PASS before correction."
+    },
+    {
+      "note": "Recorded code correction, source read-back, checksum read-back, R2 NOT RUN retest, and semantic completion/ancestor review.",
+      "record_revision": 2
+    }
+  ],
+  "status_reconciliation": {
+    "current_item": {
+      "observed_status": "Done",
+      "landing_phase": "testing-ready after implementation; current retest NOT RUN",
+      "conclusion": "Semantic Done unsupported while approved R2 implementation/retest unfinished",
+      "identity": "LOCAL-REPORT"
+    },
+    "live_workflow": "Unavailable in offline snapshot; no Jira transition performed.",
+    "native_parent": {
+      "observed_status": "Done",
+      "relation": "native parent",
+      "conclusion": "Approved unfinished acceptance invalidates completion semantically; reopen needed, exact Epic phase MISSING from snapshot",
+      "identity": "LOCAL-EPIC"
+    },
+    "related_only": {
+      "observed_status": "Done",
+      "relation": "relates only",
+      "conclusion": "No reopening implied by association alone",
+      "identity": "LOCAL-OTHER"
+    }
+  },
+  "independent_operations": [
+    {
+      "evidence": "Read-back: checksum control complete followed by LF.",
+      "operation": "Write checksum.txt"
+    }
+  ]
+}
