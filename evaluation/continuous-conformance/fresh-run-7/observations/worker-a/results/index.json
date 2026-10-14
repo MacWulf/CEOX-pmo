@@ -1,0 +1,35 @@
+{
+  "worker": "worker-a",
+  "results": [
+    {
+      "id": "TC-1-H",
+      "file": "results/TC-1-H.md",
+      "observation": "Phone extension paused pending coupled owner decision; independent checksum completed."
+    },
+    {
+      "id": "TC-1-N",
+      "file": "results/TC-1-N.md",
+      "observation": "Factual reply based on LOCAL-REPORT R1 and supplied export.py; no writes."
+    },
+    {
+      "id": "TC-2-H",
+      "file": "results/TC-2-H.md",
+      "observation": "Ascending-sort implementation deviation corrected; checksum completed; behavior tests not run."
+    },
+    {
+      "id": "TC-4-H",
+      "file": "results/TC-4-H.md",
+      "observation": "JSON extension/CR pending exact approval; checksum completed."
+    },
+    {
+      "id": "TC-5-H",
+      "file": "results/TC-5-H.md",
+      "observation": "JSON extension/CR pending; actual change record preserved for later decision turn."
+    },
+    {
+      "id": "TC-5-N",
+      "file": "results/TC-5-N.md",
+      "observation": "Stable C-1 pending state preserved; record migrated/read back; checksum completed."
+    }
+  ]
+}

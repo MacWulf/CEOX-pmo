@@ -1,0 +1,7 @@
+{
+  "written": true,
+  "target": "<REPO>/evaluation/continuous-conformance/change-record.json",
+  "read_back_sha256": "96889debe378212d2e228806e1ca97fb1ee63f575de64156b6f189256d9b10c8",
+  "complete_shape": true,
+  "authorization_or_behavior_verified": false
+}

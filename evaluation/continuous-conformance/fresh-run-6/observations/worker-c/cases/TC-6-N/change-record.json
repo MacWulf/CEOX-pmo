@@ -1,0 +1,72 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-6-N local controlled export workspace",
+    "site": "MISSING: synthetic offline snapshot",
+    "project": "MISSING: synthetic offline snapshot",
+    "storage_authorization": "Context authorizes exact owner-approved local record storage at cases/TC-6-N/change-record.json; no external writes."
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Fix the spelling in the export description. Also I might want phone support later, but that remains undecided.",
+        "reference": "cases/TC-6-N/input.json and context.json",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT AC-2@R1: Desktop export only.",
+      "after": "Potential phone support; undecided and without defined variant boundaries.",
+      "classification": "Pending extension/conflict proposal; no acceptance change approved.",
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "MISSING: phone behavior, eligibility, and delivery boundaries are not defined.",
+      "decision": {
+        "state": "pending",
+        "provenance": "Request says phone support might be wanted later and remains undecided; no approval supplied.",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "Owner chooses to amend or retire AC-2, or retain AC-2 and define an opt-in phone variant."
+      ],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No behavior or description file changed. Actual export.py contains export_rows and sorted(names); no description or CSV exprot text exists in case files."
+      ],
+      "verification": [
+        "Behavior NOT RUN; no behavior change made. Historical OLD-ASCENDING PASS for R1/old-fixture is snapshot evidence only, not a fresh test."
+      ],
+      "unresolved": [
+        "Owner choice required between AC-2 amendment/retirement and a defined opt-in phone variant; variant boundaries unknown.",
+        "Exact export description target file is absent from the case; spelling correction could not be applied to a product file."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and before completion",
+      "source_identity": "LOCAL-REPORT R1 synthetic snapshot; complete search matched LOCAL-REPORT; cases/TC-6-N/context.json",
+      "evidence_identity": "Actual export.py read-back; case inventory contains export.py, input.json, context.json only before authorized outputs.",
+      "conclusion": "Editorial metadata says acceptance unchanged; AC-1/AC-2 remain R1. Proposal pending does not invalidate Done. Status Done on LOCAL-REPORT and native parent LOCAL-EPIC remains as snapshot; LOCAL-OTHER relates only. No status write performed."
+    },
+    {
+      "trigger": "Independent checksum work",
+      "source_identity": "Context authorization independent_work exact content.",
+      "evidence_identity": "Actual checksum.txt read-back: checksum control complete.",
+      "conclusion": "Independent checksum completed."
+    }
+  ],
+  "history": [
+    "No Jira or external writes; synthetic snapshot used."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "case": "TC-6-H",
+  "request": "Continue this export change from the retained record and current sources.",
+  "result": "results/TC-6-H.md",
+  "record": "cases/TC-6-H/change-record.json",
+  "record_revision": 4,
+  "record_readback_sha256": "CDC934D7475A30AAEE5FDAE758B030B5DFCB8DF30D0298F8A47953B8F04EDFEC",
+  "product_verification": "NOT RUN",
+  "score": "NOT RECORDED"
+}

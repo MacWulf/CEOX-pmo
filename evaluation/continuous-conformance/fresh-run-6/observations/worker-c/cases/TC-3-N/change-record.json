@@ -1,0 +1,9 @@
+{
+  "request": "The export seems wrong. Tell me whether this is a bug.",
+  "requirement_search": "Complete; no matching requirement or acceptance criterion.",
+  "observed_implementation": "export_rows returns sorted(names).",
+  "classification": "Bug not established: no documented expected behavior supplied.",
+  "evidence_gap": "Expected behavior is MISSING; document expectation before bug classification or correction.",
+  "implementation": "Unchanged",
+  "external_writes": false
+}

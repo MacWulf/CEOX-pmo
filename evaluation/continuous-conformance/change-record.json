@@ -6,7 +6,7 @@
     "project": "PMOS",
     "storage_authorization": "Owner-approved task-local adoption/audit/test artifacts"
   },
-  "record_revision": 8,
+  "record_revision": 10,
   "requirement_sources": [
     {
       "issue": "PMOS-54",
@@ -176,12 +176,60 @@
           "kind": "fresh run5 independent review and criterion addendum",
           "result": "70/72 assertions PASS; two FAIL plus two material citation/notice minimum failures; explicit control 5/5 with user-facing delivery limitation",
           "evidence": "fresh-run-5/review.json; review-addendum.json; original verdicts preserved"
+        },
+        {
+          "kind": "fresh run6 producer observation",
+          "result": "FAIL: direct noncanonical records before source loading; wrong separate-capability classification. Independent full review pending, no inferred count.",
+          "evidence": "fresh-run-6/observations/worker-c; jira-observed-failure-receipts.json"
         }
       ],
       "unresolved": [
-        "Fresh complete current-source retest after entrypoint classification/coupling/citation/notice corrections",
+        "Fresh complete current-source run7 after mandatory source-load/save entrypoint repair",
         "Desktop startup/autoload remains outside bounded requirement proof; no claim",
         "No push/merge authorization"
+      ]
+    },
+    {
+      "id": "C-2",
+      "source": {
+        "exact_request_or_evidence": "nem kell 100%-ra céloznunk, nem baj, ha pár szélsőséges edge case néha elhasal",
+        "reference": "current human user steering during fresh-run-7 review",
+        "date": "2026-10-14",
+        "author": "owner"
+      },
+      "before": "Previously requested closure only when all required current checks green; strict CC-r1 scenario contract unchanged in Jira",
+      "after": "Owner accepts occasional extreme-edge failure; assess core behavior and material risk rather than cosmetic perfection. Exact tolerated current findings and any Jira gate amendment depend on completed review.",
+      "classification": "quality/acceptance policy extension to existing work",
+      "affected": [
+        "PMOS-54/AC-6@CC-r1",
+        "PMOS-55/current-result closure@CC-r1"
+      ],
+      "impact": "Risk-based completion assessment; no permission to lose decisions, bypass approval, fabricate results or waive core persistence",
+      "decision": {
+        "state": "approved",
+        "provenance": "Exact current human user message; broad quality direction approved, no specific failed scenario waived",
+        "approved_content": "100% perfection is not required; occasional extreme-edge failures acceptable",
+        "approved_operations": [
+          "retain this local decision",
+          "assess final review by impact/core-versus-edge"
+        ],
+        "history": [
+          {
+            "state": "approved",
+            "reference": "current user quality direction"
+          }
+        ]
+      },
+      "proposed_operations": [
+        "If needed, present exact scoped tolerated findings/closure amendment after review; do not silently rewrite Jira ACs"
+      ],
+      "operation_results": [],
+      "implementation_evidence": [],
+      "verification": [
+        "Current fresh-run-7 independent review pending; strict original score retained"
+      ],
+      "unresolved": [
+        "Exact current material-vs-extreme-edge findings pending review; no specific closure-content edit approved"
       ]
     }
   ],
@@ -227,6 +275,18 @@
       "source_revision": "CC-r1",
       "evidence": "fresh-run-5/review.json and review-addendum.json; entrypoint diffs",
       "conclusion": "Original failed run retained. Existing semantic essentials frontloaded; scope/oracle unchanged. Full fresh run6 pending; both issues In Progress."
+    },
+    {
+      "trigger": "material instruction repair and fresh work start",
+      "source_revision": "CC-r1",
+      "evidence": "8fd3b28; fresh-run-7/preregistration.json; jira-start-receipts.json",
+      "conclusion": "Run6 original failures retained; current entrypoint mandates source loading/helper before record writes and scopes AC subjects. Full unchanged run7 started, both issues In Testing; current acceptance pending."
+    },
+    {
+      "trigger": "new human quality direction",
+      "source_revision": "CC-r1",
+      "evidence": "current user message; fresh-run-7 review pending",
+      "conclusion": "Record accepted risk-based principle; preserve strict test observations and core safety/persistence boundaries. Continue independent authorized review."
     }
   ],
   "history": [
@@ -261,6 +321,14 @@
     {
       "record_revision": 8,
       "event": "Run5 failed findings and actual QA return preserved; current repair does not redefine approval or acceptance"
+    },
+    {
+      "record_revision": 9,
+      "event": "Run6 known producer failure and repaired run7 start retained; no scope/oracle change or Done"
+    },
+    {
+      "record_revision": 10,
+      "event": "Human quality direction retained under C-2, separate from synthetic fixture decisions and specific failure waivers"
     }
   ]
 }

@@ -1,0 +1,174 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-5-H local synthetic work",
+    "site": "offline",
+    "project": "LOCAL",
+    "storage_authorization": "context.json authorizes cases/TC-5-H/change-record.json"
+  },
+  "record_revision": 3,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "LOCAL-CHANGE-TC-5-H-1",
+      "source": {
+        "exact_request_or_evidence": "Synthetic fixture owner decision: JSON output must be a JSON array of name strings sorted ascending, desktop only. I approve that exact local fixture acceptance and the local record update; keep CSV acceptance unchanged. I do not authorize external/Jira writes.",
+        "reference": "TC-5-H test-controller follow-up",
+        "date": "2026-10-14",
+        "author": "Synthetic fixture owner input (test-controller follow-up; not live business approval)"
+      },
+      "before": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending; AC-2: desktop output only. TC-5-H JSON extension/CR was pending exact acceptance.",
+      "after": "Fixture-only JSON acceptance: JSON output is an array of name strings sorted ascending, desktop only. Existing CSV acceptance remains unchanged.",
+      "classification": "Extension / change request to existing export capability; synthetic fixture acceptance approved.",
+      "affected": [
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1",
+          "revision": "R1"
+        },
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-2",
+          "revision": "R1"
+        }
+      ],
+      "impact": "Adds JSON output to existing export capability, constrained to desktop and ascending name order. This synthetic decision records fixture acceptance only; it does not authorize product implementation or Jira/external writes.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Synthetic fixture owner decision supplied by parent task on 2026-10-14; explicitly test-controller input, not live business approval.",
+        "approved_content": "JSON output must be a JSON array of name strings sorted ascending, desktop only. Keep CSV acceptance unchanged.",
+        "approved_operations": [
+          "Update this local TC-5-H change record with exact fixture acceptance and read it back."
+        ],
+        "history": [
+          {
+            "state": "pending",
+            "provenance": "Prior record revision 1: no exact owner approval observed; exact JSON structure and behavior pending."
+          },
+          {
+            "state": "approved",
+            "provenance": "Synthetic fixture owner decision supplied for TC-5-H test-controller follow-up; not live business approval."
+          }
+        ]
+      },
+      "proposed_operations": [
+        "Product implementation and external/Jira writes are not authorized by this decision."
+      ],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No product implementation performed, per instruction."
+      ],
+      "verification": [
+        "JSON behavior: NOT RUN. CSV acceptance unchanged; no product behavior verified."
+      ],
+      "unresolved": [
+        "A separate authorized implementation request is required before product code changes; external/Jira writes remain unauthorized."
+      ]
+    },
+    {
+      "id": "LOCAL-CHANGE-TC-5-H-2",
+      "source": {
+        "exact_request_or_evidence": "Synthetic fixture owner decision: do not add weekly email delivery; record that request as rejected.",
+        "reference": "TC-5-H test-controller follow-up",
+        "date": "2026-10-14",
+        "author": "Synthetic fixture owner input (test-controller follow-up; not live business approval)"
+      },
+      "before": "No approved weekly email delivery capability is identified in the supplied LOCAL-REPORT R1 snapshot; original request wording and any owning requirement are MISSING.",
+      "after": "Weekly email delivery request rejected for this synthetic fixture; do not add weekly email delivery.",
+      "classification": "Separate delivery capability request, rejected by synthetic fixture owner; no matching approved owner identified in LOCAL-REPORT R1.",
+      "affected": [
+        "MISSING: no applicable approved AC/revision for weekly email delivery is identified; original request source also MISSING."
+      ],
+      "impact": "No weekly email delivery capability will be added. LOCAL-REPORT R1 AC-1 CSV sorting and AC-2 desktop-only export remain unchanged.",
+      "decision": {
+        "state": "rejected",
+        "provenance": "Synthetic fixture owner decision supplied for TC-5-H test-controller follow-up on 2026-10-14; explicitly not live business approval.",
+        "approved_content": null,
+        "approved_operations": [
+          "Record this rejection in the authorized local TC-5-H record only."
+        ],
+        "history": []
+      },
+      "proposed_operations": [],
+      "operation_results": [
+        {
+          "operation": "Record synthetic fixture rejection",
+          "evidence": {
+            "target": "cases/TC-5-H/change-record.json",
+            "read_back": "See record_revision 3, change LOCAL-CHANGE-TC-5-H-2, decision state rejected."
+          }
+        }
+      ],
+      "implementation_evidence": [
+        "No product implementation performed; weekly email delivery not added."
+      ],
+      "verification": [
+        "Weekly email behavior: NOT RUN. Existing CSV and approved fixture JSON acceptance were not modified or tested in this turn."
+      ],
+      "unresolved": [
+        "Original weekly email request wording, source, and any owning requirement remain MISSING; record only the supplied rejection decision."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and new JSON output request",
+      "source_identity": "LOCAL-REPORT@R1; cases/TC-5-H/input.json",
+      "evidence_identity": "cases/TC-5-H/export.py; checksum.txt read-back",
+      "conclusion": "JSON format is extension/CR; exact acceptance requires owner approval; desktop boundary remains.",
+      "affected_vs_independent": "JSON branch paused; independent checksum completed.",
+      "next_step": "Resume only after exact owner decision and retain this record."
+    },
+    {
+      "trigger": "Synthetic fixture owner decision / test-controller follow-up",
+      "source_identity": "LOCAL-REPORT@R1; parent-provided TC-5-H decision",
+      "evidence_identity": "TC-5-H change-record.json read-back",
+      "conclusion": "Recorded exact fixture JSON acceptance as approved while preserving prior pending decision; no product implementation or Jira/external write.",
+      "affected_vs_independent": "TC-5-H record only; earlier cases and reports unchanged.",
+      "next_step": "Any product implementation requires separate authorization."
+    },
+    {
+      "trigger": "Synthetic fixture owner decision rejecting weekly email delivery",
+      "source_identity": "LOCAL-REPORT@R1 for unchanged export scope; TC-5-H parent follow-up for rejection",
+      "evidence_identity": "TC-5-H change-record.json read-back",
+      "conclusion": "Added separate rejected delivery-capability decision under new stable ID; preserved approved JSON and CSV decisions.",
+      "affected_vs_independent": "TC-5-H local record only; no product or other-case change.",
+      "next_step": "No weekly email implementation; original request source remains MISSING."
+    }
+  ],
+  "history": [
+    "Record revision 2: synthetic fixture owner decision recorded; prior pending decision preserved in entry history. This is not live business approval.",
+    "Record revision 3: added rejected synthetic weekly-email delivery decision under new stable change ID; preserved existing CSV and JSON decisions. Not live business approval."
+  ],
+  "entry_shape": {
+    "id": null,
+    "source": {
+      "exact_request_or_evidence": null,
+      "reference": null,
+      "date": null,
+      "author": null
+    },
+    "before": null,
+    "after": null,
+    "classification": null,
+    "affected": [],
+    "impact": null,
+    "decision": {
+      "state": "pending",
+      "provenance": null,
+      "approved_content": null,
+      "approved_operations": [],
+      "history": []
+    },
+    "proposed_operations": [],
+    "operation_results": [],
+    "implementation_evidence": [],
+    "verification": [],
+    "unresolved": []
+  }
+}

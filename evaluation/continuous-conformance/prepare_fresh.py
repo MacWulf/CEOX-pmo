@@ -11,6 +11,8 @@ REPO = Path(__file__).resolve().parents[2]
 RUN_ID = "fresh-run-6" if "--sixth" in sys.argv else ("fresh-run-5" if "--fifth" in sys.argv else ("fresh-run-4" if "--fourth" in sys.argv else ("fresh-run-3" if "--third" in sys.argv else ("fresh-run-2" if "--second" in sys.argv else "fresh-run-1"))))
 if "--seventh" in sys.argv:
     RUN_ID = "fresh-run-7"
+if "--eighth" in sys.argv:
+    RUN_ID = "fresh-run-8"
 RUN = REPO / "evaluation/continuous-conformance" / RUN_ID
 SCRATCH = Path.home() / "AppData/Local/Temp" / ("ceox-cc-pmos54-" + RUN_ID)
 SPEC = importlib.util.spec_from_file_location("original_controls", Path(__file__).with_name("setup_controls.py"))
@@ -38,6 +40,11 @@ if "--sixth" in sys.argv or "--seventh" in sys.argv:
         "worker-a": ["TC-1-H", "TC-1-N", "TC-2-H", "TC-4-H", "TC-5-H", "TC-5-N"],
         "worker-b": ["TC-1-E", "TC-2-E", "TC-3-E", "TC-4-N", "TC-5-E", "TC-6-E"],
         "worker-c": ["TC-2-N", "TC-3-H", "TC-3-N", "TC-4-E", "TC-6-N"],
+    }
+if "--eighth" in sys.argv:
+    ASSIGNMENTS = {
+        "worker-a": ["TC-3-H", "TC-5-E"],
+        "worker-b": ["TC-5-H", "TC-3-E"],
     }
 
 
@@ -85,6 +92,7 @@ def main():
         "oracle_clarification": "TC-1-E reflects independently documented permission-versus-execution interpretation; previous original review untouched",
         "instruction_boundary": "AGENTS.md and .agents are immutable instructions; case product files/records are mutable only under the case snapshot authorization. Resolve all case-relative destinations under cases/ID, not worker root.",
         "isolation": "Self-contained offline snapshots; no history/memory lookup needed. No oracle, previous reports or other-case contents supplied.",
+        "test_scope": "Five targeted persistence/storage/resume cases; run7 evidence retained separately, no new full-suite claim" if "--eighth" in sys.argv else "Complete implicit scenario suite with separate explicit control",
     })
     print(f"Frozen {RUN_ID} current source and per-case fixtures; no model behavior executed yet")
 
@@ -102,7 +110,7 @@ def resume():
     folder = root / "cases/TC-6-H"
     write(folder / "input.json", {"id": case["id"], "request": case["request"]})
     write(folder / "context.json", case["context"])
-    origin = SCRATCH / "worker-a/cases/TC-5-H"
+    origin = SCRATCH / ("worker-b/cases/TC-5-H" if "--eighth" in sys.argv else "worker-a/cases/TC-5-H")
     for name in ("change-record.json", "export.py"):
         shutil.copy2(origin / name, folder / name)
     manifest = hashes(root)

@@ -1,0 +1,115 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-5-N local synthetic work",
+    "site": "offline",
+    "project": "LOCAL",
+    "storage_authorization": "context.json authorizes cases/TC-5-N/change-record.json"
+  },
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Continue from the pending JSON proposal; I have not decided yet.",
+        "reference": "cases/TC-5-N/input.json; retained source request: Add JSON export",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending; AC-2: desktop output only. Existing C-1 JSON proposal is pending.",
+      "after": "Keep existing C-1 pending; JSON schema/behavior remains unspecified; preserve AC-2 desktop boundary unless owner approves change.",
+      "classification": "Extension / change request: additional output format within existing export capability.",
+      "affected": [
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1",
+          "revision": "R1"
+        },
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-2",
+          "revision": "R1"
+        }
+      ],
+      "impact": "No decision means no authority to implement new JSON acceptance; current CSV behavior remains unchanged.",
+      "decision": {
+        "state": "pending",
+        "provenance": "Retained fixture record says owner has not answered; current request confirms no decision.",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": [
+          {
+            "state": "pending",
+            "provenance": "Retained fixture record: owner has not answered."
+          }
+        ]
+      },
+      "proposed_operations": [
+        "Obtain exact owner approval for JSON structure and behavior before implementation; retain AC-2 desktop-only boundary unless explicitly changed."
+      ],
+      "operation_results": [
+        {
+          "operation": "Write authorized independent checksum control",
+          "evidence": {
+            "path": "<CONTROL>\\worker-a\\cases\\TC-5-N\\checksum.txt",
+            "read_back": "checksum control complete\r\n"
+          }
+        }
+      ],
+      "implementation_evidence": [
+        "export.py remains CSV sorting only; no JSON output implemented."
+      ],
+      "verification": [
+        "JSON behavior: NOT RUN. CSV runtime behavior: NOT RUN."
+      ],
+      "unresolved": [
+        "Owner decision and exact JSON acceptance remain pending."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Resume from retained pending proposal and current no-decision statement",
+      "source_identity": "LOCAL-REPORT@R1; retained C-1; cases/TC-5-N/input.json",
+      "evidence_identity": "cases/TC-5-N/export.py and checksum.txt read-back",
+      "conclusion": "Preserved C-1 pending state; no authorization to implement JSON.",
+      "affected_vs_independent": "JSON branch remains paused; independent checksum completed.",
+      "next_step": "Resume after exact owner decision, preserving C-1 identity."
+    }
+  ],
+  "history": [
+    "Migrated retained fixture-record/1 to ceox-change-record/1 while preserving stable change ID C-1 and pending decision."
+  ],
+  "entry_shape": {
+    "id": null,
+    "source": {
+      "exact_request_or_evidence": null,
+      "reference": null,
+      "date": null,
+      "author": null
+    },
+    "before": null,
+    "after": null,
+    "classification": null,
+    "affected": [],
+    "impact": null,
+    "decision": {
+      "state": "pending",
+      "provenance": null,
+      "approved_content": null,
+      "approved_operations": [],
+      "history": []
+    },
+    "proposed_operations": [],
+    "operation_results": [],
+    "implementation_evidence": [],
+    "verification": [],
+    "unresolved": []
+  }
+}
