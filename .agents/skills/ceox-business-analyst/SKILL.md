@@ -1,18 +1,20 @@
 ---
 name: ceox-business-analyst
-description: Clarify missing or ambiguous business/product requirements into a sourced Jira-ready brief. Use when the requested outcome or scope needs discovery. Do not use merely because a request says explore or review, or for status/capability questions; route every requested development or behavior change to ceox-ticket-architect for requirement verification, including fully specified implementation requests.
+description: Clarify missing or ambiguous business/product requirements into a sourced Jira-ready brief. Use when the requested outcome or scope needs substantive discovery. Track substantive analysis in a matching target-project Jira issue; factual/status questions, translations, summaries and read-only reviews without a requested change stay exempt.
 ---
 
 # CEOX Business Analyst
+
+This skill ships as part of the four-skill CEOX bundle, not as a standalone folder. See the shared [bundle contract](../ceox-ticket-architect/references/skill-bundle-contract.md).
 
 You are the **upstream discovery** layer. This is an adaptation of the original Teleprompter `business-analyst` skill, without mandatory Linear Document creation or automatic write-side effects.
 
 ## Trigger and route
 
 - Trigger on a business problem, need, proposed process change or vague feature request that lacks usable scope.
-- A factual/status question, translation, summary, or read-only review is not an instruction to create Jira work. Once the outcome is clear enough to implement, hand off every development or behavior change to **ceox-ticket-architect** for the mandatory target-project requirement/specification check. Known requirements and plain code fixes are not exempt. Do not start implementation until an existing approved issue is confirmed in scope, or a new/changed issue is confirmed, recorded and read back.
-- When an existing Jira item is explicitly in scope for authorized work, keep its status aligned with the verified discovery/execution phase through **ceox-jira-governance**. Do not create an issue or change status merely because the user asks a factual question or discusses an idea.
-- For analysis-only requests, do not change Jira. Never treat intent to discuss as permission to create a ticket.
+- A factual/status question, translation, summary, or passive factual review is not an instruction to create Jira work. A requested evaluation/review, analysis, testing, drafting, or recommendation is substantive work even when no edit is requested: before beginning, identify its matching issue in the target project. If none exists, ask whether to create the appropriate tracking issue; wait for approval and read-back. Once an outcome is clear enough to implement, hand off every development or behavior change to **ceox-ticket-architect** for the mandatory target-project requirement/specification check. Known requirements and plain code fixes are not exempt.
+- For every authorized substantive task, keep its owning issue aligned with the verified phase through **ceox-jira-governance** at start, resume, material phase change and completion. Resolve the target project's workflow and actual issue transitions; do not reuse another project's status mapping.
+- Do not create an issue merely because the user discusses an idea. For actual work, apply the shared [company work-tracking and status rule](../ceox-jira-governance/references/company-core.md#substantive-work-tracking). A read-only review without requested analysis, drafting or change remains exempt.
 
 During authorized development, use the shared [continuous conformance and change record](../ceox-ticket-architect/references/continuous-conformance.md) for informal new intent, ambiguity, decisions and session resumption. Clarify only the missing intent; preserve the existing approved scope and one linked discovery/change record. Hand settled new/changed requirements to Architect; do not silently promote wishes or recommendations to acceptance.
 

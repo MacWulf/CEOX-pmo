@@ -5,6 +5,8 @@ description: Draft or rewrite type-specific Jira issue content and execute expli
 
 # CEOX Ticket Writer
 
+This skill ships as part of the four-skill CEOX bundle, not as a standalone folder. See the shared [bundle contract](../ceox-ticket-architect/references/skill-bundle-contract.md).
+
 Consumes a settled ticket graph or an existing issue with known type/placement; generates human-readable Jira descriptions and, **only if authorized**, executes idempotent Jira writes. Use `ceox-ticket-architect` when placement or structure is unresolved, rather than repeating discovery for a settled issue. This replaces old Linear `save_issue` and status behavior.
 
 ## Input
@@ -18,6 +20,8 @@ For multi-node work consume the Architect's [serialized graph](../ceox-ticket-ar
 For file-backed handoff or cleanup, follow [artifact lifecycle](references/artifact-lifecycle.md): transient staging outside the working tree; verified task-owned disposable scratch only; retain required audit/failure/discovery context.
 
 During authorized development and record execution, apply [continuous conformance](../ceox-ticket-architect/references/continuous-conformance.md): detect new intent or source/AC drift before affected writes, route unresolved scope to Architect/Analyst, and preserve stable change IDs, exact approvals and actual read-back receipts. Resume partial writes from verified outcomes; approval, persistence, implementation and test results remain separate facts. Covered unchanged approved work does not need repeat content approval.
+
+Ticket drafting and other substantive authoring are tracked work. Apply the shared [company work-tracking and status rule](../ceox-jira-governance/references/company-core.md#substantive-work-tracking): use the matching target-project issue, ask before creating a missing issue, and derive phase/status from that project's verified workflow. The issue being created may become the tracker after its exact creation is approved and read back; do not start the substantive work before that point.
 
 ## Authoring rules
 
@@ -37,7 +41,7 @@ During authorized development and record execution, apply [continuous conformanc
 4. Output an exact dry-run table: issue create/update, key or provisional ID, issue type, parent, labels, field changes, AC/test coverage, links, status intent, and risks.
 5. Obtain **explicit scoped approval** for content, label, link, create or edit writes unless the current request already specifies the exact approved content and operation. An implementation request alone does not authorize a new Jira record or a scope/AC/description change. For the same in-scope issue, apply Governance's automatic phase-status rule without separate transition approval. No request authorizes unrelated issues or another project.
 6. Create native parents before children, ensure required fields, then write links; collect actual returned keys. Re-read created items and verify issue types, parents, labels, fields and links before implementation begins. On failure, report partial success and exact IDs, never blindly recreate.
-7. Status changes follow Governance's [workflow and transitions](../ceox-jira-governance/references/workflow-and-transitions.md). During explicitly authorized work on the in-scope Jira item, automatically align status with the verified phase when readiness and an actual transition permit. Do not request per-transition confirmation. Pause for live human judgment/approval required by target policy; do not skip gates or claim Done without evidence.
+7. Status changes follow Governance's [workflow and transitions](../ceox-jira-governance/references/workflow-and-transitions.md). During explicitly authorized substantive work on the in-scope Jira item, align status with the verified phase at start, resume, material phase change and completion when readiness and an actual transition permit. Do not request per-transition confirmation. Pause for live human judgment/approval required by target policy; do not skip gates or claim completion without evidence.
 8. Never silently rewrite original ACs, existing requirements or business documents. Present exact proposed changes and obtain owner approval before editing.
 
 ## Output

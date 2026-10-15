@@ -2,9 +2,9 @@
 
 ## Completion invalidated
 
-During authorized work, re-read current issue/AC revision, required native children and relevant ancestors. New authorized open required child **or approved unfinished acceptance/DoD change on a Done item even without a new child** invalidates completion. Preserve old scope/results historically; affected current tests are NOT RUN until freshly verified. Pure editorial/spelling/provenance corrections without changed acceptance do not force reopening. Unauthorized AC change remains a proposal, not a reason to write scope or status.
+During authorized work, re-read current issue/AC revision, required native children and relevant ancestors. New authorized open required child **or approved unfinished acceptance/DoD change on a completed item even without a new child** invalidates completion. Preserve old scope/results historically; affected current tests are NOT RUN until freshly verified. Pure editorial/spelling/provenance corrections without changed acceptance do not force reopening. Unauthorized AC change remains a proposal, not a reason to write scope or status.
 
-For each actually affected Done issue/ancestor, choose a semantic landing stage from its type and remaining work, then resolve the target profile mapping and that issue's allowed transition:
+For each actually affected completed issue/ancestor, choose a semantic landing stage from its type and remaining work, then resolve the target profile mapping and that issue's allowed transition:
 
 - Story: unresolved approved specification → specifying; implementation remaining → developing; completed implementation with outstanding verification → testing-ready/testing as actually reached.
 - Task: its unfinished deliverable determines specification, execution or verification, including design/document work; do not assume every Task is coding.
@@ -16,7 +16,7 @@ Do not move an already active ancestor whose phase remains appropriate. Do not r
 
 ## Deliberate pause vs dependency blocker
 
-A direct user pause is a deliberate hold: preserve reason, paused scope, last verified phase and resume condition. It is not failed QA, Done or a dependency blocker. Use only the target profile's verified representation; if no pause status/label/field mapping exists, report that gap and retain the reason in an already authorized description/comment/artifact. Do not provision OnHold or label a pause blocked without a real dependency reason. Pause does not move the issue through unrelated phases.
+A direct user pause is a deliberate hold: preserve reason, paused scope, last verified phase and resume condition. It is not failed QA, a completion phase or a dependency blocker. Use only the target profile's verified representation; if no pause status/label/field mapping exists, report that gap and retain the reason in an already authorized description/comment/artifact. Do not invent a pause state or label a pause blocked without a real dependency reason. Pause does not move the issue through unrelated phases.
 
 If genuinely blocked too, record both meanings separately and use verified `blocked` label + actual blocker reason/criterion. Resume only on the user's relevant request and recheck unresolved blocker/gates; a resume request does not settle a conflicting requirement or satisfy QA.
 

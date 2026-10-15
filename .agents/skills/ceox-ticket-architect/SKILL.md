@@ -1,13 +1,17 @@
 ---
 name: ceox-ticket-architect
-description: Verify Jira requirements before and during development; detect informal new expectations, CRs and implementation drift, preserve decisions and resume scoped work. Plan and deduplicate issue placement, hierarchy and Story test coverage. Use for fully specified fixes and mid-development change intent; factual/status questions and reviews without a requested change create no tickets.
+description: Verify Jira requirements before and during development; detect informal new expectations, CRs and implementation drift, preserve decisions and resume scoped work. Plan and deduplicate issue placement, hierarchy and Story test coverage. Apply shared issue tracking and phase alignment to substantive work; factual/status questions and passive factual reviews without requested evaluation remain exempt.
 ---
 
 # CEOX Ticket Architect
 
+This skill ships as part of the four-skill CEOX bundle, not as a standalone folder. See the [bundle contract](references/skill-bundle-contract.md).
+
 Adapt the original Teleprompter `ticket-architect` **intent → evidence → placement → hierarchy → readiness** pipeline. Replace all Linear-specific constructs with live Jira metadata and CEOX project policy.
 
 ## Steps
+
+Before any substantive work, including research, analysis, requested evaluation/review, testing, drafting, delegation or implementation, apply the shared [company work-tracking and status rule](../ceox-jira-governance/references/company-core.md#substantive-work-tracking). A matching issue must exist and be read back before affected work; if none exists, ask whether to create it and wait for approval. **Before beginning the requested activity**, load Governance and resolve the target project's policy, this issue's phase, allowed transitions and readiness. If substantive work is starting while the issue remains in the target project's not-started phase, use its observed active-phase mapping and available transition, then read back before continuing. A requested review/evaluation is substantive even when it changes no Jira content, code or product behavior; an unrun product test blocks validation/completion, not the active-work phase. Pure factual/status answers, translations, summaries and passive read-only reviews without requested evaluation, analysis, testing, drafting or recommendation remain exempt.
 
 On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.
 
@@ -46,7 +50,7 @@ An explicitly authorized local path may store a **pending** new requirement/CR b
 
 - Every Bug is tied to a verified expectation or an explicitly recorded gap to be repaired.
 - Every Story is paired with required test-case planning **before** it is declared ready.
-- A new open child under Done triggers a proposed, and when authorized and valid, automatic ancestor reopen. Fail closed if a required Jira transition is unavailable.
+- A new open child under a completed parent triggers a proposed, and when authorized and valid, automatic ancestor reopen. Fail closed if a required Jira transition is unavailable.
 - No blanket per-team Task, separate UXDesign type, separate TestCase type, or artificial dependency. For explicitly authorized Jira work, route status handling through Governance and align status to verified phase/readiness; do not bypass a gate or pause for a status-only confirmation.
 - No issue creation to prove that planning works. Confirmed existing issue scope may proceed without Jira content edits; new or scope-changing issue content requires exact user-approved proposal before implementation.
 
