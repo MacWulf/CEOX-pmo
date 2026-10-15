@@ -10,6 +10,14 @@ Check at work start, every new-session resume, each newly recognized expectation
 
 Route settled comparison/placement to Architect, unresolved business intent to Analyst, exact authorized record/ticket operations to Writer, and target policy/status effects to Governance. Loading a downstream source is an observable action, not a presumed handoff.
 
+Keep three evidence lanes separate:
+
+- **Approved requirement/decision:** intended behavior.
+- **Observed code/runtime/test evidence:** current reality.
+- **Open Jira work:** planned change.
+
+A plan does not prove implementation; implementation does not grant approval.
+
 ## Classify before affected execution
 
 | Observation | Treatment |
