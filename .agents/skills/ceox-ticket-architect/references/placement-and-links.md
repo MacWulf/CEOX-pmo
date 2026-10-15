@@ -2,7 +2,7 @@
 
 ## Evidence-first intake
 
-1. Before any requested implementation or behavior change, search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/Done work. Search semantically and check relevant relationships, not title alone.
+1. Before any requested implementation or behavior change, search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/completed work. Search semantically and check relevant relationships, not title alone.
 2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
 3. If an existing approved issue covers the request, reuse it and keep work within its scope. Do not update its ACs or description unless the user confirms the exact proposed changes.
 4. If no issue covers a requested change, present an exact type, placement, summary and body/AC proposal. Wait for user confirmation, create it, and verify by read-back before implementation. An implementation request alone is not approval for a draft issue.
@@ -27,17 +27,17 @@ A standard-level Bug is a **sibling type** of Story, not a Story's native subtas
 
 ## Dependencies
 
-Native parentage is **logical closure**: an open required child means its parent cannot truthfully remain Done. This policy can be implemented by agent reconciliation, not by assuming Jira automatically enforces it.
+Native parentage is **logical closure**: an open required child means its parent cannot truthfully remain completed. This policy can be implemented by agent reconciliation, not by assuming Jira automatically enforces it.
 
 Separate `blocks` edges represent genuine cross-ticket prerequisites only: one deliverable is consumed by another, foundation before dependent work, decision before execution, and actual test defect before acceptance. Avoid cycles and false sequential dependencies. `relates to` is an association, not a blocker; do not assert completion is impossible unless warranted.
 
 No per-development-team clone Tasks. If one implementation crosses boundaries, write a single Task or split by separable deliverables, not organization chart.
 
-## New child beneath Done
+## New child beneath a completed parent
 
-Use [lifecycle reconciliation](../../ceox-jira-governance/references/lifecycle-reconciliation.md) to select each ancestor's phase from its type/remaining work. Approved unfinished AC/DoD changes can also invalidate Done without any new child; editorial-only changes do not.
+Use [lifecycle reconciliation](../../ceox-jira-governance/references/lifecycle-reconciliation.md) to select each ancestor's phase from its type/remaining work. Approved unfinished AC/DoD changes can also invalidate completion without any new child; editorial-only changes do not.
 
-Given an explicitly authorized child creation, re-read parent and ancestors. If they are Done and contain newly opened required work:
+Given an explicitly authorized child creation, re-read parent and ancestors. If they are completed and contain newly opened required work:
 1. Detect actual available transition back to an appropriate **working** stage.
 2. Reopen parents/ancestors as necessary **without additional stage-gate confirmation**, and log why; this safety correction is an intended policy.
 3. If reopening is unavailable or unsafe, **do not claim completion of the invariant**; surface an inconsistent state, affected keys and blocker. Do not skip a gate or make up a Jira transition.

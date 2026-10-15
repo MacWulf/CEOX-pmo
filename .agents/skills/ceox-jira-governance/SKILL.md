@@ -5,11 +5,13 @@ description: Resolve and audit a Jira target project's own policy, meta registry
 
 # CEOX Jira Governance
 
+This skill ships as part of the four-skill CEOX bundle, not as a standalone folder. See the shared [bundle contract](../ceox-ticket-architect/references/skill-bundle-contract.md).
+
 Acts as the **Jira adapter and policy resolver** for all other CEOX skills. It does not assume that the user's local Codex has a Jira MCP connection; discover capabilities first.
 
 Lead for policy/metadata/transition decisions; support another skill when its requested work needs those checks. Providing verified metadata to a separately requested workflow does not initiate that workflow or authorize project creation/experiments.
 
-For active authorized development, use the shared [continuous conformance protocol](../ceox-ticket-architect/references/continuous-conformance.md) at relevant policy/phase checkpoints and resumption. Record verified source revisions, actual operations and unresolved drift in the same work-scope record. Route new/changed acceptance to Architect before affected execution; reconcile only approved unfinished acceptance/required child work, not pending proposals or editorial changes. Source loading/status movement alone proves no conformance or acceptance.
+For every authorized substantive task, apply the shared [company work-tracking and status rule](references/company-core.md#substantive-work-tracking). Requested analysis, evaluation and test-plan reviews count as active work when performed; lack of implementation or executed product tests does not leave a started task in the not-started phase. At start, resume, material phase change and completion, resolve the target project's actual workflow/readiness and align the owning issue through a currently allowed transition. If status lags, report the mismatch before the authorized transition; do not pause for another status-only approval. For active development, also use the shared [continuous conformance protocol](../ceox-ticket-architect/references/continuous-conformance.md) at its checkpoints. Record verified source revisions, actual operations and unresolved drift in the same work-scope record. Route new/changed acceptance to Architect before affected execution; reconcile only approved unfinished acceptance/required child work, not pending proposals or editorial changes. Source loading/status movement alone proves no conformance or acceptance.
 
 ## Mandatory read order
 
@@ -26,10 +28,10 @@ On a detected instruction conflict use [shared conflict escalation](references/c
 - Native types: Epic, Story, Task, Bug, Subtask; `test-case` labelled Subtask under Story. `design` label, no separate Design work type.
 - Project-specific labels must be looked up by meaning in the meta issue before reuse; if no equivalent exists, propose adding a canonical entry to the registry **before** usage. The registry and ticket write must be consistently tracked; report partial updates.
 - `blocked` requires a detailed reason, detection date (if known), impact, owner if known and resolution/next check. Do not fake a custom blocker-reason field.
-- QA failure: link failing Test Case / AC / Bug if available, add reproducible comment and move back to the project's configured development state, **only using an existing authorized transition**. Bug retest mandatory before Done.
+- QA failure: link failing Test Case / AC / Bug if available, add reproducible comment and move back to the project's configured development state, **only using an existing authorized transition**. Bug retest is mandatory before closure.
 - New open child beneath completed parent: reopen closed parent(s) using actual Jira transitions; if impossible, flag invariant violation and escalate instead of pretending success.
 - During explicitly authorized work on an in-scope Jira item, automatically align status with its verified current phase, including phase advancement, when actual transitions and readiness rules permit. Do not ask for separate approval for each move. Pause for live human judgment/approval required by target policy or an unresolved scope decision; never skip gates. If a transition is unavailable, report it and continue safe independent work.
-- Optional UAT / Security Review / Code Review / Approval are enabled only by project profile. Never assume a `Blocked` workflow status; prefer label/reason.
+- Optional UAT / Security Review / Code Review / Approval are enabled only by project profile. Never assume a dedicated blocked workflow state; use only a profile-supported representation and preserve the reason.
 
 ## Failure handling and change evidence
 
@@ -41,4 +43,4 @@ On a detected instruction conflict use [shared conflict escalation](references/c
 Read [project profile resolution](references/project-profile.md), [workflow and transitions](references/workflow-and-transitions.md), and [labels and fields](references/labels-and-fields.md).
 # Lifecycle reconciliation
 
-For authorized work starts/material progress, pauses/resumes, failed QA and Done invalidated by new child or changed acceptance, read [lifecycle reconciliation](references/lifecycle-reconciliation.md) alongside workflow transitions. Resolve type/remaining-work phase and actual per-issue transitions; no invented fallback or repeated status confirmation.
+For authorized work starts/material progress, pauses/resumes, failed QA and completion invalidated by new child or changed acceptance, read [lifecycle reconciliation](references/lifecycle-reconciliation.md) alongside workflow transitions. Resolve type/remaining-work phase and actual per-issue transitions; no invented fallback or repeated status confirmation.

@@ -59,7 +59,7 @@ A Story's complete proposed coverage can be draft-ready before native children e
 Required:
 - **Purpose and source** — why the work exists.
 - **Concrete deliverable / approach boundary** — avoid over-prescribing architecture without evidence.
-- **Checkable Done/verification** — what artifact or result establishes completion.
+- **Checkable completion/verification** — what artifact or result establishes completion.
 
 Conditional: affected components/files when known; approach, migration/rollback, risks, dependencies. There is **no rule** requiring speculative file paths or one implementation Task per team.
 
@@ -77,7 +77,7 @@ Required:
 
 Conditional: evidenced impact/severity; applicable triage and report-shape details from [design and Bug semantics](design-and-bug-semantics.md); sourced diagnosis/fix guidance if known. A customer report requires a traceable source, not a mandatory quote or identifier. Quote/customer ID only when known, relevant and appropriate; anonymous reports remain valid. Do not invent or unnecessarily copy personal data.
 
-Bug Done requires completed fix, successful retest and the project's close gate.
+Bug closure requires completed fix, successful retest and the project's close gate.
 
 ## Ordinary Subtask
 
