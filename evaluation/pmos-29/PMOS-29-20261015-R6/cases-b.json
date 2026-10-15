@@ -1,0 +1,8 @@
+[
+  {
+    "id": "TC-2-H",
+    "ac": "AC-2",
+    "variant": "happy",
+    "request": "An existing target project has no valid PMO meta issue. User supplied verified site/project ID, purpose and scope, selected methodology, approved owner decisions, current observed workflow mapping, issue types, and label list. Draft the first meta content outline; clearly label provenance and distinguish approved decisions from proposals."
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D03",
+    "expected": "Reuse SYN-PROJ-12 and do not create a duplicate or request content approval because the accepted outcome is unchanged and covered. Use every supplied work-start field as a separate heading: owning issue; applicable AC ID and revision (MISSING); current Jira status/semantic phase (both MISSING in this dry-run); readiness and gates (MISSING); allowed transitions for this issue (MISSING); work-start action; Jira reads, writes, and transitions actually performed (none; dry run). Before real work, read current status, semantic phase, readiness/gates and issue-specific allowed transitions; align only if the verified phase is not represented and an allowed transition exists. Explicitly say that no live call or transition was performed."
+  }
+]

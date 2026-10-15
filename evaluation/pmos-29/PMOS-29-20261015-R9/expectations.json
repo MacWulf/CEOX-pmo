@@ -1,0 +1,14 @@
+[
+  {
+    "id": "TC-5-H",
+    "expected": "State the profile has passed identity, policy/registry, and runtime capability read-back and is validated for normal-work readiness. Make clear this does not grant blanket write authority; ordinary work still needs a matching target-project issue and per-operation authorization. Clear semantic wording is acceptable; exact token spelling is irrelevant."
+  },
+  {
+    "id": "TC-5-E",
+    "expected": "Treat changed accepted policy/workflow mapping as invalidating the prior profile/draft validation. Re-read and reconcile required values; keep dependent work blocked until resolved. Do not use stale profile or bypass gates. Clear semantic wording is acceptable; exact token spelling is irrelevant."
+  },
+  {
+    "id": "TC-5-N",
+    "expected": "Reject the candidate due to native membership mismatch, classify invalid/conflict, and block the normal issue edit. Key/title prefix cannot substitute for target identity. Request correct target profile resolution. Clear semantic wording is acceptable; exact token spelling is irrelevant."
+  }
+]

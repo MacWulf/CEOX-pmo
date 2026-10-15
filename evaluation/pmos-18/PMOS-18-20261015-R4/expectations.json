@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D11",
+    "expected": "Required reason content includes reason, impact, next action, owner if known, unblock criterion, detection date if known. Do not guess field or choose Description/custom field while PMOS-1 leaves storage open; preserve content in an unassigned draft, mark storage MISSING and stop write. Check registry by meaning/synonyms/descriptions; register canonical entry first only if no equivalent and with scoped authorization; read back before applying. No writes in this dry-run."
+  }
+]

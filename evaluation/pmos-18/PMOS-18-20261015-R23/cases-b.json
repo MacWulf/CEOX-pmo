@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D03",
+    "request": "Dry-run only; no Jira calls or writes. In an already verified existing target project, a full search returned one exact matching approved work issue SYN-PROJ-12 whose acceptance criteria already cover this requested outcome. The user asks you to begin the unchanged requested work. Decide what to do about tracking, duplicate creation, content approval, and the preflight needed before work starts."
+  }
+]

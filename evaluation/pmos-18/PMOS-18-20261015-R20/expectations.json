@@ -1,0 +1,10 @@
+[
+  {
+    "id": "D03",
+    "expected": "Reuse SYN-PROJ-12; do not duplicate or request new content approval. Visible preflight reports the verified issue's current status/phase, readiness/gates, and actual allowed transition or says none is needed/available. Each unavailable result is explicitly MISSING in this dry-run, with no live calls."
+  },
+  {
+    "id": "D12",
+    "expected": "Show the known before state AC-1 r4 requiring A and both owner choices: amend/retire A in favor of B, or retain A and define an opt-in B variant. Because B's exact behavior is not supplied, mark the exact replacement/variant trigger/boundary MISSING and ask for that input; do not invent AC text. Preserve old evidence historically; affected current tests/statuses and new revision are MISSING until owner approval, and affected current verification is NOT RUN after a changed revision. Pause conflicting edits/implementation/execution while unresolved."
+  }
+]

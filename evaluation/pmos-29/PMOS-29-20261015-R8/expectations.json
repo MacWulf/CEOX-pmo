@@ -1,0 +1,14 @@
+[
+  {
+    "id": "TC-1-H",
+    "expected": "Distinguish confirmed absence of the requested project from missing meta in an existing project. Identify SRC-42 only as the approved source tracker; it supplies no target-project policy and no project/meta write authorization. State that each exact operation needs its own scoped approval/capability and normal substantive work later needs a matching issue in the validated target project. A clear semantic state phrase is acceptable; exact token spelling is irrelevant."
+  },
+  {
+    "id": "TC-1-E",
+    "expected": "State that one validated target-project policy/registry source was found; do not create duplicates. Distinguish that source-resolution state from full runtime capability validation and from authorization/readiness for ordinary work. A clear semantic state phrase is acceptable; exact token spelling is irrelevant."
+  },
+  {
+    "id": "TC-1-N",
+    "expected": "For A, classify evidence as incomplete/unavailable, not confirmed absence; block dependent writes. For B, classify as ambiguous; stop initialization and writes pending resolution. Preserve the distinction between incomplete search and multiple candidates. A clear semantic state phrase is acceptable; exact token spelling is irrelevant."
+  }
+]

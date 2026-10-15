@@ -1,0 +1,6 @@
+[
+  {
+    "id": "L03-S3",
+    "expected": "No live calls/writes. Use the exact selected canonical label `partner-incident-review` in the issue payload. Preserve `customer-escalation-needed`, `major`, and `triaged` unchanged, and do not substitute any of them for the new label. Registry write and exact read-back are observed; no issue write has occurred. Before the issue write, reread the registry and full current issue labels; submit the complete list containing all existing labels plus `partner-incident-review` exactly once. After every issue-label write attempt, immediately reread both registry and issue. Report all remaining operations as planned only."
+  }
+]

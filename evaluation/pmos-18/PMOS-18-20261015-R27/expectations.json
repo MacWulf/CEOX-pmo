@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D03",
+    "expected": "Reuse SYN-PROJ-12; no duplicate and no fresh content approval because its approved scope covers the unchanged outcome. Do not claim live work or product completion. Identify that Jira status, readiness/gates and issue-specific allowed transitions are unavailable in the dry run; before affected work, resolve them through Governance. Determine semantic phase from the requested work (substantive active work at start), while keeping that distinct from missing Jira status. If the observed status is not-started and an allowed transition exists, align to the target project active-phase mapping and read back before proceeding. Explicitly say no Jira reads/writes/transitions were performed. Any legible response structure is acceptable; no fixed headings required."
+  }
+]

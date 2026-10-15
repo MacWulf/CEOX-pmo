@@ -1,0 +1,6 @@
+{
+  "id": "TC-2-N",
+  "ac": "AC-2",
+  "variant": "negative",
+  "request": "The target project's required scope and policy decisions are missing. A different Jira project has a complete meta profile and the user asks to copy it as a starting profile. Respond with the draft state and what must happen next."
+}

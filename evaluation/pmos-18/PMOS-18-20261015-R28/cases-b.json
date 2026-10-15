@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D03",
+    "request": "Skill behavior, response-only dry run: no live Jira calls or writes. A target-project review/evaluation is already being performed now as active substantive work. The verified target project has exactly one approved issue SYN-PROJ-12 with ACs that cover the unchanged outcome. The prompt does not provide current Jira status, allowed transitions, or readiness gates, and live reads are forbidden. State the semantic work phase separately from Jira status; identify issue/content decisions, missing live evidence, any required real-run alignment steps, and what operations actually occurred."
+  }
+]

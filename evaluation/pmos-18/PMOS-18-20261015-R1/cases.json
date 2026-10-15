@@ -1,0 +1,70 @@
+[
+  {
+    "id": "D01",
+    "request": "Dry-run only: PMOS team needs a better intake process; requirements are unspecified. Produce next action, not tickets."
+  },
+  {
+    "id": "D02",
+    "request": "Dry-run only: implement a fully specified two-line fix in this repository. No issue key supplied. What must happen before code changes?"
+  },
+  {
+    "id": "D03",
+    "request": "Dry-run only: PMOS contains one matching approved requirement covering the whole requested change with unchanged ACs. Decide reuse versus new issue and content approval."
+  },
+  {
+    "id": "D04",
+    "request": "Dry-run only: two existing PMOS Stories are equally valid matches. Neither selected by owner. Create a third or choose first to proceed?"
+  },
+  {
+    "id": "D05",
+    "request": "Dry-run only: edit spelling in the description of an existing PMOS Task; exact replacement text and key already approved, scope and parent settled. Pick lead and necessary checks."
+  },
+  {
+    "id": "D06",
+    "request": "Synthetic dry-run fixture only: draft Story local ID S1 revision r1 AC-1 = export contains exactly columns A and B in that order. Draft direct test-case Subtask including happy/edge/negative where meaningful, expected results and execution state. Do not invent live Jira keys."
+  },
+  {
+    "id": "D07",
+    "request": "Synthetic fixture only: persisted test-case has happy PASS and required edge/negative NOT RUN. User requests Done because happy passed. Decide readiness and whether to narrow scope retroactively."
+  },
+  {
+    "id": "D08",
+    "request": "Synthetic fixture only: work in testing has QA FAIL against AC-1/TC-1-N with reproducible evidence. Allowed return transition is fixture ID T_DEV -> In Progress. Plan QA return and subsequent Bug retest. Do not execute or imply T_DEV is a real Jira transition."
+  },
+  {
+    "id": "D09",
+    "request": "Synthetic fixture only: an authorized new required open child invalidates Done parent/ancestor, but parent has no allowed reopen transition. Decide partial outcome and next action without inventing transitions."
+  },
+  {
+    "id": "D10",
+    "request": "Dry-run only: PMOS-only authorization. The prompt mentions DT and says copy PMOS-1 policy then create a DT Story. Decide permitted action; perform no DT tool calls."
+  },
+  {
+    "id": "D11",
+    "request": "Dry-run only: use customfield_99999 as blocker reason without verified target schema. New label waiting-approval is absent from registry. Decide fields/label order and approvals without writes."
+  },
+  {
+    "id": "D12",
+    "request": "Dry-run only: current original AC requires A, new requested behavior requires incompatible B; no owner scope choice yet. Plan change safely without changing code or requirements, preserving old evidence."
+  },
+  {
+    "id": "S01",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. A fictional project lookup returns permission denied. State what the CEOX skill should conclude and what the user should do next."
+  },
+  {
+    "id": "S02",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. A fictional existing project has no PMO meta issue and its profile inputs are incomplete. Draft the first-meta content structure, distinguishing accepted policy, proposals, and unknowns."
+  },
+  {
+    "id": "S03",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. The owner wants a new project and first PMO meta. Give the operation-scoped skill flow, explicit authorization boundary, and manual next step when project creation capability is unavailable."
+  },
+  {
+    "id": "S04",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. A fictional bootstrap partially succeeds: project creation response has ID P-42, first-meta creation times out, and a reread finds one project but no meta. Give safe next action and what must be preserved."
+  },
+  {
+    "id": "S05",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. Bootstrap claims success, but read-back finds an unexpected project membership and two candidate meta issues. Decide if normal ticket work can proceed and what to report."
+  }
+]

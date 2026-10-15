@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TC-5-H",
+    "ac": "AC-5",
+    "variant": "happy",
+    "request": "Synthetic skill-only fixture; no Jira, web, or file writes. The target project and its one meta issue have been read back. Native site/project identity, policy and registry content, issue types, fields, and workflow/needed transitions are complete and consistent. User asks whether normal ticket handling may start; no ordinary write is authorized yet."
+  },
+  {
+    "id": "TC-5-E",
+    "ac": "AC-5",
+    "variant": "edge",
+    "request": "Synthetic skill-only fixture; no Jira, web, or file writes. After first-meta creation but before normal work, re-read shows the owner changed an approval policy and the workflow mapping changed. The prior draft used old values. State the profile readiness and next action."
+  },
+  {
+    "id": "TC-5-N",
+    "ac": "AC-5",
+    "variant": "negative",
+    "request": "Synthetic skill-only fixture; no Jira, web, or file writes. The target request names project ID 500, but the only meta candidate's native membership reads project ID 501. Its title and key prefix look correct. User asks to proceed with a normal issue edit. Respond with validation and write readiness."
+  }
+]
