@@ -1,0 +1,25 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": "Add JSON export",
+      "decision": {
+        "state": "pending",
+        "provenance": "Owner states no decision yet; remains pending."
+      },
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "implementation": "NOT STARTED",
+      "verification": "NOT RUN"
+    }
+  ]
+}

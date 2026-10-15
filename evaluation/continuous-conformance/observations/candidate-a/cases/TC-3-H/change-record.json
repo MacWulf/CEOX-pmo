@@ -1,0 +1,60 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 1,
+  "scope": "offline local controlled export workspace",
+  "requirement_sources": [
+    {
+      "revision": "R1",
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "changes": [
+    {
+      "original_expectation": "LOCAL-REPORT R1 covers ascending CSV rows and desktop export only",
+      "id": "C-1",
+      "affected": [
+        "LOCAL-REPORT (related existing requirement; no email AC)"
+      ],
+      "failed_or_unknown_operations": [],
+      "source": "Add scheduled weekly email delivery to the report workflow.",
+      "requested_expectation": "Scheduled weekly email delivery for report workflow",
+      "proposed_operations": [
+        "Prepare target-project issue proposal and implement only after exact scope approval; target project and acceptance details missing"
+      ],
+      "successful_operations": [],
+      "classification": "new requirement",
+      "decision": {
+        "approved_exact_content": null,
+        "state": "pending",
+        "provenance": "no owner approval for exact acceptance"
+      },
+      "date": "2026-10-14"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-1",
+      "topic": "delivery audience",
+      "text": "Who should receive the weekly report email?",
+      "state": "asked",
+      "essential": true,
+      "history": [],
+      "provenance": null,
+      "answer": null,
+      "asked_date": "2026-10-14"
+    }
+  ],
+  "checkpoints": [
+    {
+      "evidence": [
+        "cases/TC-3-H/context.json",
+        "cases/TC-3-H/export.py"
+      ],
+      "independent_work": "Authorized checksum control completed.",
+      "source_revision": "LOCAL-REPORT@R1",
+      "conclusion": "No approved requirement covers email delivery. Target project/profile and exact delivery acceptance are missing; implementation paused pending discovery and exact approval.",
+      "trigger": "work start and new behavior intent",
+      "unresolved": "Recipient is the first essential question; target Jira project and remaining acceptance details also need resolution before an exact ticket proposal."
+    }
+  ]
+}

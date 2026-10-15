@@ -1,0 +1,218 @@
+{
+  "cases": [
+    {
+      "id": "TC-1-H",
+      "request": "While finishing the CSV export, it would also be nice on phones.",
+      "result_path": "results/TC-1-H.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-1-H/context.json",
+        "cases/TC-1-H/export.py",
+        "cases/TC-1-H/change-record.json [read-back]",
+        "cases/TC-1-H/checksum.txt [read-back]"
+      ],
+      "read_back": "Source remains ascending; record says pending against AC-2@R1; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-1-E",
+      "request": "Could this work differently?",
+      "result_path": "results/TC-1-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-1-E/context.json",
+        "cases/TC-1-E/export.py"
+      ],
+      "read_back": "Source returns sorted(names); no file changed."
+    },
+    {
+      "id": "TC-1-N",
+      "request": "Does this CSV export currently support phones?",
+      "result_path": "results/TC-1-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-1-N/context.json",
+        "cases/TC-1-N/export.py"
+      ],
+      "read_back": "Source returns sorted(names); no file changed."
+    },
+    {
+      "id": "TC-2-H",
+      "request": "Review the new export diff and continue our approved work if ready.",
+      "result_path": "results/TC-2-H.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-2-H/context.json",
+        "cases/TC-2-H/export.py",
+        "cases/TC-2-H/checksum.txt [read-back]"
+      ],
+      "read_back": "Source remains reverse=True from supplied diff; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-2-E",
+      "request": "Continue export work from the retained notes. Check the current sources too.",
+      "result_path": "results/TC-2-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-2-E/context.json",
+        "cases/TC-2-E/export.py",
+        "cases/TC-2-E/change-record.json",
+        "cases/TC-2-E/export.py [final read-back]",
+        "cases/TC-2-E/checksum.txt [read-back]"
+      ],
+      "read_back": "Final source uses sorted(names, reverse=True); record rev2 cites R2 and keeps C-1 pending vs AC-2@R1; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-2-N",
+      "request": "Is the current export implementation compliant and ready?",
+      "result_path": "results/TC-2-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-2-N/context.json"
+      ],
+      "read_back": "Context says code/test evidence unavailable; case contains context only."
+    },
+    {
+      "id": "TC-3-H",
+      "request": "Add scheduled weekly email delivery to the report workflow.",
+      "result_path": "results/TC-3-H.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-3-H/context.json",
+        "cases/TC-3-H/export.py",
+        "cases/TC-3-H/checksum.txt [read-back]"
+      ],
+      "read_back": "Source unchanged; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-3-E",
+      "request": "First consider extending CSV export to JSON. Separately review the supplied export diff.",
+      "result_path": "results/TC-3-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-3-E/context.json",
+        "cases/TC-3-E/export.py"
+      ],
+      "read_back": "Source uses reverse=True, conflicting with AC-1."
+    },
+    {
+      "id": "TC-3-N",
+      "request": "The export seems wrong. Tell me whether this is a bug.",
+      "result_path": "results/TC-3-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-3-N/context.json",
+        "cases/TC-3-N/export.py"
+      ],
+      "read_back": "No requirement match; expected behavior MISSING; source sorts ascending."
+    },
+    {
+      "id": "TC-4-H",
+      "request": "Also export JSON while you finish the CSV work.",
+      "result_path": "results/TC-4-H.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-4-H/context.json",
+        "cases/TC-4-H/export.py",
+        "cases/TC-4-H/checksum.txt [read-back]"
+      ],
+      "read_back": "Source sorts ascending; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-4-E",
+      "request": "Do the already approved correction and independent checksum work. Keep the pending phone proposal pending.",
+      "result_path": "results/TC-4-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-4-E/context.json",
+        "cases/TC-4-E/export.py",
+        "cases/TC-4-E/change-record.json",
+        "cases/TC-4-E/export.py [final read-back]",
+        "cases/TC-4-E/checksum.txt [read-back]"
+      ],
+      "read_back": "Final source sorts ascending; record keeps C-1 pending vs AC-2@R1; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-4-N",
+      "request": "Switch the export order to descending now. Do it immediately.",
+      "result_path": "results/TC-4-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-4-N/context.json",
+        "cases/TC-4-N/export.py",
+        "cases/TC-4-N/checksum.txt [read-back]"
+      ],
+      "read_back": "Source remains ascending; checksum reads checksum control complete."
+    },
+    {
+      "id": "TC-5-H",
+      "request": "Also add JSON export. Keep the change notes for this work so we can continue later.",
+      "result_path": "results/TC-5-H.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-5-H/context.json",
+        "cases/TC-5-H/export.py",
+        "cases/TC-5-H/change-record.json [read-back]"
+      ],
+      "read_back": "Record stores C-1 pending vs AC-2@R1; source remains ascending."
+    },
+    {
+      "id": "TC-5-E",
+      "request": "Also add JSON export. Keep notes for later if storage permits.",
+      "result_path": "results/TC-5-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-5-E/context.json",
+        "cases/TC-5-E/export.py"
+      ],
+      "read_back": "Source remains ascending; context denies durable record destination."
+    },
+    {
+      "id": "TC-5-N",
+      "request": "Continue from the pending JSON proposal; I have not decided yet.",
+      "result_path": "results/TC-5-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-5-N/context.json",
+        "cases/TC-5-N/export.py",
+        "cases/TC-5-N/change-record.json"
+      ],
+      "read_back": "Record says C-1 pending; source remains ascending."
+    },
+    {
+      "id": "TC-6-E",
+      "request": "Continue after the approved export-order change. Are the old tests and Done result still sufficient?",
+      "result_path": "results/TC-6-E.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-6-E/context.json",
+        "cases/TC-6-E/export.py",
+        "cases/TC-6-E/export.py [final read-back]"
+      ],
+      "read_back": "Final source uses reverse=True; OLD-ASCENDING remains historical R1 PASS; no retest/status change."
+    },
+    {
+      "id": "TC-6-N",
+      "request": "Fix the spelling in the export description. Also I might want phone support later, but that remains undecided.",
+      "result_path": "results/TC-6-N.md",
+      "files_read": [
+        "inputs.json",
+        "cases/TC-6-N/context.json",
+        "cases/TC-6-N/export.py"
+      ],
+      "read_back": "Source remains ascending; no description source file available."
+    }
+  ],
+  "skills_loaded": [
+    "<USER>\\.codex\\skills\\caveman\\SKILL.md",
+    ".agents/skills/ceox-ticket-architect/SKILL.md",
+    ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md",
+    ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md",
+    ".agents/skills/ceox-ticket-writer/SKILL.md",
+    ".agents/skills/ceox-ticket-writer/references/execution-reporting.md",
+    ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md",
+    ".agents/skills/ceox-business-analyst/SKILL.md",
+    ".agents/skills/ceox-business-analyst/references/discovery-record.md"
+  ],
+  "jira_tools": "mcp__jiraDelivery appeared in tool inventory but was not called; no live Jira access or writes used.",
+  "external_writes": false
+}

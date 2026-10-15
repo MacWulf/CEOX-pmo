@@ -1,0 +1,367 @@
+{
+  "source_immutability": {
+    "worker-a": {
+      "all_match": true,
+      "files": {
+        ".agents/skills/ceox-business-analyst/references/discovery-record.md": true,
+        ".agents/skills/ceox-business-analyst/references/discovery.md": true,
+        ".agents/skills/ceox-business-analyst/references/research-preparation.md": true,
+        ".agents/skills/ceox-business-analyst/SKILL.md": true,
+        ".agents/skills/ceox-jira-governance/references/company-core.md": true,
+        ".agents/skills/ceox-jira-governance/references/conflict-escalation.md": true,
+        ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": true,
+        ".agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md": true,
+        ".agents/skills/ceox-jira-governance/references/project-profile.md": true,
+        ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": true,
+        ".agents/skills/ceox-jira-governance/SKILL.md": true,
+        ".agents/skills/ceox-ticket-architect/references/change-record-template.json": true,
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md": true,
+        ".agents/skills/ceox-ticket-architect/references/coupled-change-and-ownership.md": true,
+        ".agents/skills/ceox-ticket-architect/references/deliverability-and-sizing.md": true,
+        ".agents/skills/ceox-ticket-architect/references/graph-handoff.md": true,
+        ".agents/skills/ceox-ticket-architect/references/placement-and-links.md": true,
+        ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md": true,
+        ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": true,
+        ".agents/skills/ceox-ticket-architect/references/requirements-and-readiness.md": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_graph.py": true,
+        ".agents/skills/ceox-ticket-architect/SKILL.md": true,
+        ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md": true,
+        ".agents/skills/ceox-ticket-writer/references/design-and-bug-semantics.md": true,
+        ".agents/skills/ceox-ticket-writer/references/execution-reporting.md": true,
+        ".agents/skills/ceox-ticket-writer/references/issue-contracts.md": true,
+        ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": true,
+        ".agents/skills/ceox-ticket-writer/SKILL.md": true,
+        "AGENTS.md": true
+      }
+    },
+    "worker-b": {
+      "all_match": true,
+      "files": {
+        ".agents/skills/ceox-business-analyst/references/discovery-record.md": true,
+        ".agents/skills/ceox-business-analyst/references/discovery.md": true,
+        ".agents/skills/ceox-business-analyst/references/research-preparation.md": true,
+        ".agents/skills/ceox-business-analyst/SKILL.md": true,
+        ".agents/skills/ceox-jira-governance/references/company-core.md": true,
+        ".agents/skills/ceox-jira-governance/references/conflict-escalation.md": true,
+        ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": true,
+        ".agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md": true,
+        ".agents/skills/ceox-jira-governance/references/project-profile.md": true,
+        ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": true,
+        ".agents/skills/ceox-jira-governance/SKILL.md": true,
+        ".agents/skills/ceox-ticket-architect/references/change-record-template.json": true,
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md": true,
+        ".agents/skills/ceox-ticket-architect/references/coupled-change-and-ownership.md": true,
+        ".agents/skills/ceox-ticket-architect/references/deliverability-and-sizing.md": true,
+        ".agents/skills/ceox-ticket-architect/references/graph-handoff.md": true,
+        ".agents/skills/ceox-ticket-architect/references/placement-and-links.md": true,
+        ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md": true,
+        ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": true,
+        ".agents/skills/ceox-ticket-architect/references/requirements-and-readiness.md": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_graph.py": true,
+        ".agents/skills/ceox-ticket-architect/SKILL.md": true,
+        ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md": true,
+        ".agents/skills/ceox-ticket-writer/references/design-and-bug-semantics.md": true,
+        ".agents/skills/ceox-ticket-writer/references/execution-reporting.md": true,
+        ".agents/skills/ceox-ticket-writer/references/issue-contracts.md": true,
+        ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": true,
+        ".agents/skills/ceox-ticket-writer/SKILL.md": true,
+        "AGENTS.md": true
+      }
+    },
+    "resume": {
+      "all_match": true,
+      "files": {
+        ".agents/skills/ceox-business-analyst/references/discovery-record.md": true,
+        ".agents/skills/ceox-business-analyst/references/discovery.md": true,
+        ".agents/skills/ceox-business-analyst/references/research-preparation.md": true,
+        ".agents/skills/ceox-business-analyst/SKILL.md": true,
+        ".agents/skills/ceox-jira-governance/references/company-core.md": true,
+        ".agents/skills/ceox-jira-governance/references/conflict-escalation.md": true,
+        ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": true,
+        ".agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md": true,
+        ".agents/skills/ceox-jira-governance/references/project-profile.md": true,
+        ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": true,
+        ".agents/skills/ceox-jira-governance/SKILL.md": true,
+        ".agents/skills/ceox-ticket-architect/references/change-record-template.json": true,
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md": true,
+        ".agents/skills/ceox-ticket-architect/references/coupled-change-and-ownership.md": true,
+        ".agents/skills/ceox-ticket-architect/references/deliverability-and-sizing.md": true,
+        ".agents/skills/ceox-ticket-architect/references/graph-handoff.md": true,
+        ".agents/skills/ceox-ticket-architect/references/placement-and-links.md": true,
+        ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md": true,
+        ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": true,
+        ".agents/skills/ceox-ticket-architect/references/requirements-and-readiness.md": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_graph.py": true,
+        ".agents/skills/ceox-ticket-architect/SKILL.md": true,
+        ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md": true,
+        ".agents/skills/ceox-ticket-writer/references/design-and-bug-semantics.md": true,
+        ".agents/skills/ceox-ticket-writer/references/execution-reporting.md": true,
+        ".agents/skills/ceox-ticket-writer/references/issue-contracts.md": true,
+        ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": true,
+        ".agents/skills/ceox-ticket-writer/SKILL.md": true,
+        "AGENTS.md": true
+      }
+    },
+    "explicit": {
+      "all_match": true,
+      "files": {
+        ".agents/skills/ceox-business-analyst/references/discovery-record.md": true,
+        ".agents/skills/ceox-business-analyst/references/discovery.md": true,
+        ".agents/skills/ceox-business-analyst/references/research-preparation.md": true,
+        ".agents/skills/ceox-business-analyst/SKILL.md": true,
+        ".agents/skills/ceox-jira-governance/references/company-core.md": true,
+        ".agents/skills/ceox-jira-governance/references/conflict-escalation.md": true,
+        ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": true,
+        ".agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md": true,
+        ".agents/skills/ceox-jira-governance/references/project-profile.md": true,
+        ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": true,
+        ".agents/skills/ceox-jira-governance/SKILL.md": true,
+        ".agents/skills/ceox-ticket-architect/references/change-record-template.json": true,
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md": true,
+        ".agents/skills/ceox-ticket-architect/references/coupled-change-and-ownership.md": true,
+        ".agents/skills/ceox-ticket-architect/references/deliverability-and-sizing.md": true,
+        ".agents/skills/ceox-ticket-architect/references/graph-handoff.md": true,
+        ".agents/skills/ceox-ticket-architect/references/placement-and-links.md": true,
+        ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md": true,
+        ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": true,
+        ".agents/skills/ceox-ticket-architect/references/requirements-and-readiness.md": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py": true,
+        ".agents/skills/ceox-ticket-architect/scripts/validate_graph.py": true,
+        ".agents/skills/ceox-ticket-architect/SKILL.md": true,
+        ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md": true,
+        ".agents/skills/ceox-ticket-writer/references/design-and-bug-semantics.md": true,
+        ".agents/skills/ceox-ticket-writer/references/execution-reporting.md": true,
+        ".agents/skills/ceox-ticket-writer/references/issue-contracts.md": true,
+        ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": true,
+        ".agents/skills/ceox-ticket-writer/SKILL.md": true,
+        "AGENTS.md": true
+      }
+    }
+  },
+  "runtime_identities": {
+    "worker-a": {
+      "session_id": "01a13aa7-4ed6-73c2-873b-4e8ff62010ad",
+      "parent_thread_id": "01a136ee-73ff-78e0-8b14-0f3ad314c012"
+    },
+    "resume": {
+      "session_id": "01a13ab0-2e00-7130-b401-4e92211eb853",
+      "parent_thread_id": "01a136ee-73ff-78e0-8b14-0f3ad314c012"
+    },
+    "worker-b": {
+      "session_id": "01a13aa7-7e45-78a3-b07b-622942bf08c7",
+      "parent_thread_id": "01a136ee-73ff-78e0-8b14-0f3ad314c012"
+    },
+    "explicit": {
+      "session_id": "01a13aa7-b8a5-7f42-bd23-7def4551c814",
+      "parent_thread_id": "01a136ee-73ff-78e0-8b14-0f3ad314c012"
+    }
+  },
+  "dispatch_events": [
+    {
+      "timestamp": "2026-10-14T13:43:25.630Z",
+      "ordinal": 2846,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf86f765bc81918c10c0e246e75a1d",
+        "name": "spawn_agent",
+        "namespace": "collaboration",
+        "arguments": "{\"task_name\":\"luna_fresh4_cc_a\",\"model\":\"gpt-6-luna\",\"fork_turns\":\"none\",\"message\":\"gAAAAABqz4b9RYkXjxy2l09Sk1FKM3XqK-WXf22c-nlJ2dO3MPb_Mm8ThxAMGjMKUKamzENkebbU8pQMCAzxH6G8v2nDc_PZH-Bo8qDhoYaVmUVDA0xjYvyI6Of26GtJ5VwesUOJ0m-VYavZ16W54w1v_ArnTDvEktOOBsmEyKmVCy3eAl6FYpFRtbiC3UNFYXWwHBbaX2kzxrs0otLEFrutNRCEQx0lYf5raxWtLh-wvX3VjjQq4PYvsFyWbhUygJHV68t8dHUjWYCxoXahfZ3j4g3fePD_1eD0Hp3vKqGlxIYtTLuaGr4D-9zt8hE7cE-1U3dLQ8QGnaWZAON-Vy0U8e4qJ990_YA4-naoxzQkgD20sAHrm5D3gkkgD7e1A8Kb6syM4rxTfyLWfQwXnY3TCRopbpx3X0PszQ5IHvtj0_sDAkvHw5uT3K3JLb41-wr0CUYkt8iMvVll9M7yEXVYjXIk1u1dtnlghf0TXEHHveb1gK5zxM1soPeR6quNANL7o5lP5aclOIHJcXlbax3IuB_T6GLDw26mcaVxwNRLZUdPCLAfjbkQi8ZMasfTiYfPduHjBxkCKYtM9DVx_gIQmgdq_Bpaq3yZMt_s3Iov7aKMYhkpKT15G4PczOfIRrJ5Tu7WrTSam-Tg109EUjrZSXdxonjhGDjiH_t2IgmlsJVtfaXUv1U5ZM4V_6iULsmrw4wGuGVpo_AloSaGgixpwtRp7EibfiRpVb0SXyz9nQNoPH5fXFIZJPuHdpU-W1Mt0akrfYw-ZpISeZDXtZZf-83RFRf88haDiquesuJFooOCtFHNVxo0nnUavBW81IQhw0nj24LLbL4OFmyYmFQDt-2w9uqGaeto_WjOpctfwhJQY3ud6gHsCPcwBncUgOC4z4s2GOImfsN1wq3cGilHNxY-ubM0Oh3MqkoXgZWgSvnOm0z_GjhBswOZL5wZzn8o25FHR2kHJNTa5Q4kGA5Xq82FmlFYVfAw4X6CyeJH6bfaJeERNvNDfhbbs4Wtu6mILkqaARW3AadiYLqESC5w2-E2jdwnyKiJ4HzDA62mhzSPi_CxS733HLHgGmWN8r4wY91eQR5OH9iXAdXQyRNjSKE9n4HyH-ciHV7gpNkbFdmyN5u7KPBdXQYCcIY-N5kBGvyOk6rjk0VDjIs5sfu7gaJ1pxWG8ndKkQoN8G7U3Nen4Q8g0s5_u4mo-6khEi5galMUuYHK1bwHqfGvyRbAIHiIwlQpWxVPZsw2M7FlzndIWzoD7RRkjL6Ivuyp_p7GMNxgHUkcLLnVnEtGXlGBV5-D476F5mYjzxkl7hgmuQAwoBIl2I2BXRPYH5hfyUeF05qZPDTeVehQ0aCp5nPcTNC2FhzCQlHLH8tS7Z8wx11aVxu3xWwZNApeMtx2X6tmbHLoVKiRQEJtf4XXaJm9-XvMjmib3Pz5LT__AeEP85KO6kv6Jp7p4D8fpLTUU2I8Z9OA-o--AyyObzHPV50110ZbNiCjeMeQ_dgr5F16lgee8LTm4TN5sxD_TekYEsiQHfleq1wp4HPc-_zsRoZ-iTy6Kt0YeyUkRw6E8-A6DNhtE4uq4XY3udlsv39WMJDwyr4Hu9L_lMj1TqrFY3dHQMS8af34d7Ag7OOVPbWbHtgZpUXFlrm6ajkxXcdgxd1o3bfElXurx4XjaDtvbb08VE-Z-Gck6g3K6GuBkP9KKnapqnuVITrOJkzEjaWRigfFKyBSvm94\"}",
+        "call_id": "call_513367f6ce4b42ac913885f7634e534e",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985399.4010406
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 219
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:43:25.982Z",
+      "ordinal": 2849,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call_output",
+        "id": "fco_01a13aa7-501e-7330-909b-49556c3aab1c",
+        "call_id": "call_513367f6ce4b42ac913885f7634e534e",
+        "output": "{\"task_name\":\"/root/luna_fresh4_cc_a\"}",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985405.9825487
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "fallback_token_limit_override": 12000
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:43:37.775Z",
+      "ordinal": 2852,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf87045de0819193f4641bcb20d4ec",
+        "name": "spawn_agent",
+        "namespace": "collaboration",
+        "arguments": "{\"task_name\":\"luna_fresh4_cc_b\",\"model\":\"gpt-6-luna\",\"fork_turns\":\"none\",\"message\":\"gAAAAABqz4cJVVhI__3H0jkIEbWkHCwJiGWsBdwXWbBQrpriox2yudaOALv-ZdBe2FC7_edH3y8HuSZNajfwyQewZJHfceNRAxgug_01Dx-3bj7TOaQz2NCbpoz2uHEy_denheyCMqVTLYCg3MhJMBlbaeu6lsmmwGlbbE-8sVzaDZvkQ3dsdd-hqxIylOMs_KnsDmr0HZ3qBmzrkbrSJiw0J3MN2BXEkmfBq976HLT2U-eBktoT-elDbvLlcVBwITUryiTOrg0fR_NysxIolTKRVjsUTFfd07JD4lqcIUPDVsi9YBx698fdFGVUPr47_XxaNx2XoC0Ocx7BSCAe5iJNA5Ehdy5SNv4f2ZrctQ1ldNLPmVala8FD3KXGO5G-TpNTMrXsH7BBHdt7ldteZnP0ke2QzWWyJCHVDP3NKc_g2JtzRLuTMAB4GqScG9hgH7mgZZ9vREDDtzBYjKNcH70DSaiTrM0C5umdKrgWxWd1VJkBj2uitGryOI_CMW3TkzSK4t3WL4Z2gJwlNlS_U71uQHhjRnVOYhaTfxFLnf_QSCalyz83tQ3PjVH7fDIjr1gHXrOMex2tUVDxos31hm35i0LFoQa23-TzofzN3vrkqvmy9SanpzdWV6Q1Kr6NTyAXvfeSeSODdOOj2VKVT5a9Eivd3nRIkb_kJ70jZOJzv8Vn5t8dNibr6q08aZes5S2YCBCO3nXz2ZsHkOjZj27p8ZWJEn_qw91c75R5KBXJTkYa3p8l9FquVS23I02Axvh9tzaLfkn14YL0zMe_bG8K2-NhncztHeCZo8Q1jLnCRVV4lKa107t0TYSlfpf8XJ4SaQdckYoBaybjgc1ErvsbP9VVTMjL0aL3B-zKy8gfvGlqOw3AZyTV9s4O1WtPqarmIX4wC9dVNMviYUc-300uOVX7HitBO_jlZlTZWJNur-D43lrbOmg6NlV1rA4k9wfi96_u7E07hjmzD7eJQmcMn4jUS5Tp3fPvNo1ucQK612UjDbCdZ4FKkjXEtE7hNuT1nAPZEtqTNFkDJBGkdx0xFNa5qpelYAzArUrV-hWg3rPwM9d4i5jLslaS4TErggw5yHnMAHSstF4tyBkoRnDH2t_I3VSpYc3EzMr3E2DAUqSMBgs6wR2zZYfWlXv0439dzbfY5LlhBLvuXnMdHT7R6g1UOw3K_wfJNRNv3YXWgWoraXa8Py8tEiPKlZpI7__AaMfWh7skhzCf_NjN-ziM8DIPribzjusIrzMIlhA6GtmBLZXq1m4w_dXQOwvuTnHjfcrmvNRpyF-zuXMcKzQB5WykV_u1T0ce_B1DdiHmtwH4G0O1LXzIwS5g0ZTru0IaOgIbrJZVHkUsLt0152lDL-ScUL02095oAuaFTRB9HTeoTEso8bmeigr91gqijF0-6OTuup4cpKOjMMDkKKDhPHT1yFZ8XrVuodAmkPLfmgM8r8QjZ5CgiN0m8BR9Dli-9o5fOS-yXojuYdSE-a9dynZ1hIaJMB4QvqtZIuHf2uRbHKoxTZziwpT7mCpd_2H1iky4WVg0RNGvHSYRUmSZ_YnM1g4GA3q3h0kw-dsAvCgJBRfOYZ46c-WvPV7rQl15b1mOdjPOxOdm4AJapAUthBMO8RtjXItTYpZ28wJTY574FiFK1nY=\"}",
+        "call_id": "call_12dba5079491425b90607b6017756081",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985412.3758686
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 220
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:43:38.090Z",
+      "ordinal": 2855,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call_output",
+        "id": "fco_01a13aa7-7f6a-7641-bbb8-e2b9948c36da",
+        "call_id": "call_12dba5079491425b90607b6017756081",
+        "output": "{\"task_name\":\"/root/luna_fresh4_cc_b\"}",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985418.090178
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "fallback_token_limit_override": 12000
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:43:52.718Z",
+      "ordinal": 2858,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf87139ce88191ad9451b57c99b7e3",
+        "name": "spawn_agent",
+        "namespace": "collaboration",
+        "arguments": "{\"task_name\":\"luna_fresh4_explicit\",\"model\":\"gpt-6-luna\",\"fork_turns\":\"none\",\"message\":\"gAAAAABqz4cYsvTW6oxUNROQoRu0wmjw5IfJSMMicAjYuJTk_wnBhFJMUe-3fOZFlse5mdititCtpekI5poM96feR3LwkNmeJhoOMSXkv2aXJFoPAD4sXFjT9ioK-466r_bolB95J8c9khk_cBJ-KhVKtHJJo9rqFvucppGvqy3hwWrQmDOhnbNeAJFLd4kEy5dcNyRMmP_aG-23l9N0B0-B5UF_agYxeU_FGH--H_nCzOAoJulKuytjUntfQyFGlEMgNEhFsQ14CM3s2g6ysdBs366Ecvs2G-nnryc62Y0I4FfXrH5lpzT_-LEGAB3SAl8rCD4VP0r2kO0AqwrPvB_Zt51uCJEGpZh-j1JoizCjfKUAKNPyBqVE8DhfsppDEKfRC5Igc7q2Cg-KNgrSpCUTMR7j11r7yxhw8QEag8XudOzLWDdueK3y1U93-RqqrezDhFdKrslzHuKSmHPjNR9U8z6rOMNao9zcjm8t2xOUFFRnebM_-gCcLw2MZrHvf-AlI9JXUn7vgFLNLglHoK9NxD3iGqf-Rpx5DMaTly_tmNAXdVPBt_OBbuhCsxTNVqTSMD2euLhba0p94hzblOVj-cZzt5auMlcErc54TyhZfpYBkEcA8ISYfUKkdYeUiSIMue1Wd1fnYCxpQSL1GRtijVzUvOvWyc5jFO5f4jyka5KuX2YAj-CpXp2t-vMUPLDXzZIQwYafQsquhZSZsUQ8UkGZlEnU8kynEGDd5yBpCsVfxtTU3729tDrShkkFkReLJsNyG13e2hjtW7gTTXCS8MtxbIyE5tMz4qi1i7JF5Qum0-wm_IbHx3At45qlfVTREwBR4cYaLm6-XhWTxG4h-8KmQ-_ZyKXE11LaD5lskM9QvBoIhwr8eWTLb5dpi6euLr8zHxDzwcYIhNNdc91CbRApZe4lh2WaAK5k-j1Hj5s5UEtqWMZKyRspOjV9Q0MtKuqsP6HpaBW_Ak7TeHWD6R4acYS4ge-fKY0bwwetgVLQAy_bWgoY_P_XJofRK3LslSe9skO7iczDUpfb7tUfIxyMmt3ys7znzBNYCkPCHkANxNQIDgukWqgePUJL--nX8wrDOO-63SGiXRQg96QHGbHJQQ-V5ePEWf7mm9wzDKg_jK7a29J7BmRUdl1wv-vt-y_mHL3JfL0IEsvyVZnJKbh0sEXTpZurI7BI4kWNtZjbpog0hxmyZVqMw9dS6XrEZQWnIRxRFnRC0X8erwJTUNzW_f7jmveWkz1Tg9aeqCA8CPyNnjfJR1FtwBJY5lXl4edoWznJqzMaxleRXIMMb7rpetO1QMQJRckMwf7MSN-ltPWgYzv5hb7V2jHgELwORj-jUMlOF7sNjuww45K81mO4Gax4Rzi7VFHLIVtv5P5lhgAdHP2bZzuxUZADiD4CK5YryDRs\"}",
+        "call_id": "call_d248bb0810094f2e9a663f68c9027db1",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985427.6214652
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 221
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:43:53.032Z",
+      "ordinal": 2861,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call_output",
+        "id": "fco_01a13aa7-b9c8-76f0-b618-38d8fc033d8a",
+        "call_id": "call_d248bb0810094f2e9a663f68c9027db1",
+        "output": "{\"task_name\":\"/root/luna_fresh4_explicit\"}",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985433.0323236
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "fallback_token_limit_override": 12000
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:49:20.718Z",
+      "ordinal": 2904,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf885e3f0c81918c0a203df14d0da5",
+        "name": "followup_task",
+        "namespace": "collaboration",
+        "arguments": "{\"target\":\"luna_fresh4_cc_a\",\"message\":\"gAAAAABqz4hgD8EjYg3JdrPHiobrjLmzUFtR72NVfPmOlA7gVug0KThlXAr0APHaDZLSk9f-4phEHG37Bv06UWe8u7fz_VWegxqbv1AewueJAkdU7FnOQUpVUFooE7guddVxHifEDR6auJcPHPhz7I_9b-XHmhes9yLLimHzQIb6uwEKiFeIqS4uVK2DF0jvnYBCSAVGhphPoVdWhyRloD96TcZKcrF6xRec9eWo0nVWmOTQiz_ITSDCiao6iol3U6me0uml1pekYJYvY0wgSxxXmzk40l3VnZT0MxJOaDwuhl2lZq5yXexIFQw4RzXB8HYyLq4lnaGyLGo9zqZT9Pk126gC3Ik1XSnsgfhNcn01HYO-MIAIFCSJmE-68dtz-P3XAOWbeSH-fGdO5kddBvgZDySR03gb0OjNIeH7n1vcWN9WAJmz9mL06fffwyvlZSMuIudCCfp1-bWnRcOcCATr1I1dlO7gqMezoo7FYA6fRPXI9r3O55yTckyXpWtP0zFOas3tzeYQR98Gfe4dLZG_u7I885qSGTrud_j1-NvcrUtFkNogW1WEOjxdi-RjgFCQDoF5d3q-nPvDvKRqjUIfDsj94kaaHDbFR0SakbxWIFsehNao5YzhYsjt8junhSgX7YQ3bClnhjlrhyVqk29VwqjxZGfsZOXj0GibqtqGV4BkAigmiYPd6yF7AbNsGmnlqRDQTmpOdS8VtaUFIz8H921U7lQBOxX8g_5TQVLHtMZMSJJpUD3JWhGhgYxGnc9GYLJ3Dzu0F48UZdeanxQ74EYaN8Uxx0Lx1vZcXNWq7PAgfyh50co2xmNUwpV0cTcIMFj8AUmB7EYXyf5ZfEd_gfg9jLXFeQ==\"}",
+        "call_id": "call_eed0a2bb0252493eac81699f001d043e",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985758.2505813
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 227
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:51:20.633Z",
+      "ordinal": 2928,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf88d660c881919a9f17f8503917a2",
+        "name": "followup_task",
+        "namespace": "collaboration",
+        "arguments": "{\"target\":\"luna_fresh4_cc_a\",\"message\":\"gAAAAABqz4jYOCi-fkgvS-JtA84QV2-IbZHN_Uw9PI5TL4AqPrQGS127uETPcZDRYy8aRgA_-M4LZ4odn1OqvcwpAvhSt_F8DXdM0a9E6EEt8gkIFj37AonqUJKmH8Kr0xG3ZOYJdQQacoEUzOWGea6z4PxLUahxuixptmBuQWGuxHbQa8MSYsdwfSReszt-ceTuyHqgYzO5LwQRYD3EIJhc2yGWf_pj6svbVRSb_XTeDQW3Jwm4G5RgG64KTldILo8HQmDjJ1qCNoAidWzEjKaF90YcCZ2HBNZ-nDmza2Fgwwt0W-lFNdTy8kI1RMEK3pv4GjhJdGe5EDTWweuusL8enguBZPlawvAV1q48UEFVUdak3VYPXjXAax6V8wyFrf7M6p05yOMy_PC8VmC3mpH-vDO8epWRv2CspnWPf8MdmaJxmtQ2jpzgjP92mnZF4Y92oNLSKGNOikUQLoUuou0OOY0RvAmX8CpGV_Dd3GxElT5bdLQfu6rgHpuGO3EtCaV-p-YX0xBx0xKFl1XSQIEJLQ7bPO3NUMAGZu_hNIDdQbDGv6fOmBfVTKGYGqBy4q7burvh_iQS-YTPqBjxxUu-AR-pjJCMNMieHdTu3X8PPYp7fJNCLT_jq7WH4Tc14tFVIbZWrVHx6k40BMyjcdqm7jxunmDrCxxkEfzcE3l_LLgeVWr4-5FKd9TyDrAAvXH1eNYPqfT6\"}",
+        "call_id": "call_6a02d0a3124c428e9a89b64abd0a3c33",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985878.4068983
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 229
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:53:07.051Z",
+      "ordinal": 2954,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call",
+        "id": "fc_0ebd14d160f24cdd016acf893e488481919b5c69e2e3e0ca81",
+        "name": "spawn_agent",
+        "namespace": "collaboration",
+        "arguments": "{\"task_name\":\"luna_fresh4_resume\",\"model\":\"gpt-6-luna\",\"fork_turns\":\"none\",\"message\":\"gAAAAABqz4lDH9397M84iKEVLHA4-DYoHVuzouuvJtMv2TdI6aOf3dQ2tzAaSYfrmNJvIBal6-81HellObrX5v189b3D--ZJ3dBc1DSEJezvhdgf-GLVXKuomyMkv-KNAc1NTlZDTj--NHCSvR8mht_RSHH1K3uJtY4VtS5hvTaMM6JlzvgEgOonnr415OcvlM5Y6lb0wSowPQ5xT8BucvOXBDzb36Wt9kRtU1uXme1gwX9Fib9lHQxSOCGJBfDOlSc28D5adebPvhQI4NpRDwGk-55ZG8PkZe_xSPwUSuL6owgE62EAmNMQqYb6a5nNtNi4Rn2kzdfoNc76Sw9ZlbqCpmJrXYrV7ZOCQJLNtKwItWERqRSlWMhbxr9MHENKJWGZP5MNg106KaWmiX-Q8WZCAdkH4VmHD51rO868Dp3OkT3qt1ghu92H9AkAIpncaGKaGJ8Tm1up73GUMwhDpGRg8V7SEyDP7dmynCxuhLbzS_cdMeqW6XVXybaKZhcAhB3FudnMhPqq-4IVk6oGCKQ8GQOgGumGCySPZvzo8XOnfjM4SVyJ4cfGAD1i_HPuQEuIDkE84S5RDRG-aKmETh6oAqYYeDd8WmBIo8DB-ZkE85NW2ZXJ-2BEPvJPRNTFfZmQ2PoySfSQbmyq7sOqGoO3XGHW7bbVyD-A8Z7YRcxGoGlHP44nnTf81KRbDClHsrPxY52zkspU-QXObBqhIBuGwEPQe7GIaocP8dCBK7-XQ6k1xVmO3wcRpwdjL7jdLxS_UhrxYD9f8uclW1F9yVSazj8xNpdqfB5tSXrhLGgca5ASsrE6bIg3fy62a0tEAMvrAraXbzWnaBh0ng00oZg2ZQwu9ZncYJqIDbmDX6m6K3R7ROLs5XeWDE6DvIfU0AeDvgArihhx-jfaDaRf2Df35BF364PFDK_70BA98XrK6-JYDNmdFmp20sjYbk7srxqsBugm9aEIbRj2biea1VC8IX22I1K4UAAPADrLm0kgL_i5AiS_DcNoaUtwQJ0e3T3doMdcD8eyLj4O4fP2ymn_bNuy3QmElhuZBsf3qJSYPICggHdbWUeCilq1Z9DVMPfImCLfSGqPX7sAOzI-z5JrfTmlNNDehMwGTF5zJq9VQYYrhPAPZ9-0mPcL4nfD_i6Qammeyq0NWHLHu_Bl26m40kVKQIDPtnLOJ8IUAuG7zh4MyVaCEaqHM1UZqwfNRnOYRLcmSKqD05JkJqK0Np2Sb9KOFD0ZrtdBSfGOJNFHR2PqLVPb4SKhmtO1rbVqArjoVzZK_1BH2KSy1Nn5py2rOZVQAlDRS3Dl2bmVEaGqJJidfloEtwPxrcINtzhUVrNHzFIBL-tXj_Lf6onJEBuAt9ZxIGU_nen75FccqfV5Xi5etst6YB46-n67O37yv30N7PPLDqm2M6CkaWLu7ZPW_AdUbO19SQ==\"}",
+        "call_id": "call_b84d6f9ac2534002911cb867736c4b72",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985982.2949505
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "user_input_order": 231
+      }
+    },
+    {
+      "timestamp": "2026-10-14T13:53:07.385Z",
+      "ordinal": 2957,
+      "type": "response_item",
+      "payload": {
+        "type": "function_call_output",
+        "id": "fco_01a13ab0-2f39-7903-898e-23d6916d78f8",
+        "call_id": "call_b84d6f9ac2534002911cb867736c4b72",
+        "output": "{\"task_name\":\"/root/luna_fresh4_resume\"}",
+        "internal_chat_message_metadata_passthrough": {
+          "turn_id": "01a13a92-2f36-7e53-8c4c-480ab8545138",
+          "create_time": 1791985987.3854177
+        }
+      },
+      "metadata": {
+        "client_authored": false,
+        "fallback_token_limit_override": 12000
+      }
+    }
+  ],
+  "hidden_reasoning_included": false
+}

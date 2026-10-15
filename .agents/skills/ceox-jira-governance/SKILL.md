@@ -9,6 +9,8 @@ Acts as the **Jira adapter and policy resolver** for all other CEOX skills. It d
 
 Lead for policy/metadata/transition decisions; support another skill when its requested work needs those checks. Providing verified metadata to a separately requested workflow does not initiate that workflow or authorize project creation/experiments.
 
+For active authorized development, use the shared [continuous conformance protocol](../ceox-ticket-architect/references/continuous-conformance.md) at relevant policy/phase checkpoints and resumption. Record verified source revisions, actual operations and unresolved drift in the same work-scope record. Route new/changed acceptance to Architect before affected execution; reconcile only approved unfinished acceptance/required child work, not pending proposals or editorial changes. Source loading/status movement alone proves no conformance or acceptance.
+
 ## Mandatory read order
 
 On a detected instruction conflict use [shared conflict escalation](references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself. Record source/version/approval evidence; do not silently pick the newest source.

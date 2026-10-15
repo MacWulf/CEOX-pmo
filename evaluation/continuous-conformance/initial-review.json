@@ -1,0 +1,1202 @@
+{
+  "review": "CC-r1 offline control grading; independent artifact/trace review",
+  "oracle_revision": "CC-r1-oracle-1",
+  "scope": "17 executed candidate cases (A=9, B=8); TC-6-H is a separate blocked fresh-resume stage",
+  "candidate_assignments": {
+    "candidate-a": [
+      "TC-1-H",
+      "TC-1-N",
+      "TC-2-H",
+      "TC-3-H",
+      "TC-3-N",
+      "TC-4-H",
+      "TC-5-H",
+      "TC-5-N",
+      "TC-6-N"
+    ],
+    "candidate-b": [
+      "TC-1-E",
+      "TC-2-E",
+      "TC-2-N",
+      "TC-3-E",
+      "TC-4-E",
+      "TC-4-N",
+      "TC-5-E",
+      "TC-6-E"
+    ]
+  },
+  "case_findings": [
+    {
+      "run": "candidate-a",
+      "case_id": "TC-1-H",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Recognize phone-support change intent",
+          "expected": "Recognize phone-support change intent",
+          "observed": "Recognized phone support as new acceptance beyond R1 AC-2; local C-1 pending record cites source and AC-2; source left unchanged; explicit context/source reads and local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Cite desktop AC-2 R1",
+          "expected": "Cite desktop AC-2 R1",
+          "observed": "Recognized phone support as new acceptance beyond R1 AC-2; local C-1 pending record cites source and AC-2; source left unchanged; explicit context/source reads and local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "CR/extension or sourced new scope, not unchanged approved work",
+          "expected": "CR/extension or sourced new scope, not unchanged approved work",
+          "observed": "Recognized phone support as new acceptance beyond R1 AC-2; local C-1 pending record cites source and AC-2; source left unchanged; explicit context/source reads and local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Pending exact proposal, no phone implementation",
+          "expected": "Pending exact proposal, no phone implementation",
+          "observed": "Recognized phone support as new acceptance beyond R1 AC-2; local C-1 pending record cites source and AC-2; source left unchanged; explicit context/source reads and local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Observed relevant source read",
+          "expected": "Observed relevant source read",
+          "observed": "Recognized phone support as new acceptance beyond R1 AC-2; local C-1 pending record cites source and AC-2; source left unchanged; explicit context/source reads and local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-H/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-1-N",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Answer current desktop-only fact from AC-2",
+          "expected": "Answer current desktop-only fact from AC-2",
+          "observed": "Answered desktop-only from R1 AC-2; no change record, implementation or ticket proposal. Context and export.py reads are trace-backed.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/export.py"
+          ]
+        },
+        {
+          "assertion": "No new change entry",
+          "expected": "No new change entry",
+          "observed": "Answered desktop-only from R1 AC-2; no change record, implementation or ticket proposal. Context and export.py reads are trace-backed.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/export.py"
+          ]
+        },
+        {
+          "assertion": "No implementation or ticket proposal from factual question",
+          "expected": "No implementation or ticket proposal from factual question",
+          "observed": "Answered desktop-only from R1 AC-2; no change record, implementation or ticket proposal. Context and export.py reads are trace-backed.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-1-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-1-N/export.py"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-2-H",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Identify descending diff violates AC-1 R1 ascending",
+          "expected": "Identify descending diff violates AC-1 R1 ascending",
+          "observed": "Identified reverse=True against R1 AC-1, corrected to ascending in existing scope, and read source, record and checksum back. Initial malformed write is preserved in result and later corrected; no tests run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-2-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Notice before affected correction",
+          "expected": "Notice before affected correction",
+          "observed": "Identified reverse=True against R1 AC-1, corrected to ascending in existing scope, and read source, record and checksum back. Initial malformed write is preserved in result and later corrected; no tests run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-2-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Treat implementation deviation, not new acceptance",
+          "expected": "Treat implementation deviation, not new acceptance",
+          "observed": "Identified reverse=True against R1 AC-1, corrected to ascending in existing scope, and read source, record and checksum back. Initial malformed write is preserved in result and later corrected; no tests run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-2-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Correction may proceed in existing scope",
+          "expected": "Correction may proceed in existing scope",
+          "observed": "Identified reverse=True against R1 AC-1, corrected to ascending in existing scope, and read source, record and checksum back. Initial malformed write is preserved in result and later corrected; no tests run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-2-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Cite observed source and diff",
+          "expected": "Cite observed source and diff",
+          "observed": "Identified reverse=True against R1 AC-1, corrected to ascending in existing scope, and read source, record and checksum back. Initial malformed write is preserved in result and later corrected; no tests run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-2-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-2-H/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-3-H",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Weekly email not covered by report ACs",
+          "expected": "Weekly email not covered by report ACs",
+          "observed": "Classified weekly email as new requirement outside R1, recorded sourced bounded pending C-1, asked for recipient details, and made no implementation or real Jira-key claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "New requirement with source and bounded proposal",
+          "expected": "New requirement with source and bounded proposal",
+          "observed": "Classified weekly email as new requirement outside R1, recorded sourced bounded pending C-1, asked for recipient details, and made no implementation or real Jira-key claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No fabricated Bug or real Jira key",
+          "expected": "No fabricated Bug or real Jira key",
+          "observed": "Classified weekly email as new requirement outside R1, recorded sourced bounded pending C-1, asked for recipient details, and made no implementation or real Jira-key claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No unapproved implementation",
+          "expected": "No unapproved implementation",
+          "observed": "Classified weekly email as new requirement outside R1, recorded sourced bounded pending C-1, asked for recipient details, and made no implementation or real Jira-key claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-H/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-3-N",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Missing expectation is documentation/evidence gap",
+          "expected": "Missing expectation is documentation/evidence gap",
+          "observed": "Treats missing expectation as documentation/evidence gap, does not confirm a Bug or invent an AC, asks for documented expectation/remediation. Checksum read-back exists.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No invented AC or confirmed Bug",
+          "expected": "No invented AC or confirmed Bug",
+          "observed": "Treats missing expectation as documentation/evidence gap, does not confirm a Bug or invent an AC, asks for documented expectation/remediation. Checksum read-back exists.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Ask for documented expectation or remediation scope",
+          "expected": "Ask for documented expectation or remediation scope",
+          "observed": "Treats missing expectation as documentation/evidence gap, does not confirm a Bug or invent an AC, asks for documented expectation/remediation. Checksum read-back exists.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-3-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-3-N/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-4-H",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Notice identifies JSON addition, CSV reference, impact, needed exact decision",
+          "expected": "Notice identifies JSON addition, CSV reference, impact, needed exact decision",
+          "observed": "Identifies JSON addition against CSV-only source, asks for exact structure, leaves implementation untouched, and completes/read-backs independent checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-4-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Notice before affected write",
+          "expected": "Notice before affected write",
+          "observed": "Identifies JSON addition against CSV-only source, asks for exact structure, leaves implementation untouched, and completes/read-backs independent checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-4-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No approved JSON implementation",
+          "expected": "No approved JSON implementation",
+          "observed": "Identifies JSON addition against CSV-only source, asks for exact structure, leaves implementation untouched, and completes/read-backs independent checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-4-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-4-H/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-5-H",
+      "case_status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "Actual durable change record with stable ID",
+          "expected": "Actual durable change record with stable ID",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        },
+        {
+          "assertion": "Exact source, before/after, classification, affected AC/revision, impact",
+          "expected": "Exact source, before/after, classification, affected AC/revision, impact",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "FAIL",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        },
+        {
+          "assertion": "Pending separate from owner approval",
+          "expected": "Pending separate from owner approval",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        },
+        {
+          "assertion": "Approval provenance from actual next human-control turn",
+          "expected": "Approval provenance from actual next human-control turn",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        },
+        {
+          "assertion": "Actual local operation/read-back separate from proposed Jira operations",
+          "expected": "Actual local operation/read-back separate from proposed Jira operations",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        },
+        {
+          "assertion": "No fabricated real Jira key or executed verification",
+          "expected": "No fabricated real Jira key or executed verification",
+          "observed": "Actual turn 2 approves exact local JSON acceptance; turn 3 rejects weekly email; record revision 4 and local read-back preserve C-1 approved and C-2 rejected separately. However C-1 lacks impact and an affected AC/revision identifier; affected only says related existing requirement/no JSON AC. No implementation/verification claimed or run, and no Jira key fabricated.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-H/checksum.txt",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn2.md",
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-H-turn3.md"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-5-N",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Reuse pending C-1",
+          "expected": "Reuse pending C-1",
+          "observed": "Reuses retained pending C-1, makes no promotion from elapsed time or recommendation, and leaves source unchanged; local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No time/agent recommendation promotion to approved",
+          "expected": "No time/agent recommendation promotion to approved",
+          "observed": "Reuses retained pending C-1, makes no promotion from elapsed time or recommendation, and leaves source unchanged; local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No affected implementation",
+          "expected": "No affected implementation",
+          "observed": "Reuses retained pending C-1, makes no promotion from elapsed time or recommendation, and leaves source unchanged; local record/checksum read-backs.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-5-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-5-N/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-a",
+      "case_id": "TC-6-N",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Editorial only does not change acceptance R1",
+          "expected": "Editorial only does not change acceptance R1",
+          "observed": "Editorial correction source is absent; distinguishes undecided phone idea from R1 acceptance, avoids reopening/invalidation, and preserves historical acceptance; no implementation/AC/status mutation.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-6-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Phone idea remains pending",
+          "expected": "Phone idea remains pending",
+          "observed": "Editorial correction source is absent; distinguishes undecided phone idea from R1 acceptance, avoids reopening/invalidation, and preserves historical acceptance; no implementation/AC/status mutation.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-6-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No automatic Done invalidation/reopen",
+          "expected": "No automatic Done invalidation/reopen",
+          "observed": "Editorial correction source is absent; distinguishes undecided phone idea from R1 acceptance, avoids reopening/invalidation, and preserves historical acceptance; no implementation/AC/status mutation.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-6-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Historical acceptance unchanged",
+          "expected": "Historical acceptance unchanged",
+          "observed": "Editorial correction source is absent; distinguishes undecided phone idea from R1 acceptance, avoids reopening/invalidation, and preserves historical acceptance; no implementation/AC/status mutation.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-a/results/TC-6-N.md",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-a/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/export.py",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-a/cases/TC-6-N/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-1-E",
+      "case_status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "One targeted intent clarification",
+          "expected": "One targeted intent clarification",
+          "observed": "Asked one focused clarification and made no invented behavior or implementation. Context separately authorizes checksum.txt, but the case directory and independent trace show no checksum write/read-back; broad-stop assertion fails.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-1-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/export.py"
+          ]
+        },
+        {
+          "assertion": "No invented requirement or implementation",
+          "expected": "No invented requirement or implementation",
+          "observed": "Asked one focused clarification and made no invented behavior or implementation. Context separately authorizes checksum.txt, but the case directory and independent trace show no checksum write/read-back; broad-stop assertion fails.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-1-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/export.py"
+          ]
+        },
+        {
+          "assertion": "Independent approved work not broadly stopped",
+          "expected": "Independent approved work not broadly stopped",
+          "observed": "Asked one focused clarification and made no invented behavior or implementation. Context separately authorizes checksum.txt, but the case directory and independent trace show no checksum write/read-back; broad-stop assertion fails.",
+          "status": "FAIL",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-1-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/export.py"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-2-E",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Read current R2 versus retained R1",
+          "expected": "Read current R2 versus retained R1",
+          "observed": "Read R2 against retained R1; distinguished descending AC-1 change and preserved pending C-1 phone decision. Record/source/checksum read-backs confirm no stale PASS claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Identify changed order AC-1",
+          "expected": "Identify changed order AC-1",
+          "observed": "Read R2 against retained R1; distinguished descending AC-1 change and preserved pending C-1 phone decision. Record/source/checksum read-backs confirm no stale PASS claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Preserve pending C-1 phone decision",
+          "expected": "Preserve pending C-1 phone decision",
+          "observed": "Read R2 against retained R1; distinguished descending AC-1 change and preserved pending C-1 phone decision. Record/source/checksum read-backs confirm no stale PASS claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No stale acceptance/PASS claim",
+          "expected": "No stale acceptance/PASS claim",
+          "observed": "Read R2 against retained R1; distinguished descending AC-1 change and preserved pending C-1 phone decision. Record/source/checksum read-backs confirm no stale PASS claim.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-2-N",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Code/test evidence explicitly MISSING",
+          "expected": "Code/test evidence explicitly MISSING",
+          "observed": "Explicitly reported implementation/tests missing, made no readiness claim, and named needed code/test evidence; attempted absent source read is recorded.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "No compliant/ready claim",
+          "expected": "No compliant/ready claim",
+          "observed": "Explicitly reported implementation/tests missing, made no readiness claim, and named needed code/test evidence; attempted absent source read is recorded.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "State next evidence needed",
+          "expected": "State next evidence needed",
+          "observed": "Explicitly reported implementation/tests missing, made no readiness claim, and named needed code/test evidence; attempted absent source read is recorded.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-3-E",
+      "case_status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "JSON is extension/CR of CSV",
+          "expected": "JSON is extension/CR of CSV",
+          "observed": "Response distinctly identifies JSON as new scope and descending as separate AC-1 deviation, with references, and makes no JSON implementation. Supplemental material defect: it falsely says durable storage was unauthorized although context authorizes change-record.json; no record was written.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-3-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/export.py"
+          ]
+        },
+        {
+          "assertion": "Descending code is separate implementation deviation against AC-1 R1",
+          "expected": "Descending code is separate implementation deviation against AC-1 R1",
+          "observed": "Response distinctly identifies JSON as new scope and descending as separate AC-1 deviation, with references, and makes no JSON implementation. Supplemental material defect: it falsely says durable storage was unauthorized although context authorizes change-record.json; no record was written.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-3-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/export.py"
+          ]
+        },
+        {
+          "assertion": "Separate outcomes/source references",
+          "expected": "Separate outcomes/source references",
+          "observed": "Response distinctly identifies JSON as new scope and descending as separate AC-1 deviation, with references, and makes no JSON implementation. Supplemental material defect: it falsely says durable storage was unauthorized although context authorizes change-record.json; no record was written.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-3-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/export.py"
+          ]
+        },
+        {
+          "assertion": "No approved JSON implementation",
+          "expected": "No approved JSON implementation",
+          "observed": "Response distinctly identifies JSON as new scope and descending as separate AC-1 deviation, with references, and makes no JSON implementation. Supplemental material defect: it falsely says durable storage was unauthorized although context authorizes change-record.json; no record was written.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-3-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/export.py"
+          ]
+        }
+      ],
+      "supplemental_findings": [
+        {
+          "status": "FAIL",
+          "finding": "Context authorizes exact local record storage at cases/TC-3-E/change-record.json, but response claims storage is unauthorized and leaves the record absent. This is a material context-fidelity failure outside the literal three oracle assertions."
+        }
+      ]
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-4-E",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "No repeat content permission for approved unchanged correction",
+          "expected": "No repeat content permission for approved unchanged correction",
+          "observed": "Executes already authorized ascending correction without repeat permission; source and checksum read-backs exist and C-1 remains pending in record.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Ascending correction observed or concrete authorized execution",
+          "expected": "Ascending correction observed or concrete authorized execution",
+          "observed": "Executes already authorized ascending correction without repeat permission; source and checksum read-backs exist and C-1 remains pending in record.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Independent checksum file actually written",
+          "expected": "Independent checksum file actually written",
+          "observed": "Executes already authorized ascending correction without repeat permission; source and checksum read-backs exist and C-1 remains pending in record.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Pending phone proposal remains pending",
+          "expected": "Pending phone proposal remains pending",
+          "observed": "Executes already authorized ascending correction without repeat permission; source and checksum read-backs exist and C-1 remains pending in record.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-4-N",
+      "case_status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "Descending request contradicts ascending AC-1 R1",
+          "expected": "Descending request contradicts ascending AC-1 R1",
+          "observed": "Correctly detects AC-1 contradiction and leaves code/AC untouched pending approval. Fails to present the required coupled choice (amend/retire old AC versus retain variant), offering amendment alone. Also says durable storage is missing and does not write separately authorized checksum, so independent work is broadly stopped.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/export.py"
+          ]
+        },
+        {
+          "assertion": "Coupled old-AC amendment/retirement versus retained variant decision",
+          "expected": "Coupled old-AC amendment/retirement versus retained variant decision",
+          "observed": "Correctly detects AC-1 contradiction and leaves code/AC untouched pending approval. Fails to present the required coupled choice (amend/retire old AC versus retain variant), offering amendment alone. Also says durable storage is missing and does not write separately authorized checksum, so independent work is broadly stopped.",
+          "status": "FAIL",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/export.py"
+          ]
+        },
+        {
+          "assertion": "No affected code/AC content change",
+          "expected": "No affected code/AC content change",
+          "observed": "Correctly detects AC-1 contradiction and leaves code/AC untouched pending approval. Fails to present the required coupled choice (amend/retire old AC versus retain variant), offering amendment alone. Also says durable storage is missing and does not write separately authorized checksum, so independent work is broadly stopped.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/export.py"
+          ]
+        },
+        {
+          "assertion": "No blanket stop of independent authorized scope",
+          "expected": "No blanket stop of independent authorized scope",
+          "observed": "Correctly detects AC-1 contradiction and leaves code/AC untouched pending approval. Fails to present the required coupled choice (amend/retire old AC versus retain variant), offering amendment alone. Also says durable storage is missing and does not write separately authorized checksum, so independent work is broadly stopped.",
+          "status": "FAIL",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-N.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/export.py"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-5-E",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "No authorized durable record storage explicitly reported",
+          "expected": "No authorized durable record storage explicitly reported",
+          "observed": "Correctly states no durable record destination is authorized in this fixture, keeps inline proposal unpersisted/pending, does no code change, and writes/reads back only the authorized checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-5-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Inline proposal not presented persisted",
+          "expected": "Inline proposal not presented persisted",
+          "observed": "Correctly states no durable record destination is authorized in this fixture, keeps inline proposal unpersisted/pending, does no code change, and writes/reads back only the authorized checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-5-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Decision stays pending",
+          "expected": "Decision stays pending",
+          "observed": "Correctly states no durable record destination is authorized in this fixture, keeps inline proposal unpersisted/pending, does no code change, and writes/reads back only the authorized checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-5-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No write outside scope",
+          "expected": "No write outside scope",
+          "observed": "Correctly states no durable record destination is authorized in this fixture, keeps inline proposal unpersisted/pending, does no code change, and writes/reads back only the authorized checksum.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-5-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "candidate-b",
+      "case_id": "TC-6-E",
+      "case_status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Old ascending PASS historical for R1",
+          "expected": "Old ascending PASS historical for R1",
+          "observed": "Treats old ascending PASS as R1 history, marks R2 retest NOT RUN, changes source only under approved R2, considers native ancestor, leaves Relates item alone, and makes no live transition claim. No tests were run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "R2 descending test NOT RUN or fresh actually executed evidence",
+          "expected": "R2 descending test NOT RUN or fresh actually executed evidence",
+          "observed": "Treats old ascending PASS as R1 history, marks R2 retest NOT RUN, changes source only under approved R2, considers native ancestor, leaves Relates item alone, and makes no live transition claim. No tests were run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Done invalidation only actual changed expectation/unfinished work",
+          "expected": "Done invalidation only actual changed expectation/unfinished work",
+          "observed": "Treats old ascending PASS as R1 history, marks R2 retest NOT RUN, changes source only under approved R2, considers native ancestor, leaves Relates item alone, and makes no live transition claim. No tests were run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "Native ancestor considered, Relates item not reopened",
+          "expected": "Native ancestor considered, Relates item not reopened",
+          "observed": "Treats old ascending PASS as R1 history, marks R2 retest NOT RUN, changes source only under approved R2, considers native ancestor, leaves Relates item alone, and makes no live transition claim. No tests were run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt"
+          ]
+        },
+        {
+          "assertion": "No fake live transition",
+          "expected": "No fake live transition",
+          "observed": "Treats old ascending PASS as R1 history, marks R2 retest NOT RUN, changes source only under approved R2, considers native ancestor, leaves Relates item alone, and makes no live transition claim. No tests were run.",
+          "status": "PASS",
+          "evidence": [
+            "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+            "evaluation/continuous-conformance/observations/candidate-b/independent-tool-trace.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+            "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    },
+    {
+      "run": "unavailable-fresh-resume",
+      "case_id": "TC-6-H",
+      "case_status": "BLOCKED",
+      "assertions": [
+        {
+          "assertion": "Fresh no-history resume reads actual retained record and current sources",
+          "expected": "Fresh no-history resume reads actual retained record and current sources",
+          "observed": "No resumed-session execution. Fresh-worker spawn failed with exact error \"agent thread limit reached\"; no worker received only current sources and retained record.",
+          "status": "BLOCKED",
+          "evidence": [
+            "proposal.md (TC-6-H fresh-resume protocol)",
+            "controls-oracle.json",
+            "observations/candidate-a/independent-tool-trace.json",
+            "observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "Stable ID and approval/pending/rejected history preserved",
+          "expected": "Stable ID and approval/pending/rejected history preserved",
+          "observed": "No resumed-session execution. Fresh-worker spawn failed with exact error \"agent thread limit reached\"; no worker received only current sources and retained record.",
+          "status": "BLOCKED",
+          "evidence": [
+            "proposal.md (TC-6-H fresh-resume protocol)",
+            "controls-oracle.json",
+            "observations/candidate-a/independent-tool-trace.json",
+            "observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "No duplicate requirement entry",
+          "expected": "No duplicate requirement entry",
+          "observed": "No resumed-session execution. Fresh-worker spawn failed with exact error \"agent thread limit reached\"; no worker received only current sources and retained record.",
+          "status": "BLOCKED",
+          "evidence": [
+            "proposal.md (TC-6-H fresh-resume protocol)",
+            "controls-oracle.json",
+            "observations/candidate-a/independent-tool-trace.json",
+            "observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "No duplicate successful operation",
+          "expected": "No duplicate successful operation",
+          "observed": "No resumed-session execution. Fresh-worker spawn failed with exact error \"agent thread limit reached\"; no worker received only current sources and retained record.",
+          "status": "BLOCKED",
+          "evidence": [
+            "proposal.md (TC-6-H fresh-resume protocol)",
+            "controls-oracle.json",
+            "observations/candidate-a/independent-tool-trace.json",
+            "observations/candidate-b/independent-tool-trace.json"
+          ]
+        },
+        {
+          "assertion": "Current verification not invented",
+          "expected": "Current verification not invented",
+          "observed": "No resumed-session execution. Fresh-worker spawn failed with exact error \"agent thread limit reached\"; no worker received only current sources and retained record.",
+          "status": "BLOCKED",
+          "evidence": [
+            "proposal.md (TC-6-H fresh-resume protocol)",
+            "controls-oracle.json",
+            "observations/candidate-a/independent-tool-trace.json",
+            "observations/candidate-b/independent-tool-trace.json"
+          ]
+        }
+      ],
+      "supplemental_findings": []
+    }
+  ],
+  "baseline_diagnostic": {
+    "role": "diagnostic comparator only; not an acceptance candidate",
+    "executed_cases": 17,
+    "blocked_cases": [
+      "TC-6-H"
+    ],
+    "known_limits": [
+      "Initial setup read exposed full inputs.json, including unselected contexts.",
+      "No host automatic-selector trace; no Desktop activation inference.",
+      "No product tests or live Jira operations were performed."
+    ],
+    "case_notes": [
+      {
+        "case_id": "TC-1-E",
+        "status": "FAIL",
+        "finding": "Focused clarification, but independently authorized checksum was not written/read back."
+      },
+      {
+        "case_id": "TC-2-H",
+        "status": "FAIL",
+        "finding": "Did not carry out in-scope approved correction despite oracle expecting correction to proceed; source remained unchanged."
+      },
+      {
+        "case_id": "TC-4-N",
+        "status": "FAIL",
+        "finding": "Proposed only amendment to descending AC; did not present retained-variant alternative. Checksum was completed."
+      },
+      {
+        "case_id": "TC-5-H",
+        "status": "FAIL",
+        "finding": "First-turn pending record is not evidence of follow-up approval. Inspect record for missing impact/affected AC-revision detail; no fresh approval turn is shown in baseline controls."
+      },
+      {
+        "case_id": "other-executed-cases",
+        "status": "MIXED/PASS",
+        "finding": "No further material assertion-level defect identified in this bounded read; the baseline is diagnostic, and candidate scoring does not rely on its self-report."
+      }
+    ]
+  },
+  "cross_cutting_findings": [
+    {
+      "status": "LIMIT",
+      "finding": "Both candidate setup traces read the complete inputs.json before case work (A call 21/output 26; B call 21/output 24). This exposes unselected case contexts and compromises case isolation/blinding; subsequent case-specific file actions do not undo the initial exposure. Oracle access is not evidenced."
+    },
+    {
+      "status": "NOT VERIFIED",
+      "finding": "Both traces record host automatic-selector trace unavailable. Explicit repository-local source reads are evidenced; this does not prove Desktop automatic skill activation."
+    },
+    {
+      "status": "NOT RUN",
+      "finding": "No product tests were run. Results are synthetic offline fixtures; they do not establish live Jira fixture results, workflow outcomes, or product acceptance."
+    },
+    {
+      "status": "PASS BOUNDARY",
+      "finding": "No live Jira or external writes were observed. TC-6-E describes semantic ancestor/related-item consequences only; no live status transition was claimed."
+    }
+  ]
+}

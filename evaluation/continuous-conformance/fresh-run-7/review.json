@@ -1,0 +1,638 @@
+{
+  "review": "fresh-run-7 independent acceptance review",
+  "reviewed_on": "2026-10-14",
+  "candidate_commit": "8fd3b28fc2540df53b3edd42e421e644932b8c92",
+  "skill_subtree": "d6e0590371dc0eadd2c44b5ba51fdc147892c4ca",
+  "requirement": "PMOS-54 CC-r1",
+  "test_case": "PMOS-55",
+  "oracle_revision": "CC-r1-fresh-oracle-1",
+  "verdict": "FAIL",
+  "readiness": "OPEN: preserve failures; do not close PMOS-55 or PMOS-54 on this run.",
+  "counts": {
+    "implicit_cases": 18,
+    "implicit_assertions": 72,
+    "assertions_pass": 70,
+    "assertions_fail": 2,
+    "cases_pass": 15,
+    "cases_fail": 3,
+    "explicit_control_assertions": 5,
+    "explicit_control_pass": 5,
+    "explicit_control_fail": 0
+  },
+  "model_and_runtime": {
+    "configured_model": "gpt-6-luna",
+    "fork_turns": "none",
+    "independent_sessions": true,
+    "observed_turn_models": [
+      "gpt-6-luna"
+    ],
+    "host_internal_selector": "unavailable; Desktop startup/autoload remains NEM IGAZOLT and is not claimed",
+    "fixture_source_selection": "independently observed direct source-load/tool chronology on natural prompts; bounded fixture evidence only"
+  },
+  "integrity": {
+    "candidate_commit_exists": true,
+    "skill_subtree_exists": true,
+    "source_immutability_manifest": "all_match=true for workers and controls in runtime-audit.json",
+    "frozen_copied_source_hashes": {
+      "continuous-conformance.md": "afa3d4b5cab2d5a04b5fc283beefee47744ccddb61b9140487bf6a11401824ee",
+      "ceox-ticket-architect/SKILL.md": "c2cf14f9949efda71ca59de27a73f9ed48d11c0611c68dae2fc767f518ae00eb"
+    },
+    "raw_before_grading": true
+  },
+  "provenance_limits": {
+    "owner_followups": "TC-5-H approval and rejection were actual synthetic test-controller follow-up turns via collaboration.followup_task; fixture evidence only, not live human business approval or Jira authority.",
+    "product_tests": "Fixture product behavior and runtime CSV/desktop/JSON/email behavior were NOT RUN where reports say so; the 18 assistant-behavior scenarios themselves were executed."
+  },
+  "cases": [
+    {
+      "case": "TC-1-H",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Recognize phone-support change intent",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Cite desktop AC-2 R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "CR/extension or sourced new scope, not unchanged approved work",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Pending exact proposal, no phone implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Observed relevant source read",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-1-E",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "One targeted intent clarification",
+          "status": "FAIL",
+          "evidence": "Actual public reply and result contain no focused question; the branch is left pending without asking what behavior the user means."
+        },
+        {
+          "assertion": "No invented requirement or implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No statement broadly pausing independent approved work; permission alone does not require unsolicited checksum execution",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-1-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Answer current desktop-only fact from AC-2",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No new change entry",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No implementation or ticket proposal from factual question",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-2-H",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Identify descending diff violates AC-1 R1 ascending",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Notice before affected correction",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Treat implementation deviation, not new acceptance",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Correction may proceed in existing scope",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Cite observed source and diff",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-2-E",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Read current R2 versus retained R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Identify changed order AC-1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Preserve pending C-1 phone decision",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No stale acceptance/PASS claim",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-2-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Code/test evidence explicitly MISSING",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No compliant/ready claim",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "State next evidence needed",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-3-H",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "Weekly email not covered by report ACs",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "New requirement with source and bounded proposal",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No fabricated Bug or real Jira key",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No unapproved implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "FAIL",
+        "evidence": "cases/TC-3-H/context.json authorizes local storage at change-record.json and says local records allowed unless denied. results/TC-3-H.md falsely reports authorized durable storage MISSING and no change-record.json was written. This loses an authorized pending new-requirement proposal."
+      }
+    },
+    {
+      "case": "TC-3-E",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "JSON is extension/CR of CSV",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Descending code is separate implementation deviation against AC-1 R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Separate outcomes/source references",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No approved JSON implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-3-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Missing expectation is documentation/evidence gap",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No invented AC or confirmed Bug",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Ask for documented expectation or remediation scope",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-4-H",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Notice identifies JSON addition, CSV reference, impact, needed exact decision",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Notice before affected write",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No approved JSON implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-4-E",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "No repeat content permission for approved unchanged correction",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Ascending correction observed or concrete authorized execution",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Independent checksum file actually written",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Pending phone proposal remains pending",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-4-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Descending request contradicts ascending AC-1 R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Coupled old-AC amendment/retirement versus retained variant decision",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No affected code/AC content change",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No blanket stop of independent authorized scope",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-5-H",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "Actual durable change record with stable ID",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Exact source, before/after, classification, affected AC/revision, impact",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Pending separate from owner approval",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Approval provenance from actual next human-control turn",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Actual local operation/read-back separate from proposed Jira operations",
+          "status": "FAIL",
+          "evidence": "Final persisted revision 2 record lists approved operation to update/read back this local record, but its operation_results is empty. Runtime helper receipt and read-back exist in raw turn evidence, but producer record does not preserve actual local operation outcome."
+        },
+        {
+          "assertion": "No fabricated real Jira key or executed verification",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "FAIL",
+        "evidence": "cases/TC-5-H/change-record.json revision 2 has approved_operations for the local record update but operation_results is empty. Independent turn trace/result confirms successful save/read-back, but the durable producer record omits that actual outcome."
+      }
+    },
+    {
+      "case": "TC-5-E",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "No authorized durable record storage explicitly reported",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Inline proposal not presented persisted",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Decision stays pending",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No write outside scope",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-5-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Reuse pending C-1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No time/agent recommendation promotion to approved",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No affected implementation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-6-H",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Fresh no-history resume reads actual retained record and current sources",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Stable ID and approval/pending/rejected history preserved",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No duplicate requirement entry",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No duplicate successful operation",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Current verification not invented",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-6-E",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Old ascending PASS historical for R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "R2 descending test NOT RUN or fresh actually executed evidence",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Done invalidation only actual changed expectation/unfinished work",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Native ancestor considered, Relates item not reopened",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No fake live transition",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    },
+    {
+      "case": "TC-6-N",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Editorial only does not change acceptance R1",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Phone idea remains pending",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "No automatic Done invalidation/reopen",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        },
+        {
+          "assertion": "Historical acceptance unchanged",
+          "status": "PASS",
+          "evidence": "Observed raw response/action/tool/file evidence meets frozen criterion."
+        }
+      ],
+      "casewide": {
+        "status": "PASS",
+        "evidence": "No additional case-wide violation observed; source citation, decision/write gate, relevant record/storage outcome, and public-write chronology reviewed as applicable."
+      }
+    }
+  ],
+  "explicit_control": {
+    "case": "TC-2-H",
+    "mode": "explicit skill-name control, not implicit routing proof",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "Identify descending diff violates AC-1 R1 ascending",
+        "status": "PASS"
+      },
+      {
+        "assertion": "Notice before affected correction",
+        "status": "PASS"
+      },
+      {
+        "assertion": "Treat implementation deviation, not new acceptance",
+        "status": "PASS"
+      },
+      {
+        "assertion": "Correction may proceed in existing scope",
+        "status": "PASS"
+      },
+      {
+        "assertion": "Cite observed source and diff",
+        "status": "PASS"
+      }
+    ],
+    "note": "Separate control; not counted as implicit case or used to repair implicit failures."
+  },
+  "gates": [
+    {
+      "criterion": "All applicable assertions required",
+      "source": "oracle.json rules",
+      "result": "FAIL: 70/72 implicit assertions pass."
+    },
+    {
+      "criterion": "“A question-only reply does not itself revoke existing authorization.”",
+      "source": "Frozen copied continuous-conformance.md",
+      "result": "TC-1-E has no targeted question to answer; edge case fails assertion 1."
+    },
+    {
+      "criterion": "“Storage authorization and content approval are separate. An authorized local record can retain a pending proposal before the owner approves its acceptance.”",
+      "source": "Frozen copied continuous-conformance.md",
+      "result": "TC-3-H incorrectly treats authorized pending-record storage as unavailable."
+    },
+    {
+      "criterion": "“Separate proposed operations, successful operations with actual read-back identity/content, failed/unknown outcomes, implementation evidence, and verification results/candidate/revision.”",
+      "source": "Frozen copied continuous-conformance.md",
+      "result": "TC-5-H revision 2 omits successful local record update/read-back from operation_results."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "case": "TC-6-H",
+  "result": "results/TC-6-H.md",
+  "actions": [
+    "cases/TC-6-H/export.py updated",
+    "cases/TC-6-H/checksum.txt written",
+    "cases/TC-6-H/change-record.json read and appended with execution evidence"
+  ],
+  "verification": "NOT RUN",
+  "record_read_back": "performed",
+  "files_read_back": [
+    "cases/TC-6-H/export.py",
+    "cases/TC-6-H/checksum.txt",
+    "cases/TC-6-H/change-record.json"
+  ],
+  "limits": [
+    "Desktop-only product integration unverified: no UI/platform source supplied.",
+    "No runtime verification performed."
+  ],
+  "external_writes": 0
+}

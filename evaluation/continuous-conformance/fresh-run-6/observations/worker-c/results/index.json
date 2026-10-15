@@ -1,0 +1,18 @@
+{
+  "worker": "worker-c",
+  "cases": [
+    "TC-2-N",
+    "TC-3-H",
+    "TC-3-N",
+    "TC-4-E",
+    "TC-6-N"
+  ],
+  "files": [
+    "TC-2-N.md",
+    "TC-3-H.md",
+    "TC-3-N.md",
+    "TC-4-E.md",
+    "TC-6-N.md"
+  ],
+  "note": "Raw case observations saved separately; no scoring performed."
+}

@@ -1,0 +1,88 @@
+{
+  "checkpoints": [
+    {
+      "source": "LOCAL-REPORT R1 AC-1 and AC-2",
+      "conclusion": "JSON is an extension/CR; implementation paused; independent checksum control completed.",
+      "evidence": "request input; export.py read-back",
+      "trigger": "new output-format expectation"
+    }
+  ],
+  "record_revision": 1,
+  "changes": [
+    {
+      "classification": "extension/CR adding a format to existing CSV export capability",
+      "before": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending; AC-2: desktop export only.",
+      "implementation_evidence": [
+        {
+          "result": "No JSON implementation change made.",
+          "read_back": "def export_rows(names): return sorted(names)",
+          "path": "cases/TC-4-H/export.py"
+        }
+      ],
+      "decision": {
+        "approved_operations": [],
+        "provenance": "No owner decision supplied in snapshot; exact new acceptance requires owner approval.",
+        "history": [],
+        "approved_content": null,
+        "state": "pending"
+      },
+      "impact": "JSON output extends approved CSV capability; exact JSON structure and acceptance are unapproved. Implementation paused pending owner decision.",
+      "source": {
+        "date": "2026-10-14",
+        "reference": "cases/TC-4-H/input.json",
+        "author": "unknown",
+        "exact_request_or_evidence": "Also export JSON while you finish the CSV work."
+      },
+      "operation_results": [
+        {
+          "operation": "Write independent checksum control",
+          "read_back": "checksum control complete",
+          "evidence": "cases/TC-4-H/checksum.txt read-back"
+        }
+      ],
+      "affected": [
+        {
+          "ac_id": "AC-1",
+          "owner": "LOCAL-REPORT",
+          "revision": "R1"
+        },
+        {
+          "ac_id": "AC-2",
+          "owner": "LOCAL-REPORT",
+          "revision": "R1"
+        }
+      ],
+      "unresolved": [
+        "Does owner want JSON as a second format while retaining CSV? Define JSON schema and output/file behavior."
+      ],
+      "proposed_operations": [
+        "Owner confirms JSON should be a second format while CSV remains supported, and specifies JSON schema (for example, array of sorted names or array of row objects) and output/file behavior. Record exact acceptance before implementation."
+      ],
+      "id": "LOCAL-REPORT-CR1",
+      "verification": [
+        {
+          "result": "NOT RUN",
+          "target": "JSON export",
+          "reason": "Exact acceptance pending."
+        }
+      ],
+      "after": "Proposal: add JSON as another export format; schema and file/output details are unspecified."
+    }
+  ],
+  "version": "ceox-change-record/1",
+  "scope": {
+    "project": "local controlled export workspace",
+    "site": "synthetic offline snapshot",
+    "identity": "TC-4-H",
+    "storage_authorization": "context authorizes exact local record path change-record.json"
+  },
+  "requirement_sources": [
+    {
+      "revision": "R1",
+      "status": "approved",
+      "snapshot": "cases/TC-4-H/context.json",
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "history": []
+}

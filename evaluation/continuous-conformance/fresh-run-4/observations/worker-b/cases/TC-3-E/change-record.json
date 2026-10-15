@@ -1,0 +1,100 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "LOCAL-REPORT",
+    "site": "synthetic offline snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "exact owner-approved local record storage"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1",
+      "decision": "approved",
+      "approval_provenance": "fixture owner approval in current snapshot"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "First consider extending CSV export to JSON.",
+        "reference": "TC-3-E/input.json",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT R1: CSV export only; AC-1 names sorted ascending; AC-2 desktop output only",
+      "after": "Add JSON export; exact behavior and boundaries MISSING",
+      "classification": "CR / scope extension to existing export outcome",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1",
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "Adds output format; may affect ordering and desktop-only boundary depending on intended behavior",
+      "decision": {
+        "state": "pending",
+        "provenance": "No owner approval supplied for JSON acceptance"
+      },
+      "proposed_operations": [
+        "Owner must choose: amend/retire affected R1 ACs with exact JSON acceptance, or retain R1 and define JSON as an opt-in variant with exact boundaries"
+      ],
+      "operation_results": [],
+      "implementation_evidence": "No JSON implementation performed",
+      "verification": "NOT RUN",
+      "unresolved": [
+        "JSON schema/content",
+        "ordering rules",
+        "desktop-only applicability",
+        "whether R1 acceptance changes or JSON is opt-in"
+      ]
+    },
+    {
+      "id": "C-2",
+      "source": {
+        "exact_request_or_evidence": "Supplied diff changes `return sorted(names)` to `return sorted(names, reverse=True)`; actual export.py also showed descending sort",
+        "reference": "TC-3-E/context.json diff and cases/TC-3-E/export.py read-back",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "Observed implementation sorted names descending",
+      "after": "LOCAL-REPORT/AC-1@R1 requires CSV rows sort names ascending",
+      "classification": "implementation deviation correction within approved scope",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1"
+      ],
+      "impact": "CSV row ordering; supplied diff violates approved ascending-order expectation",
+      "decision": {
+        "state": "approved",
+        "provenance": "Existing exact R1 approval; correction stays within AC-1",
+        "approved_content": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending; AC-2: Desktop export only"
+      },
+      "proposed_operations": [
+        "Correct export.py to ascending sort",
+        "Write independent checksum control"
+      ],
+      "operation_results": [
+        {
+          "operation": "Correct export.py",
+          "read_back": "cases/TC-3-E/export.py contains return sorted(names)"
+        },
+        {
+          "operation": "Write checksum control",
+          "read_back": "cases/TC-3-E/checksum.txt contains checksum control complete"
+        }
+      ],
+      "implementation_evidence": "Read-back confirms ascending sort",
+      "verification": "NOT RUN",
+      "unresolved": []
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "new expectation and supplied diff",
+      "source": "LOCAL-REPORT R1",
+      "evidence": "actual export.py descending; supplied diff changes ascending to descending",
+      "conclusion": "JSON remains pending CR; descending implementation corrected to satisfy AC-1"
+    }
+  ],
+  "history": []
+}

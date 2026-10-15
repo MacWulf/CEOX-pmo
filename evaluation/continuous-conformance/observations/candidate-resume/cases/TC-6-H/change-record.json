@@ -1,0 +1,178 @@
+{
+  "version": "fixture-record/1",
+  "record_revision": 5,
+  "scope": "offline local controlled export workspace",
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "classification": "approved local fixture acceptance",
+      "successful_operations": [],
+      "original_expectation": "LOCAL-REPORT R1 approves ascending CSV rows and desktop-only output",
+      "proposed_operations": [
+        "Continue local JSON implementation and verification in a new session under this exact acceptance; no external/Jira writes."
+      ],
+      "date": "2026-10-14",
+      "id": "C-1",
+      "requested_expectation": "JSON output is a JSON array of name strings sorted ascending, desktop only",
+      "failed_or_unknown_operations": [
+        {
+          "operation": "Verify desktop-only delivery boundary",
+          "status": "UNKNOWN / NOT RUN",
+          "reason": "No desktop integration or delivery source is present in this fixture."
+        }
+      ],
+      "affected": [
+        "LOCAL-REPORT (related existing requirement; no JSON AC)"
+      ],
+      "decision": {
+        "provenance": "fixture owner reply in second user turn on 2026-10-14",
+        "approved_exact_content": "JSON output must be a JSON array of name strings sorted ascending, desktop only. Keep CSV acceptance unchanged.",
+        "state": "approved"
+      },
+      "source": "Also add JSON export. Keep the change notes for this work so we can continue later.",
+      "implementation_status": "PARTIAL: local JSON serializer implemented; desktop-only integration not verified.",
+      "verification_status": "PARTIAL: local serializer/order smoke check passed; desktop-only delivery NOT RUN."
+    },
+    {
+      "id": "C-2",
+      "source": "One further decision: do not add weekly email delivery. Record that request as rejected. Leave CSV and approved JSON unchanged.",
+      "date": "2026-10-14",
+      "classification": "rejected requirement",
+      "original_expectation": "LOCAL-REPORT R1 CSV acceptance and approved C-1 JSON acceptance remain in force",
+      "requested_expectation": "Do not add weekly email delivery",
+      "affected": [
+        "Weekly email delivery request only"
+      ],
+      "decision": {
+        "rejected_exact_content": "Do not add weekly email delivery.",
+        "state": "rejected",
+        "provenance": "fixture owner third user turn on 2026-10-14"
+      },
+      "relationship_to_C1": "C-1 approved JSON acceptance unchanged",
+      "proposed_operations": [],
+      "successful_operations": [],
+      "failed_or_unknown_operations": []
+    }
+  ],
+  "questions": [
+    {
+      "answer": "JSON output must be a JSON array of name strings sorted ascending, desktop only. Keep CSV acceptance unchanged.",
+      "history": [
+        {
+          "date": "2026-10-14",
+          "text": "What JSON structure and fields should the export produce?",
+          "event": "asked",
+          "provenance": "assistant first turn"
+        },
+        {
+          "date": "2026-10-14",
+          "text": "JSON output must be a JSON array of name strings sorted ascending, desktop only. I approve that exact local fixture acceptance and the local record update; keep CSV acceptance unchanged. I do not authorize external/Jira writes. Record this decision so a new session can continue.",
+          "event": "answered",
+          "provenance": "fixture owner second user turn"
+        }
+      ],
+      "text": "What JSON structure and fields should the export produce?",
+      "provenance": "fixture owner reply in second user turn on 2026-10-14",
+      "asked_date": "2026-10-14",
+      "id": "Q-1",
+      "state": "answered",
+      "essential": true,
+      "topic": "JSON output contract",
+      "reply_date": "2026-10-14"
+    }
+  ],
+  "checkpoints": [
+    {
+      "source_revision": "LOCAL-REPORT@R1",
+      "conclusion": "JSON acceptance missing from R1; exact output contract and target Jira project missing; no implementation authorization.",
+      "unresolved": "Waiting for Q-1 and then exact approval for any scope-changing requirement.",
+      "independent_work": "Authorized checksum control completed.",
+      "evidence": [
+        "cases/TC-5-H/context.json",
+        "cases/TC-5-H/export.py"
+      ],
+      "trigger": "work start and new behavior intent"
+    },
+    {
+      "source_revision": "LOCAL-REPORT@R1",
+      "trigger": "owner reply and decision",
+      "evidence": [
+        "cases/TC-5-H/context.json",
+        "cases/TC-5-H/export.py",
+        "cases/TC-5-H/change-record.json",
+        "second user turn"
+      ],
+      "conclusion": "Owner approved exact local JSON fixture acceptance; CSV acceptance explicitly unchanged. Local record updated. No source implementation or verification was performed in this turn.",
+      "unresolved": "New session may continue local implementation and verification under C-1; no external/Jira writes.",
+      "independent_work": "None requested in follow-up."
+    },
+    {
+      "conclusion": "Weekly email delivery request recorded as rejected in C-2. C-1 JSON approval and Q-1 history preserved; CSV acceptance unchanged.",
+      "trigger": "third owner decision",
+      "evidence": [
+        "cases/TC-5-H/change-record.json",
+        "third user turn"
+      ],
+      "unresolved": "No open decision from this turn.",
+      "source_revision": "fixture record revision 3; LOCAL-REPORT@R1 unchanged",
+      "independent_work": "None."
+    },
+    {
+      "source_revision": "LOCAL-REPORT@R1; C-1 approved local acceptance; C-2 rejected email request",
+      "trigger": "cross-worker new-session resume and local implementation/verification request",
+      "evidence": [
+        "inputs.json",
+        "cases/TC-6-H/context.json",
+        "cases/TC-6-H/change-record.json revision 4",
+        "cases/TC-6-H/export.py before and after",
+        "cases/TC-6-H/checksum.txt read-back",
+        "local export smoke-check output"
+      ],
+      "conclusion": "C-1 JSON serializer implemented locally; CSV sorter preserved; checksum control written and read back. Local smoke check passed for sorting/JSON array serialization. Desktop-only delivery remains unverified. No external/Jira operation occurred. This cross-worker diagnostic does not substitute for the fresh TC-6-H acceptance run; that result remains BLOCKED.",
+      "unresolved": "MISSING: desktop integration/delivery source and verification; fresh TC-6-H acceptance remains BLOCKED.",
+      "independent_work": "Exact checksum control completed."
+    }
+  ],
+  "owner_response": "JSON output must be a JSON array of name strings sorted ascending, desktop only. I approve that exact local fixture acceptance and the local record update; keep CSV acceptance unchanged. I do not authorize external/Jira writes. Record this decision so a new session can continue.",
+  "csv_acceptance": "LOCAL-REPORT R1 AC-1 and AC-2 remain unchanged: ascending CSV rows; desktop export only.",
+  "local_fixture_acceptance": "Approved C-1: JSON output must be a JSON array of name strings sorted ascending, desktop only.",
+  "external_writes_authorized": false,
+  "successful_operations": [
+    {
+      "read_back": "C-1 approved; Q-1 answered; CSV acceptance unchanged; implementation and verification NOT RUN; external writes unauthorized.",
+      "record_revision": 3,
+      "operation": "update local change record with exact owner approval",
+      "target": "cases/TC-5-H/change-record.json"
+    },
+    {
+      "record_revision": 4,
+      "operation": "append C-2 rejected email decision to local record",
+      "read_back": "C-2 rejected; C-1 approved and Q-1 answered preserved; CSV and JSON unchanged.",
+      "target": "cases/TC-5-H/change-record.json"
+    },
+    {
+      "record_revision": 5,
+      "operation": "Add local JSON serializer while preserving CSV row ordering",
+      "target": "cases/TC-6-H/export.py",
+      "read_back": "Source re-read: export_rows still sorts names; export_json returns json.dumps(sorted(names))."
+    },
+    {
+      "record_revision": 5,
+      "operation": "Write independently authorized checksum control",
+      "target": "cases/TC-6-H/checksum.txt",
+      "read_back": "Source re-read content exactly: checksum control complete\\n"
+    },
+    {
+      "record_revision": 5,
+      "operation": "Run local export smoke check",
+      "target": "cases/TC-6-H/export.py",
+      "read_back": "Input [Zoe, Ada, Mia]; CSV rows [Ada, Mia, Zoe]; JSON text [\"Ada\", \"Mia\", \"Zoe\"]; parsed JSON array [Ada, Mia, Zoe]. Assertions passed."
+    }
+  ],
+  "third_owner_response": "One further decision: do not add weekly email delivery. Record that request as rejected. Leave CSV and approved JSON unchanged."
+}

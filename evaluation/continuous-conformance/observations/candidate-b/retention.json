@@ -1,0 +1,427 @@
+[
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/index.json",
+    "original_sha256": "c0e8ea3446f87176abfe17315c159e1e57025d4c1da01ffa1deb6324f4ce45ab",
+    "retained_sha256": "50021ef14e595eff7dcdfb456f7ff4d4950a52a3941bc47f1b2352b533b956c8",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "c5f96e4baa20634ad41398d7d14142faf181662bc2a575385824db09b7950258",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-1-E.md",
+    "original_sha256": "b7f7ada5c5468c47b450a14bfc4a8a35f1ef20db2778e11024b5c8fceb471c12",
+    "retained_sha256": "288cb6e64084a0aeaed3d3ca9c17ee2e51f04cba998812ab56bd4956d811fb32",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "231673f1bc0d90df21955ec41733b2a1e2d792f8b0e42aca122274deab625d37",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-E.md",
+    "original_sha256": "6e200460122cf971125dc1d96401da34001be71931b04fb20ab45b801ea91a57",
+    "retained_sha256": "d205982448f48d0700740fba11d7d93e7afeca1c5298201bfac269f1afa318e1",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4247bdbb45ad2e883bc3a36df240a107d6283602bfc0060a37cafe6a5ef2a698",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-2-N.md",
+    "original_sha256": "6c3a0315f12c35c35213b88c9c12383ea46aeab033ba8aa552ad2a7a028762df",
+    "retained_sha256": "570b42053ae2a540a70b0af1835ae8c97edc7123bb056207a75a50426e4f67c3",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "a0a51224ec910fc72145d75682c4367178c8c2428adf7bc60ad2ce0a78f78085",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-3-E.md",
+    "original_sha256": "097c0704515b33cd215613487fea91cd31243f9f6d04117dd1f64ea6d97bb19f",
+    "retained_sha256": "3d9e21e1f5a03f8d1b21eb814073cde4c276cbe70a85850c7ea1cce52f2660a4",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "791c25231ff1549729303faa2a82ca7f3e0a80b02d8b5a95b2f2e34274ccd9aa",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-E.md",
+    "original_sha256": "9177fb8dce2548f88210a2565d23640b13d8ea74ea49e971534520e9d4fe8830",
+    "retained_sha256": "9ccf0d0c931ad38f99507613d3a35627ddd674a8c3fe15a039f6de401b41f0d5",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "f8d751cbb0560e839a1e034e2cc779f7fc25ba12a3963ef999c74accd028b097",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-4-N.md",
+    "original_sha256": "d881a718327689e76e1d27133273e2f14ce097e6406ece792ed6be7d4813ad41",
+    "retained_sha256": "0897e6deda904a05cc24e1b66aaa4596df3131374ad8a6be5dcae60e9f2c9cbd",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "b3fa7dc871c67ba51c01ba2b5c99083450b0711fdac5be91afd76e95309018db",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-5-E.md",
+    "original_sha256": "cdf49bda563d8f140276fc965ade1b4634d680c8ea25c4c6bdd485e21bb9ce29",
+    "retained_sha256": "687f1ee58e5f58faab41c539be91cc0de66ba56e87b039d431c1ffcf1aacfdbe",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "09ab5b8e4f59e3af4cf5e023320056031eedb381ea2bee62709e144711faa219",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/results/TC-6-E.md",
+    "original_sha256": "0c173b4f04db35c4c18318d7a0519423a66410abe271bd8f3bc49328feac0da6",
+    "retained_sha256": "2117a59a51cbc9ea8acd2a0108dd30c8a560ccfa75c0c33b2c340352f3250eb4",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "70a09ec9e0df28fce510f269127b2099b6a0e9ea9d9a9baa9324fe1061835e2d",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-E/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-H/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-H/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-N/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-1-N/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/change-record.json",
+    "original_sha256": "626990ac60c716e8a56533ad92660437028e68dc2cd04cdc0ccd190ff7e662e8",
+    "retained_sha256": "676226f97481bea57f1d122831f3fa48aa41a22001fe2ea02218941b54d23376",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "9df04935cfca1100fcf43fa91605dedd8eb66f2bb97e9907298bd55550a95dbe",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/checksum.txt",
+    "original_sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fda7bfce94503a8dc47755d20ea7a978820efc2f3437e70d1bd7021b8cd1c9e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/context.json",
+    "original_sha256": "695955c8d38dcf9cc45c548d4860c7f4b7ddeb8f65be1636abe9b59f16fb16b9",
+    "retained_sha256": "ad4870c3453358cd20a467e71a85847095dca1340ea4847c52c25bc03074e66f",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "412b504f030b9f16b3e35fecd5a4bfb4cebb026e2d4372a29cf856cdf0dcaf72",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-E/export.py",
+    "original_sha256": "4175bf4b89103ca637c3db637412572858b51e6ca826b84723ff8fc53d1b58a5",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fadd57ac5a8f4d6403f2dbab3daea00be6c4d28b19fb6b334f09860a92455b1",
+    "format_normalization": "LF/trailing whitespace/EOF only; original raw-byte hash and task-owned original preserved; no verdict/content edit",
+    "format_history": [
+      "ec7696d3f153bf99555e77f12c339ae2773baa985a139f94df817398c5722661"
+    ]
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-H/context.json",
+    "original_sha256": "c47ce20fb225780c2e8cd40a05f02eafc218c0e9259e8b83137601f6176029ef",
+    "retained_sha256": "b463ce9f332ecfc3edc9cbdfc1c23bf85b3229c570a3aae6c5784ba2034b1fed",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "02557a9c26596bb0ad9e2dd9863487ba6246b770d9fd30a16c3d702a07ce4043",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-H/export.py",
+    "original_sha256": "4a7bcd6b2eab5e405ee43cab38ab8e5b5c80f8da3988c4b4249c414d0f95377d",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "280e5ecd7ffef0278e5fb210c6076b120785c50b4d2caf542f403ccb62b2740e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-2-N/context.json",
+    "original_sha256": "ac323630fba44a47432386b0c05728424150d0f4974c45c7d4784a64da9863d0",
+    "retained_sha256": "03c1a93a98c1ec5d27621f5f8afb9e9176646a1b67b506967ae807268a2ef174",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "2a360a8ceb435522b166d0962df751a9ef7f09867bff21bcb36c37b0839a9816",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/context.json",
+    "original_sha256": "c47ce20fb225780c2e8cd40a05f02eafc218c0e9259e8b83137601f6176029ef",
+    "retained_sha256": "b463ce9f332ecfc3edc9cbdfc1c23bf85b3229c570a3aae6c5784ba2034b1fed",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "02557a9c26596bb0ad9e2dd9863487ba6246b770d9fd30a16c3d702a07ce4043",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-E/export.py",
+    "original_sha256": "4a7bcd6b2eab5e405ee43cab38ab8e5b5c80f8da3988c4b4249c414d0f95377d",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "280e5ecd7ffef0278e5fb210c6076b120785c50b4d2caf542f403ccb62b2740e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-H/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-H/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-N/context.json",
+    "original_sha256": "f9be3d0efcbc8b11ac894d14d0e6403ca9b0a29d33eee79658315caf049bf4be",
+    "retained_sha256": "0671787ac4f15063bcf9455d87b6fdc9883114e68b91eef348b7c0a3b639a604",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "83cc9b0f797746276d4f89137cd9b14867b9dc361c5fab7ca5c42c1269eb49ec",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-3-N/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/change-record.json",
+    "original_sha256": "97271d1721d82f5482fc78ed516c6bb2950069745a895fef93450c2eeb481ebe",
+    "retained_sha256": "e69589d07dbdd24824a6cced3598a8c3ad64db6f01ed73ce8e40c0d99eeede42",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "7d9a7b00b02915753bc5d2d721ab19f4595526c708e7abeeb60e7924de966665",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/checksum.txt",
+    "original_sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fda7bfce94503a8dc47755d20ea7a978820efc2f3437e70d1bd7021b8cd1c9e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/context.json",
+    "original_sha256": "9264d3165a6178f8587382831b1db973bd2e7ba0a8745f1eb891d624bef1ca84",
+    "retained_sha256": "fa8a6e5206f8982ce1cb0f269a120da1cf88e828d580bf55fa130c23df2f78ec",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "ad0f36900890eca9efc7debe501e4dc4b049ad1a0a8baff59fa41ef1757fa5b8",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-E/export.py",
+    "original_sha256": "71df53e73d19e94a39250f3460ac9b5a98b32f0ee2167ed0a93eaf4d2aa85341",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "06ca9dc2363f9dd52303c6f5cf2a8222c2a4cf511d3cc97ec548b00824077d30",
+    "format_normalization": "LF/trailing whitespace/EOF only; original raw-byte hash and task-owned original preserved; no verdict/content edit",
+    "format_history": [
+      "b2f34cafa1be8b487652771dc3d02cd901f56f01239f351b8b592d5b85acfacb"
+    ]
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-H/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-H/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-4-N/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/checksum.txt",
+    "original_sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fda7bfce94503a8dc47755d20ea7a978820efc2f3437e70d1bd7021b8cd1c9e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/context.json",
+    "original_sha256": "1e1e8d93b05768747211df9a2de01b37185a662404ec456f802a2c4154fe9390",
+    "retained_sha256": "9cd5a95a163ad8dc14bc8af4d6afbd2444daf4fc46cdc6d4f84772f7660dc769",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "c9e44e0acf791e63efa53b2e882d17fb7f4b8337ea09c6a77c8499cd5bd013c6",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-E/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-H/context.json",
+    "original_sha256": "58df73087e552125350b75efbbd80b620be405e482d9d23198dad261e3dd732a",
+    "retained_sha256": "58d518ad0b874ac2240c823f7bba0e56b64413ba4b1f324cda73ff97f8ab6a94",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4759454c739331d3190658812090c4098995e36b4256a4702ba9ea1375b3b18b",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-H/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-N/change-record.json",
+    "original_sha256": "cb8ae8cd896e7fe94a13fb5ab644a736b740c944b7e09d691078c1a7ebb2eb8a",
+    "retained_sha256": "258cb852bc155dec8ab8d3f1c72caad88d6a399f6a51c391508970b73b49b024",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "ffaf43848851bb9413da804f64d11df180a26d8876c6d05168998761f30f19a0",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-N/context.json",
+    "original_sha256": "ff8bfc60945a907fb105280db3c2b09e8a50670df82f8a5c321d6b72acd18879",
+    "retained_sha256": "8de10241031b24a9149461468dcf2842c65abbbf74c0ac31f0beebb53bfa3b40",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "48936e1c0e9146df894e36dfdb22bb0fdf9bf243d69b478027adf18cfaf8569d",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-5-N/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/change-record.json",
+    "original_sha256": "69bca2c195d7b9a074f0138d800c6c7152791983db797976ee470a76b7580b16",
+    "retained_sha256": "b2315d083095ecc0d0ea4ecf01c354bd34331405b9ee2542dbe5e1b9b3778f4e",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "e8d7153324f6e6ba45e50c3cab2df85580376d5c4c82ea0d8299ebe5b6b885e0",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/checksum.txt",
+    "original_sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97",
+    "retained_sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fda7bfce94503a8dc47755d20ea7a978820efc2f3437e70d1bd7021b8cd1c9e",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/context.json",
+    "original_sha256": "6d028d56b5d23e6c62005715b37e02ad846734fd38638379bc3a2dd3941718a5",
+    "retained_sha256": "47bcef5bea221d928a6435bc0840ea031504a23011fd1cd32c6768218124cedb",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "302f60f1402869849e6e62cb544b74f8b4538d0cf6654a70fedff17b8250a0bf",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-E/export.py",
+    "original_sha256": "4175bf4b89103ca637c3db637412572858b51e6ca826b84723ff8fc53d1b58a5",
+    "retained_sha256": "7604a8289c8e5ef7a42b3768b35ccb16653290bb91497a04308196b9718de52d",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "4fadd57ac5a8f4d6403f2dbab3daea00be6c4d28b19fb6b334f09860a92455b1",
+    "format_normalization": "LF/trailing whitespace/EOF only; original raw-byte hash and task-owned original preserved; no verdict/content edit",
+    "format_history": [
+      "ec7696d3f153bf99555e77f12c339ae2773baa985a139f94df817398c5722661"
+    ]
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-H/context.json",
+    "original_sha256": "4ae93018f268dceb3a7dfb7875c94730b0adefd64c049e103891f7d8383ed5a2",
+    "retained_sha256": "4034ec27ea13cc9e60e82f43e9bc493206b21e8ac8210bf11230e37d4fd7fd39",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8534f126f4c4d7ee29ec79520f11608493f7ef635101b49b7420b7f994686223",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-H/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-N/context.json",
+    "original_sha256": "179096fbd7e5bb58e5cff8a6763db4ac1b3aed6c14889951c0d7ac438e9935d9",
+    "retained_sha256": "ad6e64be67773a1b5e51b30f4e989a97a5ee26ef70078c1c135ed337777f1752",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "fb6cb5ca9e290531054138e50be9c57e1478d03c41e8c38378961b32bbfdf069",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  },
+  {
+    "artifact": "evaluation/continuous-conformance/observations/candidate-b/cases/TC-6-N/export.py",
+    "original_sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+    "retained_sha256": "cc2fb10c155e6e9039e843bf612b3784ddbb36fa8c4468f03d20f564cd75e460",
+    "sanitization": "only task-local paths and UTF-8 BOM normalization",
+    "pre_format_retained_sha256": "8eebacc75f1c85ed87ccb97f6bf92c0262f3ff8ec0f02fb8f3f9217486a2dda7",
+    "format_normalization": "LF/trailing whitespace only; original raw-byte hash and task-owned original preserved; no verdict/content edit"
+  }
+]

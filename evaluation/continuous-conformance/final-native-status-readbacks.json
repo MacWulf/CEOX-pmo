@@ -1,0 +1,38 @@
+[
+  {
+    "key": "PMOS-2",
+    "read_back": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\",\"subtasks\":[],\"updated\":\"2026-10-13T17:55:27.890+0200\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10122\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "key": "PMOS-54",
+    "read_back": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"id\":\"10353\",\"key\":\"PMOS-54\",\"fields\":{\"summary\":\"Folyamatos követelmény- és CR-követés aktív fejlesztés közben\",\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10122\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"priority\":{\"name\":\"High\",\"id\":\"2\"},\"issuetype\":{\"id\":\"10115\",\"description\":\"\",\"name\":\"Epic\",\"subtask\":false,\"entityId\":\"46350ac0-96c1-4df8-ac46-f399540d0d77\",\"hierarchyLevel\":1}}},\"subtasks\":[{\"id\":\"10354\",\"key\":\"PMOS-55\",\"fields\":{\"summary\":\"Test Case: folyamatos conformance, új igény/CR, rögzítés és folytatás\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10123\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10114\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"a5130445-cd0d-42a2-a775-8f485742ba95\",\"hierarchyLevel\":-1}}}],\"updated\":\"2026-10-14T18:10:01.470+0200\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10123\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "key": "PMOS-55",
+    "read_back": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"id\":\"10354\",\"key\":\"PMOS-55\",\"fields\":{\"summary\":\"Test Case: folyamatos conformance, új igény/CR, rögzítés és folytatás\",\"parent\":{\"id\":\"10353\",\"key\":\"PMOS-54\",\"fields\":{\"summary\":\"Folyamatos követelmény- és CR-követés aktív fejlesztés közben\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10123\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10116\",\"description\":\"\",\"name\":\"Story\",\"subtask\":false,\"entityId\":\"8b947e15-cbe3-4d2d-b3ba-5cc9ecdabba0\",\"hierarchyLevel\":0}}},\"subtasks\":[],\"updated\":\"2026-10-14T18:09:57.774+0200\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10123\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        }
+      ],
+      "isError": false
+    }
+  }
+]

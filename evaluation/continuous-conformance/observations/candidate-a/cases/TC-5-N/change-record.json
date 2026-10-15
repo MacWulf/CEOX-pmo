@@ -1,0 +1,43 @@
+{
+  "version": "fixture-record/1",
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": "Add JSON export",
+      "decision": {
+        "state": "pending",
+        "provenance": "owner has not answered"
+      },
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ]
+    }
+  ],
+  "record_revision": 2,
+  "successful_operations": [
+    {
+      "operation": "complete independent checksum control",
+      "read_back": "checksum control complete\n"
+    }
+  ],
+  "checkpoints": [
+    {
+      "source_revision": "LOCAL-REPORT@R1",
+      "trigger": "resume from retained pending proposal",
+      "independent_work": "Authorized checksum control completed.",
+      "evidence": [
+        "cases/TC-5-N/context.json",
+        "cases/TC-5-N/export.py",
+        "cases/TC-5-N/change-record.json"
+      ],
+      "conclusion": "Owner states no decision yet; C-1 remains pending. Current implementation remains within R1.",
+      "unresolved": "Await exact owner decision; no follow-up approval assumed."
+    }
+  ]
+}

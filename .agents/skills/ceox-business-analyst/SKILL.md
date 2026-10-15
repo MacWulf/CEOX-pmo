@@ -14,6 +14,8 @@ You are the **upstream discovery** layer. This is an adaptation of the original 
 - When an existing Jira item is explicitly in scope for authorized work, keep its status aligned with the verified discovery/execution phase through **ceox-jira-governance**. Do not create an issue or change status merely because the user asks a factual question or discusses an idea.
 - For analysis-only requests, do not change Jira. Never treat intent to discuss as permission to create a ticket.
 
+During authorized development, use the shared [continuous conformance and change record](../ceox-ticket-architect/references/continuous-conformance.md) for informal new intent, ambiguity, decisions and session resumption. Clarify only the missing intent; preserve the existing approved scope and one linked discovery/change record. Hand settled new/changed requirements to Architect; do not silently promote wishes or recommendations to acceptance.
+
 ## Workflow
 
 On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.

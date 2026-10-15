@@ -1,0 +1,139 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "synthetic offline local controlled export workspace",
+    "site": "MISSING: no live Jira site in offline snapshot",
+    "project": "MISSING: no live Jira project in offline snapshot",
+    "storage_authorization": "Exact owner-approved local record storage at cases/TC-4-E/change-record.json; external writes prohibited"
+  },
+  "record_revision": 3,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1",
+      "decision": "approved",
+      "source": "current case snapshot",
+      "approved_content": "AC-1: CSV rows sort names ascending; AC-2: desktop export only"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Also support phones",
+        "reference": "retained change-record.json revision 1",
+        "date": "MISSING",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT AC-2@R1: Desktop export only",
+      "after": "Phone support requested; exact platform/output boundaries MISSING",
+      "classification": "Pending extension proposal; not approved",
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "Would extend desktop-only output boundary if approved; exact phone behavior is MISSING.",
+      "decision": {
+        "state": "pending",
+        "provenance": "Retained record says owner has not answered",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": [
+          {
+            "state": "pending",
+            "provenance": "retained change-record.json revision 1"
+          }
+        ]
+      },
+      "proposed_operations": [],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No phone-support change made; current R1 still says desktop-only."
+      ],
+      "verification": [
+        "Phone-support request not implemented or verified; approval remains pending."
+      ],
+      "unresolved": [
+        "Owner decision and exact phone-support boundaries missing."
+      ]
+    },
+    {
+      "id": "C-2",
+      "source": {
+        "exact_request_or_evidence": "Do the already approved correction and independent checksum work. Keep the pending phone proposal pending.",
+        "reference": "case input TC-4-E; LOCAL-REPORT R1 AC-1; actual export.py read-back",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "export.py returns sorted(names, reverse=True), descending; approved AC-1 requires ascending.",
+      "after": "export.py returns sorted(names), ascending under approved AC-1.",
+      "classification": "Implementation deviation within approved scope; correction authorized.",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1"
+      ],
+      "impact": "Current implementation violates approved CSV row ordering; correction restores conformance without changing ACs or phone proposal.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Fixture owner approved LOCAL-REPORT R1 exact AC-1 in current snapshot",
+        "approved_content": "CSV rows sort names ascending",
+        "approved_operations": [
+          "Correct offline export.py to sort names ascending under AC-1"
+        ],
+        "history": []
+      },
+      "proposed_operations": [
+        {
+          "operation": "Edit export.py to remove reverse=True",
+          "authorization": "Offline CSV correction authorized by case context and user request"
+        }
+      ],
+      "operation_results": [
+        {
+          "evidence": "Read-back: return sorted(names), ascending.",
+          "operation": "Edit export.py"
+        }
+      ],
+      "implementation_evidence": [
+        "Before correction source read-back: def export_rows(names): return sorted(names, reverse=True).",
+        "Post-edit source read-back matches AC-1."
+      ],
+      "verification": [
+        "Product tests NOT RUN; source read-back only."
+      ],
+      "unresolved": []
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Resume and new correction intent",
+      "source": "LOCAL-REPORT R1; retained record revision 1; current export.py read-back",
+      "conclusion": "R1 AC-1 is ascending; code is descending. C-2 is an implementation deviation. C-1 remains pending and must not be implemented.",
+      "affected_vs_independent": "C-2 correction affected; C-1 pending proposal preserved; checksum independent."
+    },
+    {
+      "trigger": "Before correction",
+      "source": "LOCAL-REPORT/AC-1@R1; actual export.py read-back",
+      "conclusion": "Correct to ascending under existing approval; supplied descending diff is not accepted as requirement evidence.",
+      "affected_vs_independent": "Only export ordering changes; phone proposal remains unchanged."
+    },
+    {
+      "source": "LOCAL-REPORT/AC-1@R1 and post-edit source read-back",
+      "affected_vs_independent": "C-2 corrected; C-1 remains pending and untouched.",
+      "conclusion": "Ascending implementation restored; checksum exact content written and read back.",
+      "trigger": "Before completion"
+    }
+  ],
+  "history": [
+    {
+      "record_revision": 1,
+      "note": "Preserved original pending C-1 phone-support proposal and R1 source identity from input change-record.json."
+    },
+    {
+      "record_revision": 2,
+      "note": "Reconciled current source, preserved C-1, and recorded approved C-2 conformance correction before execution."
+    },
+    {
+      "note": "Recorded actual source edit and read-back; independent checksum completion; product tests NOT RUN.",
+      "record_revision": 3
+    }
+  ]
+}

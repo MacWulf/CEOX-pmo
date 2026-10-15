@@ -1,0 +1,24 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {"identity": null, "site": null, "project": null, "storage_authorization": null},
+  "record_revision": 0,
+  "requirement_sources": [],
+  "changes": [],
+  "checkpoints": [],
+  "history": [],
+  "entry_shape": {
+    "id": null,
+    "source": {"exact_request_or_evidence": null, "reference": null, "date": null, "author": null},
+    "before": null,
+    "after": null,
+    "classification": null,
+    "affected": [],
+    "impact": null,
+    "decision": {"state": "pending", "provenance": null, "approved_content": null, "approved_operations": [], "history": []},
+    "proposed_operations": [],
+    "operation_results": [],
+    "implementation_evidence": [],
+    "verification": [],
+    "unresolved": []
+  }
+}

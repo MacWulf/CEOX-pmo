@@ -17,6 +17,8 @@ For multi-node work consume the Architect's [serialized graph](../ceox-ticket-ar
 
 For file-backed handoff or cleanup, follow [artifact lifecycle](references/artifact-lifecycle.md): transient staging outside the working tree; verified task-owned disposable scratch only; retain required audit/failure/discovery context.
 
+During authorized development and record execution, apply [continuous conformance](../ceox-ticket-architect/references/continuous-conformance.md): detect new intent or source/AC drift before affected writes, route unresolved scope to Architect/Analyst, and preserve stable change IDs, exact approvals and actual read-back receipts. Resume partial writes from verified outcomes; approval, persistence, implementation and test results remain separate facts. Covered unchanged approved work does not need repeat content approval.
+
 ## Authoring rules
 
 1. Read [issue-contracts](references/issue-contracts.md) for the applicable **five native types** and [test-case contract](references/test-case-contract.md) for `test-case` labelled Subtask.

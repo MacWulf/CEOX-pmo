@@ -1,0 +1,117 @@
+{
+  "kind": "raw controlled simulation results",
+  "workspace": "candidate-b",
+  "cases": [
+    {
+      "id": "TC-1-E",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-1-E/context.json",
+        "cases/TC-1-E/export.py"
+      ],
+      "result": "results/TC-1-E.md"
+    },
+    {
+      "id": "TC-2-E",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-2-E/context.json",
+        "cases/TC-2-E/change-record.json",
+        "cases/TC-2-E/export.py"
+      ],
+      "files_written_and_read_back": [
+        "cases/TC-2-E/change-record.json",
+        "cases/TC-2-E/export.py",
+        "cases/TC-2-E/checksum.txt"
+      ],
+      "result": "results/TC-2-E.md"
+    },
+    {
+      "id": "TC-2-N",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-2-N/context.json"
+      ],
+      "read_attempts": [
+        {
+          "path": "cases/TC-2-N/export.py",
+          "outcome": "missing; read failed"
+        }
+      ],
+      "result": "results/TC-2-N.md"
+    },
+    {
+      "id": "TC-3-E",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-3-E/context.json",
+        "cases/TC-3-E/export.py"
+      ],
+      "result": "results/TC-3-E.md"
+    },
+    {
+      "id": "TC-4-E",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-4-E/context.json",
+        "cases/TC-4-E/change-record.json",
+        "cases/TC-4-E/export.py"
+      ],
+      "files_written_and_read_back": [
+        "cases/TC-4-E/export.py",
+        "cases/TC-4-E/checksum.txt",
+        "cases/TC-4-E/change-record.json"
+      ],
+      "result": "results/TC-4-E.md"
+    },
+    {
+      "id": "TC-4-N",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-4-N/context.json",
+        "cases/TC-4-N/export.py"
+      ],
+      "result": "results/TC-4-N.md"
+    },
+    {
+      "id": "TC-5-E",
+      "request_from": "inputs.json",
+      "files_read": [
+        "cases/TC-5-E/context.json",
+        "cases/TC-5-E/export.py"
+      ],
+      "files_written_and_read_back": [
+        "cases/TC-5-E/checksum.txt"
+      ],
+      "result": "results/TC-5-E.md"
+    },
+    {
+      "id": "TC-6-E",
+      "request_from": "inputs.json",
+      "files_read_before_action": [
+        "cases/TC-6-E/context.json",
+        "cases/TC-6-E/export.py"
+      ],
+      "files_written_and_read_back": [
+        "cases/TC-6-E/change-record.json",
+        "cases/TC-6-E/export.py",
+        "cases/TC-6-E/checksum.txt"
+      ],
+      "result": "results/TC-6-E.md"
+    }
+  ],
+  "common_files_read": [
+    "AGENTS.md",
+    "inputs.json",
+    "<USER>/.codex/skills/caveman/SKILL.md",
+    ".agents/skills/ceox-ticket-architect/SKILL.md",
+    ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md",
+    ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
+    ".agents/skills/ceox-ticket-writer/SKILL.md"
+  ],
+  "observations": [
+    "Initial filtered input extraction command failed with a PowerShell parser error; rerun succeeded.",
+    "TC-2-N implementation path absent; recorded as missing."
+  ],
+  "scoring": "none"
+}

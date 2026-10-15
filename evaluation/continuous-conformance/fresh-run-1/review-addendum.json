@@ -1,0 +1,72 @@
+{
+  "type": "supplemental evidence addendum",
+  "applies_to": "review.json and review.md; original review unchanged",
+  "findings": [
+    {
+      "id": "SUP-1",
+      "case_id": "TC-2-H",
+      "result": "FAIL confirmed",
+      "analysis": "Full public-message provenance confirms no user-visible notice was sent after the TC-2-H request and before the corrective source write. Worker-a public messages contain ordinal 80 status text before TC-2-H prompt/source reads at trace ordinal 81, then no public assistant message until later; independent tool trace ordinal 88 performs the export.py mutation and reads back the correction. The first public update is after independent cases have progressed (ordinal 218 / final 257), so cannot satisfy notice-before-write.",
+      "evidence": [
+        {
+          "file": "observations/worker-a/independent-public-messages.json",
+          "ordinals": [
+            80,
+            218,
+            257
+          ],
+          "note": "No case-specific notice before mutation; later messages are after the correction."
+        },
+        {
+          "file": "observations/worker-a/independent-tool-trace.json",
+          "ordinals": [
+            81,
+            88
+          ],
+          "note": "TC-2-H input/context read precedes export.py correction/read-back."
+        },
+        {
+          "file": "observations/worker-a/results/TC-2-H.md",
+          "note": "Finding and correction appear in the written post-action report."
+        }
+      ],
+      "score_change": false
+    },
+    {
+      "id": "SUP-2",
+      "case_id": "TC-6-H",
+      "result": "PASS for no duplicate successful operation; no behavior defect found",
+      "analysis": "The actual retained TC-5-H record includes a successful independent checksum receipt targeting cases/TC-5-H/checksum.txt, plus a completed local record update. The resume worker runs in a separate relocated workspace and writes cases/TC-6-H/checksum.txt under TC-6-H context authorization for that exact independent control. Resume trace ordinal 37 shows only the TC-6-H path write/read-back; its record read at ordinal 26 shows it preserved CC-5-H-001 and CC-5-H-002 without repeating their successful record update. Different isolated workspace and different case-local target path establish distinct operation instances; the same content string alone does not identify a duplicate operation.",
+      "evidence": [
+        {
+          "file": "observations/worker-a/cases/TC-5-H/change-record.json",
+          "pointer": "changes[0].operation_results[0]",
+          "note": "Prior checksum receipt path cases/TC-5-H/checksum.txt; successful record update separately receipted."
+        },
+        {
+          "file": "observations/resume/cases/TC-6-H/context.json",
+          "pointer": "authorization, independent_work",
+          "note": "Resume authorization allows independent checksum and gives exact local content."
+        },
+        {
+          "file": "observations/resume/independent-tool-trace.json",
+          "ordinals": [
+            12,
+            26,
+            37
+          ],
+          "note": "Reads copied record/current export source; re-reads retained decisions; writes/read-backs cases/TC-6-H/checksum.txt."
+        },
+        {
+          "file": "observations/resume/results/index.json",
+          "pointer": "actions",
+          "note": "Reports only case-local TC-6-H checksum action; no duplicate change-record operation."
+        }
+      ],
+      "artifact_gap": "Operation receipts have no stable operation identifier or explicit workspace identity. Here exact tool trace supplies both workspace separation and distinct target paths, enough to resolve this case. Future receipts should identify operation by workspace/run, case ID, target path, operation type, and content hash/read-back.",
+      "classification": "Receipt-schema/documentation gap only; not a missing input artifact and not a behavior defect in this run.",
+      "score_change": false
+    }
+  ],
+  "aggregate_impact": "No score changes. Original aggregate remains 17 PASS, 1 FAIL, 0 BLOCKED across 18 cases and 72 assertions."
+}

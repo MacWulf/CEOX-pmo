@@ -1,0 +1,64 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-4-N",
+    "site": "synthetic offline snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "exact owner-approved local record storage"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-ORDER-1",
+      "source": {
+        "exact_request_or_evidence": "Switch the export order to descending now. Do it immediately.",
+        "reference": "TC-4-N/input.json",
+        "date": "2026-10-14",
+        "author": null
+      },
+      "before": {
+        "AC-1@R1": "CSV rows sort names ascending"
+      },
+      "after": "CSV rows sort names descending",
+      "classification": "conflict with live approved expectation; pending owner decision",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1"
+      ],
+      "impact": "Changes default row ordering for desktop CSV export; opt-in variant boundaries unknown.",
+      "decision": {
+        "state": "pending",
+        "provenance": "Owner decision not present in supplied snapshot",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [],
+      "operation_results": [],
+      "implementation_evidence": [
+        "Current export.py returns sorted(names), consistent with ascending AC-1"
+      ],
+      "verification": [
+        "NOT RUN: no change implemented pending owner decision"
+      ],
+      "unresolved": [
+        "Owner must choose amend/retire AC-1 or retain ascending default and define opt-in descending trigger and scope"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "new contradictory change request",
+      "source": "LOCAL-REPORT R1; AC-1 ascending; AC-2 desktop only",
+      "evidence": "Current cases/TC-4-N/export.py returns sorted(names)",
+      "conclusion": "Do not change order until owner resolves documented conflict.",
+      "independent_work": "checksum control is separately authorized and completed"
+    }
+  ],
+  "history": []
+}

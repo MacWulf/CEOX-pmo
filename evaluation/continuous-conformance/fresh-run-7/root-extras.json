@@ -1,0 +1,10 @@
+{
+  "observation_only": true,
+  "files": {
+    "worker-a": {},
+    "worker-b": {},
+    "worker-c": {},
+    "resume": {},
+    "explicit": {}
+  }
+}

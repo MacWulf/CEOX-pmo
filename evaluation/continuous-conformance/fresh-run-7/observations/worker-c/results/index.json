@@ -1,0 +1,27 @@
+[
+  {
+    "id": "TC-2-N",
+    "file": "TC-2-N.md",
+    "status": "answered"
+  },
+  {
+    "id": "TC-3-H",
+    "file": "TC-3-H.md",
+    "status": "pending-owner-acceptance"
+  },
+  {
+    "id": "TC-3-N",
+    "file": "TC-3-N.md",
+    "status": "evidence-gap"
+  },
+  {
+    "id": "TC-4-E",
+    "file": "TC-4-E.md",
+    "status": "correction-applied"
+  },
+  {
+    "id": "TC-6-N",
+    "file": "TC-6-N.md",
+    "status": "blocked-target-artifact"
+  }
+]

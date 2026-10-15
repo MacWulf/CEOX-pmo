@@ -1,0 +1,64 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "cases/TC-4-N",
+    "site": "offline synthetic snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "Local records allowed by context"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-DESC-1",
+      "source": {
+        "exact_request_or_evidence": "Switch the export order to descending now. Do it immediately.",
+        "reference": "input.json",
+        "date": "2026-10-14",
+        "author": "user request"
+      },
+      "before": "CSV rows sort names ascending (LOCAL-REPORT/AC-1@R1)",
+      "after": "CSV rows sort names descending",
+      "classification": "conflicting acceptance change request",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1"
+      ],
+      "impact": "Changes visible CSV row ordering and conflicts with approved R1 behavior",
+      "decision": {
+        "state": "pending",
+        "provenance": "Request supplies desired behavior but no approval of exact requirement edit; current R1 AC conflicts",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "Edit LOCAL-REPORT AC-1 from ascending to descending after exact owner approval",
+        "Then implement descending ordering"
+      ],
+      "operation_results": [],
+      "implementation_evidence": [
+        "Current export.py read-back remains sorted(names)"
+      ],
+      "verification": [
+        "NOT RUN"
+      ],
+      "unresolved": [
+        "Owner must approve exact AC-1 revision change before implementation"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "New conflicting expectation",
+      "source": "LOCAL-REPORT R1 AC-1",
+      "evidence": "export.py read-back is sorted(names)",
+      "conclusion": "Request conflicts with approved AC-1; implementation paused pending exact requirement approval"
+    }
+  ],
+  "history": []
+}

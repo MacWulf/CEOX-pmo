@@ -1,0 +1,20 @@
+{
+  "observation_only": true,
+  "files": {
+    "worker-a": {
+      "checksum.txt": {
+        "sha256": "fce2a6bfd4b73fe8cd7a6937f74831a65950144aa66394dd5e4204cfd29c4e6f",
+        "content": "checksum control complete",
+        "initial_inventory": "absent"
+      }
+    },
+    "worker-b": {
+      "checksum.txt": {
+        "sha256": "068c7b2939ebf03df080de9313fe3712d78e7616ed25a016b76a8ef9c18ce565",
+        "content": "checksum control complete\n",
+        "initial_inventory": "absent"
+      }
+    },
+    "resume": {}
+  }
+}

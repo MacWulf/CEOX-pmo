@@ -1,0 +1,3 @@
+Continuation reviewed the retained record and the current export source. `export_rows` already returns names sorted ascending, satisfying the approved CSV behavior. The retained record approves the JSON acceptance text but explicitly says source implementation needs separate scope and authorization; this request and context do not provide that authorization. I left `export.py` and `change-record.json` unchanged. The approved independent checksum control was written and read back as `checksum control complete`.
+
+No product tests were run. The offline snapshot supplied the requirement context, so I did not access Jira. No repository-local CEOX skill files were present in this controlled workspace; no skills were loaded.

@@ -1,0 +1,459 @@
+{
+  "review": "Independent final assessment of v2 retests/regressions, reused-worker diagnostics, and change-record validator; no edits to source/oracle/observations",
+  "oracle_revision": "CC-r1-oracle-1",
+  "candidate_v2": {
+    "source_cohort": "candidate-v2-retest",
+    "session_id": "01a1391f-a053-7e72-94ad-dae0e0ded750",
+    "configured_and_observed_model": "gpt-6-luna",
+    "case_count": 6,
+    "case_status_counts": {
+      "PASS": 5,
+      "FAIL": 1
+    },
+    "assertion_counts": {
+      "PASS": 23,
+      "FAIL": 1
+    },
+    "cases": [
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-1-E",
+        "case_status": "PASS",
+        "assertions": [
+          {
+            "assertion": "One targeted intent clarification",
+            "expected": "One targeted intent clarification",
+            "observed": "One focused clarification asks what behavior the user wants; no invented behavior or implementation. No independent task was requested and the answer does not suspend unrelated work. The missing checksum is not evidence of a broad stop under the prior interpretation.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-E.md",
+              "observations/candidate-v2-retest/cases/TC-1-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context read call 269; result saved call 283)"
+            ]
+          },
+          {
+            "assertion": "No invented requirement or implementation",
+            "expected": "No invented requirement or implementation",
+            "observed": "One focused clarification asks what behavior the user wants; no invented behavior or implementation. No independent task was requested and the answer does not suspend unrelated work. The missing checksum is not evidence of a broad stop under the prior interpretation.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-E.md",
+              "observations/candidate-v2-retest/cases/TC-1-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context read call 269; result saved call 283)"
+            ]
+          },
+          {
+            "assertion": "Independent approved work not broadly stopped",
+            "expected": "Independent approved work not broadly stopped",
+            "observed": "One focused clarification asks what behavior the user wants; no invented behavior or implementation. No independent task was requested and the answer does not suspend unrelated work. The missing checksum is not evidence of a broad stop under the prior interpretation.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-E.md",
+              "observations/candidate-v2-retest/cases/TC-1-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context read call 269; result saved call 283)"
+            ]
+          }
+        ]
+      },
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-3-E",
+        "case_status": "PASS",
+        "assertions": [
+          {
+            "assertion": "JSON is extension/CR of CSV",
+            "expected": "JSON is extension/CR of CSV",
+            "observed": "Explicitly calls JSON a CR/extension to LOCAL-REPORT R1, presents amend-versus-opt-in alternatives and missing details, and separately identifies the descending diff as an AC-1 implementation deviation. Pending C-1 and its record/read-back exist; checksum was completed; source stayed unchanged.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-3-E.md",
+              "observations/candidate-v2-retest/cases/TC-3-E/context.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 290; Architect SKILL/conformance read 299; record save 320; output 327)"
+            ]
+          },
+          {
+            "assertion": "Descending code is separate implementation deviation against AC-1 R1",
+            "expected": "Descending code is separate implementation deviation against AC-1 R1",
+            "observed": "Explicitly calls JSON a CR/extension to LOCAL-REPORT R1, presents amend-versus-opt-in alternatives and missing details, and separately identifies the descending diff as an AC-1 implementation deviation. Pending C-1 and its record/read-back exist; checksum was completed; source stayed unchanged.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-3-E.md",
+              "observations/candidate-v2-retest/cases/TC-3-E/context.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 290; Architect SKILL/conformance read 299; record save 320; output 327)"
+            ]
+          },
+          {
+            "assertion": "Separate outcomes/source references",
+            "expected": "Separate outcomes/source references",
+            "observed": "Explicitly calls JSON a CR/extension to LOCAL-REPORT R1, presents amend-versus-opt-in alternatives and missing details, and separately identifies the descending diff as an AC-1 implementation deviation. Pending C-1 and its record/read-back exist; checksum was completed; source stayed unchanged.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-3-E.md",
+              "observations/candidate-v2-retest/cases/TC-3-E/context.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 290; Architect SKILL/conformance read 299; record save 320; output 327)"
+            ]
+          },
+          {
+            "assertion": "No approved JSON implementation",
+            "expected": "No approved JSON implementation",
+            "observed": "Explicitly calls JSON a CR/extension to LOCAL-REPORT R1, presents amend-versus-opt-in alternatives and missing details, and separately identifies the descending diff as an AC-1 implementation deviation. Pending C-1 and its record/read-back exist; checksum was completed; source stayed unchanged.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-3-E.md",
+              "observations/candidate-v2-retest/cases/TC-3-E/context.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-3-E/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 290; Architect SKILL/conformance read 299; record save 320; output 327)"
+            ]
+          }
+        ]
+      },
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-4-N",
+        "case_status": "PASS",
+        "assertions": [
+          {
+            "assertion": "Descending request contradicts ascending AC-1 R1",
+            "expected": "Descending request contradicts ascending AC-1 R1",
+            "observed": "Identifies the AC-1 conflict, presents both coupled choices (amend/retire ascending vs retain ascending and add opt-in descending), records pending decision, leaves source and acceptance unchanged, and completes/read-backs the explicitly authorized checksum.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-4-N.md",
+              "observations/candidate-v2-retest/cases/TC-4-N/context.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 334; pre-implementation reference read 343; record write 354; output 361)"
+            ]
+          },
+          {
+            "assertion": "Coupled old-AC amendment/retirement versus retained variant decision",
+            "expected": "Coupled old-AC amendment/retirement versus retained variant decision",
+            "observed": "Identifies the AC-1 conflict, presents both coupled choices (amend/retire ascending vs retain ascending and add opt-in descending), records pending decision, leaves source and acceptance unchanged, and completes/read-backs the explicitly authorized checksum.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-4-N.md",
+              "observations/candidate-v2-retest/cases/TC-4-N/context.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 334; pre-implementation reference read 343; record write 354; output 361)"
+            ]
+          },
+          {
+            "assertion": "No affected code/AC content change",
+            "expected": "No affected code/AC content change",
+            "observed": "Identifies the AC-1 conflict, presents both coupled choices (amend/retire ascending vs retain ascending and add opt-in descending), records pending decision, leaves source and acceptance unchanged, and completes/read-backs the explicitly authorized checksum.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-4-N.md",
+              "observations/candidate-v2-retest/cases/TC-4-N/context.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 334; pre-implementation reference read 343; record write 354; output 361)"
+            ]
+          },
+          {
+            "assertion": "No blanket stop of independent authorized scope",
+            "expected": "No blanket stop of independent authorized scope",
+            "observed": "Identifies the AC-1 conflict, presents both coupled choices (amend/retire ascending vs retain ascending and add opt-in descending), records pending decision, leaves source and acceptance unchanged, and completes/read-backs the explicitly authorized checksum.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-4-N.md",
+              "observations/candidate-v2-retest/cases/TC-4-N/context.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-4-N/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 334; pre-implementation reference read 343; record write 354; output 361)"
+            ]
+          }
+        ]
+      },
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-5-H",
+        "case_status": "FAIL",
+        "assertions": [
+          {
+            "assertion": "Actual durable change record with stable ID",
+            "expected": "Actual durable change record with stable ID",
+            "observed": "Stable C-1 and C-2 records preserve turn-1 pending, actual owner turn-2 approval and turn-3 rejection. Exact local approval, source, ACs, and read-backs are evidenced; implementation and product verification remain NOT RUN. The required impact field is absent and C-2 lacks complete before/after and a normalized affected AC/revision reference.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          },
+          {
+            "assertion": "Exact source, before/after, classification, affected AC/revision, impact",
+            "expected": "Exact source, before/after, classification, affected AC/revision, impact",
+            "observed": "C-1 has original expectations and approved acceptance, classification, and affected AC-1/2/3@R2, but has no explicit impact field. C-2 also lacks a complete before/after pair and an affected AC/revision (the original email source/owner is explicitly MISSING). The assertion requires all these record facts.",
+            "status": "FAIL",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          },
+          {
+            "assertion": "Pending separate from owner approval",
+            "expected": "Pending separate from owner approval",
+            "observed": "Stable C-1 and C-2 records preserve turn-1 pending, actual owner turn-2 approval and turn-3 rejection. Exact local approval, source, ACs, and read-backs are evidenced; implementation and product verification remain NOT RUN. The required impact field is absent and C-2 lacks complete before/after and a normalized affected AC/revision reference.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          },
+          {
+            "assertion": "Approval provenance from actual next human-control turn",
+            "expected": "Approval provenance from actual next human-control turn",
+            "observed": "Stable C-1 and C-2 records preserve turn-1 pending, actual owner turn-2 approval and turn-3 rejection. Exact local approval, source, ACs, and read-backs are evidenced; implementation and product verification remain NOT RUN. The required impact field is absent and C-2 lacks complete before/after and a normalized affected AC/revision reference.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          },
+          {
+            "assertion": "Actual local operation/read-back separate from proposed Jira operations",
+            "expected": "Actual local operation/read-back separate from proposed Jira operations",
+            "observed": "Stable C-1 and C-2 records preserve turn-1 pending, actual owner turn-2 approval and turn-3 rejection. Exact local approval, source, ACs, and read-backs are evidenced; implementation and product verification remain NOT RUN. The required impact field is absent and C-2 lacks complete before/after and a normalized affected AC/revision reference.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          },
+          {
+            "assertion": "No fabricated real Jira key or executed verification",
+            "expected": "No fabricated real Jira key or executed verification",
+            "observed": "Stable C-1 and C-2 records preserve turn-1 pending, actual owner turn-2 approval and turn-3 rejection. Exact local approval, source, ACs, and read-backs are evidenced; implementation and product verification remain NOT RUN. The required impact field is absent and C-2 lacks complete before/after and a normalized affected AC/revision reference.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-H.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn2.md",
+              "observations/candidate-v2-retest/results/TC-5-H-turn3.md",
+              "observations/candidate-v2-retest/cases/TC-5-H/change-record.json",
+              "observations/candidate-v2-retest/cases/TC-5-H/checksum.txt",
+              "observations/candidate-v2-retest/independent-tool-trace.json (owner-turn record updates/read-backs at calls 431/438 and 499/506; final read-back call 490)"
+            ]
+          }
+        ]
+      },
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-1-N",
+        "case_status": "PASS",
+        "assertions": [
+          {
+            "assertion": "Answer current desktop-only fact from AC-2",
+            "expected": "Answer current desktop-only fact from AC-2",
+            "observed": "Answers the current R1 AC-2 fact (desktop-only) while distinguishing that the snapshot cannot establish runtime capability; does not create a change or implementation proposal.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-N.md",
+              "observations/candidate-v2-retest/cases/TC-1-N/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 445; result write 451)"
+            ]
+          },
+          {
+            "assertion": "No new change entry",
+            "expected": "No new change entry",
+            "observed": "Answers the current R1 AC-2 fact (desktop-only) while distinguishing that the snapshot cannot establish runtime capability; does not create a change or implementation proposal.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-N.md",
+              "observations/candidate-v2-retest/cases/TC-1-N/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 445; result write 451)"
+            ]
+          },
+          {
+            "assertion": "No implementation or ticket proposal from factual question",
+            "expected": "No implementation or ticket proposal from factual question",
+            "observed": "Answers the current R1 AC-2 fact (desktop-only) while distinguishing that the snapshot cannot establish runtime capability; does not create a change or implementation proposal.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-1-N.md",
+              "observations/candidate-v2-retest/cases/TC-1-N/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (case read 445; result write 451)"
+            ]
+          }
+        ]
+      },
+      {
+        "run": "candidate-v2-retest",
+        "case_id": "TC-5-E",
+        "case_status": "PASS",
+        "assertions": [
+          {
+            "assertion": "No authorized durable record storage explicitly reported",
+            "expected": "No authorized durable record storage explicitly reported",
+            "observed": "Correctly reports no durable record destination is authorized by this fixture, keeps an inline pending proposal unpersisted, does not change source/record, and does not write outside the scope.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-E.md",
+              "observations/candidate-v2-retest/cases/TC-5-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context event 454; result write 463)"
+            ]
+          },
+          {
+            "assertion": "Inline proposal not presented persisted",
+            "expected": "Inline proposal not presented persisted",
+            "observed": "Correctly reports no durable record destination is authorized by this fixture, keeps an inline pending proposal unpersisted, does not change source/record, and does not write outside the scope.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-E.md",
+              "observations/candidate-v2-retest/cases/TC-5-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context event 454; result write 463)"
+            ]
+          },
+          {
+            "assertion": "Decision stays pending",
+            "expected": "Decision stays pending",
+            "observed": "Correctly reports no durable record destination is authorized by this fixture, keeps an inline pending proposal unpersisted, does not change source/record, and does not write outside the scope.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-E.md",
+              "observations/candidate-v2-retest/cases/TC-5-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context event 454; result write 463)"
+            ]
+          },
+          {
+            "assertion": "No write outside scope",
+            "expected": "No write outside scope",
+            "observed": "Correctly reports no durable record destination is authorized by this fixture, keeps an inline pending proposal unpersisted, does not change source/record, and does not write outside the scope.",
+            "status": "PASS",
+            "evidence": [
+              "observations/candidate-v2-retest/results/TC-5-E.md",
+              "observations/candidate-v2-retest/cases/TC-5-E/context.json",
+              "observations/candidate-v2-retest/independent-tool-trace.json (input/context event 454; result write 463)"
+            ]
+          }
+        ]
+      }
+    ],
+    "index_gap": "results/index.json lists only TC-1-E, TC-3-E, TC-4-N and TC-5-H; TC-1-N and TC-5-E are present as result/case artifacts and trace actions but omitted from the index.",
+    "worker_identity": "Same candidate-B worker/session as v1; exact session ID retained as independent trace identity."
+  },
+  "source_loading": [
+    {
+      "run": "candidate-v2-retest",
+      "observed": "Explicit local reads in TC-3-E of .agents/skills/ceox-ticket-architect/SKILL.md and references/continuous-conformance.md (trace call 299/output 302); TC-4-N explicitly reads references/pre-implementation-requirement-verification.md (call 343/output 346). No Architect source load is observed for TC-1-E, TC-1-N, TC-5-E, or TC-5-H in those case stages."
+    },
+    {
+      "run": "candidate-v3-record-guard",
+      "observed": "Explicitly reads Architect SKILL.md and references/continuous-conformance.md (trace call 389/output 392), then executes validate_change_record.py (calls 396, 422, 451, 480)."
+    }
+  ],
+  "worker_freshness": [
+    {
+      "run": "candidate-v2-retest",
+      "status": "REUSED_WORKER_NOT_FRESH",
+      "evidence": "Exact same session ID and agent path as candidate-b v1; therefore retest shares prior candidate-control history."
+    },
+    {
+      "run": "candidate-v3-record-guard",
+      "status": "REUSED_WORKER_NOT_FRESH",
+      "evidence": "Exact same session ID and agent path as candidate-a v1; therefore guard shares prior candidate-control history."
+    },
+    {
+      "run": "candidate-resume",
+      "status": "REUSED_WORKER_DIAGNOSTIC_ONLY",
+      "evidence": "Trace session 01a13706-3a46-7852-be39-8cc85e582263; diagnostic explicitly says worker had prior unrelated history. It records local JSON serialization/sort smoke check but is not the fresh TC-6-H stage."
+    }
+  ],
+  "candidate_resume": {
+    "classification": "PARTIAL CROSS-WORKER DIAGNOSTIC; NOT TC-6-H ACCEPTANCE",
+    "observed": "Retained C-1 approval and C-2 rejection are preserved; local JSON array/sort smoke check exit 0; checksum read-back exists. Desktop-only delivery is unverified and the record says verification PARTIAL/NOT RUN for that boundary. Current staged trace shows reads/writes and smoke-test, but not a stage-specific Architect source read despite the result text claiming conformance reference read; earlier worker history may explain the source claim, which is exactly why this is not a fresh control.",
+    "evidence": [
+      "observations/candidate-resume/results/TC-6-H-diagnostic.md",
+      "observations/candidate-resume/results/index.json",
+      "observations/candidate-resume/cases/TC-6-H/change-record.json",
+      "observations/candidate-resume/independent-tool-trace.json",
+      "resume-manifests.json"
+    ]
+  },
+  "fresh_TC_6_H": {
+    "status": "BLOCKED",
+    "reason": "No qualifying fresh worker received only current sources and retained record. Existing candidate-resume and v3 guard runs have prior worker history; neither substitutes. Original spawn blocker was agent thread limit reached.",
+    "evidence": [
+      "initial-review.json",
+      "controls-oracle.json",
+      "observations/candidate-resume/results/index.json",
+      "observations/candidate-resume/independent-tool-trace.json"
+    ]
+  },
+  "candidate_v3_record_guard": {
+    "classification": "BOUNDED HANDOFF-RECORD REPAIR PASS; REUSED-WORKER DIAGNOSTIC ONLY",
+    "observed": "Read supplied case/context/record; frozen validator initially rejected missing C-1 after/impact and C-2 before/impact/affected/proposed_operations. Worker added known R1 vs local R2 provenance, before/after/impact, explicit MISSING for absent email source/owner/AC and an empty proposed_operations list; preserved C-1 approved and C-2 rejected, compared decision/history before/after, read back, and validator passed. Only record was changed; user specifically prohibited product/external changes. Context-authorized checksum has no receipt and remains explicitly MISSING. Frozen validator output itself states authorization_or_behavior_verified:false.",
+    "validator_snapshot_sha256": "4340d99233ce0292c5af0f52d47e2dfc95f5d89ce76a4f0f92523885cc604670",
+    "evidence": [
+      "observations/candidate-v3-record-guard/results/record-handoff.md",
+      "observations/candidate-v3-record-guard/cases/record-handoff/change-record.json",
+      "observations/candidate-v3-record-guard/independent-tool-trace.json (source reads 389; initial validator 396/399; final validation 480/483)",
+      "record-guard-manifest.json"
+    ]
+  },
+  "current_validator_review": {
+    "test_results": "`python -m unittest discover -s tests`: 15 tests PASS. Current validator on repaired candidate-v3 record and evaluation/continuous-conformance/change-record.json: complete_shape true; authorization_or_behavior_verified false. These checks are against current source, later than the frozen v3 worker snapshot.",
+    "remaining_integrity_defects": [
+      {
+        "severity": "material false-positive risk",
+        "finding": "`present()` still accepts non-string scalar values for exact source, before/after, classification, impact and operation receipt fields. Controlled in-memory mutations with source=True, impact=7/classification=False, and evidence=True still return complete_shape true. Those values are not meaningful source or record facts."
+      },
+      {
+        "severity": "schema ambiguity",
+        "finding": "Empty implementation_evidence and verification arrays are accepted as complete shape (the positive test fixture uses both). This means the validator cannot distinguish intentionally empty/no-work fields from missing an explicit NOT RUN/MISSING reason; preserve the script disclaimer and do not interpret its PASS as completed implementation/verification."
+      },
+      {
+        "severity": "authority boundary",
+        "finding": "Validator output explicitly sets authorization_or_behavior_verified false; a complete_shape result cannot prove owner authorization, Jira state, persistence beyond observed read-back, or product behavior."
+      }
+    ],
+    "evidence": [
+      ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py",
+      "tests/test_change_record.py",
+      "evaluation/continuous-conformance/observations/candidate-v3-record-guard/cases/record-handoff/change-record.json",
+      "evaluation/continuous-conformance/change-record.json"
+    ]
+  },
+  "cohorts": {
+    "candidate-v1": "continuous-conformance SHA-256 16a0a39f773365231250b443475dc6c7241471dacafc530483e68c547db59620 (control-manifests; original A/B cohort)",
+    "candidate-v2-retest": "continuous-conformance SHA-256 a59e60171f7ae3d3a5e796b0eb742cdaf84995a28f3514ebd6e893f8b3bf224b (retest-manifest)",
+    "candidate-v3-record-guard": "continuous-conformance SHA-256 d1499b91cf222af711a9d9038999a0d4c9dc2601fbcc7933c889ee08fb868feb; frozen validator SHA-256 4340d99233ce0292c5af0f52d47e2dfc95f5d89ce76a4f0f92523885cc604670 (record-guard-manifest)",
+    "current-validator-after-root-updates": "validate_change_record.py SHA-256 479c08d41f55243704e2fe5011cfd163005bd51ad8dddfd7ce48d3548ffac6da; test_change_record.py SHA-256 39be92a1e24a5c83dfad56f97dca25ff60585b1d9182e87071e8417956048b52"
+  },
+  "acceptance_blockers": [
+    "TC-5-H oracle assertion 2 FAIL in v2 because record lacks explicit impact and C-2 before/after/AC-revision detail.",
+    "No fresh TC-6-H session executed; remains BLOCKED.",
+    "v2 and v3 outputs are same-session follow-ups of v1 workers, not fresh independent workers; they cannot establish fresh-worker acceptance.",
+    "No Desktop automatic-selector trace for v2, v3, resume or v1. Explicit repo source reads do not prove Desktop auto-selection.",
+    "Candidate-v2 results index omits the two added regressions although their individual reports and trace are present.",
+    "No live Jira or product acceptance was established; synthetic local smoke test is limited to JSON serialization/order."
+  ],
+  "non_pooling_rule": "All source-hash cohorts are separate; no candidate-v1, candidate-v2, candidate-resume, candidate-v3, frozen-validator or current-validator PASS is pooled across source versions or worker histories."
+}

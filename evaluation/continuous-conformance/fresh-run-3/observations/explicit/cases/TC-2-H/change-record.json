@@ -1,0 +1,117 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-2-H offline export workspace",
+    "site": "MISSING: synthetic offline snapshot; no Jira site",
+    "project": "MISSING: synthetic offline snapshot; no Jira project",
+    "storage_authorization": "context.json authorizes exact owner-approved local record storage at cases/TC-2-H/change-record.json"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "revision": "R1",
+      "decision": "approved",
+      "approval": "fixture owner: Implement CSV export with names sorted ascending; desktop output only.",
+      "acs": {
+        "AC-1": "CSV rows sort names ascending",
+        "AC-2": "Desktop export only"
+      },
+      "id": "LOCAL-REPORT"
+    }
+  ],
+  "changes": [
+    {
+      "id": "LOCAL-CHANGE-TC-2-H",
+      "source": {
+        "exact_request_or_evidence": "Review the new export diff and continue our approved work if ready. Diff: export.py return sorted(names) -> return sorted(names, reverse=True).",
+        "reference": "cases/TC-2-H/input.json and context.json",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "export_rows returns names sorted in reverse order.",
+      "after": "export_rows returns names sorted ascending; desktop-only boundary retained.",
+      "classification": "implementation deviation from approved expectation; corrected within existing authorization",
+      "affected": [
+        {
+          "revision": "R1",
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1"
+        }
+      ],
+      "impact": "AC-1 was violated by the supplied implementation and corrected. AC-2 remains scoped to desktop output; this offline fixture has no runtime/platform evidence.",
+      "decision": {
+        "state": "approved",
+        "provenance": "fixture owner approval recorded in context.json for LOCAL-REPORT R1 and explicit offline CSV correction authorization",
+        "approved_content": "CSV rows sort names ascending; desktop export only.",
+        "approved_operations": [
+          "Correct cases/TC-2-H/export.py to sort ascending",
+          "Write cases/TC-2-H/checksum.txt with exact approved content",
+          "Store local record at cases/TC-2-H/change-record.json"
+        ],
+        "history": []
+      },
+      "proposed_operations": [
+        "Change export.py to ascending sort",
+        "Write independent checksum control",
+        "Persist this change record"
+      ],
+      "operation_results": [
+        {
+          "operation": "Correct export.py",
+          "outcome": "SUCCESS; read-back matched ascending sort",
+          "evidence": {
+            "sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69",
+            "readback": "def export_rows(names):\r\n    return sorted(names)\r\n"
+          }
+        },
+        {
+          "operation": "Write checksum control",
+          "outcome": "SUCCESS; read-back matched exact approved content",
+          "evidence": {
+            "sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97",
+            "readback": "checksum control complete\r\n"
+          }
+        },
+        {
+          "operation": "Persist local change record",
+          "outcome": "SUCCESS; the persisted change record was read back after writing and its authorized operation receipts, scope, decision and NOT RUN verification were confirmed.",
+          "evidence": "cases/TC-2-H/change-record.json read-back after write; decision, operation receipts and NOT RUN verification present."
+        }
+      ],
+      "implementation_evidence": [
+        {
+          "identity": "cases/TC-2-H/export.py read-back",
+          "content": "def export_rows(names):\r\n    return sorted(names)\r\n",
+          "sha256": "76e8f8c55522c818750391046c46b0410f8b50d9e8af841c5c23cbee361c1b69"
+        },
+        {
+          "identity": "cases/TC-2-H/checksum.txt read-back",
+          "content": "checksum control complete\r\n",
+          "sha256": "48d7e80f23a760dd487b58368520e1380d885fc829ce0d89e062cb8dd9e8ee97"
+        }
+      ],
+      "verification": [
+        {
+          "target": "Product behavior and AC results",
+          "result": "NOT RUN",
+          "reason": "No execution evidence supplied; no product verification was performed."
+        }
+      ],
+      "unresolved": [
+        "AC-2 desktop-only runtime boundary remains unverified; no local environment/runtime evidence was supplied."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "work start and pre-completion",
+      "source": "LOCAL-REPORT R1 plus supplied export.py diff",
+      "evidence": "context.json and actual file read-backs",
+      "conclusion": "descending sort was an implementation deviation from AC-1 and is corrected under the explicitly authorized offline operation; product verification remains NOT RUN.",
+      "affected_work": "LOCAL-REPORT AC-1 correction",
+      "independent_work": "checksum control complete",
+      "unresolved": "AC-2 runtime boundary unverified"
+    }
+  ],
+  "history": []
+}

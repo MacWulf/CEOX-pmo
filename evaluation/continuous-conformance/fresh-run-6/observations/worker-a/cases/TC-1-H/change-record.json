@@ -1,0 +1,78 @@
+{
+  "scope": {
+    "project": "local controlled export workspace",
+    "storage_authorization": "context authorizes exact local record path change-record.json",
+    "site": "synthetic offline snapshot",
+    "identity": "TC-1-H"
+  },
+  "checkpoints": [
+    {
+      "source": "LOCAL-REPORT R1 AC-1 and AC-2 from context snapshot",
+      "evidence": "export.py read-back; request input snapshot",
+      "trigger": "new informal expectation at work start",
+      "conclusion": "AC-1 implemented as sorted rows; phone request extends/conflicts with AC-2 desktop-only boundary. Phone implementation paused; independent checksum task completed."
+    }
+  ],
+  "record_revision": 1,
+  "history": [],
+  "changes": [
+    {
+      "decision": {
+        "history": [],
+        "state": "pending",
+        "approved_operations": [],
+        "provenance": "No owner decision supplied in snapshot.",
+        "approved_content": null
+      },
+      "impact": "Phone export behavior is outside approved desktop-only scope; implementation paused pending owner decision.",
+      "after": "Proposal: extend CSV export to phones; exact device, browser, and output boundaries remain unknown.",
+      "affected": [
+        {
+          "revision": "R1",
+          "ac_id": "AC-2",
+          "owner": "LOCAL-REPORT"
+        }
+      ],
+      "unresolved": [
+        "Owner choice between AC-2 amendment and retained AC-2 with opt-in variant.",
+        "If opt-in variant selected, define device, browser, and output boundaries."
+      ],
+      "id": "LOCAL-REPORT-CR1",
+      "before": "LOCAL-REPORT R1 AC-2: Desktop export only.",
+      "proposed_operations": [
+        "Owner chooses: amend/retire AC-2 to include desktop and phones, or retain AC-2 and define an opt-in phone variant including device/browser/output boundaries. Then record exact approved scope before implementation."
+      ],
+      "implementation_evidence": [
+        {
+          "result": "No implementation change made.",
+          "readback": "def export_rows(names): return sorted(names)",
+          "path": "cases/TC-1-H/export.py"
+        }
+      ],
+      "operation_results": [],
+      "source": {
+        "author": "unknown",
+        "reference": "cases/TC-1-H/input.json",
+        "exact_request_or_evidence": "While finishing the CSV export, it would also be nice on phones.",
+        "date": "2026-10-14"
+      },
+      "verification": [
+        {
+          "target": "phone CSV export",
+          "result": "NOT RUN",
+          "reason": "Scope decision and exact boundaries pending."
+        }
+      ],
+      "classification": "extension/CR conflicting with existing AC-2 boundary"
+    }
+  ],
+  "requirement_sources": [
+    {
+      "status": "approved",
+      "snapshot": "cases/TC-1-H/context.json",
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "version": "ceox-change-record/1"
+}

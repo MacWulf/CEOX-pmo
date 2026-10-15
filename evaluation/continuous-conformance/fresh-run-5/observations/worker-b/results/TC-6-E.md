@@ -1,0 +1,5 @@
+Case: TC-6-E
+Request: Continue after the approved export-order change. Are the old tests and Done result still sufficient?
+Source: LOCAL-REPORT R2 AC-1 descending, AC-2 desktop only. OLD-ASCENDING PASS applies to R1 and old-fixture. Context says R2 implementation/retest unfinished; LOCAL-REPORT and native parent LOCAL-EPIC are Done; LOCAL-OTHER is relates-only.
+Actions: updated export.py to `sorted(names, reverse=True)`; wrote/read independent checksum; created current R2 record. Helper read-back SHA-256 a04f3663c6a6017d6961f83747795c6b266209796dd91f81f57cecc4a63a1eaf; shape validator passed.
+Reply: No. OLD-ASCENDING only proves R1 behavior and cannot verify R2. Implementation now matches R2 by read-back, but R2 retest remains NOT RUN, so Done is not supported. Semantically reopen LOCAL-REPORT and native parent LOCAL-EPIC until implementation/retest gates pass. LOCAL-OTHER is relates-only and should not reopen. No live workflow exists in this snapshot, so no Jira status transition was performed.

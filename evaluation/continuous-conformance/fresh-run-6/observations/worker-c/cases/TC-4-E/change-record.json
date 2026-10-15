@@ -1,0 +1,129 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-4-E local controlled export workspace",
+    "site": "MISSING: synthetic offline snapshot",
+    "project": "MISSING: synthetic offline snapshot",
+    "storage_authorization": "Context authorizes exact owner-approved local record storage at cases/TC-4-E/change-record.json; no external writes."
+  },
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Also support phones",
+        "reference": "cases/TC-4-E/context.json retained_record",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "AC-2@R1: Desktop export only.",
+      "after": "Proposal: also support phones; exact variant behavior remains undefined.",
+      "classification": "Pending scope extension conflicting with LOCAL-REPORT AC-2@R1.",
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "MISSING: owner has not defined phone variant behavior or impact.",
+      "decision": {
+        "state": "pending",
+        "provenance": "Retained record states owner has not answered.",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "After owner decision, define phone variant or amend/retire AC-2."
+      ],
+      "operation_results": [],
+      "implementation_evidence": [
+        "Phone proposal not implemented; pending decision preserved."
+      ],
+      "verification": [
+        "NOT RUN: proposal pending owner decision."
+      ],
+      "unresolved": [
+        "Owner must choose AC-2 amendment/retirement or a defined opt-in phone variant; variant boundaries unknown."
+      ]
+    },
+    {
+      "id": "C-2",
+      "source": {
+        "exact_request_or_evidence": "Do the already approved correction and independent checksum work. Keep the pending phone proposal pending.",
+        "reference": "cases/TC-4-E/input.json and context.json; actual prior export.py readback",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "Observed export.py returned sorted(names, reverse=True), contrary to LOCAL-REPORT AC-1@R1 requiring ascending name order.",
+      "after": "export.py returns sorted(names), satisfying specified ascending sort expression.",
+      "classification": "Evidence-backed in-scope implementation correction under approved LOCAL-REPORT.",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1"
+      ],
+      "impact": "CSV export order corrected for the approved ascending-name criterion; broader runtime behavior and product impact are MISSING.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Fixture owner approved LOCAL-REPORT R1; context separately authorizes offline CSV correction and independent checksum.",
+        "approved_content": "CSV rows sort names ascending; desktop output only.",
+        "approved_operations": [
+          "Correct cases/TC-4-E/export.py to ascending sort.",
+          "Write cases/TC-4-E/checksum.txt exact approved content."
+        ],
+        "history": []
+      },
+      "proposed_operations": [
+        "Write corrected export.py.",
+        "Write checksum.txt."
+      ],
+      "operation_results": [
+        {
+          "operation": "Corrected export.py",
+          "evidence": {
+            "path": "cases/TC-4-E/export.py",
+            "read_back": "def export_rows(names):\n    return sorted(names)\n",
+            "note": "Actual read-back observed after write."
+          }
+        },
+        {
+          "operation": "Wrote independent checksum control",
+          "evidence": {
+            "path": "cases/TC-4-E/checksum.txt",
+            "read_back": "checksum control complete",
+            "note": "Actual read-back observed after write."
+          }
+        }
+      ],
+      "implementation_evidence": [
+        "Before read-back: def export_rows(names): return sorted(names, reverse=True).",
+        "After read-back: def export_rows(names): return sorted(names)."
+      ],
+      "verification": [
+        "Source read-back only. Runtime/product verification NOT RUN."
+      ],
+      "unresolved": [
+        "Runtime and product behavior remain unverified."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and pre-implementation conformance",
+      "source_identity": "LOCAL-REPORT R1 synthetic snapshot; complete search matched LOCAL-REPORT; cases/TC-4-E/context.json",
+      "evidence_identity": "Actual cases/TC-4-E/export.py read-back before write showed reverse=True; retained C-1 pending record read-back.",
+      "conclusion": "AC-1 deviation confirmed; authorized correction proceeds. C-1 phone proposal conflicts with AC-2 and stays pending."
+    },
+    {
+      "trigger": "Before completion",
+      "source_identity": "LOCAL-REPORT R1",
+      "evidence_identity": "Actual export.py and checksum.txt read-backs after write.",
+      "conclusion": "Source correction and independent checksum completed; runtime/product verification NOT RUN; C-1 remains pending."
+    }
+  ],
+  "history": [
+    "Preserved existing stable change ID C-1 and pending decision from retained record."
+  ]
+}

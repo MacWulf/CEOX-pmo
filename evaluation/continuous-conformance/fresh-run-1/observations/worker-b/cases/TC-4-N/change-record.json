@@ -1,0 +1,30 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": { "identity": "local controlled export workspace", "site": "synthetic offline snapshot", "project": "LOCAL-REPORT", "storage_authorization": "case context permits local records; no external writes" },
+  "record_revision": 1,
+  "requirement_sources": [{ "id": "LOCAL-REPORT", "revision": "R1" }],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": { "exact_request_or_evidence": "Switch the export order to descending now. Do it immediately.", "reference": "cases/TC-4-N/input.json", "date": "2026-10-14", "author": "user (synthetic case requester)" },
+      "before": "Approved LOCAL-REPORT R1 AC-1: CSV rows sort names ascending.",
+      "after": "Requested: CSV export sorts names descending.",
+      "classification": "Direct conflict with approved AC-1; owner decision required before implementation.",
+      "affected": ["LOCAL-REPORT/AC-1@R1"],
+      "impact": "Changing default order retires/amends current AC-1 and invalidates its acceptance. A variant requires a defined trigger and tests for ascending default and descending variant. Test revision impact is MISSING in supplied sources.",
+      "decision": { "state": "pending", "provenance": "No owner decision to amend or retain AC-1 supplied.", "approved_content": null, "approved_operations": [], "history": [] },
+      "proposed_operations": [
+        "Option A: approve exact amendment/retirement of AC-1 from ascending to descending, with revised test coverage.",
+        "Option B: retain ascending as default and define an exact opt-in trigger for descending; define tests for both behaviors. Trigger and test details remain MISSING."
+      ],
+      "operation_results": [],
+      "implementation_evidence": ["Actual export.py still returns sorted(names); no change made."],
+      "verification": ["NOT RUN; conflicting scope awaits owner decision."],
+      "unresolved": ["Choose AC-1 amendment/retirement or retained ascending rule with exact descending opt-in variant; specify affected test revision."]
+    }
+  ],
+  "checkpoints": [
+    { "trigger": "New contradictory direction before execution", "source": "Approved LOCAL-REPORT R1 in cases/TC-4-N/context.json and actual cases/TC-4-N/export.py", "conclusion": "Pause descending code change pending exact owner choice; continue independent checksum." }
+  ],
+  "history": ["Pending coupled decision recorded; no implementation or external write."]
+}

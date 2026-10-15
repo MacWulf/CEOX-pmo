@@ -37,6 +37,7 @@ The shared [company core](../.agents/skills/ceox-jira-governance/references/comp
 3. **Body proposal:** type-specific Markdown, evidence/source, `MISSING:`, test scenarios, test-execution status separate from test design.
 4. **Mutation plan:** exact issue identifiers and operations, before/after, required authorization, risk and rollback approach.
 5. **Execution result:** actual Jira keys and verified fields, tool errors/partial writes, no fabricated outcomes.
+6. **Continuous change record:** shared [development conformance protocol](../.agents/skills/ceox-ticket-architect/references/continuous-conformance.md), with stable change IDs, exact source/before/after, classification, affected AC/revision, decision provenance and separate proposal/write/implementation/verification facts. Checkpoints at start/resume, new intent/decision, material diff/test change and completion reuse verified identities. Existing discovery and lifecycle contracts remain authoritative for their respective decisions.
 
 ## Important Jira distinctions
 

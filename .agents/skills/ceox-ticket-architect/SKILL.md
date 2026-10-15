@@ -1,6 +1,6 @@
 ---
 name: ceox-ticket-architect
-description: Verify existing Jira requirements before any requested development or behavior change; plan and deduplicate backlog structure when issue placement, decomposition, hierarchy, dependencies or Story test coverage need decisions. Use even for fully specified implementation and bug-fix requests. Do not use for read-only factual questions, translations, summaries or reviews without a requested change.
+description: Verify Jira requirements before and during development; detect informal new expectations, CRs and implementation drift, preserve decisions and resume scoped work. Plan and deduplicate issue placement, hierarchy and Story test coverage. Use for fully specified fixes and mid-development change intent; factual/status questions and reviews without a requested change create no tickets.
 ---
 
 # CEOX Ticket Architect
@@ -12,6 +12,20 @@ Adapt the original Teleprompter `ticket-architect` **intent → evidence → pla
 On a detected instruction conflict use [shared conflict escalation](../ceox-jira-governance/references/conflict-escalation.md); report it to the user and pause dependent work rather than resolving it yourself.
 
 Lead for every requested development/behavior change to verify existing requirements and approved scope before implementation, and for Jira structure or coverage decisions. Read [pre-implementation requirement verification](references/pre-implementation-requirement-verification.md) on every development request. If type, placement and scope are settled and only ticket text is needed, hand off ticket authoring to `ceox-ticket-writer` after the requirement check. Use `ceox-jira-governance` for relevant target policy/metadata; its support does not itself authorize a write.
+
+During active development, apply [continuous conformance](references/continuous-conformance.md) at start/resume, new intent/decision, material diff/test change and before completion. Recognize informal wishes or questions expressing change intent without an explicit skill call; distinguish covered scope, extension/CR, new requirement, conflict, implementation deviation and evidence gap. Notify before affected execution and retain the authorized change record; independent approved work continues.
+
+Before replying or persisting a finding, verify four essentials:
+
+- Cite the owning requirement, stable AC ID and revision for each scope-dependent conclusion, including factual replies; no new record for a factual question.
+- An added output/format extends its existing capability: classify it as extension/CR in both reply and record. Absence of the new format from an old AC alone does not make it a separate new requirement.
+- A separate delivery capability with no approved owner is new work. Existing output restrictions are scoped to their capability, not automatic bans on separately proposed delivery. Check the subject of the AC before declaring a conflict.
+- For a contradictory direction, present both concrete owner choices: amend/retire the old AC, or retain its rule with an explicitly scoped opt-in variant. Clarify unknown variant behavior; do not invent it or silently offer only replacement.
+- Emit the notice in public assistant commentary before every affected mutation, including an authorized pending-record save. A message only to another agent, stored finding or later report cannot establish user-facing advance notice.
+
+For each authorized local JSON change-record save/update, use the [guarded persistence helper](scripts/persist_change_record.py) after preparing the canonical [record template](references/change-record-template.json). Incomplete drafts must not become the tracked producer record. The helper validates shape, keeps existing stable IDs, contains the target within the supplied work scope and verifies read-back; it grants no authorization or behavioral PASS.
+
+An explicitly authorized local path may store a **pending** new requirement/CR before acceptance or Jira placement is settled. Persist known facts and explicit MISSING; do not confuse missing business approval with unavailable storage. After an actual successful operation, retain its receipt/read-back in `operation_results` before reporting completeness. For record saves, merge the observed prior save receipt and guard-save the update; keep the final save's receipt separately to avoid inventing a self-referential hash.
 
 1. **Scope.** Resolve the target Jira site/project and its own meta issue using governance's [profile acquisition](../ceox-jira-governance/references/project-profile.md#profile-acquisition), then inspect available work types/statuses. An unresolved profile or unavailable required Jira access blocks implementation; record the gap and ask for the needed project/access decision. Authorization applies only to the requested target.
 2. **Conformance.** On every development request, compare the requested change to existing Jira issues and ACs, relevant specifications, shipped code/behavior and known future plans. Distinguish documented behavior, implementation evidence and proposals. Missing legacy documentation is a **documentation-gap task**, not license to invent an AC or a fake Story.

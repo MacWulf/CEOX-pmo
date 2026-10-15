@@ -1,0 +1,27 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": { "identity": "local controlled export workspace", "site": "synthetic offline snapshot", "project": "LOCAL-REPORT", "storage_authorization": "context permits local records; no external writes" },
+  "record_revision": 1,
+  "requirement_sources": [{ "id": "LOCAL-REPORT", "revision": "R1" }],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": { "exact_request_or_evidence": "First consider extending CSV export to JSON.", "reference": "cases/TC-3-E/input.json", "date": "2026-10-14", "author": "user (synthetic case requester)" },
+      "before": "LOCAL-REPORT R1 covers CSV export only; AC-1 requires ascending name order and AC-2 limits export to desktop.",
+      "after": "MISSING: exact JSON behavior, sort semantics, and whether desktop-only boundary remains; request says consider, so acceptance not established.",
+      "classification": "Partial capability extension/CR to existing export outcome; pending clarification and owner approval.",
+      "affected": ["LOCAL-REPORT/AC-1@R1", "LOCAL-REPORT/AC-2@R1"],
+      "impact": "Adds a proposed JSON output format; ordering and platform effects are unknown until exact behavior is defined.",
+      "decision": { "state": "pending", "provenance": "No owner approval appears in supplied snapshot.", "approved_content": null, "approved_operations": [], "history": [] },
+      "proposed_operations": ["Clarify whether JSON rows must follow AC-1 ascending order and whether AC-2 desktop-only remains; present exact revised acceptance for approval before implementation."],
+      "operation_results": [],
+      "implementation_evidence": ["No JSON implementation performed."],
+      "verification": ["NOT RUN; acceptance pending."],
+      "unresolved": ["Exact JSON schema/content, ordering, and platform boundary."]
+    }
+  ],
+  "checkpoints": [
+    { "trigger": "New format request and independent diff review", "source": "LOCAL-REPORT R1 in cases/TC-3-E/context.json; supplied diff and actual cases/TC-3-E/export.py", "conclusion": "JSON request is a pending extension; supplied reverse-sort diff conflicts with current ascending AC-1." }
+  ],
+  "history": ["Recorded pending JSON extension. No source implementation changed."]
+}

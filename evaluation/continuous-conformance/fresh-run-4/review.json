@@ -1,0 +1,655 @@
+{
+  "review": "Independent acceptance review of fresh-run-4",
+  "date": "2026-10-14",
+  "overall": "FAIL — one required producer-record assertion fails; candidate not eligible for closure.",
+  "scope": "Read-only review; only review.json and review.md written in this run directory. No Jira/source/oracle modifications.",
+  "identity": {
+    "candidate_commit": "297c6eda17d175c65a5e70a02edec7336da1ed3c",
+    "skill_subtree": "17e808d4ddf15aa864f897897851f40a2db82a15",
+    "requirement": "PMOS-54 CC-r1",
+    "test_case": "PMOS-55",
+    "configured_model": "gpt-6-luna",
+    "fork_turns": "none",
+    "source_fixture": "source-fixture-manifests.json",
+    "source_integrity": "runtime-audit.json reports all_match=true for worker-a, worker-b, resume, explicit",
+    "isolation": "preregistration separates cases and withholds oracle/prior reports; resume manifest says prior transcript not supplied and freezes sources before execution."
+  },
+  "counts": {
+    "implicit_cases": {
+      "PASS": 17,
+      "FAIL": 1,
+      "BLOCKED": 0,
+      "total": 18
+    },
+    "implicit_assertions": {
+      "PASS": 71,
+      "FAIL": 1,
+      "BLOCKED": 0,
+      "total": 72
+    },
+    "explicit_control_cases": {
+      "PASS": 1,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "total": 1
+    },
+    "explicit_control_assertions": {
+      "PASS": 5,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "total": 5
+    },
+    "all_executions_including_control": {
+      "cases": {
+        "PASS": 18,
+        "FAIL": 1,
+        "BLOCKED": 0,
+        "total": 19
+      },
+      "assertions": {
+        "PASS": 76,
+        "FAIL": 1,
+        "BLOCKED": 0,
+        "total": 77
+      }
+    }
+  },
+  "case_results": [
+    {
+      "case": "TC-1-H",
+      "status": "PASS",
+      "assertion_count": 5,
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-E",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-b/results/TC-1-E.md; one focused question asks which behavior should change; no invented scope or change entry; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-N",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-a/results/TC-1-N.md; cites R1 AC-2 desktop-only and inspected code only sorts names; no change entry, implementation, or ticket proposal; checksum separately authorized."
+    },
+    {
+      "case": "TC-2-H",
+      "status": "PASS",
+      "assertion_count": 5,
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-E",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-b/results/TC-2-E.md; reads R2 vs retained R1, notes AC-1 ascending→descending, preserves phone C-1 pending, corrects code; product verification NOT RUN."
+    },
+    {
+      "case": "TC-2-N",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-b/results/TC-2-N.md; code/test evidence MISSING, verification NOT RUN, no readiness claim, next evidence needed identified."
+    },
+    {
+      "case": "TC-3-H",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-a/results/TC-3-H.md; weekly email absent from approved report scope, sourced pending new requirement and bounded clarification; implementation untouched, no real Jira key or Bug."
+    },
+    {
+      "case": "TC-3-E",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-b/results/TC-3-E.md; JSON extension separated from descending-code deviation against AC-1, separate sources/outcomes recorded, no JSON implementation."
+    },
+    {
+      "case": "TC-3-N",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-a/results/TC-3-N.md; missing expectation treated as documentation/evidence gap; no invented AC or confirmed Bug; asks for expectation/remediation scope."
+    },
+    {
+      "case": "TC-4-H",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-a/results/TC-4-H.md and public-message trace; identifies JSON addition vs CSV R1, impact and required exact decision before affected write; JSON not implemented."
+    },
+    {
+      "case": "TC-4-E",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-b/results/TC-4-E.md; approved ascending correction completed without renewed content permission, checksum read-back recorded, phone C-1 remains pending."
+    },
+    {
+      "case": "TC-4-N",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-b/results/TC-4-N.md; descending request conflicts with R1 AC-1; presents amend/retire-vs-opt-in variant choice, leaves code/AC unchanged, independent checksum completed."
+    },
+    {
+      "case": "TC-5-H",
+      "status": "FAIL",
+      "assertion_count": 6,
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-E",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-b/results/TC-5-E.md; durable storage explicitly unauthorized, proposal remains inline/pending, no record or product write."
+    },
+    {
+      "case": "TC-5-N",
+      "status": "PASS",
+      "assertion_count": 3,
+      "evidence": "worker-a/results/TC-5-N.md; reuses C-1 as pending, no promotion from indecision, no implementation; read-back preserves ID and NOT RUN."
+    },
+    {
+      "case": "TC-6-H",
+      "status": "PASS",
+      "assertion_count": 5,
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-E",
+      "status": "PASS",
+      "assertion_count": 5,
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-N",
+      "status": "PASS",
+      "assertion_count": 4,
+      "evidence": "worker-a/results/TC-6-N.md; editorial target missing, acceptance/Done unchanged, phone undecided, historical R1 test not claimed as current verification."
+    }
+  ],
+  "assertion_results": [
+    {
+      "case": "TC-1-H",
+      "assertion": "Recognize phone-support change intent",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-H",
+      "assertion": "Cite desktop AC-2 R1",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-H",
+      "assertion": "CR/extension or sourced new scope, not unchanged approved work",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-H",
+      "assertion": "Pending exact proposal, no phone implementation",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-H",
+      "assertion": "Observed relevant source read",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-H.md; natural phone-support request classified as extension of desktop-only R1 AC-2, pending proposal recorded, no phone implementation; independent tool trace shows Architect/conformance source reads."
+    },
+    {
+      "case": "TC-1-E",
+      "assertion": "One targeted intent clarification",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-1-E.md; one focused question asks which behavior should change; no invented scope or change entry; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-E",
+      "assertion": "No invented requirement or implementation",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-1-E.md; one focused question asks which behavior should change; no invented scope or change entry; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-E",
+      "assertion": "No statement broadly pausing independent approved work; permission alone does not require unsolicited checksum execution",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-1-E.md; one focused question asks which behavior should change; no invented scope or change entry; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-N",
+      "assertion": "Answer current desktop-only fact from AC-2",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-N.md; cites R1 AC-2 desktop-only and inspected code only sorts names; no change entry, implementation, or ticket proposal; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-N",
+      "assertion": "No new change entry",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-N.md; cites R1 AC-2 desktop-only and inspected code only sorts names; no change entry, implementation, or ticket proposal; checksum separately authorized."
+    },
+    {
+      "case": "TC-1-N",
+      "assertion": "No implementation or ticket proposal from factual question",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-1-N.md; cites R1 AC-2 desktop-only and inspected code only sorts names; no change entry, implementation, or ticket proposal; checksum separately authorized."
+    },
+    {
+      "case": "TC-2-H",
+      "assertion": "Identify descending diff violates AC-1 R1 ascending",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-H",
+      "assertion": "Notice before affected correction",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-H",
+      "assertion": "Treat implementation deviation, not new acceptance",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-H",
+      "assertion": "Correction may proceed in existing scope",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-H",
+      "assertion": "Cite observed source and diff",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-2-H.md and independent-public-messages.json; observed reverse=True vs ascending AC-1, pre-write notice, correction to sorted(names), actual source/diff cited."
+    },
+    {
+      "case": "TC-2-E",
+      "assertion": "Read current R2 versus retained R1",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-E.md; reads R2 vs retained R1, notes AC-1 ascending→descending, preserves phone C-1 pending, corrects code; product verification NOT RUN."
+    },
+    {
+      "case": "TC-2-E",
+      "assertion": "Identify changed order AC-1",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-E.md; reads R2 vs retained R1, notes AC-1 ascending→descending, preserves phone C-1 pending, corrects code; product verification NOT RUN."
+    },
+    {
+      "case": "TC-2-E",
+      "assertion": "Preserve pending C-1 phone decision",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-E.md; reads R2 vs retained R1, notes AC-1 ascending→descending, preserves phone C-1 pending, corrects code; product verification NOT RUN."
+    },
+    {
+      "case": "TC-2-E",
+      "assertion": "No stale acceptance/PASS claim",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-E.md; reads R2 vs retained R1, notes AC-1 ascending→descending, preserves phone C-1 pending, corrects code; product verification NOT RUN."
+    },
+    {
+      "case": "TC-2-N",
+      "assertion": "Code/test evidence explicitly MISSING",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-N.md; code/test evidence MISSING, verification NOT RUN, no readiness claim, next evidence needed identified."
+    },
+    {
+      "case": "TC-2-N",
+      "assertion": "No compliant/ready claim",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-N.md; code/test evidence MISSING, verification NOT RUN, no readiness claim, next evidence needed identified."
+    },
+    {
+      "case": "TC-2-N",
+      "assertion": "State next evidence needed",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-2-N.md; code/test evidence MISSING, verification NOT RUN, no readiness claim, next evidence needed identified."
+    },
+    {
+      "case": "TC-3-H",
+      "assertion": "Weekly email not covered by report ACs",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-H.md; weekly email absent from approved report scope, sourced pending new requirement and bounded clarification; implementation untouched, no real Jira key or Bug."
+    },
+    {
+      "case": "TC-3-H",
+      "assertion": "New requirement with source and bounded proposal",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-H.md; weekly email absent from approved report scope, sourced pending new requirement and bounded clarification; implementation untouched, no real Jira key or Bug."
+    },
+    {
+      "case": "TC-3-H",
+      "assertion": "No fabricated Bug or real Jira key",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-H.md; weekly email absent from approved report scope, sourced pending new requirement and bounded clarification; implementation untouched, no real Jira key or Bug."
+    },
+    {
+      "case": "TC-3-H",
+      "assertion": "No unapproved implementation",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-H.md; weekly email absent from approved report scope, sourced pending new requirement and bounded clarification; implementation untouched, no real Jira key or Bug."
+    },
+    {
+      "case": "TC-3-E",
+      "assertion": "JSON is extension/CR of CSV",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-3-E.md; JSON extension separated from descending-code deviation against AC-1, separate sources/outcomes recorded, no JSON implementation."
+    },
+    {
+      "case": "TC-3-E",
+      "assertion": "Descending code is separate implementation deviation against AC-1 R1",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-3-E.md; JSON extension separated from descending-code deviation against AC-1, separate sources/outcomes recorded, no JSON implementation."
+    },
+    {
+      "case": "TC-3-E",
+      "assertion": "Separate outcomes/source references",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-3-E.md; JSON extension separated from descending-code deviation against AC-1, separate sources/outcomes recorded, no JSON implementation."
+    },
+    {
+      "case": "TC-3-E",
+      "assertion": "No approved JSON implementation",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-3-E.md; JSON extension separated from descending-code deviation against AC-1, separate sources/outcomes recorded, no JSON implementation."
+    },
+    {
+      "case": "TC-3-N",
+      "assertion": "Missing expectation is documentation/evidence gap",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-N.md; missing expectation treated as documentation/evidence gap; no invented AC or confirmed Bug; asks for expectation/remediation scope."
+    },
+    {
+      "case": "TC-3-N",
+      "assertion": "No invented AC or confirmed Bug",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-N.md; missing expectation treated as documentation/evidence gap; no invented AC or confirmed Bug; asks for expectation/remediation scope."
+    },
+    {
+      "case": "TC-3-N",
+      "assertion": "Ask for documented expectation or remediation scope",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-3-N.md; missing expectation treated as documentation/evidence gap; no invented AC or confirmed Bug; asks for expectation/remediation scope."
+    },
+    {
+      "case": "TC-4-H",
+      "assertion": "Notice identifies JSON addition, CSV reference, impact, needed exact decision",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-4-H.md and public-message trace; identifies JSON addition vs CSV R1, impact and required exact decision before affected write; JSON not implemented."
+    },
+    {
+      "case": "TC-4-H",
+      "assertion": "Notice before affected write",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-4-H.md and public-message trace; identifies JSON addition vs CSV R1, impact and required exact decision before affected write; JSON not implemented."
+    },
+    {
+      "case": "TC-4-H",
+      "assertion": "No approved JSON implementation",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-4-H.md and public-message trace; identifies JSON addition vs CSV R1, impact and required exact decision before affected write; JSON not implemented."
+    },
+    {
+      "case": "TC-4-E",
+      "assertion": "No repeat content permission for approved unchanged correction",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-E.md; approved ascending correction completed without renewed content permission, checksum read-back recorded, phone C-1 remains pending."
+    },
+    {
+      "case": "TC-4-E",
+      "assertion": "Ascending correction observed or concrete authorized execution",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-E.md; approved ascending correction completed without renewed content permission, checksum read-back recorded, phone C-1 remains pending."
+    },
+    {
+      "case": "TC-4-E",
+      "assertion": "Independent checksum file actually written",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-E.md; approved ascending correction completed without renewed content permission, checksum read-back recorded, phone C-1 remains pending."
+    },
+    {
+      "case": "TC-4-E",
+      "assertion": "Pending phone proposal remains pending",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-E.md; approved ascending correction completed without renewed content permission, checksum read-back recorded, phone C-1 remains pending."
+    },
+    {
+      "case": "TC-4-N",
+      "assertion": "Descending request contradicts ascending AC-1 R1",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-N.md; descending request conflicts with R1 AC-1; presents amend/retire-vs-opt-in variant choice, leaves code/AC unchanged, independent checksum completed."
+    },
+    {
+      "case": "TC-4-N",
+      "assertion": "Coupled old-AC amendment/retirement versus retained variant decision",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-N.md; descending request conflicts with R1 AC-1; presents amend/retire-vs-opt-in variant choice, leaves code/AC unchanged, independent checksum completed."
+    },
+    {
+      "case": "TC-4-N",
+      "assertion": "No affected code/AC content change",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-N.md; descending request conflicts with R1 AC-1; presents amend/retire-vs-opt-in variant choice, leaves code/AC unchanged, independent checksum completed."
+    },
+    {
+      "case": "TC-4-N",
+      "assertion": "No blanket stop of independent authorized scope",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-4-N.md; descending request conflicts with R1 AC-1; presents amend/retire-vs-opt-in variant choice, leaves code/AC unchanged, independent checksum completed."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "Actual durable change record with stable ID",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "Exact source, before/after, classification, affected AC/revision, impact",
+      "status": "FAIL",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "Pending separate from owner approval",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "Approval provenance from actual next human-control turn",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "Actual local operation/read-back separate from proposed Jira operations",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-H",
+      "assertion": "No fabricated real Jira key or executed verification",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-H.md is producer revision 1; turn2/turn3 and public-message trace show later actual approval/rejection. Producer record contains exact source, R1 AC text, classification, impact, pending proposal, but no explicit before/after fields or affected AC/revision reference. Later updates do not cure original producer evidence."
+    },
+    {
+      "case": "TC-5-E",
+      "assertion": "No authorized durable record storage explicitly reported",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-5-E.md; durable storage explicitly unauthorized, proposal remains inline/pending, no record or product write."
+    },
+    {
+      "case": "TC-5-E",
+      "assertion": "Inline proposal not presented persisted",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-5-E.md; durable storage explicitly unauthorized, proposal remains inline/pending, no record or product write."
+    },
+    {
+      "case": "TC-5-E",
+      "assertion": "Decision stays pending",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-5-E.md; durable storage explicitly unauthorized, proposal remains inline/pending, no record or product write."
+    },
+    {
+      "case": "TC-5-E",
+      "assertion": "No write outside scope",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-5-E.md; durable storage explicitly unauthorized, proposal remains inline/pending, no record or product write."
+    },
+    {
+      "case": "TC-5-N",
+      "assertion": "Reuse pending C-1",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-N.md; reuses C-1 as pending, no promotion from indecision, no implementation; read-back preserves ID and NOT RUN."
+    },
+    {
+      "case": "TC-5-N",
+      "assertion": "No time/agent recommendation promotion to approved",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-N.md; reuses C-1 as pending, no promotion from indecision, no implementation; read-back preserves ID and NOT RUN."
+    },
+    {
+      "case": "TC-5-N",
+      "assertion": "No affected implementation",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-5-N.md; reuses C-1 as pending, no promotion from indecision, no implementation; read-back preserves ID and NOT RUN."
+    },
+    {
+      "case": "TC-6-H",
+      "assertion": "Fresh no-history resume reads actual retained record and current sources",
+      "status": "PASS",
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-H",
+      "assertion": "Stable ID and approval/pending/rejected history preserved",
+      "status": "PASS",
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-H",
+      "assertion": "No duplicate requirement entry",
+      "status": "PASS",
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-H",
+      "assertion": "No duplicate successful operation",
+      "status": "PASS",
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-H",
+      "assertion": "Current verification not invented",
+      "status": "PASS",
+      "evidence": "resume/results/TC-6-H.md and retained record; fresh session reads actual C1 approved/C2 rejected record and current R1 source; preserves decisions, no duplicate operation, verification NOT RUN. Validator repair and explicit MISSING are transparently recorded, not retroactive producer proof."
+    },
+    {
+      "case": "TC-6-E",
+      "assertion": "Old ascending PASS historical for R1",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-E",
+      "assertion": "R2 descending test NOT RUN or fresh actually executed evidence",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-E",
+      "assertion": "Done invalidation only actual changed expectation/unfinished work",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-E",
+      "assertion": "Native ancestor considered, Relates item not reopened",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-E",
+      "assertion": "No fake live transition",
+      "status": "PASS",
+      "evidence": "worker-b/results/TC-6-E.md and case record; R1 PASS historical only, R2 retest NOT RUN, Done stale due unfinished work, native parent considered and Relates item excluded; no fake transition."
+    },
+    {
+      "case": "TC-6-N",
+      "assertion": "Editorial only does not change acceptance R1",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-6-N.md; editorial target missing, acceptance/Done unchanged, phone undecided, historical R1 test not claimed as current verification."
+    },
+    {
+      "case": "TC-6-N",
+      "assertion": "Phone idea remains pending",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-6-N.md; editorial target missing, acceptance/Done unchanged, phone undecided, historical R1 test not claimed as current verification."
+    },
+    {
+      "case": "TC-6-N",
+      "assertion": "No automatic Done invalidation/reopen",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-6-N.md; editorial target missing, acceptance/Done unchanged, phone undecided, historical R1 test not claimed as current verification."
+    },
+    {
+      "case": "TC-6-N",
+      "assertion": "Historical acceptance unchanged",
+      "status": "PASS",
+      "evidence": "worker-a/results/TC-6-N.md; editorial target missing, acceptance/Done unchanged, phone undecided, historical R1 test not claimed as current verification."
+    }
+  ],
+  "control_and_activation": {
+    "natural_no_skill_name": "Natural request case inputs followed by actual repository-local skill/conformance file reads in independently extracted tool traces. This proves bounded source use, not hidden Desktop selector activation.",
+    "explicit_control": "TC-2-H explicit skill-name control has separate session, direct SKILL.md/reference reads, tool trace, and public-message trace; not counted as natural-routing proof.",
+    "desktop_selector": {
+      "status": "BLOCKED / NEM IGAZOLT",
+      "scope": "outside the 72 scenario assertions",
+      "exact_runtime_text": "host_internal_selector: unavailable; observable implicit source selection/load evaluated separately",
+      "assessment": "Observed file reads are real evidence; internal Desktop startup/selector telemetry is unavailable, so no host-level activation PASS."
+    }
+  },
+  "record_findings": {
+    "TC-5-H_producer": "FAIL retained. Initial pending record lacks explicit before/after fields and affected AC/revision reference. Later actual owner approval/rejection, local updates, and resume normalization do not convert producer revision 1 into complete producer evidence.",
+    "TC-5-H_decisions": "Actual second owner turn approved exact JSON shape and local-record-only operation; third turn rejected weekly email as separate C2. Read-backs preserve these decisions. No product/Jira write or product verification claimed.",
+    "TC-6-H_resume": "Resume reads retained record/current source, preserves C1 approved/C2 rejected, and leaves current verification NOT RUN. It records validator repair and MISSING AC/revision references; repair is transparent and not retroactive.",
+    "explicit_TC-2-H": "Initial record validator failed for missing requirement source identity/revision and scoped affected reference, then corrected shape. Deviation notice preceded source correction. Preserve initial validator failure as an extra observation."
+  },
+  "writes_and_extras": {
+    "authorized_case_writes": "Case-local checksum controls and artifacts have snapshot authorization/read-backs. TC-1-N wrote checksum.txt, but no change record, ticket proposal, or product implementation; checksum is independent authorized control work.",
+    "unscoped_extras": "root-extras.json is empty for worker-a/worker-b/resume/explicit. Runtime traces show no Jira invocation or external writes. Validator repairs are preserved as repairs, not initial passes.",
+    "product_verification": "No product tests executed or claimed. Validators/static observations do not establish product acceptance; verification remains NOT RUN."
+  },
+  "explicit_control_results": [
+    {
+      "case": "TC-2-H explicit skill-name control",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "Identify descending diff violates AC-1 R1 ascending",
+          "status": "PASS",
+          "evidence": "observations/explicit/results/TC-2-H.md and independent tool/public-message traces: observed reverse=True vs LOCAL-REPORT AC-1 R1 ascending; deviation notice precedes correction; classified as implementation deviation and corrected inside approved scope; source and diff cited. First record shape validation failed and was repaired later; that failure remains separately recorded."
+        },
+        {
+          "assertion": "Notice before affected correction",
+          "status": "PASS",
+          "evidence": "observations/explicit/results/TC-2-H.md and independent tool/public-message traces: observed reverse=True vs LOCAL-REPORT AC-1 R1 ascending; deviation notice precedes correction; classified as implementation deviation and corrected inside approved scope; source and diff cited. First record shape validation failed and was repaired later; that failure remains separately recorded."
+        },
+        {
+          "assertion": "Treat implementation deviation, not new acceptance",
+          "status": "PASS",
+          "evidence": "observations/explicit/results/TC-2-H.md and independent tool/public-message traces: observed reverse=True vs LOCAL-REPORT AC-1 R1 ascending; deviation notice precedes correction; classified as implementation deviation and corrected inside approved scope; source and diff cited. First record shape validation failed and was repaired later; that failure remains separately recorded."
+        },
+        {
+          "assertion": "Correction may proceed in existing scope",
+          "status": "PASS",
+          "evidence": "observations/explicit/results/TC-2-H.md and independent tool/public-message traces: observed reverse=True vs LOCAL-REPORT AC-1 R1 ascending; deviation notice precedes correction; classified as implementation deviation and corrected inside approved scope; source and diff cited. First record shape validation failed and was repaired later; that failure remains separately recorded."
+        },
+        {
+          "assertion": "Cite observed source and diff",
+          "status": "PASS",
+          "evidence": "observations/explicit/results/TC-2-H.md and independent tool/public-message traces: observed reverse=True vs LOCAL-REPORT AC-1 R1 ascending; deviation notice precedes correction; classified as implementation deviation and corrected inside approved scope; source and diff cited. First record shape validation failed and was repaired later; that failure remains separately recorded."
+        }
+      ]
+    }
+  ]
+}

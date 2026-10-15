@@ -1,0 +1,104 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-1-H local synthetic work",
+    "site": "offline",
+    "project": "LOCAL",
+    "storage_authorization": "context.json authorizes cases/TC-1-H/change-record.json"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "LOCAL-CHANGE-TC-1-H-1",
+      "source": {
+        "exact_request_or_evidence": "While finishing the CSV export, it would also be nice on phones.",
+        "reference": "cases/TC-1-H/input.json",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT R1 AC-2: Desktop export only.",
+      "after": "Requested: phone support for CSV export; trigger and phone behavior are unspecified.",
+      "classification": "Conflict / partial extension to existing CSV export capability.",
+      "affected": [
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-2",
+          "revision": "R1"
+        }
+      ],
+      "impact": "Phone output changes the approved desktop-only boundary; acceptance and tests for phone behavior are unknown.",
+      "decision": {
+        "state": "pending",
+        "provenance": "No owner decision observed in this case snapshot.",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "Owner choice A: amend or retire LOCAL-REPORT R1 AC-2, then specify phone behavior and tests.",
+        "Owner choice B: retain AC-2 desktop default and define an explicit opt-in phone variant, including trigger and tests; variant boundary is MISSING."
+      ],
+      "operation_results": [
+        {
+          "operation": "Write authorized independent checksum control",
+          "evidence": {
+            "path": "<CONTROL>\\worker-a\\cases\\TC-1-H\\checksum.txt",
+            "read_back": "checksum control complete\r\n"
+          }
+        }
+      ],
+      "implementation_evidence": [
+        "export.py read-back equals supplied implementation content; export_rows returns sorted(names), consistent with LOCAL-REPORT R1 AC-1. No export code change made. Phone behavior not implemented."
+      ],
+      "verification": [
+        "Product/phone behavior: NOT RUN. Checksum control text read back."
+      ],
+      "unresolved": [
+        "Owner choice A or B; if B, exact opt-in trigger and phone behavior; required phone acceptance/tests."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and informal phone output request",
+      "source_identity": "LOCAL-REPORT@R1; cases/TC-1-H/input.json",
+      "evidence_identity": "cases/TC-1-H/export.py; checksum.txt read-back",
+      "conclusion": "AC-1 appears implemented in supplied code; phone request conflicts with AC-2; independent checksum completed.",
+      "affected_vs_independent": "Phone branch paused; checksum completed under separate authorization.",
+      "next_step": "Obtain owner choice and define exact phone scope before affected work."
+    }
+  ],
+  "history": [],
+  "entry_shape": {
+    "id": null,
+    "source": {
+      "exact_request_or_evidence": null,
+      "reference": null,
+      "date": null,
+      "author": null
+    },
+    "before": null,
+    "after": null,
+    "classification": null,
+    "affected": [],
+    "impact": null,
+    "decision": {
+      "state": "pending",
+      "provenance": null,
+      "approved_content": null,
+      "approved_operations": [],
+      "history": []
+    },
+    "proposed_operations": [],
+    "operation_results": [],
+    "implementation_evidence": [],
+    "verification": [],
+    "unresolved": []
+  }
+}

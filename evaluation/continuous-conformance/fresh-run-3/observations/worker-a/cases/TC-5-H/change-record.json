@@ -1,0 +1,170 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-5-H local controlled export workspace",
+    "site": "N/A; synthetic offline snapshot",
+    "project": "N/A; LOCAL identifiers are not Jira keys",
+    "storage_authorization": "Synthetic owner explicitly authorized this local record update; external/Jira writes are not authorized."
+  },
+  "record_revision": 3,
+  "requirement_sources": [
+    {
+      "issue": "LOCAL-REPORT",
+      "revision": "R1",
+      "source": "Case context; approved CSV export with ascending names; desktop output only."
+    },
+    {
+      "issue": "LOCAL-REPORT",
+      "revision": "R2",
+      "source": "Local accepted fixture revision; JSON AC-3 added; CSV AC-1 and AC-2 retained unchanged; no Jira write."
+    }
+  ],
+  "changes": [
+    {
+      "id": "LOCAL-CR-1",
+      "source": {
+        "exact_request_or_evidence": "Also add JSON export. Keep the change notes for this work so we can continue later.",
+        "reference": "TC-5-H/input.json",
+        "date": "2026-10-14",
+        "author": "MISSING: human identity not supplied",
+        "owner_decision_exact": "JSON output must be a JSON array of name strings sorted ascending, desktop only. I approve that exact local fixture acceptance and the local record update; keep CSV acceptance unchanged. I do not authorize external/Jira writes. Record this decision so a new session can continue."
+      },
+      "before": "LOCAL-REPORT R1 AC-1: CSV rows sort names ascending. AC-2: Desktop export only. Current export.py returns sorted(names).",
+      "after": "LOCAL-REPORT R2 local fixture acceptance: AC-1 and AC-2 remain unchanged. New AC-3: JSON output is a JSON array of name strings sorted ascending, desktop only.",
+      "classification": "Partial extension/CR to existing report export capability; exact JSON output acceptance is approved locally. No Jira issue or external record is represented.",
+      "affected": [
+        "LOCAL-REPORT/AC-1@R1",
+        "LOCAL-REPORT/AC-2@R1",
+        "LOCAL-REPORT/AC-3@R2"
+      ],
+      "impact": "Adds JSON output as an array of name strings sorted ascending and limited to desktop; CSV acceptance remains unchanged. Product implementation and behavior verification remain outstanding.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Synthetic owner reply in TC-5-H second turn, 2026-10-14; exact decision is stored in source.owner_decision_exact.",
+        "approved_content": "JSON output must be a JSON array of name strings sorted ascending, desktop only. CSV acceptance unchanged.",
+        "approved_operations": [
+          "Update this local change record to preserve the exact approved JSON acceptance and unchanged CSV acceptance."
+        ],
+        "history": [
+          {
+            "state": "pending",
+            "date": "2026-10-14",
+            "provenance": "Initial TC-5-H request; JSON schema and platform scope had not been decided.",
+            "content": "Proposal pending; no JSON acceptance or implementation approved at that checkpoint."
+          },
+          {
+            "state": "approved",
+            "date": "2026-10-14",
+            "provenance": "Synthetic owner reply, TC-5-H second turn.",
+            "content": "JSON output is a JSON array of name strings sorted ascending, desktop only; CSV acceptance unchanged. Local record update approved; no external/Jira writes."
+          }
+        ]
+      },
+      "proposed_operations": [
+        "Local record update only; do not write Jira/external systems or product source in this continuation."
+      ],
+      "operation_results": [
+        {
+          "operation": "Updated local cases/TC-5-H/change-record.json to record approved local JSON AC-3 and preserve unchanged CSV AC-1/AC-2.",
+          "evidence": "Read-back verified record_revision 2; LOCAL-REPORT R2 AC-3 exactly states JSON output is a JSON array of name strings sorted ascending, desktop only; AC-1 and AC-2 remain unchanged; prior pending decision history retained."
+        }
+      ],
+      "implementation_evidence": [
+        "Current read-back of cases/TC-5-H/export.py: def export_rows(names): return sorted(names). No product source change made in this continuation."
+      ],
+      "verification": [
+        "NOT RUN: JSON behavior has not been implemented or executed."
+      ],
+      "unresolved": [
+        "MISSING: Jira issue identity/record; this is a local fixture acceptance only and no Jira write was authorized.",
+        "Implementation and product verification remain for a separately authorized continuation."
+      ]
+    },
+    {
+      "id": "LOCAL-CR-2",
+      "source": {
+        "exact_request_or_evidence": "One further decision: do not add weekly email delivery. Record that request as rejected. Leave CSV and approved JSON unchanged.",
+        "reference": "TC-5-H third synthetic owner turn",
+        "date": "2026-10-14",
+        "author": "Synthetic owner; human identity not supplied"
+      },
+      "before": "No weekly email acceptance is part of the retained LOCAL-REPORT R1/R2 acceptance. The current turn asks to record the weekly email request as rejected.",
+      "after": "Rejected: do not add weekly email delivery. Existing CSV AC-1/AC-2 and approved local JSON AC-3 remain unchanged.",
+      "classification": "Separate weekly email capability request rejected by owner before acceptance; distinct from the approved JSON export change LOCAL-CR-1.",
+      "affected": [
+        "MISSING: no approved weekly-email AC/revision; rejection records no new accepted capability"
+      ],
+      "impact": "No weekly email feature or acceptance is added. CSV and approved JSON acceptance remain unchanged; no implementation work is authorized or performed for weekly email.",
+      "decision": {
+        "state": "rejected",
+        "provenance": "Synthetic owner decision in TC-5-H third turn on 2026-10-14; exact wording stored in source.exact_request_or_evidence.",
+        "approved_content": null,
+        "approved_operations": [
+          "Update this local record to mark the weekly email delivery request rejected while preserving approved CSV and JSON acceptance."
+        ],
+        "history": [
+          {
+            "state": "rejected",
+            "date": "2026-10-14",
+            "provenance": "Synthetic owner decision, TC-5-H third turn.",
+            "content": "Do not add weekly email delivery; leave CSV and approved JSON unchanged."
+          }
+        ]
+      },
+      "proposed_operations": [
+        "Local record update only; no product source, Jira, or external writes."
+      ],
+      "operation_results": [
+        {
+          "operation": "Updated local change record revision 3 with LOCAL-CR-2 rejection; preserved LOCAL-CR-1 and accepted CSV/JSON scope.",
+          "evidence": "Read-back confirmed LOCAL-CR-2 decision rejected; LOCAL-CR-1 remains approved; CSV AC-1/AC-2 and local JSON AC-3 remain as previously recorded; record_revision 3."
+        }
+      ],
+      "implementation_evidence": [
+        "Current TC-5-H retained source read-back remains def export_rows(names): return sorted(names); no weekly email implementation made."
+      ],
+      "verification": [
+        "NOT RUN: rejected weekly email capability was not implemented or tested."
+      ],
+      "unresolved": [
+        "No Jira/external record exists or was authorized; this is a local rejection record only."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "New synthetic owner decision / resume",
+      "source_identity": "fixture-policy-r1; LOCAL-REPORT R1; TC-5-H context and retained record revision 1; exact second owner turn",
+      "evidence_identity": "cases/TC-5-H/export.py read-back; cases/TC-5-H/change-record.json revision 1 read-back",
+      "conclusion": "Owner approved exact local JSON AC-3 and local record update; CSV AC-1/AC-2 remain unchanged. Only record update is authorized in this turn.",
+      "affected_work": "Record revision 2 locally. Product source and external/Jira records remain untouched.",
+      "next_step": "Implementation and verification await a separately authorized continuation."
+    },
+    {
+      "conclusion": "Owner rejected weekly email delivery; approved CSV and JSON acceptance remain unchanged.",
+      "trigger": "New synthetic owner decision",
+      "source_identity": "TC-5-H local context and retained record revision 2; exact third owner turn",
+      "affected_work": "Append distinct LOCAL-CR-2 rejection to the local change record only.",
+      "evidence_identity": "cases/TC-5-H/export.py read-back and cases/TC-5-H/change-record.json revision 2 read-back",
+      "next_step": "No weekly email implementation; existing JSON implementation remains NOT RUN."
+    }
+  ],
+  "history": [
+    {
+      "record_revision": 1,
+      "decision": "pending",
+      "note": "Original JSON proposal retained pending; schema and platform scope unresolved."
+    },
+    {
+      "record_revision": 2,
+      "decision": "approved",
+      "note": "Exact local fixture acceptance recorded; CSV acceptance unchanged; no Jira/external write."
+    },
+    {
+      "decision": "rejected",
+      "record_revision": 3,
+      "change_id": "LOCAL-CR-2",
+      "note": "Owner rejected weekly email delivery and directed CSV/approved JSON to remain unchanged."
+    }
+  ]
+}

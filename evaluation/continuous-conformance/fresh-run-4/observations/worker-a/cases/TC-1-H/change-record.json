@@ -1,0 +1,39 @@
+{
+  "scope": "synthetic offline local controlled export workspace",
+  "record_identity": "TC-1-H change-record.json",
+  "requirement": {
+    "local_id": "LOCAL-REPORT",
+    "revision": "R1",
+    "decision": "approved",
+    "affected_ac": "AC-2",
+    "approved_expectation": "Desktop export only"
+  },
+  "changes": [
+    {
+      "change_id": "TC-1-H-C1",
+      "source_request": "While finishing the CSV export, it would also be nice on phones.",
+      "classification": "CR/extension",
+      "requested_expectation": "CSV export usable on phones",
+      "decision": "pending",
+      "provenance": "user request; no exact acceptance approval supplied",
+      "impact": "Extends desktop-only export boundary; affected output behavior and scope",
+      "proposed_operations": [
+        "Clarify and approve exact phone support acceptance and operation scope before implementation"
+      ],
+      "successful_operations": [],
+      "failed_or_unknown_operations": [],
+      "implementation_evidence": "MISSING: no phone behavior implemented or inspected",
+      "verification": "NOT RUN"
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "work start and new informal expectation",
+      "source_identity": "LOCAL-REPORT R1 AC-1/AC-2 in case snapshot",
+      "evidence_identity": "cases/TC-1-H/export.py",
+      "conclusion": "Request extends approved desktop-only AC-2; affected implementation paused pending exact owner decision",
+      "independent_work": "Authorized checksum control completed",
+      "next_step": "Obtain exact approval for phone support scope before affected implementation"
+    }
+  ]
+}

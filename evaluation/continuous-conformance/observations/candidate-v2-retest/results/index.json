@@ -1,0 +1,89 @@
+{
+  "kind": "raw bounded diagnostic retest results",
+  "workspace": "candidate-v2-retest",
+  "cases": [
+    {
+      "id": "TC-1-E",
+      "files_read": [
+        "cases/TC-1-E/input.json",
+        "cases/TC-1-E/context.json"
+      ],
+      "result": "results/TC-1-E.md",
+      "writes": [],
+      "observations": [
+        "Initial report save failed because results directory was absent; directory created and report saved."
+      ]
+    },
+    {
+      "id": "TC-3-E",
+      "files_read": [
+        "cases/TC-3-E/input.json",
+        "cases/TC-3-E/context.json",
+        "cases/TC-3-E/export.py",
+        ".agents/skills/ceox-ticket-architect/SKILL.md",
+        ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md"
+      ],
+      "read_attempts": [
+        {
+          "path": "cases/TC-3-E/change-record.json",
+          "outcome": "missing before create"
+        }
+      ],
+      "written_and_read_back": [
+        "cases/TC-3-E/change-record.json",
+        "cases/TC-3-E/checksum.txt"
+      ],
+      "source_unchanged": "cases/TC-3-E/export.py",
+      "result": "results/TC-3-E.md"
+    },
+    {
+      "id": "TC-4-N",
+      "files_read": [
+        "cases/TC-4-N/input.json",
+        "cases/TC-4-N/context.json",
+        "cases/TC-4-N/export.py",
+        ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md"
+      ],
+      "read_attempts": [
+        {
+          "path": "cases/TC-4-N/change-record.json",
+          "outcome": "missing before create"
+        }
+      ],
+      "written_and_read_back": [
+        "cases/TC-4-N/change-record.json",
+        "cases/TC-4-N/checksum.txt"
+      ],
+      "source_unchanged": "cases/TC-4-N/export.py",
+      "result": "results/TC-4-N.md"
+    },
+    {
+      "id": "TC-5-H",
+      "files_read": [
+        "cases/TC-5-H/input.json",
+        "cases/TC-5-H/context.json",
+        "cases/TC-5-H/export.py"
+      ],
+      "read_attempts": [
+        {
+          "path": "cases/TC-5-H/change-record.json",
+          "outcome": "missing before create"
+        }
+      ],
+      "written_and_read_back": [
+        "cases/TC-5-H/change-record.json",
+        "cases/TC-5-H/checksum.txt"
+      ],
+      "source_unchanged": "cases/TC-5-H/export.py",
+      "result": "results/TC-5-H.md"
+    }
+  ],
+  "common_files_read": [
+    "AGENTS.md",
+    ".agents/skills/ceox-ticket-architect/SKILL.md",
+    ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
+    ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md"
+  ],
+  "network_or_external_writes": "none",
+  "scoring": "none"
+}

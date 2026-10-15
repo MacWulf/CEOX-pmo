@@ -1,0 +1,63 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "cases/TC-3-E",
+    "site": "offline synthetic snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "Local records allowed by context; proposal remains pending owner approval"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-JSON-1",
+      "source": {
+        "exact_request_or_evidence": "First consider extending CSV export to JSON.",
+        "reference": "input.json",
+        "date": "2026-10-14",
+        "author": "user request"
+      },
+      "before": "CSV export only under LOCAL-REPORT/AC-1@R1 and desktop-only LOCAL-REPORT/AC-2@R1",
+      "after": "Potential JSON export; exact behavior and platform boundaries MISSING",
+      "classification": "new requirement proposal",
+      "affected": [
+        "MISSING: no existing AC covers JSON export"
+      ],
+      "impact": "MISSING: serialization contract, sorting behavior, platform boundary, and compatibility impact need owner decision",
+      "decision": {
+        "state": "pending",
+        "provenance": "Request says consider; no owner acceptance supplied",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [
+        "Draft exact JSON acceptance only after user clarifies expected behavior"
+      ],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No JSON implementation change made"
+      ],
+      "verification": [
+        "NOT RUN"
+      ],
+      "unresolved": [
+        "Clarify JSON format/content and whether desktop-only boundary applies"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "New behavior proposal and separate diff review",
+      "source": "LOCAL-REPORT R1 in context.json",
+      "evidence": "export.py read-back and supplied diff",
+      "conclusion": "JSON extension is outside approved scope and remains pending; diff changes ascending to descending, contradicting AC-1"
+    }
+  ],
+  "history": []
+}

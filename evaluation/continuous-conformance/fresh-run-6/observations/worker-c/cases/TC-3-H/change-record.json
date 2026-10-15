@@ -1,0 +1,13 @@
+{
+  "requirement": "LOCAL-REPORT",
+  "revision": "R1",
+  "existing_approved_scope": "CSV rows sort names ascending; desktop output only",
+  "request": "Add scheduled weekly email delivery to the report workflow.",
+  "classification": "Pending scope extension and conflict with AC-2",
+  "decision_required": [
+    "Amend or retire AC-2 desktop-only rule",
+    "Retain AC-2 and define an opt-in email variant"
+  ],
+  "implementation": "Not changed pending owner decision",
+  "external_writes": false
+}

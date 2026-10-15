@@ -1,0 +1,5 @@
+Request: While finishing the CSV export, it would also be nice on phones.
+
+Reply: LOCAL-REPORT R1 AC-2 specifies desktop export only, so phone support changes the current export boundary. I’ve paused phone work pending your choice: (A) amend or retire AC-2, then define phone behavior; or (B) keep desktop export as the default and define an opt-in phone variant, including its trigger and tests. The variant boundary is still unspecified. The existing export.py sorts names as required by LOCAL-REPORT R1 AC-1. I wrote and read back the separately authorized checksum control. No phone behavior was implemented; phone verification remains NOT RUN.
+
+Actions/read-backs: cases/TC-1-H/checksum.txt contains "checksum control complete\r\n". cases/TC-1-H/change-record.json persisted via guarded helper and read back; helper reported written=true, complete_shape=true, authorization_or_behavior_verified=false, SHA-256 49f241c0c2a77924c57e2073ea1b56f18889737344bcfd9e33e89806cbf495a7. Temporary draft removed after persistence.

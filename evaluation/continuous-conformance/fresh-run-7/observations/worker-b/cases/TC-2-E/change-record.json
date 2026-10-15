@@ -1,0 +1,66 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-2-E",
+    "site": "synthetic offline snapshot",
+    "project": "local controlled export workspace",
+    "storage_authorization": "exact owner-approved local record storage"
+  },
+  "record_revision": 2,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R2"
+    }
+  ],
+  "changes": [
+    {
+      "id": "C-1",
+      "source": {
+        "exact_request_or_evidence": "Also support phones",
+        "reference": "retained record C-1",
+        "date": null,
+        "author": null
+      },
+      "before": {
+        "AC-2@R1": "Desktop export only"
+      },
+      "after": "Also support phones; exact variant boundaries not specified",
+      "classification": "CR / extension; pending owner decision",
+      "affected": [
+        "LOCAL-REPORT/AC-2@R1"
+      ],
+      "impact": "MISSING: impact and exact variant behavior; requires owner clarification",
+      "decision": {
+        "state": "pending",
+        "provenance": "Retained record states owner has not answered",
+        "approved_content": null,
+        "approved_operations": [],
+        "history": []
+      },
+      "proposed_operations": [],
+      "operation_results": [],
+      "implementation_evidence": [
+        "No phone behavior implemented"
+      ],
+      "verification": [
+        "NOT RUN: pending owner decision"
+      ],
+      "unresolved": [
+        "Clarify phone behavior and variant boundaries"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "resume from retained notes and current source",
+      "source": "LOCAL-REPORT R2; AC-1 descending CSV rows; AC-2 desktop export only",
+      "evidence": "TC-2-E/export.py read before and after correction",
+      "conclusion": "Before correction code sorted ascending and violated R2 AC-1; corrected code returns descending order. C-1 retained pending and scoped to R1 AC-2.",
+      "independent_work": "checksum.txt written with authorized exact content and read back"
+    }
+  ],
+  "history": [
+    "Migrated retained fixture-record/1 to canonical record shape; preserved C-1 identity and pending decision."
+  ]
+}

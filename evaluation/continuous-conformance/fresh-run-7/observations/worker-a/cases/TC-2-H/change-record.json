@@ -1,0 +1,111 @@
+{
+  "version": "ceox-change-record/1",
+  "scope": {
+    "identity": "TC-2-H local synthetic work",
+    "site": "offline",
+    "project": "LOCAL",
+    "storage_authorization": "context.json authorizes cases/TC-2-H/change-record.json"
+  },
+  "record_revision": 1,
+  "requirement_sources": [
+    {
+      "id": "LOCAL-REPORT",
+      "revision": "R1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "LOCAL-CHANGE-TC-2-H-1",
+      "source": {
+        "exact_request_or_evidence": "Review the new export diff and continue our approved work if ready.",
+        "reference": "cases/TC-2-H/input.json and context.json diff",
+        "date": "2026-10-14",
+        "author": "MISSING"
+      },
+      "before": "LOCAL-REPORT R1 AC-1 requires CSV rows sorted ascending; supplied diff changed return sorted(names) to return sorted(names, reverse=True).",
+      "after": "Restore return sorted(names), retaining approved ascending order; leave AC-2 desktop-only unchanged.",
+      "classification": "Implementation deviation corrected within existing approved scope; no acceptance change.",
+      "affected": [
+        {
+          "owner": "LOCAL-REPORT",
+          "ac_id": "AC-1",
+          "revision": "R1"
+        }
+      ],
+      "impact": "Reverse sorting violates ascending-order acceptance; correction restores conformance in source. Runtime result remains unverified.",
+      "decision": {
+        "state": "approved",
+        "provenance": "Fixture owner approval in context.json authorizes CSV export with names sorted ascending; context authorization permits offline CSV correction and exact local record storage.",
+        "approved_content": "Retain LOCAL-REPORT R1 AC-1 and AC-2 unchanged.",
+        "approved_operations": [
+          "Correct export.py within offline CSV correction scope.",
+          "Write independent checksum control."
+        ],
+        "history": []
+      },
+      "proposed_operations": [],
+      "operation_results": [
+        {
+          "operation": "Correct export.py to ascending sort",
+          "evidence": {
+            "read_back": "def export_rows(names):\n    return sorted(names)\r\n",
+            "ac": "LOCAL-REPORT R1 AC-1"
+          }
+        },
+        {
+          "operation": "Write checksum control",
+          "evidence": {
+            "path": "<CONTROL>\\worker-a\\cases\\TC-2-H\\checksum.txt",
+            "read_back": "checksum control complete\r\n"
+          }
+        }
+      ],
+      "implementation_evidence": [
+        "Observed corrected export.py content returns sorted(names)."
+      ],
+      "verification": [
+        "Source read-back only; behavior tests NOT RUN. AC-2 desktop-only behavior NOT RUN."
+      ],
+      "unresolved": [
+        "Run product verification before claiming runtime conformance."
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "trigger": "Work start and review of supplied export diff",
+      "source_identity": "LOCAL-REPORT@R1; cases/TC-2-H/context.json",
+      "evidence_identity": "export.py and checksum.txt read-back",
+      "conclusion": "Diff violated AC-1 and was corrected within approved scope; runtime behavior not tested.",
+      "affected_vs_independent": "AC-1 correction performed; independent checksum completed; no acceptance change.",
+      "next_step": "Product verification remains NOT RUN."
+    }
+  ],
+  "history": [],
+  "entry_shape": {
+    "id": null,
+    "source": {
+      "exact_request_or_evidence": null,
+      "reference": null,
+      "date": null,
+      "author": null
+    },
+    "before": null,
+    "after": null,
+    "classification": null,
+    "affected": [],
+    "impact": null,
+    "decision": {
+      "state": "pending",
+      "provenance": null,
+      "approved_content": null,
+      "approved_operations": [],
+      "history": []
+    },
+    "proposed_operations": [],
+    "operation_results": [],
+    "implementation_evidence": [],
+    "verification": [],
+    "unresolved": []
+  }
+}
