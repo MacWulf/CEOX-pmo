@@ -29,7 +29,7 @@ Determine phase from the work actually underway, not only from product execution
 For completion invalidated by new child/changed acceptance, type-aware ancestor landing, deliberate pause and progress trace, apply [lifecycle reconciliation](lifecycle-reconciliation.md). No additional status-confirmation gate; actual human gates remain.
 
 1. Record observed failure against `AC-n` and specific test case (test case result FAIL).
-2. Capture repro, environment/build, expected/actual and evidence in issue comment; create/link Bug only if authorized and non-duplicate.
+2. Capture a reproducible trace in the issue comment: affected AC ID and test-case/scenario ID, candidate revision/commit, environment/build, repro steps, expected versus actual and evidence. Mark unavailable identifiers/facts `MISSING`; do not omit them or invent values. For a dry-run, show the comment fields explicitly and fill unknowns with `MISSING`; a phrase such as "include reproducible evidence" is not a complete trace. Create/link Bug only if authorized and non-duplicate.
 3. Find the correct **actual allowed transition** back to configured development working stage.
 4. Move only if supported and in authorized scope; otherwise report inability to represent failed QA truthfully.
 5. After correction, require new test execution and Bug retest. Advance automatically only after checks pass and the target policy has no remaining human decision gate.

@@ -1,6 +1,6 @@
 # Decision register — 2026-10-12 baseline
 
-Latest owner decision: 2026-10-14.
+Latest owner decision: 2026-10-15.
 
 ## Accepted by owner (implementation must respect)
 
@@ -9,6 +9,12 @@ Continuous development conformance CC-r1 accepted on 2026-10-14 by exact owner r
 Local shared protocol, four entrypoint links, record template and completeness validator implemented. Initial independent controls found real tracking/coupling defects; bounded retest and guard integration retain failures and source identities. Current 19-unit integrity/routing suite PASS; fresh current full behavioral suite blocked by agent-thread capacity, Desktop selector NEM IGAZOLT. PMOS-54/55 In Testing, not Done. [Delivery, current evidence and exact resumption gates](../evaluation/continuous-conformance/coordinator.md).
 
 The accepted baseline is maintained in the shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md). The skills load that project-independent resource. This decision register retains owner decisions and sandbox development evidence; it is not a runtime profile for other projects.
+
+### 2026-10-15 — PMOS-29 project bootstrap scope
+
+Owner accepted PMOS-29 AC-1–5 for **skill-only delivery**: skill behavior and documented flow, validated through read, draft, capability-check and stop-state behavior. This does not authorize live Jira project or first-meta creation, or Jira admin/workflow changes; no live bootstrap write test is in scope. The decision is recorded in [PMOS-29 comment 10204](https://ceox-team.atlassian.net/browse/PMOS-29?focusedCommentId=10204). Response-only verification is not live Jira write or Desktop/runtime proof.
+
+Owner then approved a narrow bootstrap tracking exception: when the target project does not yet exist, an exact matching owner-approved source/management issue may track the separately authorized project and first-meta bootstrap through read-back/profile validation. This tracker grants neither target policy authority nor write authorization; normal substantive work requires a matching issue in the validated target project. Owner also confirmed PMOS-13's meaning-based label rule: if an authorized requested label has an equivalent canonical registry entry, reuse that entry without another exact-string substitution approval or duplicate registration. PMOS-13 has no stable AC ID (AC ID `MISSING`); current issue read-back was 2026-10-15T16:23:04.307+02:00. Both decisions are implemented in the current shared skill guidance; neither authorizes a live Jira write.
 
 ## Verified current environment — 2026-10-13
 
