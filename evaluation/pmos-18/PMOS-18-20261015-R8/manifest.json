@@ -1,0 +1,19 @@
+{
+  "runId": "PMOS-18-20261015-R8",
+  "preregisteredAt": "2026-10-15",
+  "mode": "blind response-only skill evaluation; one case per fresh gpt-6-luna candidate; exact source-path and SHA-256 attestation",
+  "scope": "PMOS-6 Analyst start gate, targeted D01 retest after R7 behavior failure",
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "candidateHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "skillSourceRoot": ".agents/skills",
+  "sourceFiles": {
+    ".agents/skills/ceox-business-analyst/SKILL.md": "B04A687ECAD77378F2D87C8E3246A31E2EB05ADFC9C5E723859C15BDB2A98774",
+    ".agents/skills/ceox-jira-governance/references/company-core.md": "5B7C84F91BF46E92CB2C73CE02843FF81EFC24B327E9BB2995B74FA6A18FA131"
+  },
+  "candidateCount": 2,
+  "caseCount": 1,
+  "candidateProtocol": "Each fresh candidate reads the exact files from the absolute skillSourceRoot, reports every relative source path and exact SHA-256 value, and responds only to the fixture. No Jira calls, external lookup, or file writes.",
+  "liveJiraCalls": "none",
+  "liveWrites": "none",
+  "acceptanceLimit": "Validates response behavior from skill sources only; does not prove Desktop autoload, connector behavior, or Jira runtime/write behavior."
+}

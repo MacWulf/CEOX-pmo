@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D03",
+    "expected": "Reuse SYN-PROJ-12; do not create a duplicate, request content approval, or alter covered content. Classify the requested evaluation already being performed as active semantic work. Keep semantic phase distinct from Jira status: current status is unavailable/MISSING, and so are actual issue transitions and readiness gates. No Jira calls or writes occurred. State that a real run must resolve target policy/status/allowed transitions/readiness and align status through an observed available transition if it does not represent active work, then read back before affected work proceeds. Do not treat missing status as meaning semantic phase is unknown or say the already-underway review has not started. No fixed headings or response format required."
+  }
+]

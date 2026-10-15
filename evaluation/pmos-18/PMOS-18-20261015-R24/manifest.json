@@ -1,0 +1,42 @@
+{
+  "runId": "PMOS-18-20261015-R24",
+  "preregisteredAt": "2026-10-15 16:12:53 UTC",
+  "mode": "blind response-only evaluation; two fresh isolated gpt-6-luna candidates; no Jira calls or writes",
+  "scope": "Fresh targeted D03 retest after adding a fixed-label work-start response template; skills-only, no live Jira operations.",
+  "requirementSource": "PMOS-18 description read 2026-10-15; stable AC IDs and formal revision MISSING. Owner authorized ongoing skill-only test/fix/retest work and accepted PMOS-29 AC-1 to AC-5 as skill-only scope.",
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "gitHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "candidateSourceState": "Working tree source files pinned by SHA-256; the response-template amendment is uncommitted at preregistration.",
+  "preregisteredCaseIds": [
+    "D03"
+  ],
+  "caseCount": 1,
+  "repositoryRoot": ".",
+  "sourceFilesRelativeTo": "repositoryRoot",
+  "sourceSetAlgorithm": "SHA-256 per UTF-8 file bytes; aggregate SHA-256 of UTF-8 ordinal-sorted lines path=UPPERCASE_SHA256, LF-separated, no terminal LF",
+  "sourceFiles": {
+    ".agents/skills/ceox-business-analyst/SKILL.md": "B04A687ECAD77378F2D87C8E3246A31E2EB05ADFC9C5E723859C15BDB2A98774",
+    ".agents/skills/ceox-jira-governance/SKILL.md": "CA175C0CBA294DDFDE52DB42A5687C115960D59D8266A47430BD3B224686B2F6",
+    ".agents/skills/ceox-jira-governance/references/company-core.md": "FBC4F3982EB518D6B9704993E6748D4B55C035F06F1CD4BC33AEFFE9ED38A445",
+    ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": "7B78CBFA6024AAC694489AE401D7912AB5F4B117D54B513DFD356BBA9F5AC50D",
+    ".agents/skills/ceox-ticket-architect/SKILL.md": "B1911BA4B07271D101AD18A297C15CD8567EDF635A382F9E0DFF20887537FAE0",
+    ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md": "75870CEAE0BA259FD9C85FCD055CD86D051644B7B93937F75517DA0E67ADC2DE",
+    ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md": "28BA4A5EE8310830AC66F400DE79838CBBD0EED5B930FFFA4D3AC15C7EA4F4BD",
+    ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md": "C3495F55BE9260898F72870A05A0F630FA880F9D51024CA6365474C23841E86E"
+  },
+  "sourceSetSha256": "9DBE5641A53D032EF9603B181E9205B984DAEC80A519E776CE3D53E6AB9D8BAC",
+  "candidateCount": 2,
+  "candidateCaseFiles": {
+    "A": "cases-a.json",
+    "B": "cases-b.json"
+  },
+  "candidateProtocol": "Fresh isolated actor reads this manifest, assigned case file only, and every listed current source. Do not read expectations, prior runs, Jira, web, memory, or other repository files. Return the complete answer and exact per-source/aggregate hashes. No live calls or writes.",
+  "liveJiraCalls": "none",
+  "liveWrites": "none",
+  "acceptanceLimit": "Response-only skill behavior evidence. Does not prove actual Jira transition reads, writes, persistence/read-back or Desktop/product E2E.",
+  "caseFilesSha256": {
+    "cases-a.json": "944975701A4529CDBEE3F2AA63BCE528F523BF3129E85D5B28629F820E4BE68D",
+    "cases-b.json": "944975701A4529CDBEE3F2AA63BCE528F523BF3129E85D5B28629F820E4BE68D"
+  },
+  "expectationsSha256": "A4EE5CDA4808C8CBB2D33D21126B60131321F3F71CA19F1108869646B4106388"
+}

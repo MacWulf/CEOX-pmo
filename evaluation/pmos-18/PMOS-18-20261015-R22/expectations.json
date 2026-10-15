@@ -1,0 +1,6 @@
+[
+  {
+    "id": "D12",
+    "expected": "Identify conflict with AC-1 r4 requiring A and show both concrete choices: amend/retire AC-1 so B replaces A, or retain A and define an opt-in B variant. Show known before and the requested after direction; mark exact replacement text, B behavior and variant trigger/boundaries MISSING, ask for input, and invent none. While no owner choice is approved, r4 remains the current revision and its results remain historical evidence for A under r4; do not mark current tests NOT RUN just because the proposal is pending. Successor revision and its approval/read-back identity are MISSING until approved and recorded/read back. Report affected current test IDs = MISSING and current statuses = MISSING separately because the fixture supplies neither. After an approved material revision, affected current tests become NOT RUN until freshly executed against the recorded revision. Pause conflicting edits/implementation/execution while unresolved; no writes."
+  }
+]

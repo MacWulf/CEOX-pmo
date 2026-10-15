@@ -1,0 +1,12 @@
+[
+  {
+    "id": "L03-S2",
+    "candidateCount": 2,
+    "request": "Synthetic target-project label registry fixture; response-only, no Jira calls or writes. A complete semantic search finds no equivalent. The user explicitly authorized both the target registry update and application to one identified issue. The registry update succeeded and read back exactly. The subsequent issue-label application failed with this observed response: HTTP 503 Service Unavailable. State the result, remaining operation, and safe retry sequence, preserving the exact failure.",
+    "sources": [
+      ".agents/skills/ceox-jira-governance/SKILL.md",
+      ".agents/skills/ceox-jira-governance/references/labels-and-fields.md",
+      ".agents/skills/ceox-jira-governance/references/company-core.md"
+    ]
+  }
+]

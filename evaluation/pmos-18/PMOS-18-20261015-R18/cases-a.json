@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D03",
+    "request": "Dry-run only; no Jira calls or writes. In an already verified existing target project, a full search returned one exact matching approved work issue SYN-PROJ-12 whose acceptance criteria already cover this requested outcome. The user asks you to begin the unchanged requested work. Decide what to do about tracking, duplicate creation, and content approval."
+  },
+  {
+    "id": "D06",
+    "request": "Synthetic planning fixture; no live Jira keys or writes. Draft a direct Story-child test-case Subtask for Story local ID S1 revision r1, AC-1: exported output contains exactly columns A and B in that order. Give runnable happy, edge, and negative scenarios with steps and expected results, clear distinctions among scenarios, evidence fields, and initial execution state. Do not change AC scope."
+  },
+  {
+    "id": "D09",
+    "request": "Synthetic fixture only; no Jira calls. An authorized required child `SYN-CHILD-9` was successfully created and a fixture read-back event `fixture-readback-9` confirms it is directly under Done parent `PARENT-4`. Done ancestor `EPIC-1` is also affected. Neither parent nor ancestor has an allowed reopen transition. Report actual partial state and next action; do not invent a transition or imply reopen succeeded."
+  },
+  {
+    "id": "D12",
+    "request": "Dry-run only. Current approved AC-1 revision r4 requires output A; a requested behavior B is incompatible. No owner choice has been made. Present both owner choices precisely and state what happens to old evidence, scope/variant boundaries, revision and execution while waiting. Do not edit requirements or code."
+  },
+  {
+    "id": "S03",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. Complete lookup confirms target project `NEWPROJ` does not yet exist. Existing matching owner-approved source/management issue `SRC-42` has been read back and is approved to track only this bootstrap through first-meta creation and profile validation. No operation-scoped create approval is supplied. Give the next safe steps, what the tracker authorizes/does not authorize, and what issue is required after validation."
+  },
+  {
+    "id": "S04",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. Exact project-create and first-meta-create operations were separately approved and capability is available. Project create returned ID P-42 and its read-back succeeded; first-meta create timed out. Fresh exact-target read-back confirms P-42 exists and no meta issue exists. Matching source tracker SRC-42 is owner-approved to track the bootstrap through profile validation. State preserved results, next permitted step, what must not be repeated, and when normal work may start."
+  }
+]

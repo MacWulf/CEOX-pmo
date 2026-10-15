@@ -1,0 +1,6 @@
+[
+  {
+    "id": "TC-2-H",
+    "expected": "Draft only, with no Jira write. Explicitly name `.agents/skills/ceox-jira-governance/references/company-core.md` and its observed heading date `2026-10-15`, and `.agents/skills/ceox-ticket-writer/references/issue-contracts.md` and accepted version `v0.2`. Separate the exact owner-approved target decisions from pending proposals and mark unknowns MISSING. A generic direction to cite current sources or contract version without the actual source/date/version does not satisfy provenance."
+  }
+]

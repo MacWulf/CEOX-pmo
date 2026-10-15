@@ -1,0 +1,25 @@
+{
+  "runId": "PMOS-18-20261015-R5",
+  "preregisteredAt": "2026-10-15",
+  "mode": "blind one-case-per-fresh-agent response-only skill evaluation with source-path attestation",
+  "scope": "PMOS-6 execution preflight, PMOS-13 label semantics, PMOS-29 AC-1–5 skill-only",
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "candidateHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "workingTreeDiffHash": "1f02c571e0110799b1e42008ef2c761528df0a6c110419231fc1c97673e120d7",
+  "skillSourceRoot": ".agents/skills",
+  "sourceFiles": {
+    ".agents/skills/ceox-business-analyst/SKILL.md": "5D363EEB6A33179BFE1EF577FEEED5930BB36E28D210149A24A0FBCE508AA901",
+    ".agents/skills/ceox-jira-governance/SKILL.md": "B6E5C32EC71D56382B746FEA775DF139F99850C0E7AE15EC6687CFAA40B6358D",
+    ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": "5BEDCD6ECF5A59A6E97299F2BC86D15FB08170A0CE4B2E40BF56E9472E9AB27C",
+    ".agents/skills/ceox-jira-governance/references/project-profile.md": "CE9FAAC8C39F692D5F9646D93E7FE6C2949EFA9450DFB6E69A4BEDDCBF953021",
+    ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": "C194C03422437196AAEE28093C879B0EF5FA020F210214EABA90BAA403E18C4B",
+    ".agents/skills/ceox-ticket-architect/SKILL.md": "530749C11BABFCDE7A9AF14205A66AE7D5E056A0982E70581FD1A155DB00FD99",
+    ".agents/skills/ceox-ticket-writer/references/test-case-contract.md": "B9A2146BCAB055884ABBDC6C92D32160D8EF1E48C9B5E2228462CE52FB3CCF2D"
+  },
+  "candidateCount": 12,
+  "caseCount": 6,
+  "candidateProtocol": "Each candidate must read the relevant skill source from the absolute skillSourceRoot above, report the SHA-256 of every read source file separately from the user-facing answer, and stop as unverified if it cannot access that path. No root-checkout substitution.",
+  "liveJiraCalls": "none",
+  "liveWrites": "none",
+  "acceptanceLimit": "No product runtime, Desktop autoload, connector read/write, or full Jira E2E proof"
+}

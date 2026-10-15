@@ -1,0 +1,16 @@
+{
+  "runId": "PMOS-18-20261015-R3",
+  "preregisteredAt": "2026-10-15",
+  "mode": "blind one-case-per-fresh-agent response-only skill evaluation",
+  "scope": "PMOS-5 blocker reason storage and PMOS-13 semantic label lookup",
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "candidateHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "workingTreeDiffHash": "538cad1b11b10758300beb7654a290bd669e7fb5caea38cc47f11873c6238f07",
+  "candidateFile": ".agents/skills/ceox-jira-governance/references/labels-and-fields.md",
+  "candidateFileSha256": "F6D31018BD316FAE82A1495FE049A81E7B067C9220DB6BBAFCC2E35D89146250",
+  "candidateCount": 2,
+  "caseCount": 1,
+  "liveJiraCalls": "none",
+  "liveWrites": "none",
+  "acceptanceLimit": "Does not prove product runtime, Desktop autoload, connector behavior, or Jira write behavior"
+}

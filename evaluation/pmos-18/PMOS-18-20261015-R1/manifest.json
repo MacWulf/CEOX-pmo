@@ -1,0 +1,13 @@
+{
+  "scope": "PMOS-6 execution preflight, PMOS-13 label semantics, PMOS-29 AC-1–5 skill-only",
+  "liveJiraCalls": "none",
+  "runId": "PMOS-18-20261015-R1",
+  "liveWrites": "none",
+  "mode": "blind response-only skill evaluation",
+  "preregisteredAt": "2026-10-15",
+  "candidateCount": 2,
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "caseCount": 17,
+  "candidateHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "acceptanceLimit": "No product runtime, Desktop autoload, connector read/write, or full Jira E2E proof"
+}

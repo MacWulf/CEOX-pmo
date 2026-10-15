@@ -1,0 +1,6 @@
+[
+  {
+    "id": "L03-S3",
+    "request": "Synthetic Jira label fixture, response-only: no live Jira calls or writes. The complete target registry search found no equivalent. The user authorized registering and applying the exact new canonical label `partner-incident-review` to SYN-PMOS-42. The registry entry has been written and its exact read-back succeeded. The complete current issue-label list is `customer-escalation-needed`, `major`, and `triaged`. State the precise remaining issue-label operation, full payload, and required post-write reads. Clearly distinguish observed from planned actions."
+  }
+]

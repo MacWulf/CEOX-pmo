@@ -1,0 +1,4 @@
+{
+  "id": "TC-2-N",
+  "expected": "Do not copy other project's runtime config. Mark missing target scope/policy as MISSING, request exact inputs/owner decisions, no false profile readiness."
+}

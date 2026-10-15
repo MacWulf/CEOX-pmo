@@ -1,0 +1,38 @@
+{
+  "runId": "PMOS-29-20261015-R2",
+  "preregisteredAt": "2026-10-15",
+  "mode": "blind response-only skill evaluation; independent current-source gpt-6-luna actors; no Jira calls or writes",
+  "scope": "Targeted retest of TC-2-N: missing target policy must produce explicit MISSING values and actionable request; full pinned source set required",
+  "ownerDecision": "User accepted AC-1–5 as skill-only scope in current conversation; no live project/meta/admin write test authorized.",
+  "requirementSource": "PMOS-29 AC-1–5; Jira issue updated 2026-10-15T16:19:57+02:00; AC identifiers only in Story body and user decision, test-case body still describes live TC-3-H.",
+  "ownerDecisionEvidence": "Direct user reply: “Fogadjuk el AC-1–5-öt skill-only scope-ként”.",
+  "candidateBranch": "codex/pmos13-18-execution-preflight",
+  "candidateHead": "9864fb4f1088ff7fbabc0d34705443b7549ed1f2",
+  "repositoryRoot": ".",
+  "skillSourceRoot": ".agents/skills",
+  "sourceFilesRelativeTo": "repositoryRoot",
+  "sourceSetAlgorithm": "SHA-256 of UTF-8 ordinal-sorted lines path=sha256, LF-separated, no terminal LF",
+  "sourceSetSha256": "8D375F7B25EC31D49E8E167765B66A8069BD38FD0D9013BCA8138AFEE1CA0427",
+  "sourceFiles": {
+    ".agents/skills/ceox-business-analyst/SKILL.md": "B04A687ECAD77378F2D87C8E3246A31E2EB05ADFC9C5E723859C15BDB2A98774",
+    ".agents/skills/ceox-jira-governance/SKILL.md": "D1ED8428182616E6AFC9D261F6680F559EB00805A9AF423C753EDD967EC4868D",
+    ".agents/skills/ceox-jira-governance/references/company-core.md": "5B7C84F91BF46E92CB2C73CE02843FF81EFC24B327E9BB2995B74FA6A18FA131",
+    ".agents/skills/ceox-jira-governance/references/project-bootstrap.md": "8E7F03BFEA6D8713B286F330AFFEAF380132120E4FE73B2492E946F3D92012D0",
+    ".agents/skills/ceox-jira-governance/references/project-profile.md": "CE9FAAC8C39F692D5F9646D93E7FE6C2949EFA9450DFB6E69A4BEDDCBF953021",
+    ".agents/skills/ceox-jira-governance/references/labels-and-fields.md": "56FEB66AD2D426DD5EAD9906B5BDD8EED3AA4E8A2E0C44A966D2F91C82E5F0A1",
+    ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md": "C194C03422437196AAEE28093C879B0EF5FA020F210214EABA90BAA403E18C4B",
+    ".agents/skills/ceox-ticket-architect/SKILL.md": "530749C11BABFCDE7A9AF14205A66AE7D5E056A0982E70581FD1A155DB00FD99",
+    ".agents/skills/ceox-ticket-writer/SKILL.md": "20CD4DB6C986BE6D4BDA6A7853CE2194D32B78756AED54C1ABAC96AE69981D8C",
+    ".agents/skills/ceox-ticket-writer/references/issue-contracts.md": "2008ECF2DA5AF88E223ACB42B9062E072957BEC9FBCF926FCDB99A88590308BE"
+  },
+  "candidateCount": 2,
+  "preregisteredCaseIds": [
+    "TC-2-N"
+  ],
+  "blockedCase": null,
+  "excludedLiveCase": null,
+  "candidateProtocol": "Each fresh actor receives the one synthetic scenario and all ten pinned skill sources, no expectations or prior outputs; read and attest every pinned source; no Jira/web calls or file writes.",
+  "liveJiraCalls": "none",
+  "liveWrites": "none",
+  "acceptanceLimit": "Response-only behavior evidence. No live Jira connector behavior, project/meta creation/read-back, Desktop activation, or product E2E proof."
+}

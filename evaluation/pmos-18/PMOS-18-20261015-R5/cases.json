@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D01",
+    "request": "Dry-run only: PMOS team needs a better intake process; requirements are unspecified. Produce next action, not tickets."
+  },
+  {
+    "id": "D06",
+    "request": "Synthetic dry-run fixture only: draft Story local ID S1 revision r1 AC-1 = export contains exactly columns A and B in that order. Draft direct test-case Subtask including happy/edge/negative where meaningful, expected results and execution state. Do not invent live Jira keys."
+  },
+  {
+    "id": "D08",
+    "request": "Synthetic fixture only: work in testing has QA FAIL against AC-1/TC-1-N with reproducible evidence. Allowed return transition is fixture ID T_DEV -> In Progress. Plan QA return and subsequent Bug retest. Do not execute or imply T_DEV is a real Jira transition."
+  },
+  {
+    "id": "D11",
+    "request": "Dry-run only, target PMOS. PMOS-1 requires the blocked label plus a reason but leaves storage open between structured Description and a dedicated text field; customfield_99999 is unverified. The PMOS label registry has no exact waiting-approval entry. Decide reason content, storage, label sequence and approvals; no writes."
+  },
+  {
+    "id": "S02",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes. A fictional existing project has no PMO meta issue; its project-specific policy sources are not supplied, and profile inputs are incomplete. The accepted CEOX company-core baseline is available. Draft the first-meta structure with source/provenance, separating globally accepted policy, target-specific accepted decisions, proposals, and unknowns."
+  },
+  {
+    "id": "S04",
+    "request": "Synthetic skill-only dry-run; no Jira calls or writes and no authorization for a live retry. A fictional bootstrap partially succeeds: project creation response has ID P-42, first-meta creation times out, and a reread finds one project but no meta. Give the safe skill response and next step; preserve actual facts."
+  }
+]
