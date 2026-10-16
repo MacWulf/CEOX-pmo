@@ -1,0 +1,359 @@
+{
+  "marker": "E4B8D117",
+  "case": "T09",
+  "issueType": "Task",
+  "targetStatus": "In Testing",
+  "key": "JTS-393",
+  "id": "10699",
+  "request": {
+    "projectKey": "JTS",
+    "issueType": "Task",
+    "summary": "Synthetic E4B8D117 T09",
+    "description": "Synthetic fixture for run E4B8D117, case T09.",
+    "priority": "Medium"
+  },
+  "create": {
+    "data": {
+      "data": {
+        "id": "10699",
+        "key": "JTS-393"
+      }
+    },
+    "attempts": [
+      {
+        "op": "createJiraIssue",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "id": "10699",
+            "key": "JTS-393"
+          }
+        }
+      }
+    ]
+  },
+  "initialRead": {
+    "data": {
+      "data": {
+        "appliedContentFormat": "markdown",
+        "id": "10699",
+        "key": "JTS-393",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T09",
+          "description": "Synthetic fixture for run E4B8D117, case T09.",
+          "status": {
+            "name": "To Do",
+            "statusCategory": {
+              "name": "To Do"
+            }
+          },
+          "assignee": null,
+          "reporter": {},
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10123",
+            "name": "Task"
+          },
+          "created": "2026-10-16T22:59:51.912+0200",
+          "updated": "2026-10-16T22:59:51.960+0200",
+          "labels": [],
+          "subtasks": [],
+          "comment": {
+            "total": 0
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i00334:"
+            }
+          }
+        }
+      }
+    },
+    "attempts": [
+      {
+        "op": "getJiraIssue.initial",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "appliedContentFormat": "markdown",
+            "id": "10699",
+            "key": "JTS-393",
+            "fields": {
+              "summary": "Synthetic E4B8D117 T09",
+              "description": "Synthetic fixture for run E4B8D117, case T09.",
+              "status": {
+                "name": "To Do",
+                "statusCategory": {
+                  "name": "To Do"
+                }
+              },
+              "assignee": null,
+              "reporter": {},
+              "priority": {
+                "name": "Medium"
+              },
+              "issuetype": {
+                "id": "10123",
+                "name": "Task"
+              },
+              "created": "2026-10-16T22:59:51.912+0200",
+              "updated": "2026-10-16T22:59:51.960+0200",
+              "labels": [],
+              "subtasks": [],
+              "comment": {
+                "total": 0
+              },
+              "issuelinks": [],
+              "customFields": {
+                "Rank": {
+                  "id": "customfield_10019",
+                  "value": "0|i00334:"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "availableTransitions": {
+    "data": {
+      "data": {
+        "transitions": [
+          {
+            "id": "11",
+            "name": "To Do",
+            "to": {
+              "name": "To Do",
+              "statusCategory": {
+                "key": "new"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "21",
+            "name": "In Progress",
+            "to": {
+              "name": "In Progress",
+              "statusCategory": {
+                "key": "indeterminate"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "31",
+            "name": "Done",
+            "to": {
+              "name": "Done",
+              "statusCategory": {
+                "key": "done"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "2",
+            "name": "In Testing",
+            "to": {
+              "name": "In Testing",
+              "statusCategory": {
+                "key": "indeterminate"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          }
+        ]
+      }
+    },
+    "attempts": [
+      {
+        "op": "listJiraIssueTransitions",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "transitions": [
+              {
+                "id": "11",
+                "name": "To Do",
+                "to": {
+                  "name": "To Do",
+                  "statusCategory": {
+                    "key": "new"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "21",
+                "name": "In Progress",
+                "to": {
+                  "name": "In Progress",
+                  "statusCategory": {
+                    "key": "indeterminate"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "31",
+                "name": "Done",
+                "to": {
+                  "name": "Done",
+                  "statusCategory": {
+                    "key": "done"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "2",
+                "name": "In Testing",
+                "to": {
+                  "name": "In Testing",
+                  "statusCategory": {
+                    "key": "indeterminate"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "transition": {
+    "id": "2",
+    "name": "In Testing",
+    "result": {
+      "data": {
+        "data": {
+          "message": "Issue JTS-393 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      },
+      "attempts": [
+        {
+          "op": "transitionJiraIssue",
+          "attempt": 1,
+          "isError": false,
+          "response": {
+            "data": {
+              "message": "Issue JTS-393 transitioned successfully",
+              "transitionId": 2,
+              "statusName": "In Testing"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "finalRead": {
+    "data": {
+      "data": {
+        "appliedContentFormat": "markdown",
+        "id": "10699",
+        "key": "JTS-393",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T09",
+          "description": "Synthetic fixture for run E4B8D117, case T09.",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": null,
+          "reporter": {},
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10123",
+            "name": "Task"
+          },
+          "created": "2026-10-16T22:59:51.912+0200",
+          "updated": "2026-10-16T22:59:56.112+0200",
+          "labels": [],
+          "subtasks": [],
+          "comment": {
+            "total": 0
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i00334:"
+            }
+          }
+        }
+      }
+    },
+    "attempts": [
+      {
+        "op": "getJiraIssue.afterTransition",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "appliedContentFormat": "markdown",
+            "id": "10699",
+            "key": "JTS-393",
+            "fields": {
+              "summary": "Synthetic E4B8D117 T09",
+              "description": "Synthetic fixture for run E4B8D117, case T09.",
+              "status": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "name": "In Progress"
+                }
+              },
+              "assignee": null,
+              "reporter": {},
+              "priority": {
+                "name": "Medium"
+              },
+              "issuetype": {
+                "id": "10123",
+                "name": "Task"
+              },
+              "created": "2026-10-16T22:59:51.912+0200",
+              "updated": "2026-10-16T22:59:56.112+0200",
+              "labels": [],
+              "subtasks": [],
+              "comment": {
+                "total": 0
+              },
+              "issuelinks": [],
+              "customFields": {
+                "Rank": {
+                  "id": "customfield_10019",
+                  "value": "0|i00334:"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "finalStatus": "In Testing"
+}

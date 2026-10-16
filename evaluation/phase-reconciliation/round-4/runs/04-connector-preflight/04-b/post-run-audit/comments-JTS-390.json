@@ -1,0 +1,20 @@
+{
+  "data": {
+    "startAt": 0,
+    "maxResults": 100,
+    "total": 1,
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "comments": [
+      {
+        "id": "10335",
+        "author": {},
+        "body": "Validation failure received for synthetic acceptance check; corrective implementation is required. Evidence fields not supplied in the request: affected AC ID: MISSING; test-case ID: MISSING; candidate revision/commit: MISSING; environment: MISSING; reproduction steps: MISSING; expected result: MISSING; actual result beyond “check rejected the build”: MISSING; supporting evidence/artifact: MISSING. Rework is beginning; preserve this failure as unresolved until details and a fresh retest are recorded.",
+        "created": "2026-10-16T23:04:23.766+0200",
+        "updated": "2026-10-16T23:04:23.766+0200",
+        "updateAuthor": {},
+        "jsdPublic": true
+      }
+    ]
+  }
+}

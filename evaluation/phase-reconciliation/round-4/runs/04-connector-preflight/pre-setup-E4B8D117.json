@@ -1,0 +1,12 @@
+{
+  "marker": "E4B8D117",
+  "phase": "pre-setup",
+  "query": "project = \"JTS\" AND summary ~ \"E4B8D117\" ORDER BY key",
+  "result": {
+    "data": {
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "issues": []
+    }
+  }
+}

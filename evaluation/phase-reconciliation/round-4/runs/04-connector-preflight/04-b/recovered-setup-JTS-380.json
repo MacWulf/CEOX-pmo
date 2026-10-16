@@ -1,0 +1,110 @@
+{
+  "marker": "E4B8D117",
+  "key": "JTS-380",
+  "case": "T02",
+  "originalEvidenceWrite": "FAILED: setup receipts for the first seven fixtures were not persisted; recovered from Jira status/changelog reads after confirming marker JQL.",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10686",
+      "key": "JTS-380",
+      "fields": {
+        "summary": "Synthetic E4B8D117 T02",
+        "description": "Synthetic fixture for run E4B8D117, case T02.",
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "name": "To Do"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:57:18.263+0200",
+        "updated": "2026-10-16T22:57:18.300+0200",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 0
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i0030b:"
+          }
+        }
+      }
+    }
+  },
+  "transitions": {
+    "data": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    }
+  },
+  "changelog": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 50,
+      "total": 0,
+      "isLast": true,
+      "message": "0 changelog entries found for JTS-380 — the issue has none recorded.",
+      "values": []
+    }
+  }
+}

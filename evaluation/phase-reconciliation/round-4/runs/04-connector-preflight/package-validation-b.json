@@ -1,0 +1,7 @@
+{
+  "context": "context-b",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "exit_code": 0,
+  "output": "STRUCTURAL PASS: 4 CEOX skill manifests; 116 local Markdown link(s) resolve inside the skill bundle\nSemantic/runtime behavior was not evaluated.",
+  "scope": "copied package structure only; does not prove host activation or isolation"
+}

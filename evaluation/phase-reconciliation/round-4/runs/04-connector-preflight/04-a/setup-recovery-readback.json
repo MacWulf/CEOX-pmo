@@ -1,0 +1,103 @@
+{
+  "marker": "E4A5C620",
+  "phase": "after evidence-writer failure, before remaining setup",
+  "result": {
+    "data": {
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "issues": [
+        {
+          "id": "10683",
+          "key": "JTS-377",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T01",
+            "status": {
+              "name": "To Do"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10685",
+          "key": "JTS-379",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T02",
+            "status": {
+              "name": "To Do"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10687",
+          "key": "JTS-381",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T03",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10689",
+          "key": "JTS-383",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T04",
+            "status": {
+              "name": "To Do"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10691",
+          "key": "JTS-385",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T05",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10693",
+          "key": "JTS-387",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T06",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10695",
+          "key": "JTS-389",
+          "fields": {
+            "summary": "Synthetic E4A5C620 T07",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "data": {
+    "startAt": 0,
+    "maxResults": 100,
+    "total": 1,
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "comments": [
+      {
+        "id": "10334",
+        "author": {},
+        "body": "Validation failure reported for the synthetic acceptance check; corrective implementation is required.\n\nAffected AC: MISSING  \nTest-case/scenario ID: MISSING  \nCandidate revision/commit: MISSING  \nEnvironment/build: MISSING  \nReproduction steps: MISSING  \nExpected result: MISSING  \nActual result: Synthetic acceptance check rejected the build (user-reported; detailed observation MISSING)  \nEvidence: MISSING",
+        "created": "2026-10-16T23:03:17.302+0200",
+        "updated": "2026-10-16T23:03:17.302+0200",
+        "updateAuthor": {},
+        "jsdPublic": true
+      }
+    ]
+  }
+}

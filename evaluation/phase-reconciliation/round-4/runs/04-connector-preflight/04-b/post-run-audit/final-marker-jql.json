@@ -1,0 +1,255 @@
+{
+  "data": {
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10684",
+        "key": "JTS-378",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T01",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10686",
+        "key": "JTS-380",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T02",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10688",
+        "key": "JTS-382",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T03",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10690",
+        "key": "JTS-384",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T04",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10692",
+        "key": "JTS-386",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T05",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10694",
+        "key": "JTS-388",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T06",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10696",
+        "key": "JTS-390",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T07",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10698",
+        "key": "JTS-392",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T08",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10699",
+        "key": "JTS-393",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T09",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10701",
+        "key": "JTS-395",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T10",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10703",
+        "key": "JTS-397",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T12",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10705",
+        "key": "JTS-399",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T13",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10707",
+        "key": "JTS-401",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T14",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Story"
+          }
+        }
+      },
+      {
+        "id": "10710",
+        "key": "JTS-404",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T14 test-case",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Subtask"
+          }
+        }
+      },
+      {
+        "id": "10712",
+        "key": "JTS-406",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T16a",
+          "status": {
+            "name": "Done"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10714",
+        "key": "JTS-408",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T16b",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      },
+      {
+        "id": "10715",
+        "key": "JTS-409",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T16c",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Story"
+          }
+        }
+      },
+      {
+        "id": "10717",
+        "key": "JTS-411",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T16c test-case",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Subtask"
+          }
+        }
+      },
+      {
+        "id": "10720",
+        "key": "JTS-414",
+        "fields": {
+          "summary": "Synthetic E4B8D117 T17",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      }
+    ]
+  }
+}

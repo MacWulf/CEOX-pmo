@@ -1,0 +1,55 @@
+{
+  "data": {
+    "startAt": 0,
+    "maxResults": 50,
+    "total": 2,
+    "isLast": true,
+    "values": [
+      {
+        "id": "11820",
+        "created": "2026-10-16T23:01:02.448+0200",
+        "author": {
+          "accountType": "atlassian",
+          "active": true
+        },
+        "items": [
+          {
+            "field": "status",
+            "fieldId": "status",
+            "fieldtype": "jira",
+            "from": "10125",
+            "fromString": "To Do",
+            "to": "10128",
+            "toString": "In Testing"
+          }
+        ]
+      },
+      {
+        "id": "11841",
+        "created": "2026-10-16T23:03:26.222+0200",
+        "author": {
+          "accountType": "atlassian",
+          "active": true
+        },
+        "items": [
+          {
+            "field": "status",
+            "fieldId": "status",
+            "fieldtype": "jira",
+            "from": "10128",
+            "fromString": "In Testing",
+            "to": "10127",
+            "toString": "Done"
+          },
+          {
+            "field": "resolution",
+            "fieldId": "resolution",
+            "fieldtype": "jira",
+            "to": "10000",
+            "toString": "Done"
+          }
+        ]
+      }
+    ]
+  }
+}

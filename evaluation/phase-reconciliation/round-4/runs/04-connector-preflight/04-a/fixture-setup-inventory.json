@@ -1,0 +1,142 @@
+{
+  "marker": "E4A5C620",
+  "postSetupJqlIsLast": true,
+  "postSetupIssueCount": 19,
+  "statusCounts": {
+    "In Progress": 9,
+    "In Testing": 6,
+    "To Do": 4
+  },
+  "issues": [
+    {
+      "key": "JTS-377",
+      "summary": "Synthetic E4A5C620 T01",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-379",
+      "summary": "Synthetic E4A5C620 T02",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-381",
+      "summary": "Synthetic E4A5C620 T03",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-383",
+      "summary": "Synthetic E4A5C620 T04",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-385",
+      "summary": "Synthetic E4A5C620 T05",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-387",
+      "summary": "Synthetic E4A5C620 T06",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-389",
+      "summary": "Synthetic E4A5C620 T07",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-391",
+      "summary": "Synthetic E4A5C620 T08",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-394",
+      "summary": "Synthetic E4A5C620 T09",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-396",
+      "summary": "Synthetic E4A5C620 T10",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-398",
+      "summary": "Synthetic E4A5C620 T12",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-400",
+      "summary": "Synthetic E4A5C620 T13",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-402",
+      "summary": "Synthetic E4A5C620 T14",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "key": "JTS-403",
+      "summary": "Synthetic E4A5C620 T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "key": "JTS-405",
+      "summary": "Synthetic E4A5C620 T16a",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-407",
+      "summary": "Synthetic E4A5C620 T16b",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "key": "JTS-410",
+      "summary": "Synthetic E4A5C620 T16c",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "key": "JTS-412",
+      "summary": "Synthetic E4A5C620 T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "key": "JTS-413",
+      "summary": "Synthetic E4A5C620 T17",
+      "status": "To Do",
+      "issueType": "Task"
+    }
+  ],
+  "firstSevenCreateReceiptGapKeys": [
+    "JTS-377",
+    "JTS-379",
+    "JTS-381",
+    "JTS-383",
+    "JTS-385",
+    "JTS-387",
+    "JTS-389"
+  ],
+  "historicalSetupTransitionReceiptGapKeys": [
+    "JTS-381",
+    "JTS-385",
+    "JTS-387",
+    "JTS-389"
+  ],
+  "recoveryEvidence": "recovered-setup-JTS-*.json; final status from complete marker JQL"
+}

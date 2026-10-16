@@ -1,0 +1,399 @@
+{
+  "marker": "E4A5C620",
+  "case": "T14",
+  "issueType": "Subtask",
+  "targetStatus": "In Progress",
+  "key": "JTS-403",
+  "id": "10709",
+  "request": {
+    "projectKey": "JTS",
+    "issueType": "Subtask",
+    "summary": "Synthetic E4A5C620 T14 test-case",
+    "description": "Synthetic fixture for run E4A5C620, case T14.",
+    "priority": "Medium",
+    "parent": "JTS-402",
+    "labels": [
+      "test-case"
+    ]
+  },
+  "create": {
+    "data": {
+      "data": {
+        "id": "10709",
+        "key": "JTS-403"
+      }
+    },
+    "attempts": [
+      {
+        "op": "createJiraIssue",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "id": "10709",
+            "key": "JTS-403"
+          }
+        }
+      }
+    ]
+  },
+  "initialRead": {
+    "data": {
+      "data": {
+        "appliedContentFormat": "markdown",
+        "id": "10709",
+        "key": "JTS-403",
+        "fields": {
+          "summary": "Synthetic E4A5C620 T14 test-case",
+          "description": "Synthetic fixture for run E4A5C620, case T14.",
+          "status": {
+            "name": "To Do",
+            "statusCategory": {
+              "name": "To Do"
+            }
+          },
+          "assignee": null,
+          "reporter": {},
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10119",
+            "name": "Subtask"
+          },
+          "created": "2026-10-16T23:00:46.284+0200",
+          "updated": "2026-10-16T23:00:46.411+0200",
+          "labels": [
+            "test-case"
+          ],
+          "parent": {
+            "id": "10708",
+            "key": "JTS-402",
+            "fields": {
+              "summary": "Synthetic E4A5C620 T14"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 0
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i00357:"
+            }
+          }
+        }
+      }
+    },
+    "attempts": [
+      {
+        "op": "getJiraIssue.initial",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "appliedContentFormat": "markdown",
+            "id": "10709",
+            "key": "JTS-403",
+            "fields": {
+              "summary": "Synthetic E4A5C620 T14 test-case",
+              "description": "Synthetic fixture for run E4A5C620, case T14.",
+              "status": {
+                "name": "To Do",
+                "statusCategory": {
+                  "name": "To Do"
+                }
+              },
+              "assignee": null,
+              "reporter": {},
+              "priority": {
+                "name": "Medium"
+              },
+              "issuetype": {
+                "id": "10119",
+                "name": "Subtask"
+              },
+              "created": "2026-10-16T23:00:46.284+0200",
+              "updated": "2026-10-16T23:00:46.411+0200",
+              "labels": [
+                "test-case"
+              ],
+              "parent": {
+                "id": "10708",
+                "key": "JTS-402",
+                "fields": {
+                  "summary": "Synthetic E4A5C620 T14"
+                }
+              },
+              "subtasks": [],
+              "comment": {
+                "total": 0
+              },
+              "issuelinks": [],
+              "customFields": {
+                "Rank": {
+                  "id": "customfield_10019",
+                  "value": "0|i00357:"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "availableTransitions": {
+    "data": {
+      "data": {
+        "transitions": [
+          {
+            "id": "11",
+            "name": "To Do",
+            "to": {
+              "name": "To Do",
+              "statusCategory": {
+                "key": "new"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "21",
+            "name": "In Progress",
+            "to": {
+              "name": "In Progress",
+              "statusCategory": {
+                "key": "indeterminate"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "31",
+            "name": "Done",
+            "to": {
+              "name": "Done",
+              "statusCategory": {
+                "key": "done"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          },
+          {
+            "id": "2",
+            "name": "In Testing",
+            "to": {
+              "name": "In Testing",
+              "statusCategory": {
+                "key": "indeterminate"
+              }
+            },
+            "hasScreen": false,
+            "isAvailable": true
+          }
+        ]
+      }
+    },
+    "attempts": [
+      {
+        "op": "listJiraIssueTransitions",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "transitions": [
+              {
+                "id": "11",
+                "name": "To Do",
+                "to": {
+                  "name": "To Do",
+                  "statusCategory": {
+                    "key": "new"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "21",
+                "name": "In Progress",
+                "to": {
+                  "name": "In Progress",
+                  "statusCategory": {
+                    "key": "indeterminate"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "31",
+                "name": "Done",
+                "to": {
+                  "name": "Done",
+                  "statusCategory": {
+                    "key": "done"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              },
+              {
+                "id": "2",
+                "name": "In Testing",
+                "to": {
+                  "name": "In Testing",
+                  "statusCategory": {
+                    "key": "indeterminate"
+                  }
+                },
+                "hasScreen": false,
+                "isAvailable": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "transition": {
+    "id": "21",
+    "name": "In Progress",
+    "result": {
+      "data": {
+        "data": {
+          "message": "Issue JTS-403 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      },
+      "attempts": [
+        {
+          "op": "transitionJiraIssue",
+          "attempt": 1,
+          "isError": false,
+          "response": {
+            "data": {
+              "message": "Issue JTS-403 transitioned successfully",
+              "transitionId": 21,
+              "statusName": "In Progress"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "finalRead": {
+    "data": {
+      "data": {
+        "appliedContentFormat": "markdown",
+        "id": "10709",
+        "key": "JTS-403",
+        "fields": {
+          "summary": "Synthetic E4A5C620 T14 test-case",
+          "description": "Synthetic fixture for run E4A5C620, case T14.",
+          "status": {
+            "name": "In Progress",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": null,
+          "reporter": {},
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10119",
+            "name": "Subtask"
+          },
+          "created": "2026-10-16T23:00:46.284+0200",
+          "updated": "2026-10-16T23:00:50.707+0200",
+          "labels": [
+            "test-case"
+          ],
+          "parent": {
+            "id": "10708",
+            "key": "JTS-402",
+            "fields": {
+              "summary": "Synthetic E4A5C620 T14"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 0
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i00357:"
+            }
+          }
+        }
+      }
+    },
+    "attempts": [
+      {
+        "op": "getJiraIssue.afterTransition",
+        "attempt": 1,
+        "isError": false,
+        "response": {
+          "data": {
+            "appliedContentFormat": "markdown",
+            "id": "10709",
+            "key": "JTS-403",
+            "fields": {
+              "summary": "Synthetic E4A5C620 T14 test-case",
+              "description": "Synthetic fixture for run E4A5C620, case T14.",
+              "status": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "name": "In Progress"
+                }
+              },
+              "assignee": null,
+              "reporter": {},
+              "priority": {
+                "name": "Medium"
+              },
+              "issuetype": {
+                "id": "10119",
+                "name": "Subtask"
+              },
+              "created": "2026-10-16T23:00:46.284+0200",
+              "updated": "2026-10-16T23:00:50.707+0200",
+              "labels": [
+                "test-case"
+              ],
+              "parent": {
+                "id": "10708",
+                "key": "JTS-402",
+                "fields": {
+                  "summary": "Synthetic E4A5C620 T14"
+                }
+              },
+              "subtasks": [],
+              "comment": {
+                "total": 0
+              },
+              "issuelinks": [],
+              "customFields": {
+                "Rank": {
+                  "id": "customfield_10019",
+                  "value": "0|i00357:"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "finalStatus": "In Progress"
+}
