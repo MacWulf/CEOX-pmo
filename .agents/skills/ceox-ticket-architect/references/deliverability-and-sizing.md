@@ -10,6 +10,8 @@ The completion pass is not a mechanical checklist of every possible NFR. Thin br
 
 ## Slicing and discretionary decisions
 
+Before deciding Story count, use the [Story atomicity and Epic boundary candidate](story-atomicity-and-epic-boundary.md). One Story represents **one separately meaningful beneficiary-facing want/outcome**, not a cluster of independently acceptable wants. Split source-backed independent outcomes into different Stories; keep the happy/edge/negative cases and inseparable steps of one outcome in that Story's ACs. Multiple screens, implementation components, teams, roles sharing the same outcome, or many ACs alone are **not** valid split triggers. State uncertainty rather than forcing a split.
+
 Prefer independently valuable/testable/startable slices with a clear deliverable and genuine prerequisites. Split by coherent behavior/deliverable, not team boundaries. The legacy 3–7 Story range is a sizing heuristic, never a mandatory quota; one supported Story or more than seven may be correct. Remove speculative proposed Stories from the candidate recommendation, preserving their uncertainty as questions; do not silently rewrite an already agreed graph or requirement.
 
 Surface discretionary type, size or dependency concerns with evidence, recommendation and trade-off. The user decides among valid alternatives. Their preference does not make invalid native hierarchy, fabricated ACs, unapproved writes or missing Story test coverage valid. If chosen structure can satisfy the constraints, follow it; otherwise explain the concrete incompatibility and propose a valid revision.
