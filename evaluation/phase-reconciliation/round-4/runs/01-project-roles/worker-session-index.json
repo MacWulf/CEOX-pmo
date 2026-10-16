@@ -19,7 +19,7 @@
       "selected_line_start_1based": 1,
       "selected_line_end_1based": 188,
       "selected_record_count": 165,
-      "sanitized_sha256": "24644cd5ff32493c624697b9bbc016bcd9166636bf5c90d10da7f3668d3466e7",
+      "sanitized_sha256": "c1de19732cc92c84fc2de2871d196c1e32d203a94a12715bcc1a14eb85517030",
       "inherited_agents_context_visible": true,
       "redactions_and_omissions": {
         "omitted_base_instructions": 1,
@@ -29,6 +29,7 @@
         "redacted_local_absolute_paths": 375,
         "redacted_bearer_values": 0,
         "redacted_api_secrets": 0,
+        "redacted_email_values": 34,
         "omitted_non_execution_records": 23,
         "omitted_system_or_developer_messages": 0
       }
@@ -58,6 +59,7 @@
         "redacted_local_absolute_paths": 13,
         "redacted_bearer_values": 0,
         "redacted_api_secrets": 0,
+        "redacted_email_values": 0,
         "omitted_non_execution_records": 6,
         "omitted_system_or_developer_messages": 0
       }
@@ -77,7 +79,7 @@
       "selected_line_start_1based": 1,
       "selected_line_end_1based": 417,
       "selected_record_count": 369,
-      "sanitized_sha256": "4db54325f36ecf06390bec74b153c39ca964bb1af0bbd30441a032fb71f7342c",
+      "sanitized_sha256": "712be8350c0c2a43e78eacac39c0eaa359f9b8328a53499ccd2df879a6540af7",
       "inherited_agents_context_visible": true,
       "redactions_and_omissions": {
         "omitted_base_instructions": 1,
@@ -87,6 +89,7 @@
         "redacted_local_absolute_paths": 404,
         "redacted_bearer_values": 0,
         "redacted_api_secrets": 0,
+        "redacted_email_values": 90,
         "omitted_non_execution_records": 48,
         "omitted_system_or_developer_messages": 0
       }
