@@ -164,7 +164,7 @@ def main() -> int:
 
     result = {
         "audit_kind": "read-only provenance audit; no behavior rerun",
-        "remote_head_snapshot_scope": "Captured after session-evidence commits on branches 00-06 and before the final audit publication on branch 07.",
+        "remote_head_snapshot_scope": "Captured after session-evidence commits on branches 00-06 and the initial audit publication on 07, before the final PMOS status-receipt publication on 07.",
         "common_start_sha": BASE,
         "octopus_merge_base_of_current_remote_heads": merge_base,
         "all_worker_inputs_identical": all(

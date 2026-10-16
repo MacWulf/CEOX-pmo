@@ -111,9 +111,9 @@
     },
     "07-combined": {
       "branch": "experiment/r4-07-combined",
-      "local_branch_sha": "fe0db2eb625cf56568b811a47c8e6892685a0ae1",
-      "local_tracking_ref_sha": "fe0db2eb625cf56568b811a47c8e6892685a0ae1",
-      "remote_ls_remote_sha": "fe0db2eb625cf56568b811a47c8e6892685a0ae1",
+      "local_branch_sha": "5c593a60f7071495ae64cf238a23ae987ba9b91e",
+      "local_tracking_ref_sha": "5c593a60f7071495ae64cf238a23ae987ba9b91e",
+      "remote_ls_remote_sha": "5c593a60f7071495ae64cf238a23ae987ba9b91e",
       "remote_head_matches_local_and_tracking_refs": true,
       "worker_archive_sha256_from_remote_blob": "9ad8bc948efb1904e7265ccbb833aec3c8551d062728addf76213cd911183fbb",
       "worker_archive_sha256_from_package_summary": "9ad8bc948efb1904e7265ccbb833aec3c8551d062728addf76213cd911183fbb",

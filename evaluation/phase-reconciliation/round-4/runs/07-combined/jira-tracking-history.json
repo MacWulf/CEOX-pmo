@@ -5,11 +5,11 @@
   "parent": "PMOS-2",
   "purpose": "PMOS tracks the experiment; JTS contains synthetic behavior fixtures only.",
   "current_readback": {
-    "status": "In Testing",
-    "updated": "2026-10-17T00:30:33.675+0200",
+    "status": "Done",
+    "updated": "2026-10-17T00:53:07.292+0200",
     "issue_type": "Task"
   },
-  "status_changelog_total": 5,
+  "status_changelog_total": 6,
   "transitions": [
     {
       "changelog_id": "11436",
@@ -45,7 +45,23 @@
       "from": "In Progress",
       "to": "In Testing",
       "assessment": "Lifecycle audit resumed; report, remaining evidence commits, and remote verification still pending at transition time."
+    },
+    {
+      "changelog_id": "12121",
+      "created": "2026-10-17T00:53:07.292+0200",
+      "from": "In Testing",
+      "to": "Done",
+      "assessment": "After final audit report, evidence publication, and remote branch SHA read-backs; correct completion phase."
     }
   ],
-  "audit_boundary": "No status transition was made in JTS during this closeout audit. PMOS-61 remains In Testing until final evidence publication and SHA readback are complete."
+  "audit_boundary": "No Jira status transition was made in JTS during this closeout. PMOS-61 was moved to Done by its available transition 3 only after final audit/evidence publication; fresh read-back confirmed Done and changelog 12121.",
+  "completion_transition": {
+    "transition_id": "3",
+    "transition_name": "Done",
+    "operation_response": "Issue PMOS-61 transitioned successfully",
+    "readback_source": "Atlassian getJiraIssue with expand=changelog",
+    "readback_status": "Done",
+    "readback_updated": "2026-10-17T00:53:07.292+0200",
+    "readback_changelog_id": "12121"
+  }
 }

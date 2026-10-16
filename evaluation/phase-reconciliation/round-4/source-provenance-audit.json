@@ -1,6 +1,6 @@
 {
   "audit_kind": "read-only provenance audit; no behavior rerun",
-  "remote_head_snapshot_scope": "Captured after session-evidence commits on branches 00-06 and before the final audit publication on branch 07.",
+  "remote_head_snapshot_scope": "Captured after session-evidence commits on branches 00-06 and the initial audit publication on 07, before the final PMOS status-receipt publication on 07.",
   "common_start_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
   "octopus_merge_base_of_current_remote_heads": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
   "all_worker_inputs_identical": true,
@@ -252,7 +252,7 @@
     },
     "experiment/r4-07-combined": {
       "original_variant_head": "1536337972285e8b1cd31d4171e3fd6942c0ba68",
-      "current_remote_head_at_audit": "fe0db2eb625cf56568b811a47c8e6892685a0ae1",
+      "current_remote_head_at_audit": "5c593a60f7071495ae64cf238a23ae987ba9b91e",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",

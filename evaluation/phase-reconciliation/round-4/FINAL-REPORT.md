@@ -34,7 +34,7 @@ T06's frozen oracle says unit/smoke checks during unfinished implementation rema
 
 ## Coordinator audit
 
-T17 A's missed JTS-1/10232 read came from conflicting coordinator instructions. PMOS/JTS role narrowing, wrong-adapter 404 handling, a wrong link ID on 12 reads, and a null/duplicate/empty transition index are coordinator/recovery issues, not skill defects. 429s are environment limits with retained recovery. T18 failed the isolation proof because inherited instructions were visible in all workers. PMOS-61 was prematurely closed at 00:14, reopened at 00:15, and returned to In Testing at 00:30; it is not to be closed until this publication is complete and SHA-verified. See `critical-audit.md`, `evidence-capture-errors.md`, and `runs/07-combined/jira-tracking-history.json`.
+T17 A's missed JTS-1/10232 read came from conflicting coordinator instructions. PMOS/JTS role narrowing, wrong-adapter 404 handling, a wrong link ID on 12 reads, and a null/duplicate/empty transition index are coordinator/recovery issues, not skill defects. 429s are environment limits with retained recovery. T18 failed the isolation proof because inherited instructions were visible in all workers. PMOS-61's 00:14 Done was premature; it was reopened at 00:15 and returned to In Testing at 00:30. After final report/evidence pushes and remote SHA verification, the real Done transition 3 completed at 00:53; issue read-back and changelog 12121 confirm Done. See `critical-audit.md`, `evidence-capture-errors.md`, and `runs/07-combined/jira-tracking-history.json`.
 
 ## Publication
 
