@@ -17,7 +17,7 @@ The only product-source baseline evaluated was branch `codex/story-atomicity-tel
 
 Two fresh independent `gpt-6-luna` agents (medium reasoning, `fork_turns=none`) received the same 18 cases and the same active CEOX sources. They saved ungraded raw answers before the separate fresh Luna reviewer received the oracle. The adversarial set is separate: 11 additional scenarios and a separate frozen key; another two fresh Luna agents and a separate reviewer used the same capture-before-score order. Raw outputs, reviews, and SHA-256 manifests are retained in [`runs/initial/`](runs/initial/) and [`runs/adversarial-initial/`](runs/adversarial-initial/).
 
-The agents read `AGENTS.md`; Architect `SKILL.md`, atomicity/Epic, deliverability, placement, and readiness references; Writer `SKILL.md` and `issue-contracts.md`; `docs/story-atomicity-candidate.md`; and `docs/decisions.md`. No evaluator read or changed the original expectation file before both original raw answers were saved. No agent used Jira to create or edit product/test issues.
+The agents read `AGENTS.md`; Architect `SKILL.md`, atomicity/Epic, deliverability, placement, and readiness references; Writer `SKILL.md` and `issue-contracts.md`; `docs/story-atomicity-candidate.md`; and `docs/decisions.md`. No evaluator read or changed the original expectation file before both original raw answers were saved. No evaluator used Jira during the initial model runs. A later, separately authorized JTS-only live structure/workflow probe created synthetic issues JTS-80 through JTS-87; details are in [`runs/jts-live-20261016.md`](runs/jts-live-20261016.md).
 
 ## Original 18 cases
 
@@ -84,9 +84,9 @@ The requested full retest after a candidate repair is **NOT RUN**: neither Luna 
 
 ## Scope, evidence limits, and next decision
 
-- Jira PMOS-59 was created under PMOS-2, read back, and transitioned to In Progress through the actual `listJiraIssueTransitions` result. This is the only Jira write; no Story fixture writes or other Jira edits were made. PMOS-59 remains In Progress pending the owner’s disposition.
+- Jira PMOS-59 was created under PMOS-2, read back, and transitioned to In Progress through the actual `listJiraIssueTransitions` result. That was the only Jira write during the original candidate-evaluation run. A later user instruction authorized isolated JTS test issues and one JTS Task phase transition; the user then explicitly confirmed permanent deletion of only JTS-80 through JTS-87 after seeing the irreversible-delete warning. All eight were removed, and Jira read-back found zero issues both by the run marker and by exact key. These separate JTS operations are documented in [`runs/jts-live-20261016.md`](runs/jts-live-20261016.md). PMOS-59 remains In Progress pending the owner’s disposition.
 - The applicable scope is PMOS-38 AC-1 and AC-3; their current revision ID is MISSING. PMOS-38 itself was not edited. The experimental overlay remains outside the accepted v0.2 contract.
-- No live Jira E2E, real-user test, Desktop source auto-load proof, production behavior, or general model reliability was tested. The synthetic case facts are not live Jira facts. Exact AC text and revision were absent in several case summaries and are reported as missing.
+- No product-behavior E2E, real-user test, Desktop source auto-load proof, production behavior, or general model reliability was tested. The later JTS probe exercised Jira issue creation/read-back, hierarchy, labels, and two workflow transitions only; it does not extend the model scores or establish product behavior. The synthetic model-case facts are not live Jira facts. Exact AC text and revision were absent in several case summaries and are reported as missing.
 - Only the named CEOX branch was used. `main` and the Teleprompter repository were read-only references; no merge or global configuration change occurred.
 - Reviewer tool receipt for ADV10 is deliberately retained with its qualification; no post-hoc oracle change or manufactured full PASS was made.
 
