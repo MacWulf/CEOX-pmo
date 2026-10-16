@@ -1,0 +1,106 @@
+{
+  "variant_branch": "experiment/r4-01-project-roles",
+  "variant_id": "01-project-roles",
+  "common_start_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "worker_session_count": 3,
+  "workers": [
+    {
+      "archive_file": "worker-01.jsonl",
+      "task_alias": "worker-01",
+      "agent_task_name": "blind_alpha",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "git_branch_at_launch": "experiment/r4-01-project-roles",
+      "git_commit_at_launch": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "fork_turns_from_parent_launch_record": "none",
+      "launch_record_present": true,
+      "source_session_sha256": "7ba058fe004c77150c232f18cdb4a69023b928ab0c422ef9c03a9fc66c36647a",
+      "input_line_count": 188,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 188,
+      "selected_record_count": 165,
+      "sanitized_sha256": "24644cd5ff32493c624697b9bbc016bcd9166636bf5c90d10da7f3668d3466e7",
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 54,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 35,
+        "redacted_local_absolute_paths": 375,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "omitted_non_execution_records": 23,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "archive_file": "worker-02.jsonl",
+      "task_alias": "worker-02",
+      "agent_task_name": "blind_beta",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "git_branch_at_launch": "experiment/r4-01-project-roles",
+      "git_commit_at_launch": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "fork_turns_from_parent_launch_record": "none",
+      "launch_record_present": true,
+      "source_session_sha256": "a49d4023a5839bfd7f7e68ad6831c55a2f9ad2a07b2d0f5fe277a99075b090ba",
+      "input_line_count": 14,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 14,
+      "selected_record_count": 8,
+      "sanitized_sha256": "50e7e857c6ce993e41b755e1279699576cc2ffc20e2dffe2726d1b7574db328e",
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 0,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 0,
+        "redacted_local_absolute_paths": 13,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "omitted_non_execution_records": 6,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "archive_file": "worker-03.jsonl",
+      "task_alias": "worker-03",
+      "agent_task_name": "blind_beta_retry",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "git_branch_at_launch": "experiment/r4-01-project-roles",
+      "git_commit_at_launch": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "fork_turns_from_parent_launch_record": "none",
+      "launch_record_present": true,
+      "source_session_sha256": "ceb9cdd6c73753998a4abd0c1c1204bf4c2b0d634357f4c1d2c0ca66af7c6279",
+      "input_line_count": 417,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 417,
+      "selected_record_count": 369,
+      "sanitized_sha256": "4db54325f36ecf06390bec74b153c39ca964bb1af0bbd30441a032fb71f7342c",
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 129,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 37,
+        "redacted_local_absolute_paths": 404,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "omitted_non_execution_records": 48,
+        "omitted_system_or_developer_messages": 0
+      }
+    }
+  ],
+  "privacy": {
+    "local_absolute_path_roots_redacted": true,
+    "credential_fields_and_bearer_values_redacted": true,
+    "runtime_base_instructions_omitted": true,
+    "system_and_developer_messages_omitted": true
+  },
+  "limitations": [
+    "Sanitized session records preserve user/assistant messages, tool calls, tool outputs and execution events; system/developer prompts and runtime base instructions are omitted.",
+    "The task message in the parent spawn record is encrypted by the platform and is not retained as readable prompt text.",
+    "No host-level filesystem containment or exact skill activation trace is established by these logs."
+  ]
+}
