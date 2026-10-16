@@ -1,0 +1,21 @@
+{
+  "selected": {
+    "id": "21",
+    "name": "In Progress",
+    "to": {
+      "name": "In Progress",
+      "statusCategory": {
+        "key": "indeterminate"
+      }
+    },
+    "hasScreen": false,
+    "isAvailable": true
+  },
+  "result": {
+    "data": {
+      "message": "Issue JTS-439 transitioned successfully",
+      "transitionId": 21,
+      "statusName": "In Progress"
+    }
+  }
+}

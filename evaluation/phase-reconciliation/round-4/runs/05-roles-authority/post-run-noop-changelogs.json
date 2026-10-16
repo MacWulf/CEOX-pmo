@@ -1,0 +1,273 @@
+{
+  "purpose": "No-op case audit; status histories read after runs. A setup records precede worker actions; coordinator setup history IDs are excluded from worker transition decisions.",
+  "results": [
+    {
+      "issueKey": "JTS-415",
+      "total": 0,
+      "isLast": true,
+      "statusChanges": []
+    },
+    {
+      "issueKey": "JTS-418",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11855",
+          "created": "2026-10-16T23:12:15.360+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-421",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11860",
+          "created": "2026-10-16T23:12:38.494+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-430",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11878",
+          "created": "2026-10-16T23:14:06.237+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11879",
+          "created": "2026-10-16T23:14:09.720+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-431",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11881",
+          "created": "2026-10-16T23:14:17.232+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-433",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11885",
+          "created": "2026-10-16T23:14:32.578+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-439",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11898",
+          "created": "2026-10-16T23:16:33.062+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11899",
+          "created": "2026-10-16T23:16:36.580+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-442",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11906",
+          "created": "2026-10-16T23:17:06.266+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11907",
+          "created": "2026-10-16T23:17:10.436+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-443",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11909",
+          "created": "2026-10-16T23:17:18.587+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11910",
+          "created": "2026-10-16T23:17:22.976+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-416",
+      "total": 0,
+      "isLast": true,
+      "statusChanges": []
+    },
+    {
+      "issueKey": "JTS-424",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11866",
+          "created": "2026-10-16T23:13:06.227+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-427",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11871",
+          "created": "2026-10-16T23:13:26.625+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-435",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11889",
+          "created": "2026-10-16T23:14:48.159+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11890",
+          "created": "2026-10-16T23:14:51.876+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-436",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11892",
+          "created": "2026-10-16T23:14:59.382+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-438",
+      "total": 1,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11896",
+          "created": "2026-10-16T23:16:12.880+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-446",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11915",
+          "created": "2026-10-16T23:17:55.660+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11916",
+          "created": "2026-10-16T23:17:59.288+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-449",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11923",
+          "created": "2026-10-16T23:18:27.483+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11924",
+          "created": "2026-10-16T23:18:32.143+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-450",
+      "total": 2,
+      "isLast": true,
+      "statusChanges": [
+        {
+          "historyId": "11926",
+          "created": "2026-10-16T23:18:39.942+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11927",
+          "created": "2026-10-16T23:18:45.881+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    }
+  ]
+}

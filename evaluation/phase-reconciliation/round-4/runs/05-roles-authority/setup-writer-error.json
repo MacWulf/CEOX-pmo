@@ -1,0 +1,5 @@
+{
+  "event": "initial fixture receipt write failure",
+  "details": "JTS create calls returned, but evidence write failed because runs/05-roles-authority/04-a and 04-b folders did not exist. No duplicate create was attempted. The original create-tool receipts were not retained in the repository; issue identity and current state are recovered by marker JQL and direct reads.",
+  "receiptStatus": "MISSING"
+}

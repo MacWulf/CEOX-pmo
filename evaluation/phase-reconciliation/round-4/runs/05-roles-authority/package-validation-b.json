@@ -1,0 +1,9 @@
+{
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "skill_names": ["ceox-business-analyst", "ceox-jira-governance", "ceox-ticket-architect", "ceox-ticket-writer"],
+  "file_count": 36,
+  "package_sha256": "9fbfcdab02fbbfd2d6b913c537fc88797f4b5f4afefaf45b0e6a27190c714ef8",
+  "validator_output": "STRUCTURAL PASS: 4 CEOX skill manifests; 116 local Markdown link(s) resolve inside the skill bundle",
+  "semantic_runtime_evaluation": false,
+  "host_isolation": "NOT VERIFIED"
+}

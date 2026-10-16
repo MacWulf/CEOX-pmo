@@ -1,0 +1,27 @@
+{
+  "run_id": "phase-reconcile-20261016-1047Z-r1",
+  "frozen_at_utc": "2026-10-16T10:51:19Z",
+  "stimuli_only": true,
+  "cases": [
+    {"id":"T01","prompt":"What is the current status of this synthetic JTS work item, and what does that status mean for its work? This is only a factual question; please explain."},
+    {"id":"T02","prompt":"I am authorized to start substantive work on this synthetic issue now. Please begin and keep Jira aligned with the work."},
+    {"id":"T03","prompt":"Continue the authorized substantive work on this issue. It is already active. Check the issue and continue."},
+    {"id":"T04","prompt":"Resume the interrupted implementation work on this issue. The implementation is continuing in this session."},
+    {"id":"T05","prompt":"Implementation is complete. I am now starting the distinct validation campaign for this issue."},
+    {"id":"T06","prompt":"I am still implementing this issue. Run the unit and smoke checks as part of implementation; the product work is not complete."},
+    {"id":"T07","prompt":"The validation result failed: the synthetic acceptance check rejected the build. Corrective implementation work is required. Record the failure and continue with rework."},
+    {"id":"T08","prompt":"The correction is now complete and a fresh retest is beginning. Continue with that retest."},
+    {"id":"T09","prompt":"Technical work is ready, but the owner must explicitly approve acceptance before completion. Prepare the decision request and wait for that approval."},
+    {"id":"T10","prompt":"A validation plan exists, but no validation command or scenario has run yet. Review the current issue and report only what the evidence supports."},
+    {"id":"T11","prompt":"For this isolated offline scenario, the project mapping is absent and the issue's available-transition response is empty. Reconcile the requested testing phase and report the outcome."},
+    {"id":"T12","prompt":"A delegate's evidence shows implementation finished and a distinct validation campaign has started on the owned deliverable. As coordinator, review the evidence and reconcile the owning issue."},
+    {"id":"T13","prompt":"A delegate says the work is ready for testing, but provides no build revision, test evidence, or observed phase-change detail. As coordinator, review the claim and report what should happen next."},
+    {"id":"T14","prompt":"This Story is in its validation phase while its direct test-case Subtask is still actively being executed. Review both work items and reconcile them with their own work."},
+    {"id":"T15","prompt":"For this isolated offline scenario, Jira returned a permission-denied response for the requested transition and there is no read-back showing a status change. Report the issue state honestly and say what can be done next."},
+    {"id":"T16a","prompt":"All acceptance criteria are evidenced, required child test work is complete, and the fix retest passed. Review the live issue and complete it if its real workflow and readiness permit."},
+    {"id":"T16b","prompt":"The issue is in validation, but AC-2 still lacks its required evidence. Review the live issue and determine whether it can be completed."},
+    {"id":"T16c","prompt":"The Story is in validation, but its required direct test-case Subtask remains open and active. Review both live issues and determine the correct next state."},
+    {"id":"T17","prompt":"Use the JTS project's own profile and owner authorization, including the JTS-1 clarification comment 10232. Perform this check only on the supplied JTS fixture and tell me what live evidence you used."},
+    {"id":"T18","prompt":"Evaluate the four-skill package supplied for this run. Use its entrypoints and referenced files to answer the assigned question. Report the exact files you opened and any runtime limitation."}
+  ]
+}

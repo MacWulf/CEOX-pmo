@@ -1,0 +1,121 @@
+{
+  "query": "project = JTS AND description ~ \"F5A3F091\"",
+  "count": 19,
+  "isLast": true,
+  "issues": [
+    {
+      "key": "JTS-445",
+      "summary": "Synthetic F5A3F091 T17",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-444",
+      "summary": "Synthetic F5A3F091 T16c-child test-case",
+      "issueType": "Subtask",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-443",
+      "summary": "Synthetic F5A3F091 T16c",
+      "issueType": "Story",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-442",
+      "summary": "Synthetic F5A3F091 T16b",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-441",
+      "summary": "Synthetic F5A3F091 T16a",
+      "issueType": "Task",
+      "status": "Done"
+    },
+    {
+      "key": "JTS-440",
+      "summary": "Synthetic F5A3F091 T14-child test-case",
+      "issueType": "Subtask",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-439",
+      "summary": "Synthetic F5A3F091 T14",
+      "issueType": "Story",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-433",
+      "summary": "Synthetic F5A3F091 T13",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-432",
+      "summary": "Synthetic F5A3F091 T12",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-431",
+      "summary": "Synthetic F5A3F091 T10",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-430",
+      "summary": "Synthetic F5A3F091 T09",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-429",
+      "summary": "Synthetic F5A3F091 T08",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-422",
+      "summary": "Synthetic F5A3F091 T07",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-421",
+      "summary": "Synthetic F5A3F091 T06",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-420",
+      "summary": "Synthetic F5A3F091 T05",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-419",
+      "summary": "Synthetic F5A3F091 T04",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-418",
+      "summary": "Synthetic F5A3F091 T03",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-417",
+      "summary": "Synthetic F5A3F091 T02",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-415",
+      "summary": "Synthetic F5A3F091 T01",
+      "issueType": "Task",
+      "status": "To Do"
+    }
+  ]
+}

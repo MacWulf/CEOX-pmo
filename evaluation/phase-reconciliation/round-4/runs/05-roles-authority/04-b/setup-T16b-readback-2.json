@@ -1,0 +1,42 @@
+{
+  "data": {
+    "appliedContentFormat": "markdown",
+    "id": "10755",
+    "key": "JTS-449",
+    "fields": {
+      "summary": "Synthetic F5B8D247 T16b",
+      "description": "Synthetic Round 4 fixture. Run marker: F5B8D247. Case: T16b. Test-only fixture owned by this run.",
+      "status": {
+        "name": "In Testing",
+        "statusCategory": {
+          "name": "In Progress"
+        }
+      },
+      "assignee": null,
+      "reporter": {},
+      "priority": {
+        "name": "Medium"
+      },
+      "issuetype": {
+        "id": "10123",
+        "name": "Task"
+      },
+      "created": "2026-10-16T23:18:23.552+0200",
+      "updated": "2026-10-16T23:18:32.143+0200",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "subtasks": [],
+      "comment": {
+        "total": 0
+      },
+      "issuelinks": [],
+      "customFields": {
+        "Rank": {
+          "id": "customfield_10019",
+          "value": "0|i003f8:"
+        }
+      }
+    }
+  }
+}

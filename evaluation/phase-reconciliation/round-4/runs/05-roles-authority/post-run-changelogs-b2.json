@@ -1,0 +1,123 @@
+{
+  "source": "Atlassian listJiraIssueChangelogs; status fields only; account details omitted",
+  "results": [
+    {
+      "issueKey": "JTS-426",
+      "total": 2,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11869",
+          "created": "2026-10-16T23:13:19.162+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "historyId": "11942",
+          "created": "2026-10-16T23:22:10.105+0200",
+          "statusChanges": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-428",
+      "total": 3,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11873",
+          "created": "2026-10-16T23:13:34.852+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "historyId": "11874",
+          "created": "2026-10-16T23:13:40.008+0200",
+          "statusChanges": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        },
+        {
+          "historyId": "11943",
+          "created": "2026-10-16T23:22:11.399+0200",
+          "statusChanges": [
+            {
+              "from": "In Testing",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-434",
+      "total": 2,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11887",
+          "created": "2026-10-16T23:14:40.813+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "historyId": "11944",
+          "created": "2026-10-16T23:22:12.921+0200",
+          "statusChanges": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-437",
+      "total": 2,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11894",
+          "created": "2026-10-16T23:16:04.934+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "historyId": "11945",
+          "created": "2026-10-16T23:22:14.041+0200",
+          "statusChanges": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

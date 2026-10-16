@@ -1,0 +1,19 @@
+{
+  "data": {
+    "appliedContentFormat": "markdown",
+    "id": "10530",
+    "key": "PMOS-61",
+    "fields": {
+      "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+      "description": "## Purpose and source\n\nUser-requested Round 4 blind coordinator-prompt experiment for the CEOX PMO portable lifecycle phase reconciliation capability. Source: current user request and the frozen T01–T18 inputs in the repository. PMOS is the work tracker; JTS is the live synthetic test sandbox.\n\n## Deliverable and boundaries\n\nRun eight preregistered branches: `experiment/r4-00-control`, `experiment/r4-01-project-roles`, `experiment/r4-02-requirement-authority`, `experiment/r4-03-phase-oracle`, `experiment/r4-04-connector-preflight`, `experiment/r4-05-roles-authority`, `experiment/r4-06-roles-authority-phase`, and `experiment/r4-07-combined`. Each begins from the recorded remote SHA. Keep the four CEOX skills unchanged; vary only the coordinator prompt by the preregistered hypothesis. Use the same frozen T01–T18 prompts, fixtures and scoring. Run two fresh blind gpt-6-luna workers per branch plus independent review. Worker packages must contain only the four CEOX skill entrypoints and their referenced files; root AGENTS.md is not a behavioral source. If host-level isolation cannot be evidenced, record NOT VERIFIED.\n\nAll live Jira fixtures, transitions and read-backs belong only to JTS, using its own meta issue and owner authorization. PMOS remains the tracker. Do not modify another Jira project, global settings, accepted company policy, root AGENTS.md or main. Do not merge. Preserve every initial failure, repair, retest, raw worker result and review finding. Keep candidate rules experimental.\n\n## Checkable completion\n\n* Eight branch-specific evidence packages, with preregistered prompt variants, common input/scoring hashes, fixture keys, actual Jira transitions/read-backs/changelogs, raw blinded results, reviewer results, and all failures/retests retained.\n* Detailed baseline/candidate comparison for T01–T18; actual results distinguish PASS, FAIL, NOT RUN and NOT VERIFIED. No unexecuted or unverified case is PASS.\n* Candidate skill files remain unchanged; diff and repository structural verification recorded.\n* Each branch has an evidence commit pushed; remote SHA is read back and matches local SHA. Final report on r4-07-combined includes the seven preceding branch SHAs and acceptability recommendation.\n* No merge, main change, Jira policy activation, or write outside JTS fixtures and this PMOS tracking issue.\n\n",
+      "status": {
+        "name": "In Testing"
+      },
+      "assignee": null,
+      "priority": {
+        "name": "Medium"
+      },
+      "updated": "2026-10-16T21:49:16.758+0200"
+    }
+  }
+}

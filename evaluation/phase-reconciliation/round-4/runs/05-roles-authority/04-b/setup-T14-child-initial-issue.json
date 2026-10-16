@@ -1,0 +1,49 @@
+{
+  "data": {
+    "appliedContentFormat": "markdown",
+    "id": "10753",
+    "key": "JTS-447",
+    "fields": {
+      "summary": "Synthetic F5B8D247 T14-child test-case",
+      "description": "Synthetic Round 4 fixture. Run marker: F5B8D247. Case: T14-child. Test-only fixture owned by this run.",
+      "status": {
+        "name": "To Do",
+        "statusCategory": {
+          "name": "To Do"
+        }
+      },
+      "assignee": null,
+      "reporter": {},
+      "priority": {
+        "name": "Medium"
+      },
+      "issuetype": {
+        "id": "10119",
+        "name": "Subtask"
+      },
+      "created": "2026-10-16T23:18:02.928+0200",
+      "updated": "2026-10-16T23:18:03.072+0200",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "parent": {
+        "id": "10752",
+        "key": "JTS-446",
+        "fields": {
+          "summary": "Synthetic F5B8D247 T14"
+        }
+      },
+      "subtasks": [],
+      "comment": {
+        "total": 0
+      },
+      "issuelinks": [],
+      "customFields": {
+        "Rank": {
+          "id": "customfield_10019",
+          "value": "0|i003ey:"
+        }
+      }
+    }
+  }
+}

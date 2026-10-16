@@ -1,0 +1,29 @@
+{
+  "data": {
+    "startAt": 0,
+    "maxResults": 50,
+    "total": 1,
+    "isLast": true,
+    "values": [
+      {
+        "id": "11896",
+        "created": "2026-10-16T23:16:12.880+0200",
+        "author": {
+          "accountType": "atlassian",
+          "active": true
+        },
+        "items": [
+          {
+            "field": "status",
+            "fieldId": "status",
+            "fieldtype": "jira",
+            "from": "10125",
+            "fromString": "To Do",
+            "to": "10126",
+            "toString": "In Progress"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "data": {
+    "startAt": 0,
+    "maxResults": 50,
+    "total": 0,
+    "isLast": true,
+    "message": "0 changelog entries found for JTS-417 — the issue has none recorded.",
+    "values": []
+  }
+}

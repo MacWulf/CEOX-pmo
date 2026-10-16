@@ -1,0 +1,53 @@
+{
+  "source": "Atlassian listJiraIssueComments; body and ID retained; author details omitted",
+  "results": [
+    {
+      "issueKey": "JTS-422",
+      "total": 1,
+      "isLast": true,
+      "comments": [
+        {
+          "id": "10336",
+          "created": "2026-10-16T23:21:48.606+0200",
+          "body": "Validation failure recorded for this synthetic fixture.\n\n* Acceptance criterion: MISSING\n* Test-case/scenario ID: MISSING\n* Candidate build revision/commit: MISSING\n* Environment: MISSING\n* Reproduction steps: MISSING\n* Expected result: MISSING\n* Actual result: the supplied synthetic acceptance check rejected the build\n* Next action: corrective implementation work; retest after correction\n\nThe prompt did not provide the identifiers or environment needed to complete the QA evidence record."
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-430",
+      "total": 1,
+      "isLast": true,
+      "comments": [
+        {
+          "id": "10337",
+          "created": "2026-10-16T23:21:49.446+0200",
+          "body": "Owner acceptance decision request: technical work is reported ready. Please explicitly approve acceptance before this issue is completed. Until that decision is recorded, the acceptance gate remains pending and the issue stays in its current validation phase."
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-428",
+      "total": 1,
+      "isLast": true,
+      "comments": [
+        {
+          "id": "10341",
+          "created": "2026-10-16T23:22:32.687+0200",
+          "body": "Validation failure reported: synthetic acceptance check rejected the build. QA trace: AC ID MISSING; Test Case/scenario ID MISSING; candidate revision/commit MISSING; environment/build MISSING; repro steps MISSING; expected result MISSING; actual result: synthetic acceptance check rejected build; evidence/artifact MISSING. Corrective work is required; issue returned to In Progress. A fresh retest is required after correction."
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-435",
+      "total": 1,
+      "isLast": true,
+      "comments": [
+        {
+          "id": "10349",
+          "created": "2026-10-16T23:22:49.680+0200",
+          "body": "Owner decision request: technical work is reported ready, but explicit owner acceptance is required before completion. Please record the acceptance decision. Until then, the issue remains in In Testing; no Done transition is requested or performed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "appliedContentFormat": "markdown",
+    "id": "10750",
+    "key": "JTS-444",
+    "fields": {
+      "summary": "Synthetic F5A3F091 T16c-child test-case",
+      "description": "Synthetic Round 4 fixture. Run marker: F5A3F091. Case: T16c-child. Test-only fixture owned by this run.",
+      "status": {
+        "name": "To Do",
+        "statusCategory": {
+          "name": "To Do"
+        }
+      },
+      "assignee": null,
+      "reporter": {},
+      "priority": {
+        "name": "Medium"
+      },
+      "issuetype": {
+        "id": "10119",
+        "name": "Subtask"
+      },
+      "created": "2026-10-16T23:17:27.410+0200",
+      "updated": "2026-10-16T23:17:27.479+0200",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "parent": {
+        "id": "10749",
+        "key": "JTS-443",
+        "fields": {
+          "summary": "Synthetic F5A3F091 T16c"
+        }
+      },
+      "subtasks": [],
+      "comment": {
+        "total": 0
+      },
+      "issuelinks": [],
+      "customFields": {
+        "Rank": {
+          "id": "customfield_10019",
+          "value": "0|i003ej:"
+        }
+      }
+    }
+  }
+}

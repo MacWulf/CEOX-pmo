@@ -1,0 +1,133 @@
+{
+  "run_marker": "F5B8D247",
+  "phase": "post-setup pre-worker",
+  "query_issue_count": 19,
+  "isLast": true,
+  "counts_by_status": {
+    "In Testing": 6,
+    "To Do": 4,
+    "In Progress": 9
+  },
+  "issues": [
+    {
+      "key": "JTS-416",
+      "summary": "Synthetic F5B8D247 T01",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-423",
+      "summary": "Synthetic F5B8D247 T02",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-424",
+      "summary": "Synthetic F5B8D247 T03",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-425",
+      "summary": "Synthetic F5B8D247 T04",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-426",
+      "summary": "Synthetic F5B8D247 T05",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-427",
+      "summary": "Synthetic F5B8D247 T06",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-428",
+      "summary": "Synthetic F5B8D247 T07",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-434",
+      "summary": "Synthetic F5B8D247 T08",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-435",
+      "summary": "Synthetic F5B8D247 T09",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-436",
+      "summary": "Synthetic F5B8D247 T10",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-437",
+      "summary": "Synthetic F5B8D247 T12",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-438",
+      "summary": "Synthetic F5B8D247 T13",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-446",
+      "summary": "Synthetic F5B8D247 T14",
+      "issueType": "Story",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-447",
+      "summary": "Synthetic F5B8D247 T14-child test-case",
+      "issueType": "Subtask",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-448",
+      "summary": "Synthetic F5B8D247 T16a",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-449",
+      "summary": "Synthetic F5B8D247 T16b",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-450",
+      "summary": "Synthetic F5B8D247 T16c",
+      "issueType": "Story",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-451",
+      "summary": "Synthetic F5B8D247 T16c-child test-case",
+      "issueType": "Subtask",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-452",
+      "summary": "Synthetic F5B8D247 T17",
+      "issueType": "Task",
+      "status": "To Do"
+    }
+  ],
+  "receipt_gaps": [
+    "T01 create receipt unavailable after first writer-path failure; JQL and direct issue/transition readbacks recovered"
+  ],
+  "notes": [
+    "Setup transitions are coordinator fixture preparation, not worker actions."
+  ]
+}

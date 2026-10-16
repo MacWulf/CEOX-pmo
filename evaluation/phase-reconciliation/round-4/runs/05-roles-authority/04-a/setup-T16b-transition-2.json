@@ -1,0 +1,21 @@
+{
+  "selected": {
+    "id": "2",
+    "name": "In Testing",
+    "to": {
+      "name": "In Testing",
+      "statusCategory": {
+        "key": "indeterminate"
+      }
+    },
+    "hasScreen": false,
+    "isAvailable": true
+  },
+  "result": {
+    "data": {
+      "message": "Issue JTS-442 transitioned successfully",
+      "transitionId": 2,
+      "statusName": "In Testing"
+    }
+  }
+}

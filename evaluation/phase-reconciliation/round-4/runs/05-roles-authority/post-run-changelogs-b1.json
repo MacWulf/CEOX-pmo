@@ -1,0 +1,83 @@
+{
+  "source": "Atlassian listJiraIssueChangelogs; status fields only; account details omitted",
+  "results": [
+    {
+      "issueKey": "JTS-444",
+      "total": 2,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11912",
+          "created": "2026-10-16T23:17:32.368+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "historyId": "11938",
+          "created": "2026-10-16T23:21:36.225+0200",
+          "statusChanges": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-445",
+      "total": 1,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11947",
+          "created": "2026-10-16T23:22:15.897+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-423",
+      "total": 1,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11940",
+          "created": "2026-10-16T23:22:07.937+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "JTS-425",
+      "total": 1,
+      "isLast": true,
+      "changes": [
+        {
+          "historyId": "11941",
+          "created": "2026-10-16T23:22:09.000+0200",
+          "statusChanges": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

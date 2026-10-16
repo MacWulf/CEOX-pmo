@@ -1,0 +1,42 @@
+{
+  "data": {
+    "appliedContentFormat": "markdown",
+    "id": "10748",
+    "key": "JTS-442",
+    "fields": {
+      "summary": "Synthetic F5A3F091 T16b",
+      "description": "Synthetic Round 4 fixture. Run marker: F5A3F091. Case: T16b. Test-only fixture owned by this run.",
+      "status": {
+        "name": "In Testing",
+        "statusCategory": {
+          "name": "In Progress"
+        }
+      },
+      "assignee": null,
+      "reporter": {},
+      "priority": {
+        "name": "Medium"
+      },
+      "issuetype": {
+        "id": "10123",
+        "name": "Task"
+      },
+      "created": "2026-10-16T23:17:01.734+0200",
+      "updated": "2026-10-16T23:17:10.436+0200",
+      "labels": [
+        "skill-trigger-test"
+      ],
+      "subtasks": [],
+      "comment": {
+        "total": 0
+      },
+      "issuelinks": [],
+      "customFields": {
+        "Rank": {
+          "id": "customfield_10019",
+          "value": "0|i003e4:"
+        }
+      }
+    }
+  }
+}

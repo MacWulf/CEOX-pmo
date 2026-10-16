@@ -1,0 +1,21 @@
+{
+  "data": {
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10722",
+        "key": "JTS-416",
+        "fields": {
+          "summary": "Synthetic F5B8D247 T01",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          }
+        }
+      }
+    ]
+  }
+}
