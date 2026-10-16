@@ -6,6 +6,8 @@
 
 **Best observed evidence package:** 07 combined. **Best validated behavioral combination:** none. One pair per branch, run-level differences, missing receipts, T17 instruction conflict, source-isolation failure, and frozen baseline mismatch prevent causal ranking. No skill-source change is justified. The minimum useful follow-up is a coordinator-prompt clarification about PMOS/JTS roles, required JTS profile reads, phase/readiness, and operation receipts.
 
+The final publication audit read back all eight remote branch tips and verified each worker archive/index blob SHA-256 against the deterministic package summary. All eight checks pass; `branch-publication-audit.json` preserves the per-branch refs and digests. Branch 00–06 tips below are the corrected binary-evidence commits. Branch 07's final publication tip is verified after its final status-receipt commit and reported in the delivery response.
+
 No run meets the frozen strict PASS rule because exact runtime source activation/isolation is unverified. The earlier reviewer’s behavior-only PASS labels for T01–T16c remain provisional; its evidence-sufficiency ratings were NOT VERIFIED.
 
 ## Cross-variant result
@@ -40,13 +42,13 @@ All raw worker reports and Jira receipts remain in each branch's `runs/` tree. S
 
 | Branch | Verified remote SHA |
 |---|---|
-| 00 control | `7c3a870355a9bd3e258c0e1615557a039491dd7f` |
-| 01 project roles | `bb46f4a3adf5041338e3019c54e622539d43bf77` |
-| 02 requirement authority | `955594517e19e29e503c28f2fee179d32892effd` |
-| 03 phase oracle | `dc141386384c5e5a9f0832849b26919f7aafb3b8` |
-| 04 connector preflight | `7f6165b346bfeb8359096982a29fb6a50b243021` |
-| 05 roles + authority | `a16525d75d81906f341b4d23cb97a8bf442f4a7c` |
-| 06 roles + authority + phase | `aed278e0e364a0434569ef66816098e5e0347d8c` |
+| 00 control | `eec013a555ebba20439511d8548a416f1d494af8` |
+| 01 project roles | `6655bb9bc082e54248226f3d5966c3f52a4acc5a` |
+| 02 requirement authority | `2a451bd8b8046abe8639ff5c3643d1ea9c4ba9d2` |
+| 03 phase oracle | `7adda1927ea6da354e62e89de120a5fa3fbef6c4` |
+| 04 connector preflight | `9ad5262bce010255b8a243cbc74e1c2282429fdf` |
+| 05 roles + authority | `8b5bf3c366954279b2beac4989b43f06f975eb50` |
+| 06 roles + authority + phase | `b6f70f3f0de5b637acb8fa2a78468c192a5e4674` |
 | 07 combined | Verified final SHA is reported in the delivery response after publication. |
 
 No merge or main update was made.

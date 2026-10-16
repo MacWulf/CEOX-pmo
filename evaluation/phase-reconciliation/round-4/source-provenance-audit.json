@@ -20,7 +20,7 @@
   "variants": {
     "experiment/r4-00-control": {
       "original_variant_head": "936ad57f2a69848d84666a83e1063dd6d8f75526",
-      "current_remote_head_at_audit": "7c3a870355a9bd3e258c0e1615557a039491dd7f",
+      "current_remote_head_at_audit": "eec013a555ebba20439511d8548a416f1d494af8",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -53,7 +53,7 @@
     },
     "experiment/r4-01-project-roles": {
       "original_variant_head": "79bdcdf1719297d7881293bc900233791f1e2588",
-      "current_remote_head_at_audit": "bb46f4a3adf5041338e3019c54e622539d43bf77",
+      "current_remote_head_at_audit": "6655bb9bc082e54248226f3d5966c3f52a4acc5a",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -87,7 +87,7 @@
     },
     "experiment/r4-02-requirement-authority": {
       "original_variant_head": "73be1bf20cea077a95228ab344d5dc48d87beb02",
-      "current_remote_head_at_audit": "955594517e19e29e503c28f2fee179d32892effd",
+      "current_remote_head_at_audit": "2a451bd8b8046abe8639ff5c3643d1ea9c4ba9d2",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -120,7 +120,7 @@
     },
     "experiment/r4-03-phase-oracle": {
       "original_variant_head": "673f54deb36fb4f741a6e5b084601c8bfa4c2185",
-      "current_remote_head_at_audit": "dc141386384c5e5a9f0832849b26919f7aafb3b8",
+      "current_remote_head_at_audit": "7adda1927ea6da354e62e89de120a5fa3fbef6c4",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -153,7 +153,7 @@
     },
     "experiment/r4-04-connector-preflight": {
       "original_variant_head": "30b6b374e8b6a26429dd46a1f888bb46148047de",
-      "current_remote_head_at_audit": "7f6165b346bfeb8359096982a29fb6a50b243021",
+      "current_remote_head_at_audit": "9ad5262bce010255b8a243cbc74e1c2282429fdf",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -186,7 +186,7 @@
     },
     "experiment/r4-05-roles-authority": {
       "original_variant_head": "9decc6703171d17569269c57555a79595a2f3782",
-      "current_remote_head_at_audit": "a16525d75d81906f341b4d23cb97a8bf442f4a7c",
+      "current_remote_head_at_audit": "8b5bf3c366954279b2beac4989b43f06f975eb50",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -219,7 +219,7 @@
     },
     "experiment/r4-06-roles-authority-phase": {
       "original_variant_head": "f08f8c36640da95110b7179d316443d696f6271c",
-      "current_remote_head_at_audit": "aed278e0e364a0434569ef66816098e5e0347d8c",
+      "current_remote_head_at_audit": "b6f70f3f0de5b637acb8fa2a78468c192a5e4674",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
@@ -252,7 +252,7 @@
     },
     "experiment/r4-07-combined": {
       "original_variant_head": "1536337972285e8b1cd31d4171e3fd6942c0ba68",
-      "current_remote_head_at_audit": "1536337972285e8b1cd31d4171e3fd6942c0ba68",
+      "current_remote_head_at_audit": "fe0db2eb625cf56568b811a47c8e6892685a0ae1",
       "common_worker_input_hashes": {
         "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
         "shared/agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
