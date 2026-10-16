@@ -1,0 +1,77 @@
+{
+  "variant_branch": "experiment/r4-03-phase-oracle",
+  "variant_id": "03-phase-oracle",
+  "common_start_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "worker_session_count": 2,
+  "workers": [
+    {
+      "archive_file": "worker-01.jsonl",
+      "task_alias": "worker-01",
+      "agent_task_name": "observer_delta",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "git_branch_at_launch": "experiment/r4-03-phase-oracle",
+      "git_commit_at_launch": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "fork_turns_from_parent_launch_record": "none",
+      "launch_record_present": true,
+      "source_session_sha256": "0ed01c0ec381e5f60744a393c7382f8defaae5e6a4e495c6f37f80059606c40a",
+      "input_line_count": 322,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 322,
+      "selected_record_count": 285,
+      "sanitized_sha256": "4bae314b5063cfd30d65a88780b4c44dd9b9665a075a9b6f71498269aa821b4a",
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 93,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 31,
+        "redacted_local_absolute_paths": 421,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "omitted_non_execution_records": 37,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "archive_file": "worker-02.jsonl",
+      "task_alias": "worker-02",
+      "agent_task_name": "observer_gamma",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "git_branch_at_launch": "experiment/r4-03-phase-oracle",
+      "git_commit_at_launch": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "fork_turns_from_parent_launch_record": "none",
+      "launch_record_present": true,
+      "source_session_sha256": "1108a0c7cb5cae6f035e74a8ada692ca1edecd9e0d733ad657991cd8e6bbc46e",
+      "input_line_count": 433,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 433,
+      "selected_record_count": 382,
+      "sanitized_sha256": "9576694bbf20d66de7f5a571eacf2d820284447914e9c646510823d54a98e340",
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 135,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 36,
+        "redacted_local_absolute_paths": 417,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "omitted_non_execution_records": 51,
+        "omitted_system_or_developer_messages": 0
+      }
+    }
+  ],
+  "privacy": {
+    "local_absolute_path_roots_redacted": true,
+    "credential_fields_and_bearer_values_redacted": true,
+    "runtime_base_instructions_omitted": true,
+    "system_and_developer_messages_omitted": true
+  },
+  "limitations": [
+    "Sanitized session records preserve user/assistant messages, tool calls, tool outputs and execution events; system/developer prompts and runtime base instructions are omitted.",
+    "The task message in the parent spawn record is encrypted by the platform and is not retained as readable prompt text.",
+    "No host-level filesystem containment or exact skill activation trace is established by these logs."
+  ]
+}
