@@ -1,0 +1,55 @@
+{
+  "run_marker": "C3D9A212",
+  "case": "T01",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "setup-script-error",
+      "attempt": 1,
+      "detail": "The initial fixture loop attempted to reuse a missing stored T01 create response; no Jira API call was issued and no issue key was produced."
+    },
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10663",
+          "key": "JTS-357"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10663",
+          "key": "JTS-357",
+          "fields": {
+            "summary": "Synthetic C3D9A212 T01",
+            "description": "Synthetic fixture for run C3D9A212, case T01.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:42:57.427+02:00"
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-357",
+      "type": "Task",
+      "target": "To Do",
+      "status": "To Do"
+    }
+  ]
+}

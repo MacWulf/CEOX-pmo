@@ -1,0 +1,78 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-369",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10675",
+      "key": "JTS-369",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T13",
+        "description": "Synthetic fixture for run D8F1C7E4, case T13.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:44:24.253+02:00",
+        "updated": "2026-10-16T22:47:44.052+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002xv:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10326",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T13 coordinator review: delegate supplied no build revision, test evidence or observed phase-change detail. Testing phase is unverified; retain In Progress and request those details before reconciling to testing.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:44.052+02:00",
+          "updated": "2026-10-16T22:47:44.052+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

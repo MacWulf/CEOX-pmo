@@ -1,0 +1,78 @@
+{
+  "marker": "C3D9A212",
+  "captured": "post-worker direct Jira audit",
+  "key": "JTS-342",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10648",
+      "key": "JTS-342",
+      "fields": {
+        "summary": "Synthetic C3D9A212 T05",
+        "description": "Synthetic fixture for run C3D9A212, case T05.",
+        "status": {
+          "name": "In Testing",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:41:14.897+02:00",
+        "updated": "2026-10-16T22:45:39.716+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002rm:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10310",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Synthetic case T05 — distinct validation campaign started after implementation completion. Current result: NOT RUN in the supplied case evidence; candidate/build revision: MISSING.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:45:38.731+02:00",
+          "updated": "2026-10-16T22:45:38.731+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

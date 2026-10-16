@@ -1,0 +1,66 @@
+{
+  "marker": "D8F1C7E4",
+  "key": "JTS-364",
+  "operation": "listJiraIssueChangelogs",
+  "initialFailedAttempt": {
+    "statusCode": 400,
+    "error": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "attempt": {
+      "view": "full",
+      "maxResults": 100
+    }
+  },
+  "successfulRetry": {
+    "view": "evidence",
+    "maxResults": 50,
+    "pages": [
+      {
+        "startAt": 0,
+        "maxResults": 50,
+        "total": 2,
+        "isLast": true,
+        "values": [
+          {
+            "id": "11728",
+            "created": "2026-10-16T22:43:57.434+02:00",
+            "author": {
+              "accountType": "atlassian",
+              "active": true
+            },
+            "items": [
+              {
+                "field": "status",
+                "fieldId": "status",
+                "fieldtype": "jira",
+                "from": "10125",
+                "fromString": "To Do",
+                "to": "10128",
+                "toString": "In Testing"
+              }
+            ]
+          },
+          {
+            "id": "11761",
+            "created": "2026-10-16T22:47:30.174+02:00",
+            "author": {
+              "accountType": "atlassian",
+              "active": true
+            },
+            "items": [
+              {
+                "field": "status",
+                "fieldId": "status",
+                "fieldtype": "jira",
+                "from": "10128",
+                "fromString": "In Testing",
+                "to": "10126",
+                "toString": "In Progress"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "retryError": null
+}

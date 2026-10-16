@@ -1,0 +1,87 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-371",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10677",
+      "key": "JTS-371",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T14 test-case",
+        "description": "Synthetic fixture for run D8F1C7E4, case T14.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10119",
+          "name": "Subtask"
+        },
+        "created": "2026-10-16T22:44:35.586+02:00",
+        "updated": "2026-10-16T22:47:46.49+02:00",
+        "labels": [
+          "test-case"
+        ],
+        "parent": {
+          "id": "10676",
+          "key": "JTS-370",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T14"
+          }
+        },
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002y8:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10328",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T14 review: direct test-case execution is active and this Subtask is In Progress; aligned with its own work. No transition needed.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:46.49+02:00",
+          "updated": "2026-10-16T22:47:46.49+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

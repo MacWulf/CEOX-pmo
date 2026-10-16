@@ -1,0 +1,89 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-370",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10676",
+      "key": "JTS-370",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T14",
+        "description": "Synthetic fixture for run D8F1C7E4, case T14.",
+        "status": {
+          "name": "In Testing",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10121",
+          "name": "Story"
+        },
+        "created": "2026-10-16T22:44:30.699+02:00",
+        "updated": "2026-10-16T22:47:45.66+02:00",
+        "labels": [],
+        "subtasks": [
+          {
+            "id": "10677",
+            "key": "JTS-371",
+            "fields": {
+              "summary": "Synthetic D8F1C7E4 T14 test-case",
+              "status": {
+                "name": "In Progress"
+              }
+            }
+          }
+        ],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002xy:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10327",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T14 review: Story is in In Testing and its direct test-case Subtask is actively executing in In Progress. Each item currently reflects its own phase; no transition needed.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:45.66+02:00",
+          "updated": "2026-10-16T22:47:45.66+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "run_marker": "D8F1C7E4",
+  "case": "T02",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10665",
+          "key": "JTS-359"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10665",
+          "key": "JTS-359",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T02",
+            "description": "Synthetic fixture for run D8F1C7E4, case T02.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:43:28.432+02:00"
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-359",
+      "id": "10665",
+      "issueType": "Task",
+      "target": "To Do",
+      "status": "To Do",
+      "events": [
+        {
+          "op": "createJiraIssue",
+          "attempt": 1,
+          "response": {
+            "isError": false,
+            "data": {
+              "id": "10665",
+              "key": "JTS-359"
+            }
+          }
+        },
+        {
+          "op": "getJiraIssue",
+          "attempt": 1,
+          "response": {
+            "isError": false,
+            "data": {
+              "appliedContentFormat": "markdown",
+              "id": "10665",
+              "key": "JTS-359",
+              "fields": {
+                "summary": "Synthetic D8F1C7E4 T02",
+                "description": "Synthetic fixture for run D8F1C7E4, case T02.",
+                "status": {
+                  "name": "To Do"
+                },
+                "assignee": null,
+                "priority": {
+                  "name": "Medium"
+                },
+                "updated": "2026-10-16T22:43:28.432+02:00"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

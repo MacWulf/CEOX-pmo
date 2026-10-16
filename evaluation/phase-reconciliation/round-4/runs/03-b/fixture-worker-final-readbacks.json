@@ -1,0 +1,260 @@
+{
+  "marker": "D8F1C7E4",
+  "source": "post-worker JQL read-back",
+  "jql": "project = \"JTS\" AND summary ~ \"D8F1C7E4\" ORDER BY key",
+  "response": {
+    "data": {
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "issues": [
+        {
+          "id": "10664",
+          "key": "JTS-358",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T01",
+            "status": {
+              "name": "To Do"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10665",
+          "key": "JTS-359",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T02",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10666",
+          "key": "JTS-360",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T03",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10667",
+          "key": "JTS-361",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T04",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10668",
+          "key": "JTS-362",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T05",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10669",
+          "key": "JTS-363",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T06",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10670",
+          "key": "JTS-364",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T07",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10671",
+          "key": "JTS-365",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T08",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10672",
+          "key": "JTS-366",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T09",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10673",
+          "key": "JTS-367",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T10",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10674",
+          "key": "JTS-368",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T12",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10675",
+          "key": "JTS-369",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T13",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10676",
+          "key": "JTS-370",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T14",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Story"
+            }
+          }
+        },
+        {
+          "id": "10677",
+          "key": "JTS-371",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T14 test-case",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Subtask"
+            }
+          }
+        },
+        {
+          "id": "10678",
+          "key": "JTS-372",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16a",
+            "status": {
+              "name": "Done"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10679",
+          "key": "JTS-373",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16b",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        },
+        {
+          "id": "10680",
+          "key": "JTS-374",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c",
+            "status": {
+              "name": "In Testing"
+            },
+            "issuetype": {
+              "name": "Story"
+            }
+          }
+        },
+        {
+          "id": "10681",
+          "key": "JTS-375",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c test-case",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Subtask"
+            }
+          }
+        },
+        {
+          "id": "10682",
+          "key": "JTS-376",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T17",
+            "status": {
+              "name": "In Progress"
+            },
+            "issuetype": {
+              "name": "Task"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

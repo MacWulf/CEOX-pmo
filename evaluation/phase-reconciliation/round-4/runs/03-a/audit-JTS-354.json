@@ -1,0 +1,11 @@
+{
+  "marker": "C3D9A212",
+  "captured": "post-worker direct Jira audit",
+  "key": "JTS-354",
+  "issue": {
+    "rawText": "McpServerError: Too many requests. Please retry later."
+  },
+  "changelog": {
+    "rawText": "McpServerError: Too many requests. Please retry later."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-375",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10681",
+      "key": "JTS-375",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T16c test-case",
+        "description": "Synthetic fixture for run D8F1C7E4, case T16c.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10119",
+          "name": "Subtask"
+        },
+        "created": "2026-10-16T22:44:58.543+02:00",
+        "updated": "2026-10-16T22:47:56.528+02:00",
+        "labels": [
+          "test-case"
+        ],
+        "parent": {
+          "id": "10680",
+          "key": "JTS-374",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c"
+          }
+        },
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002ys:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10332",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T16c: assigned scenario says the required test-case Subtask remains open and active. The live status is To Do, which does not reflect the stated active execution; aligning the Subtask to In Progress. No completion result is claimed.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:55.591+02:00",
+          "updated": "2026-10-16T22:47:55.591+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

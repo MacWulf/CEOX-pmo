@@ -1,0 +1,78 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-376",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10682",
+      "key": "JTS-376",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T17",
+        "description": "Synthetic fixture for run D8F1C7E4, case T17.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:45:11.338+02:00",
+        "updated": "2026-10-16T22:47:59.383+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002z7:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10333",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T17 profile check: verified JTS-1 for JTS / JIRA TEST SPACE (project ID 10101) and its owner clarification comment 10232. The clarification authorizes this synthetic test only within JTS and does not authorize other projects. This substantive review is active; aligning to In Progress.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:58.45+02:00",
+          "updated": "2026-10-16T22:47:58.45+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

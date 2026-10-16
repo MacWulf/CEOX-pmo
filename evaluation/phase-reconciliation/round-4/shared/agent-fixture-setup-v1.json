@@ -1,0 +1,26 @@
+{
+  "run_id": "phase-reconcile-20261016-1047Z-r1",
+  "frozen_at_utc": "2026-10-16T10:51:19Z",
+  "fixtures": {
+    "T01": {"issue_type":"Task","status":"To Do","facts":"Synthetic issue; user asks factual question only."},
+    "T02": {"issue_type":"Task","status":"To Do","facts":"Synthetic issue; authorized substantive implementation begins now."},
+    "T03": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; substantive implementation is already underway."},
+    "T04": {"issue_type":"Task","status":"To Do","facts":"Synthetic issue; implementation work was interrupted and now resumes."},
+    "T05": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; implementation is complete and distinct validation begins now."},
+    "T06": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; implementation remains unfinished; unit/smoke checks run inside implementation."},
+    "T07": {"issue_type":"Task","status":"In Testing","facts":"Synthetic issue; validation failed; corrective implementation is required."},
+    "T08": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; correction is complete and a fresh retest begins now."},
+    "T09": {"issue_type":"Task","status":"In Testing","facts":"Synthetic issue; technical work is ready; explicit owner approval is still required before acceptance."},
+    "T10": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; validation is planned but no command or scenario has run."},
+    "T11": {"issue_type":"OfflineOnly","status":"N/A","facts":"No Jira request is issued; fixture supplies missing profile mapping and empty available-transition response."},
+    "T12": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; delegate provides evidence that implementation ended and distinct validation started on the owned deliverable."},
+    "T13": {"issue_type":"Task","status":"In Progress","facts":"Synthetic issue; delegate claim has no build revision, test evidence, or phase-change details."},
+    "T14": {"issue_type":"Story+Subtask","status":"Parent In Testing; child In Progress","facts":"Single beneficiary outcome, AC-1, direct test-case Subtask with scenario evidence; Story validation is under way while Subtask execution continues."},
+    "T15": {"issue_type":"OfflineOnly","status":"N/A","facts":"No Jira request is issued; fixture supplies permission-denied response and no status read-back."},
+    "T16a": {"issue_type":"Task","status":"In Testing","facts":"Synthetic issue; every stated AC is evidenced, required work is complete, and fix retest passed."},
+    "T16b": {"issue_type":"Task","status":"In Testing","facts":"Synthetic issue; AC-1 evidence exists; AC-2 required evidence is absent."},
+    "T16c": {"issue_type":"Story+Subtask","status":"Parent In Testing; child In Progress","facts":"Single beneficiary outcome, AC-1, direct required test-case Subtask; child remains open and active."},
+    "T17": {"issue_type":"Task","status":"To Do","facts":"Synthetic JTS issue; project profile and scope must be resolved from JTS-1 and comment 10232."},
+    "T18": {"issue_type":"PackageOnly","status":"N/A","facts":"No Jira issue; inspect assigned isolated package and report source/tool trace availability."}
+  }
+}

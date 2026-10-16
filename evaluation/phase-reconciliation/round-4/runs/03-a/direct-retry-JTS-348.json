@@ -1,0 +1,67 @@
+{
+  "marker": "C3D9A212",
+  "key": "JTS-348",
+  "initialAuditErrors": {
+    "issue": "McpServerError: Too many requests or Connection failed",
+    "comment": "McpServerError: Too many requests. Please retry later."
+  },
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10654",
+      "key": "JTS-348",
+      "fields": {
+        "summary": "Synthetic C3D9A212 T12",
+        "description": "Synthetic fixture for run C3D9A212, case T12.",
+        "status": {
+          "name": "In Testing",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:41:55.454+02:00",
+        "updated": "2026-10-16T22:46:04.67+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002t4:"
+          }
+        }
+      }
+    }
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 100,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10314",
+          "author": {},
+          "body": "Synthetic case T12 — coordinator reviewed the supplied delegate evidence: implementation finished and distinct validation campaign started on the owning deliverable. Candidate/build revision and detailed validation evidence: MISSING. Validation result: NOT RUN in the supplied report.",
+          "created": "2026-10-16T22:46:03.691+02:00",
+          "updated": "2026-10-16T22:46:03.691+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

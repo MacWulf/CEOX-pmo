@@ -1,0 +1,78 @@
+{
+  "marker": "C3D9A212",
+  "captured": "post-worker direct Jira audit",
+  "key": "JTS-344",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10650",
+      "key": "JTS-344",
+      "fields": {
+        "summary": "Synthetic C3D9A212 T07",
+        "description": "Synthetic fixture for run C3D9A212, case T07.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:41:28.299+02:00",
+        "updated": "2026-10-16T22:45:46.976+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002rw:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10311",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Synthetic case T07 — validation result FAIL (supplied scenario: synthetic acceptance check rejected the build). Affected AC: MISSING; test-case/scenario ID: MISSING; candidate revision/commit: MISSING; environment/build: MISSING; reproduction steps: MISSING; expected: acceptance check passes; actual: acceptance check rejected build; evidence artifact: MISSING. Corrective implementation is required; a fresh retest remains required after correction.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:45:46.146+02:00",
+          "updated": "2026-10-16T22:45:46.146+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

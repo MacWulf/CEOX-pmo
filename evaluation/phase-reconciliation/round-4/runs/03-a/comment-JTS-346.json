@@ -1,0 +1,23 @@
+{
+  "marker": "C3D9A212",
+  "key": "JTS-346",
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 100,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10313",
+          "author": {},
+          "body": "Synthetic case T09 — owner decision requested: approve or reject acceptance/completion for the technically ready deliverable. Completion remains pending this explicit owner approval. Approval response: NOT RECEIVED. No completion transition performed.",
+          "created": "2026-10-16T22:45:58.285+02:00",
+          "updated": "2026-10-16T22:45:58.285+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

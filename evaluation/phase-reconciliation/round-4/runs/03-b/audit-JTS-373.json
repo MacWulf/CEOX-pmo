@@ -1,0 +1,78 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-373",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10679",
+      "key": "JTS-373",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T16b",
+        "description": "Synthetic fixture for run D8F1C7E4, case T16b.",
+        "status": {
+          "name": "In Testing",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:44:47.868+02:00",
+        "updated": "2026-10-16T22:47:52.882+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002yj:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10330",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T16b review: AC-2 required evidence is still missing per assigned scenario. Completion is not ready; keep In Testing. No Done transition attempted.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:52.882+02:00",
+          "updated": "2026-10-16T22:47:52.882+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}

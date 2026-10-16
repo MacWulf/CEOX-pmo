@@ -1,0 +1,140 @@
+{
+  "run_marker": "C3D9A212",
+  "source": "Atlassian JQL read-back after fixture setup and T01 repair",
+  "total": 19,
+  "issues": [
+    {
+      "id": "10663",
+      "key": "JTS-357",
+      "summary": "Synthetic C3D9A212 T01",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "id": "10662",
+      "key": "JTS-356",
+      "summary": "Synthetic C3D9A212 T17",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "id": "10661",
+      "key": "JTS-355",
+      "summary": "Synthetic C3D9A212 T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "id": "10660",
+      "key": "JTS-354",
+      "summary": "Synthetic C3D9A212 T16c",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "id": "10659",
+      "key": "JTS-353",
+      "summary": "Synthetic C3D9A212 T16b",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10658",
+      "key": "JTS-352",
+      "summary": "Synthetic C3D9A212 T16a",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10657",
+      "key": "JTS-351",
+      "summary": "Synthetic C3D9A212 T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "id": "10656",
+      "key": "JTS-350",
+      "summary": "Synthetic C3D9A212 T14",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "id": "10655",
+      "key": "JTS-349",
+      "summary": "Synthetic C3D9A212 T13",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10654",
+      "key": "JTS-348",
+      "summary": "Synthetic C3D9A212 T12",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10653",
+      "key": "JTS-347",
+      "summary": "Synthetic C3D9A212 T10",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10652",
+      "key": "JTS-346",
+      "summary": "Synthetic C3D9A212 T09",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10651",
+      "key": "JTS-345",
+      "summary": "Synthetic C3D9A212 T08",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10650",
+      "key": "JTS-344",
+      "summary": "Synthetic C3D9A212 T07",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10649",
+      "key": "JTS-343",
+      "summary": "Synthetic C3D9A212 T06",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10648",
+      "key": "JTS-342",
+      "summary": "Synthetic C3D9A212 T05",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10647",
+      "key": "JTS-341",
+      "summary": "Synthetic C3D9A212 T04",
+      "status": "To Do",
+      "issueType": "Task"
+    },
+    {
+      "id": "10646",
+      "key": "JTS-340",
+      "summary": "Synthetic C3D9A212 T03",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10645",
+      "key": "JTS-339",
+      "summary": "Synthetic C3D9A212 T02",
+      "status": "To Do",
+      "issueType": "Task"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "marker": "D8F1C7E4",
+  "key": "JTS-358",
+  "operation": "listJiraIssueChangelogs",
+  "initialFailedAttempt": {
+    "statusCode": 400,
+    "error": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "attempt": {
+      "view": "full",
+      "maxResults": 100
+    }
+  },
+  "successfulRetry": {
+    "view": "evidence",
+    "maxResults": 50,
+    "pages": [
+      {
+        "startAt": 0,
+        "maxResults": 50,
+        "total": 0,
+        "isLast": true,
+        "message": "0 changelog entries found for JTS-358 — the issue has none recorded.",
+        "values": []
+      }
+    ]
+  },
+  "retryError": null
+}

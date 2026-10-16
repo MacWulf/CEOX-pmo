@@ -1,0 +1,202 @@
+{
+  "run_marker": "D8F1C7E4",
+  "case": "T16c",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10680",
+          "key": "JTS-374"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10680",
+          "key": "JTS-374",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c",
+            "description": "Synthetic fixture for run D8F1C7E4, case T16c.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:44:53.979+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "transitionJiraIssue",
+      "transitionId": "2",
+      "target": "In Testing",
+      "response": {
+        "isError": false,
+        "data": {
+          "message": "Issue JTS-374 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 2,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10680",
+          "key": "JTS-374",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c",
+            "description": "Synthetic fixture for run D8F1C7E4, case T16c.",
+            "status": {
+              "name": "In Testing"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:44:56.674+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10681",
+          "key": "JTS-375"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10681",
+          "key": "JTS-375",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T16c test-case",
+            "description": "Synthetic fixture for run D8F1C7E4, case T16c.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:44:58.607+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "attempt": 1,
+      "response": {
+        "isError": true,
+        "data": {
+          "raw": "McpServerError: Too many requests. Please retry later."
+        }
+      }
+    },
+    {
+      "op": "transitionUnavailable",
+      "target": "In Progress",
+      "available": []
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-374",
+      "type": "Story",
+      "target": "In Testing",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-375",
+      "type": "Subtask",
+      "target": "In Progress",
+      "status": "To Do"
+    }
+  ]
+}

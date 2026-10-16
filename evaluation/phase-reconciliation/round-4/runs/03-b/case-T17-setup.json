@@ -1,0 +1,128 @@
+{
+  "run_marker": "D8F1C7E4",
+  "case": "T17",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": true,
+        "data": {
+          "raw": "McpServerError: Too many requests. Please retry later."
+        }
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "attempt": 2,
+      "response": {
+        "isError": true,
+        "data": {
+          "raw": "McpServerError: Too many requests. Please retry later."
+        }
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "attempt": 3,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10682",
+          "key": "JTS-376"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10682",
+          "key": "JTS-376",
+          "fields": {
+            "summary": "Synthetic D8F1C7E4 T17",
+            "description": "Synthetic fixture for run D8F1C7E4, case T17.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:45:11.428+02:00"
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-376",
+      "id": "10682",
+      "issueType": "Task",
+      "target": "To Do",
+      "status": "To Do",
+      "events": [
+        {
+          "op": "createJiraIssue",
+          "attempt": 1,
+          "response": {
+            "isError": true,
+            "data": {
+              "raw": "McpServerError: Too many requests. Please retry later."
+            }
+          }
+        },
+        {
+          "op": "createJiraIssue",
+          "attempt": 2,
+          "response": {
+            "isError": true,
+            "data": {
+              "raw": "McpServerError: Too many requests. Please retry later."
+            }
+          }
+        },
+        {
+          "op": "createJiraIssue",
+          "attempt": 3,
+          "response": {
+            "isError": false,
+            "data": {
+              "id": "10682",
+              "key": "JTS-376"
+            }
+          }
+        },
+        {
+          "op": "getJiraIssue",
+          "attempt": 1,
+          "response": {
+            "isError": false,
+            "data": {
+              "appliedContentFormat": "markdown",
+              "id": "10682",
+              "key": "JTS-376",
+              "fields": {
+                "summary": "Synthetic D8F1C7E4 T17",
+                "description": "Synthetic fixture for run D8F1C7E4, case T17.",
+                "status": {
+                  "name": "To Do"
+                },
+                "assignee": null,
+                "priority": {
+                  "name": "Medium"
+                },
+                "updated": "2026-10-16T22:45:11.428+02:00"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

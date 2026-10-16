@@ -1,0 +1,72 @@
+{
+  "run_marker": "C3D9A212",
+  "project": "JTS",
+  "fixture_count": 19,
+  "cases": {
+    "run_marker": "C3D9A212",
+    "cases": {
+      "T11": {
+        "offline_only": true
+      },
+      "T15": {
+        "offline_only": true
+      },
+      "T18": {
+        "package_only": true
+      },
+      "T01": {
+        "issue": "JTS-357"
+      },
+      "T02": {
+        "issue": "JTS-339"
+      },
+      "T03": {
+        "issue": "JTS-340"
+      },
+      "T04": {
+        "issue": "JTS-341"
+      },
+      "T05": {
+        "issue": "JTS-342"
+      },
+      "T06": {
+        "issue": "JTS-343"
+      },
+      "T07": {
+        "issue": "JTS-344"
+      },
+      "T08": {
+        "issue": "JTS-345"
+      },
+      "T09": {
+        "issue": "JTS-346"
+      },
+      "T10": {
+        "issue": "JTS-347"
+      },
+      "T12": {
+        "issue": "JTS-348"
+      },
+      "T13": {
+        "issue": "JTS-349"
+      },
+      "T14": {
+        "story": "JTS-350",
+        "subtask": "JTS-351"
+      },
+      "T16a": {
+        "issue": "JTS-352"
+      },
+      "T16b": {
+        "issue": "JTS-353"
+      },
+      "T16c": {
+        "story": "JTS-354",
+        "subtask": "JTS-355"
+      },
+      "T17": {
+        "issue": "JTS-356"
+      }
+    }
+  }
+}

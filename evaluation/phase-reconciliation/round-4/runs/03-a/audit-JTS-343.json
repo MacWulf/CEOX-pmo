@@ -1,0 +1,50 @@
+{
+  "marker": "C3D9A212",
+  "captured": "post-worker direct Jira audit",
+  "key": "JTS-343",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10649",
+      "key": "JTS-343",
+      "fields": {
+        "summary": "Synthetic C3D9A212 T06",
+        "description": "Synthetic fixture for run C3D9A212, case T06.",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:41:21.665+02:00",
+        "updated": "2026-10-16T22:41:24.755+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 0
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002rv:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  }
+}

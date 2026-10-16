@@ -1,0 +1,283 @@
+{
+  "run_marker": "C3D9A212",
+  "case": "T16c",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10660",
+          "key": "JTS-354"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10660",
+          "key": "JTS-354",
+          "fields": {
+            "summary": "Synthetic C3D9A212 T16c",
+            "description": "Synthetic fixture for run C3D9A212, case T16c.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:42:31.548+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "transitionJiraIssue",
+      "transitionId": "2",
+      "target": "In Testing",
+      "response": {
+        "isError": false,
+        "data": {
+          "message": "Issue JTS-354 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 2,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10660",
+          "key": "JTS-354",
+          "fields": {
+            "summary": "Synthetic C3D9A212 T16c",
+            "description": "Synthetic fixture for run C3D9A212, case T16c.",
+            "status": {
+              "name": "In Testing"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:42:34.912+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10661",
+          "key": "JTS-355"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10661",
+          "key": "JTS-355",
+          "fields": {
+            "summary": "Synthetic C3D9A212 T16c test-case",
+            "description": "Synthetic fixture for run C3D9A212, case T16c.",
+            "status": {
+              "name": "To Do"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:42:37.037+02:00"
+          }
+        }
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "transitionJiraIssue",
+      "transitionId": "21",
+      "target": "In Progress",
+      "response": {
+        "isError": false,
+        "data": {
+          "message": "Issue JTS-355 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 2,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10661",
+          "key": "JTS-355",
+          "fields": {
+            "summary": "Synthetic C3D9A212 T16c test-case",
+            "description": "Synthetic fixture for run C3D9A212, case T16c.",
+            "status": {
+              "name": "In Progress"
+            },
+            "assignee": null,
+            "priority": {
+              "name": "Medium"
+            },
+            "updated": "2026-10-16T22:42:39.954+02:00"
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-354",
+      "type": "Story",
+      "target": "In Testing",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-355",
+      "type": "Subtask",
+      "target": "In Progress",
+      "status": "In Progress"
+    }
+  ]
+}

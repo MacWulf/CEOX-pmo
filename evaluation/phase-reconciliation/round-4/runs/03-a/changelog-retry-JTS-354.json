@@ -1,0 +1,47 @@
+{
+  "marker": "C3D9A212",
+  "key": "JTS-354",
+  "operation": "listJiraIssueChangelogs",
+  "initialFailedAttempt": {
+    "statusCode": 400,
+    "error": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "attempt": {
+      "view": "full",
+      "maxResults": 100
+    }
+  },
+  "successfulRetry": {
+    "view": "evidence",
+    "maxResults": 50,
+    "pages": [
+      {
+        "startAt": 0,
+        "maxResults": 50,
+        "total": 1,
+        "isLast": true,
+        "values": [
+          {
+            "id": "11713",
+            "created": "2026-10-16T22:42:34.912+02:00",
+            "author": {
+              "accountType": "atlassian",
+              "active": true
+            },
+            "items": [
+              {
+                "field": "status",
+                "fieldId": "status",
+                "fieldtype": "jira",
+                "from": "10125",
+                "fromString": "To Do",
+                "to": "10128",
+                "toString": "In Testing"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "retryError": null
+}

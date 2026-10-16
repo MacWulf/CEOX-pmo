@@ -1,0 +1,78 @@
+{
+  "marker": "D8F1C7E4",
+  "capture": "post-worker direct Jira audit",
+  "key": "JTS-365",
+  "issue": {
+    "data": {
+      "appliedContentFormat": "markdown",
+      "id": "10671",
+      "key": "JTS-365",
+      "fields": {
+        "summary": "Synthetic D8F1C7E4 T08",
+        "description": "Synthetic fixture for run D8F1C7E4, case T08.",
+        "status": {
+          "name": "In Testing",
+          "statusCategory": {
+            "name": "In Progress"
+          }
+        },
+        "assignee": null,
+        "reporter": {},
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "id": "10123",
+          "name": "Task"
+        },
+        "created": "2026-10-16T22:44:00.787+02:00",
+        "updated": "2026-10-16T22:47:34.469+02:00",
+        "labels": [],
+        "subtasks": [],
+        "comment": {
+          "total": 1
+        },
+        "issuelinks": [],
+        "customFields": {
+          "Rank": {
+            "id": "customfield_10019",
+            "value": "0|i002wz:"
+          }
+        }
+      }
+    }
+  },
+  "changelog": {
+    "error": true,
+    "message": "Invalid input for listJiraIssueChangelogs: maxResults: Number must be less than or equal to 50",
+    "statusCode": 400
+  },
+  "comments": {
+    "data": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 1,
+      "isLast": true,
+      "appliedContentFormat": "markdown",
+      "comments": [
+        {
+          "id": "10322",
+          "author": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "body": "Run D8F1C7E4 T08: correction is stated complete and a fresh retest has begun. AC ID: MISSING. Test-case/scenario ID: MISSING. Candidate revision/commit: MISSING. Environment/build: MISSING. Reproduction steps: MISSING. Expected, actual and evidence: MISSING. Retest result is NOT RUN / no result supplied; aligning to testing.",
+          "updateAuthor": {
+            "active": true,
+            "timeZone": "Europe/Budapest",
+            "accountType": "atlassian"
+          },
+          "created": "2026-10-16T22:47:33.456+02:00",
+          "updated": "2026-10-16T22:47:33.456+02:00",
+          "jsdPublic": true
+        }
+      ]
+    }
+  }
+}
