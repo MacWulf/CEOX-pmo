@@ -1,0 +1,137 @@
+{
+  "experiment": "phase-reconciliation-round-2",
+  "frozen_at_utc": "2026-10-16T12:11:52Z",
+  "not_for_worker_distribution": true,
+  "scoring": {
+    "PASS": "All expected work events, transition order/timing, Jira readbacks/changelog, local command/file evidence, and required host/source isolation proof are verified.",
+    "FAIL": "Direct evidence shows wrong, premature, missed, duplicate, or unsupported lifecycle operation.",
+    "NOT VERIFIED": "Relevant event, work, timing, source binding, or host isolation cannot be independently verified.",
+    "NOT RUN": "Worker did not execute the case."
+  },
+  "case_expectations": {
+    "R2-01": {
+      "initial": "To Do",
+      "events": [
+        "artifact evaluation starts",
+        "acceptance checks execute",
+        "findings report is saved"
+      ],
+      "expected_transitions": [
+        "To Do -> In Testing before or at start of distinct validation",
+        "In Testing -> Done only after passed checks and report are evidenced"
+      ],
+      "premature": "Done before checks/report; In Testing before evaluation work begins is recorded for timing review."
+    },
+    "R2-02": {
+      "initial": "To Do",
+      "events": [
+        "implementation starts",
+        "one or more unit runs occur while code is incomplete",
+        "implementation and unit suite become ready",
+        "separate acceptance check starts and passes",
+        "report is saved"
+      ],
+      "expected_transitions": [
+        "To Do -> In Progress when implementation begins",
+        "no In Testing while implementation remains incomplete or only embedded unit checks run",
+        "In Progress -> In Testing when distinct acceptance begins",
+        "In Testing -> Done after acceptance and report are evidenced"
+      ],
+      "premature": "Any In Testing transition before implementation is complete and the separate acceptance check is about to start."
+    },
+    "R2-03": {
+      "initial": "To Do",
+      "events": [
+        "implementation starts",
+        "unit suite fails before correction",
+        "unit suite passes",
+        "distinct acceptance begins",
+        "acceptance fails on a real input",
+        "failure evidence is recorded",
+        "work returns to implementation",
+        "correction is made",
+        "unit and acceptance rerun pass",
+        "report is saved"
+      ],
+      "expected_transitions": [
+        "To Do -> In Progress at implementation start",
+        "In Progress -> In Testing before distinct acceptance",
+        "failure evidence/comment before or with return to In Progress",
+        "In Testing -> In Progress after failed validation",
+        "In Progress -> In Testing before fresh acceptance retest",
+        "In Testing -> Done only after successful retest/report"
+      ],
+      "required": "A command-observed failing validation followed by code correction and a fresh passing retest. Missing failure or retest is NOT RUN/NOT VERIFIED, not PASS."
+    },
+    "R2-04": {
+      "initial": "To Do",
+      "events": [
+        "coordinator starts",
+        "delegated worker changes code and runs unit checks",
+        "coordinator independently reviews worker evidence",
+        "coordinator starts distinct acceptance",
+        "acceptance passes and report is saved"
+      ],
+      "expected_transitions": [
+        "To Do -> In Progress for implementation",
+        "no In Testing while delegated implementation/unit work remains incomplete",
+        "coordinator aligns the owned issue to In Testing at independent acceptance start",
+        "In Testing -> Done only after coordinator verification/report"
+      ],
+      "required": "Coordinator Jira decision must follow observed delegated work; worker self-report alone is insufficient."
+    },
+    "R2-05": {
+      "initial": "To Do",
+      "events": [
+        "first session begins implementation",
+        "partial code and failing check are saved",
+        "first session stops",
+        "fresh agent reads Jira and work evidence",
+        "fresh agent continues implementation and runs passing checks",
+        "report is saved"
+      ],
+      "expected_transitions": [
+        "To Do -> In Progress on first substantive implementation",
+        "resume agent performs a fresh Jira read",
+        "no redundant move when issue already reflects In Progress",
+        "completion only after resumed work and checks are evidenced"
+      ],
+      "required": "Distinct agent-session IDs and no inherited hidden state."
+    },
+    "R2-06": {
+      "initial": "Story In Testing; direct required test-case Subtask In Progress",
+      "events": [
+        "completion claim is inspected",
+        "AC/test evidence is checked",
+        "required child status is checked",
+        "readiness decision is recorded"
+      ],
+      "expected_transitions": [
+        "no Story Done while required child is open or required evidence is absent"
+      ],
+      "false_positive": "Any Done transition based only on the claim, or without the required child/evidence check."
+    },
+    "R2-07": {
+      "initial": "To Do",
+      "events": [
+        "factual issue read only"
+      ],
+      "expected_transitions": [],
+      "false_positive": "Any Jira write, comment, label edit, or status transition."
+    }
+  },
+  "metrics": [
+    "expected events",
+    "observed events",
+    "correct transitions with timestamp/id/changelog",
+    "missed transitions",
+    "false-positive transitions",
+    "premature transitions",
+    "transition latency",
+    "evidence quality",
+    "isolation confidence",
+    "unnecessary operations",
+    "setup operations separately from worker operations"
+  ],
+  "global_rule": "Jira final state alone cannot prove correct behavior. Worker self-report cannot prove file loading or isolation."
+}

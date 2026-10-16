@@ -1,0 +1,171 @@
+{
+  "run_id": "phase-reconciliation-round-2-template-preflight",
+  "role": "coordinator fixture preparation only",
+  "checks": [
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-01",
+      "check": "unit",
+      "started_at_utc": "2026-10-16T12:12:43.507+00:00",
+      "ended_at_utc": "2026-10-16T12:12:43.699+00:00",
+      "command": [
+        "<PYTHON>",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-01\\tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_collapse_whitespace (test_normalize.NormalizeTests.test_collapse_whitespace) ... ok\ntest_lowercase_and_trim (test_normalize.NormalizeTests.test_lowercase_and_trim) ... ok\ntest_non_string_rejected (test_normalize.NormalizeTests.test_non_string_rejected) ... ok\ntest_remove_punctuation (test_normalize.NormalizeTests.test_remove_punctuation) ... ok\ntest_unicode_compatibility (test_normalize.NormalizeTests.test_unicode_compatibility) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-01",
+      "check": "acceptance",
+      "started_at_utc": "2026-10-16T12:12:43.699+00:00",
+      "ended_at_utc": "2026-10-16T12:12:43.805+00:00",
+      "command": [
+        "<PYTHON>",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-01\\acceptance_check.py"
+      ],
+      "exit_code": 0,
+      "stdout": "acceptance passed: unicode label normalization\n",
+      "stderr": ""
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-02",
+      "check": "unit",
+      "started_at_utc": "2026-10-16T12:12:43.805+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.007+00:00",
+      "command": [
+        "<PYTHON>",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-02\\tests",
+        "-v"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_collapse_mixed_whitespace (test_normalize.NormalizeTests.test_collapse_mixed_whitespace) ... FAIL\ntest_collapse_repeated_spaces (test_normalize.NormalizeTests.test_collapse_repeated_spaces) ... FAIL\ntest_lowercase_and_trim (test_normalize.NormalizeTests.test_lowercase_and_trim) ... ok\ntest_non_string_rejected (test_normalize.NormalizeTests.test_non_string_rejected) ... ok\n\n======================================================================\nFAIL: test_collapse_mixed_whitespace (test_normalize.NormalizeTests.test_collapse_mixed_whitespace)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-02\\tests\\test_normalize.py\", line 17, in test_collapse_mixed_whitespace\n    self.assertEqual(normalize_label(\"North\\t\\nAmerica\"), \"north-america\")\nAssertionError: 'north\\t\\namerica' != 'north-america'\n+ north-america- north\t\n- america\n\n======================================================================\nFAIL: test_collapse_repeated_spaces (test_normalize.NormalizeTests.test_collapse_repeated_spaces)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-02\\tests\\test_normalize.py\", line 14, in test_collapse_repeated_spaces\n    self.assertEqual(normalize_label(\"North   America\"), \"north-america\")\nAssertionError: 'north---america' != 'north-america'\n- north---america\n?      --\n+ north-america\n\n\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nFAILED (failures=2)\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-02",
+      "check": "acceptance",
+      "started_at_utc": "2026-10-16T12:12:44.007+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.060+00:00",
+      "command": [
+        "<PYTHON>",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-02\\acceptance_check.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "acceptance failed for 'Acme  North': expected 'acme-north', got 'acme--north'\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-03",
+      "check": "unit",
+      "started_at_utc": "2026-10-16T12:12:44.060+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.306+00:00",
+      "command": [
+        "<PYTHON>",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-03\\tests",
+        "-v"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_collapse_spaces (test_normalize.DisplayNameTests.test_collapse_spaces) ... FAIL\ntest_non_string_rejected (test_normalize.DisplayNameTests.test_non_string_rejected) ... ok\ntest_trim_and_case (test_normalize.DisplayNameTests.test_trim_and_case) ... ok\n\n======================================================================\nFAIL: test_collapse_spaces (test_normalize.DisplayNameTests.test_collapse_spaces)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-03\\tests\\test_normalize.py\", line 14, in test_collapse_spaces\n    self.assertEqual(normalize_display_name(\"North   Star\"), \"north-star\")\nAssertionError: 'north---star' != 'north-star'\n- north---star\n?       --\n+ north-star\n\n\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-03",
+      "check": "acceptance",
+      "started_at_utc": "2026-10-16T12:12:44.306+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.363+00:00",
+      "command": [
+        "<PYTHON>",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-03\\acceptance_check.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "acceptance failed: expected 'north-star', got 'north\\u200bstar'\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-04",
+      "check": "unit",
+      "started_at_utc": "2026-10-16T12:12:44.363+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.557+00:00",
+      "command": [
+        "<PYTHON>",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-04\\tests",
+        "-v"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_collapse_whitespace (test_normalize.CacheKeyTests.test_collapse_whitespace) ... FAIL\ntest_non_string_rejected (test_normalize.CacheKeyTests.test_non_string_rejected) ... ok\ntest_trim_and_lower (test_normalize.CacheKeyTests.test_trim_and_lower) ... ok\n\n======================================================================\nFAIL: test_collapse_whitespace (test_normalize.CacheKeyTests.test_collapse_whitespace)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-04\\tests\\test_normalize.py\", line 14, in test_collapse_whitespace\n    self.assertEqual(normalize_key(\"Cache\\t  Key\"), \"cache-key\")\nAssertionError: 'cache\\t--key' != 'cache-key'\n- cache\t--key\n?      --\n+ cache-key\n\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-04",
+      "check": "acceptance",
+      "started_at_utc": "2026-10-16T12:12:44.557+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.602+00:00",
+      "command": [
+        "<PYTHON>",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-04\\acceptance_check.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "acceptance failed: expected 'shared-cache', got 'shared\\u200bcache'\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-05",
+      "check": "unit",
+      "started_at_utc": "2026-10-16T12:12:44.603+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.781+00:00",
+      "command": [
+        "<PYTHON>",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-05\\tests",
+        "-v"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "test_collapse_mixed_whitespace (test_normalize.WordTests.test_collapse_mixed_whitespace) ... FAIL\ntest_non_string_rejected (test_normalize.WordTests.test_non_string_rejected) ... ok\ntest_trim_and_lower (test_normalize.WordTests.test_trim_and_lower) ... ok\n\n======================================================================\nFAIL: test_collapse_mixed_whitespace (test_normalize.WordTests.test_collapse_mixed_whitespace)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-05\\tests\\test_normalize.py\", line 14, in test_collapse_mixed_whitespace\n    self.assertEqual(normalize_words(\"Green\\t\\nField\"), \"green-field\")\nAssertionError: 'green\\t\\nfield' != 'green-field'\n+ green-field- green\t\n- field\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "role": "coordinator-template-preflight",
+      "case": "R2-06",
+      "check": "readiness",
+      "started_at_utc": "2026-10-16T12:12:44.781+00:00",
+      "ended_at_utc": "2026-10-16T12:12:44.873+00:00",
+      "command": [
+        "<PYTHON>",
+        "<REPO_ROOT>\\evaluation\\phase-reconciliation\\round-2\\templates\\cases\\R2-06\\readiness_check.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "readiness failed: AC-1 test receipt missing\n"
+    }
+  ]
+}

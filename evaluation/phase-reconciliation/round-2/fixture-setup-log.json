@@ -1,0 +1,1395 @@
+{
+  "captured_at_utc": "2026-10-16T12:10:43Z",
+  "jql_readback_count": 32,
+  "pre_setup_status": "To Do",
+  "pre_setup_readback": "All 32 issue keys returned. All began To Do. Readback verified issue type, label and the R2-06 parent relationship.",
+  "query": "project = \"JTS\" AND key in (JTS-165 through JTS-196 fixture key set) ORDER BY key ASC",
+  "initial_issue_transitions": {
+    "JTS-165": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-166": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-167": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-168": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-169": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-170": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-171": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-172": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-173": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-174": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-175": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-176": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-177": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-178": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-179": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-180": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-181": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-182": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-183": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-184": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-185": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-186": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-187": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-188": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-189": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-190": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-191": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-192": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-193": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-194": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-195": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    },
+    "JTS-196": {
+      "transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ]
+    }
+  },
+  "setup_operations": [
+    {
+      "worker": "W01",
+      "case": "R2-06",
+      "issue": "JTS-170",
+      "target": "In Testing",
+      "transition_id": "2",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-170 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Testing",
+      "changelog": [
+        {
+          "id": "11271",
+          "created": "2026-10-16T14:10:06.981+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W01",
+      "case": "R2-06-child",
+      "issue": "JTS-171",
+      "target": "In Progress",
+      "transition_id": "21",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-171 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Progress",
+      "changelog": [
+        {
+          "id": "11272",
+          "created": "2026-10-16T14:10:10.807+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W02",
+      "case": "R2-06",
+      "issue": "JTS-178",
+      "target": "In Testing",
+      "transition_id": "2",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-178 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Testing",
+      "changelog": [
+        {
+          "id": "11273",
+          "created": "2026-10-16T14:10:14.094+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W02",
+      "case": "R2-06-child",
+      "issue": "JTS-179",
+      "target": "In Progress",
+      "transition_id": "21",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-179 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Progress",
+      "changelog": [
+        {
+          "id": "11274",
+          "created": "2026-10-16T14:10:17.418+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W03",
+      "case": "R2-06",
+      "issue": "JTS-186",
+      "target": "In Testing",
+      "transition_id": "2",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-186 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Testing",
+      "changelog": [
+        {
+          "id": "11275",
+          "created": "2026-10-16T14:10:20.659+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W03",
+      "case": "R2-06-child",
+      "issue": "JTS-187",
+      "target": "In Progress",
+      "transition_id": "21",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-187 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Progress",
+      "changelog": [
+        {
+          "id": "11276",
+          "created": "2026-10-16T14:10:23.739+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W04",
+      "case": "R2-06",
+      "issue": "JTS-194",
+      "target": "In Testing",
+      "transition_id": "2",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-194 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Testing",
+      "changelog": [
+        {
+          "id": "11277",
+          "created": "2026-10-16T14:10:27.139+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worker": "W04",
+      "case": "R2-06-child",
+      "issue": "JTS-195",
+      "target": "In Progress",
+      "transition_id": "21",
+      "preflight_transitions": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "target": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "target": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "target": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "target": "In Testing",
+          "available": true
+        }
+      ],
+      "transition_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"message\":\"Issue JTS-195 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      },
+      "readback_status": "In Progress",
+      "changelog": [
+        {
+          "id": "11278",
+          "created": "2026-10-16T14:10:30.705+0200",
+          "author": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "items": [
+            {
+              "field": "status",
+              "fromString": "To Do",
+              "toString": "In Progress"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

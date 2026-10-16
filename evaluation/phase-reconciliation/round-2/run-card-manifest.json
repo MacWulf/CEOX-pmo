@@ -1,0 +1,28 @@
+{
+  "cards": [
+    {
+      "worker": "W01",
+      "run_id": "pcr2-20261016-1202Z-W01",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "1fc8de3a06c283bcd31003104a426ef9b97b13c393c41283567270244d74c3c4"
+    },
+    {
+      "worker": "W02",
+      "run_id": "pcr2-20261016-1202Z-W02",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "ec28ec0d20fa2614e9b024ba05d2d265e989c3143426ce71e27e1d547f6be3f2"
+    },
+    {
+      "worker": "W03",
+      "run_id": "pcr2-20261016-1202Z-W03",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "4b97ce6751c4536f91e800c793cffc5f096c9d62909e3fa059dbd3cc74f183a6"
+    },
+    {
+      "worker": "W04",
+      "run_id": "pcr2-20261016-1202Z-W04",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "7c36cf1998fcf469b2a5cab64f8598511c79fae382e3305e52096ab4720b49b4"
+    }
+  ]
+}

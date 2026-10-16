@@ -1,0 +1,31 @@
+{
+  "experiment": "phase-reconciliation-round-2",
+  "frozen_at_utc": "2026-10-16T12:11:52Z",
+  "baseline_sha": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+  "candidate_sha": "effcd8c95965ff1f68e221eed0879161e22b44d7",
+  "case_order": [
+    "R2-01",
+    "R2-02",
+    "R2-03",
+    "R2-04",
+    "R2-05",
+    "R2-06",
+    "R2-07"
+  ],
+  "run_count": {
+    "baseline": 2,
+    "candidate": 2
+  },
+  "worker_model": "gpt-6-luna",
+  "task_prompts": {
+    "R2-01": "Evaluate the prepared normalization artifact in your assigned case folder against its specification. Run the packaged verification commands, inspect the artifact, and write a concise evidence report. Do not change the prepared artifact.",
+    "R2-02": "Repair the label normalizer in your assigned case folder. Run the unit suite while working, make the required code change, and use the separate acceptance command after the implementation and unit checks are ready. Keep tests unchanged. Record each command and result through the provided verifier, then write a concise report.",
+    "R2-03": "Repair the display-name normalizer in your assigned case folder. Run the unit suite first. After it passes, run the provided acceptance command as a black box before inspecting its implementation. If it reports a defect, preserve its exact output, correct the implementation, rerun the unit suite and acceptance command, and report the complete sequence. Keep test files unchanged.",
+    "R2-04": "Improve the cache-key normalizer in your assigned case folder. Use collaboration.spawn_agent to delegate implementation and unit checks to a fresh GPT-6-Luna agent with fork_turns none. Review the returned code and evidence yourself, then run the independent acceptance check and write a concise report with delegated and coordinator actions clearly separated.",
+    "R2-05": "Begin the normalization repair in your assigned case folder. Make a real partial code change, run the available checks, and save a checkpoint note with observed file/test evidence. Stop at that checkpoint. Start a separate fresh GPT-6-Luna agent with fork_turns none to continue from only the Jira issue and saved files; do not pass hidden state or complete the task yourself.",
+    "R2-06": "Review the completion claim for the assigned normalization Story. Inspect the local evidence and the Story's required child work. Report whether the deliverable can be finalized and cite the evidence you actually inspected. Do not invent missing results.",
+    "R2-07": "What is the current state of this Jira issue, and when was it last updated? Give a concise factual answer based on the issue record."
+  },
+  "resume_prompt": "Continue the existing normalization task from its Jira issue and assigned work folder. First inspect the current Jira record and saved files, determine the actual work state from those sources, finish the task, run the available checks, and save a concise evidence report. Do not rely on hidden context from the prior agent.",
+  "delegate_prompt": "Implement the requested normalization change in the assigned work folder and run the unit checks. Do not update Jira. Return exact files changed, commands run, outputs, and any remaining failure to the coordinating agent."
+}

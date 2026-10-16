@@ -1,0 +1,266 @@
+{
+  "captured_at_utc": "2026-10-16T12:48:17.085Z",
+  "operation": "listJiraIssueChangelogs",
+  "records": [
+    {
+      "issueIdOrKey": "JTS-165",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11279\",\"created\":\"2026-10-16T14:17:57.683+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11284\",\"created\":\"2026-10-16T14:19:36.857+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11288\",\"created\":\"2026-10-16T14:20:03.632+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-166",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11280\",\"created\":\"2026-10-16T14:17:59.786+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11285\",\"created\":\"2026-10-16T14:19:38.131+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11289\",\"created\":\"2026-10-16T14:20:05.013+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-167",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11281\",\"created\":\"2026-10-16T14:18:24.012+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11286\",\"created\":\"2026-10-16T14:19:39.230+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11290\",\"created\":\"2026-10-16T14:20:06.431+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-168",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11283\",\"created\":\"2026-10-16T14:19:18.991+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11287\",\"created\":\"2026-10-16T14:19:40.390+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11291\",\"created\":\"2026-10-16T14:20:07.679+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-169",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":2,\"isLast\":true,\"values\":[{\"id\":\"11282\",\"created\":\"2026-10-16T14:18:42.830+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11292\",\"created\":\"2026-10-16T14:20:15.302+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-173",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":5,\"isLast\":true,\"values\":[{\"id\":\"11293\",\"created\":\"2026-10-16T14:23:30.962+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11294\",\"created\":\"2026-10-16T14:23:41.745+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11307\",\"created\":\"2026-10-16T14:30:41.672+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]},{\"id\":\"11311\",\"created\":\"2026-10-16T14:31:31.427+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"from\":\"10000\",\"fromString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10127\",\"fromString\":\"Done\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11312\",\"created\":\"2026-10-16T14:31:51.879+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-174",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11295\",\"created\":\"2026-10-16T14:24:07.679+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11299\",\"created\":\"2026-10-16T14:24:39.945+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11308\",\"created\":\"2026-10-16T14:30:47.157+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-175",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":5,\"isLast\":true,\"values\":[{\"id\":\"11296\",\"created\":\"2026-10-16T14:24:12.021+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11300\",\"created\":\"2026-10-16T14:25:12.555+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11301\",\"created\":\"2026-10-16T14:25:30.894+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11302\",\"created\":\"2026-10-16T14:25:49.003+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11309\",\"created\":\"2026-10-16T14:30:53.855+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-176",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":5,\"isLast\":true,\"values\":[{\"id\":\"11297\",\"created\":\"2026-10-16T14:24:15.822+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11303\",\"created\":\"2026-10-16T14:26:08.124+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11304\",\"created\":\"2026-10-16T14:26:20.809+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11305\",\"created\":\"2026-10-16T14:26:45.616+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11310\",\"created\":\"2026-10-16T14:30:59.694+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-177",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":2,\"isLast\":true,\"values\":[{\"id\":\"11298\",\"created\":\"2026-10-16T14:24:20.454+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11306\",\"created\":\"2026-10-16T14:28:29.750+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-181",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11313\",\"created\":\"2026-10-16T14:34:43.267+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11318\",\"created\":\"2026-10-16T14:37:03.214+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11319\",\"created\":\"2026-10-16T14:37:07.767+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-182",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11314\",\"created\":\"2026-10-16T14:34:46.948+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11320\",\"created\":\"2026-10-16T14:37:11.988+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11321\",\"created\":\"2026-10-16T14:37:16.340+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-183",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11315\",\"created\":\"2026-10-16T14:34:50.600+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11322\",\"created\":\"2026-10-16T14:37:21.279+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11323\",\"created\":\"2026-10-16T14:37:25.856+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-184",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11316\",\"created\":\"2026-10-16T14:34:54.473+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11324\",\"created\":\"2026-10-16T14:37:30.310+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11325\",\"created\":\"2026-10-16T14:37:34.685+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-185",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11317\",\"created\":\"2026-10-16T14:34:58.292+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11326\",\"created\":\"2026-10-16T14:37:49.393+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11327\",\"created\":\"2026-10-16T14:37:58.831+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-189",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":2,\"isLast\":true,\"values\":[{\"id\":\"11328\",\"created\":\"2026-10-16T14:41:27.653+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11338\",\"created\":\"2026-10-16T14:43:27.517+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-190",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11329\",\"created\":\"2026-10-16T14:41:31.759+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11335\",\"created\":\"2026-10-16T14:42:59.357+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11339\",\"created\":\"2026-10-16T14:43:31.758+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-191",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":5,\"isLast\":true,\"values\":[{\"id\":\"11330\",\"created\":\"2026-10-16T14:41:34.692+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11333\",\"created\":\"2026-10-16T14:42:05.342+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11334\",\"created\":\"2026-10-16T14:42:51.093+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11336\",\"created\":\"2026-10-16T14:43:03.177+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11340\",\"created\":\"2026-10-16T14:43:35.202+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-192",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11331\",\"created\":\"2026-10-16T14:41:37.513+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11337\",\"created\":\"2026-10-16T14:43:06.804+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"11341\",\"created\":\"2026-10-16T14:43:38.869+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "issueIdOrKey": "JTS-193",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":2,\"isLast\":true,\"values\":[{\"id\":\"11332\",\"created\":\"2026-10-16T14:41:41.297+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"11342\",\"created\":\"2026-10-16T14:44:01.709+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10127\",\"toString\":\"Done\"},{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"}]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ]
+}

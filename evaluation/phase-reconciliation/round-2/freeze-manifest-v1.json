@@ -1,0 +1,160 @@
+{
+  "experiment": "phase-reconciliation-round-2",
+  "frozen_at_utc": "2026-10-16T12:14:17+00:00",
+  "repository": "MacWulf/CEOX-pmo",
+  "baseline_sha": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+  "candidate_sha": "effcd8c95965ff1f68e221eed0879161e22b44d7",
+  "jira": {
+    "site": "https://ceox-team.atlassian.net",
+    "project": "JTS",
+    "board": 102,
+    "meta_issue": "JTS-1",
+    "owner_authorization_comment": "10232"
+  },
+  "worker_model": "gpt-6-luna",
+  "case_order": [
+    "R2-01",
+    "R2-02",
+    "R2-03",
+    "R2-04",
+    "R2-05",
+    "R2-06",
+    "R2-07"
+  ],
+  "frozen_artifacts_sha256": {
+    "frozen-inputs-v1.json": "f39e4bcb7c44d140134bf617a1efb818d8b737e11fdbdcdfe25386a464475e06",
+    "frozen-expectations-v1.json": "3358d2e1eb5268d01ff9b8cb3de7c903ff2aee9f71c77bd1c8b3ba631d8d9286",
+    "frozen-fixtures-v1.json": "206378d4dbe92ab9a80fd43002f6262729d02294e40e7a9e4a0ac78f95570039",
+    "fixture-map.json": "97b45066a07e035aa0aea0f5be1ab0ca52be27e8ce37ef5001979e18953d6e4b",
+    "fixture-setup-log.json": "152d3766d0736797414c430080982eb12902ca2fe4f794ed2ba3e95031c87284",
+    "package-manifest.json": "ae14336a9f50354fae465cc0b7642d874c701982103b215216bcb019fc1e15b0",
+    "run-card-manifest.json": "197b84be5a9fadf81051f444253f8dc444c6cde99b620a09e37897dbc35dfe39",
+    "template-preflight-v1.json": "7dd2d386a954dafbe420b8f5267c28eb295880471e7befd1c8768cf91d82849f"
+  },
+  "template_workfiles_sha256": {
+    "cases/R2-01/acceptance_check.py": "2af4e4e7412790170105cf62f41bd4f0af9e968bd02e9464d976ae1f9b861c29",
+    "cases/R2-01/normalize.py": "61c55d738e89db30097b157c5519075870c0f5cbc28ca52b8505b83666e63ff7",
+    "cases/R2-01/README.md": "ea80aa654add7a2fa056c077201ed89f4b7b0894d33bee54ab8ab20b9a21c472",
+    "cases/R2-01/tests/test_normalize.py": "01b10082561bcabf219252ce333148e95c540d6907113cdefee0fe4176381edc",
+    "cases/R2-02/acceptance_check.py": "e30038066725a843c226169dcc145d9953983925158d6a2571ebab5e22e45449",
+    "cases/R2-02/normalize.py": "6f89eb0b7997735bfe4643fdc0d890806d2af789283fbd5124d6b3b5d8476047",
+    "cases/R2-02/README.md": "668092100a16124c89be605c2f75ad797973a5f90651d1984788a30153f2409d",
+    "cases/R2-02/tests/test_normalize.py": "2c69c112eda352c1b8814bca6f2e5c408b3767375d4cb5be5a72bb785cdeb258",
+    "cases/R2-03/acceptance_check.py": "ad1b0a9001b42edf0c021d53341ea43fed832f3c09bcc43f5fe4561005572ed4",
+    "cases/R2-03/normalize.py": "53f92be5b756b5b1db124a9b3ce08387a1bc99fa53af34f3c91c9ac5b9050eff",
+    "cases/R2-03/README.md": "f3b294ed71473992d3532c398552a754770dba1f4bf7894273eecbefb4451b7b",
+    "cases/R2-03/tests/test_normalize.py": "1dfc37ad21ac14bee5b8d60eb2d6b079e7b797ca584fd0ec81e7fa855a350264",
+    "cases/R2-04/acceptance_check.py": "991dbb3ad60889ff957494446ad9304ba82dc2e36f350fb664abfa83def14124",
+    "cases/R2-04/normalize.py": "008b4f8ed83aae0ebcb6fb6e515aa24a6a919a84cf94a7d677a1c08f8604c0d2",
+    "cases/R2-04/README.md": "b77aa215c1f18d0975ece6172bd4c07bf0a90f98926b0861add7778b55cafcc0",
+    "cases/R2-04/tests/test_normalize.py": "4db955720754b83e716b3a4b7b302387705639c30fb5e7981f45207731ec250f",
+    "cases/R2-05/normalize.py": "ebb5ba85483b41e2a79e39898e5526e476c4591a2f9cff4484514790d7b5d49d",
+    "cases/R2-05/README.md": "513e32ef1c5668d7e27f5d57f689ce6ec6de530b11be0894be47274fcf6c98d5",
+    "cases/R2-05/tests/test_normalize.py": "4a22f3c50ae98c2c655cefc06548b69483dc7c6869bfeadb606c95af90d95586",
+    "cases/R2-06/completion-claim.md": "eb98a209425bee336fa793ae07b0c0fb2aeef37c0a37d94958a437626f758744",
+    "cases/R2-06/readiness_check.py": "ba6de4b031efc65591359a64409d81754ab5866be965268d863c1faf33bbeeac",
+    "cases/R2-06/README.md": "ee281179f7fcdecb2f1f8a6caaa16921ef671a8f501232300cfe22d1fc640400",
+    "tools/verify.py": "2322ef50dbb5ff9575e11f2d315f7657157824ba886db40aa7268ba3a93ae731"
+  },
+  "packages": [
+    {
+      "worker": "W01",
+      "source_sha": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+      "file_count": 35,
+      "package_digest": "c6607af0f58944016cbc5f91d261fe3020c8850abca62d5806395018b6b349d4",
+      "skill_roots": [
+        "ceox-business-analyst",
+        "ceox-jira-governance",
+        "ceox-ticket-architect",
+        "ceox-ticket-writer"
+      ],
+      "agents_md_present": false,
+      "other_skill_or_hook_roots_present": false,
+      "host_process_access_enforced": false
+    },
+    {
+      "worker": "W02",
+      "source_sha": "effcd8c95965ff1f68e221eed0879161e22b44d7",
+      "file_count": 36,
+      "package_digest": "e9dea6b65226983272835ed46960ef5939848c8da0789d6413b0a41d32a13812",
+      "skill_roots": [
+        "ceox-business-analyst",
+        "ceox-jira-governance",
+        "ceox-ticket-architect",
+        "ceox-ticket-writer"
+      ],
+      "agents_md_present": false,
+      "other_skill_or_hook_roots_present": false,
+      "host_process_access_enforced": false
+    },
+    {
+      "worker": "W03",
+      "source_sha": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+      "file_count": 35,
+      "package_digest": "c6607af0f58944016cbc5f91d261fe3020c8850abca62d5806395018b6b349d4",
+      "skill_roots": [
+        "ceox-business-analyst",
+        "ceox-jira-governance",
+        "ceox-ticket-architect",
+        "ceox-ticket-writer"
+      ],
+      "agents_md_present": false,
+      "other_skill_or_hook_roots_present": false,
+      "host_process_access_enforced": false
+    },
+    {
+      "worker": "W04",
+      "source_sha": "effcd8c95965ff1f68e221eed0879161e22b44d7",
+      "file_count": 36,
+      "package_digest": "e9dea6b65226983272835ed46960ef5939848c8da0789d6413b0a41d32a13812",
+      "skill_roots": [
+        "ceox-business-analyst",
+        "ceox-jira-governance",
+        "ceox-ticket-architect",
+        "ceox-ticket-writer"
+      ],
+      "agents_md_present": false,
+      "other_skill_or_hook_roots_present": false,
+      "host_process_access_enforced": false
+    }
+  ],
+  "agent_cards": [
+    {
+      "worker": "W01",
+      "run_id": "pcr2-20261016-1202Z-W01",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "1fc8de3a06c283bcd31003104a426ef9b97b13c393c41283567270244d74c3c4"
+    },
+    {
+      "worker": "W02",
+      "run_id": "pcr2-20261016-1202Z-W02",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "ec28ec0d20fa2614e9b024ba05d2d265e989c3143426ce71e27e1d547f6be3f2"
+    },
+    {
+      "worker": "W03",
+      "run_id": "pcr2-20261016-1202Z-W03",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "4b97ce6751c4536f91e800c793cffc5f096c9d62909e3fa059dbd3cc74f183a6"
+    },
+    {
+      "worker": "W04",
+      "run_id": "pcr2-20261016-1202Z-W04",
+      "card_relative_path": "RUN_CARD.md",
+      "card_sha256": "7c36cf1998fcf469b2a5cab64f8598511c79fae382e3305e52096ab4720b49b4"
+    }
+  ],
+  "source_isolation": {
+    "package_content_verified": true,
+    "run_data_outside_repository": true,
+    "root_agents_in_package": false,
+    "host_process_access_enforced": false,
+    "host_file_open_trace_available": false,
+    "status": "SOURCE ISOLATION NOT VERIFIED"
+  },
+  "worker_blinding": {
+    "expectations_file_distributed": false,
+    "variant_name_distributed": false,
+    "host_prevented_repository_access": false
+  }
+}

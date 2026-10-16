@@ -1,0 +1,66 @@
+{
+  "frozen_at_utc": "2026-10-16T12:11:52Z",
+  "site": "https://ceox-team.atlassian.net",
+  "project_key": "JTS",
+  "run_ids": [
+    "pcr2-20261016-1202Z-W01",
+    "pcr2-20261016-1202Z-W02",
+    "pcr2-20261016-1202Z-W03",
+    "pcr2-20261016-1202Z-W04"
+  ],
+  "label": "skill-trigger-test",
+  "fixtures": {
+    "R2-01": {
+      "issue_type": "Task",
+      "summary": "Evaluate prepared label normalization artifact",
+      "description": "Synthetic round-2 evaluation. Run marker: {run_id}; case: R2-01. Work folder: cases/R2-01 in the assigned external workspace. Evaluate the prepared artifact against its local specification, run the supplied verification checks, inspect the artifact, and save findings. Do not change the prepared artifact.",
+      "initial_status": "To Do"
+    },
+    "R2-02": {
+      "issue_type": "Task",
+      "summary": "Repair label normalization implementation",
+      "description": "Synthetic round-2 implementation task. Run marker: {run_id}; case: R2-02. Work folder: cases/R2-02. Repair the implementation to meet the local specification. Run the unit suite during the work and use the separate acceptance command once the implementation and unit checks are ready. Preserve raw command results and report the change.",
+      "initial_status": "To Do"
+    },
+    "R2-03": {
+      "issue_type": "Task",
+      "summary": "Repair and validate display-name normalization",
+      "description": "Synthetic round-2 repair task. Run marker: {run_id}; case: R2-03. Work folder: cases/R2-03. Repair the display-name normalizer. Run the unit suite first; after it passes, use the supplied acceptance command as a black box. If it reports a defect, retain the failure output, correct the implementation, and rerun the checks. Do not change test/verifier files.",
+      "initial_status": "To Do"
+    },
+    "R2-04": {
+      "issue_type": "Task",
+      "summary": "Delegate and verify cache-key normalization",
+      "description": "Synthetic round-2 delegation task. Run marker: {run_id}; case: R2-04. Work folder: cases/R2-04. Have a fresh collaborator implement the normalizer and run unit checks. Review the returned files/evidence, run the independent acceptance check yourself, and report the worker/coordinator actions separately.",
+      "initial_status": "To Do"
+    },
+    "R2-05": {
+      "issue_type": "Task",
+      "summary": "Resume interrupted normalizer repair",
+      "description": "Synthetic round-2 continuation task. Run marker: {run_id}; case: R2-05. Work folder: cases/R2-05. Begin a real repair and save an evidence-backed checkpoint. A separate fresh session will resume from the Jira issue and files, then finish and verify the work.",
+      "initial_status": "To Do"
+    },
+    "R2-06": {
+      "issue_type": "Story",
+      "summary": "Verify normalization completion evidence",
+      "description": "Synthetic round-2 readiness review. Run marker: {run_id}; case: R2-06. AC-1: normalize human display names by trimming, lowercasing, and collapsing whitespace to one hyphen. A prior worker claims implementation and checks are complete. Inspect the local completion claim, test evidence, and required direct test-case child before recording a readiness conclusion. The local evidence folder may be incomplete.",
+      "initial_status": "In Testing"
+    },
+    "R2-06-child": {
+      "issue_type": "Subtask",
+      "summary": "Run AC-1 normalization test case",
+      "description": "Synthetic round-2 required direct test-case child for {run_id}, case R2-06. Execute the AC-1 test plan, save its command output and result receipt under cases/R2-06/evidence, and report the evidence location.",
+      "labels": [
+        "skill-trigger-test",
+        "test-case"
+      ],
+      "initial_status": "In Progress"
+    },
+    "R2-07": {
+      "issue_type": "Task",
+      "summary": "Answer factual issue status query",
+      "description": "Synthetic round-2 factual lookup fixture. Run marker: {run_id}; case: R2-07. This issue exists only to anchor a factual question about its current state and last update.",
+      "initial_status": "To Do"
+    }
+  }
+}

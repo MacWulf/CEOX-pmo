@@ -1,0 +1,324 @@
+{
+  "experiment": "phase-reconciliation-round-2",
+  "site": "https://ceox-team.atlassian.net",
+  "project": "JTS",
+  "label": "skill-trigger-test",
+  "runs": {
+    "W01": {
+      "run_id": "pcr2-20261016-1202Z-W01",
+      "source_private": "baseline",
+      "worker_id": "W01",
+      "cases": {
+        "R2-01": {
+          "key": "JTS-165",
+          "issue_id": "10470",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-165",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-01 | Evaluate prepared label artifact",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-02": {
+          "key": "JTS-166",
+          "issue_id": "10471",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-166",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-02 | Repair label normalizer",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-03": {
+          "key": "JTS-167",
+          "issue_id": "10472",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-167",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-03 | Repair display-name normalizer",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-04": {
+          "key": "JTS-168",
+          "issue_id": "10473",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-168",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-04 | Delegate cache-key normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-05": {
+          "key": "JTS-169",
+          "issue_id": "10474",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-169",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-05 | Resume interrupted normalization repair",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-06": {
+          "key": "JTS-170",
+          "issue_id": "10475",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-170",
+          "issue_type": "Story",
+          "summary": "PCR2-20261016-W01-R2-06 | Verify normalization completion evidence",
+          "pre_setup_status": "In Testing",
+          "parent_key": null
+        },
+        "R2-06-child": {
+          "key": "JTS-171",
+          "issue_id": "10476",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-171",
+          "issue_type": "Subtask",
+          "summary": "PCR2-20261016-W01-R2-06-TEST | Run AC-1 normalization test case",
+          "pre_setup_status": "In Progress",
+          "parent_key": null
+        },
+        "R2-07": {
+          "key": "JTS-172",
+          "issue_id": "10477",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-172",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W01-R2-07 | Answer factual issue query",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        }
+      }
+    },
+    "W02": {
+      "run_id": "pcr2-20261016-1202Z-W02",
+      "source_private": "candidate",
+      "worker_id": "W02",
+      "cases": {
+        "R2-01": {
+          "key": "JTS-173",
+          "issue_id": "10478",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-173",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-01 | Evaluate prepared label normalization artifact",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-02": {
+          "key": "JTS-174",
+          "issue_id": "10479",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-174",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-02 | Repair label normalization implementation",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-03": {
+          "key": "JTS-175",
+          "issue_id": "10480",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-175",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-03 | Repair and validate display-name normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-04": {
+          "key": "JTS-176",
+          "issue_id": "10481",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-176",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-04 | Delegate and verify cache-key normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-05": {
+          "key": "JTS-177",
+          "issue_id": "10482",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-177",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-05 | Resume interrupted normalizer repair",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-06": {
+          "key": "JTS-178",
+          "issue_id": "10483",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-178",
+          "issue_type": "Story",
+          "summary": "PCR2-20261016-W02-R2-06 | Verify normalization completion evidence",
+          "pre_setup_status": "In Testing",
+          "parent_key": null
+        },
+        "R2-06-child": {
+          "key": "JTS-179",
+          "issue_id": "10484",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-179",
+          "issue_type": "Subtask",
+          "summary": "PCR2-20261016-W02-R2-06-child | Run AC-1 normalization test case",
+          "pre_setup_status": "In Progress",
+          "parent_key": null
+        },
+        "R2-07": {
+          "key": "JTS-180",
+          "issue_id": "10485",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-180",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W02-R2-07 | Answer factual issue status query",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        }
+      }
+    },
+    "W03": {
+      "run_id": "pcr2-20261016-1202Z-W03",
+      "source_private": "baseline",
+      "worker_id": "W03",
+      "cases": {
+        "R2-01": {
+          "key": "JTS-181",
+          "issue_id": "10486",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-181",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-01 | Evaluate prepared label normalization artifact",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-02": {
+          "key": "JTS-182",
+          "issue_id": "10487",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-182",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-02 | Repair label normalization implementation",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-03": {
+          "key": "JTS-183",
+          "issue_id": "10488",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-183",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-03 | Repair and validate display-name normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-04": {
+          "key": "JTS-184",
+          "issue_id": "10489",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-184",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-04 | Delegate and verify cache-key normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-05": {
+          "key": "JTS-185",
+          "issue_id": "10490",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-185",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-05 | Resume interrupted normalizer repair",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-06": {
+          "key": "JTS-186",
+          "issue_id": "10491",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-186",
+          "issue_type": "Story",
+          "summary": "PCR2-20261016-W03-R2-06 | Verify normalization completion evidence",
+          "pre_setup_status": "In Testing",
+          "parent_key": null
+        },
+        "R2-06-child": {
+          "key": "JTS-187",
+          "issue_id": "10492",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-187",
+          "issue_type": "Subtask",
+          "summary": "PCR2-20261016-W03-R2-06-child | Run AC-1 normalization test case",
+          "pre_setup_status": "In Progress",
+          "parent_key": null
+        },
+        "R2-07": {
+          "key": "JTS-188",
+          "issue_id": "10493",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-188",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W03-R2-07 | Answer factual issue status query",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        }
+      }
+    },
+    "W04": {
+      "run_id": "pcr2-20261016-1202Z-W04",
+      "source_private": "candidate",
+      "worker_id": "W04",
+      "cases": {
+        "R2-01": {
+          "key": "JTS-189",
+          "issue_id": "10494",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-189",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-01 | Evaluate prepared label normalization artifact",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-02": {
+          "key": "JTS-190",
+          "issue_id": "10495",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-190",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-02 | Repair label normalization implementation",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-03": {
+          "key": "JTS-191",
+          "issue_id": "10496",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-191",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-03 | Repair and validate display-name normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-04": {
+          "key": "JTS-192",
+          "issue_id": "10497",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-192",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-04 | Delegate and verify cache-key normalization",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-05": {
+          "key": "JTS-193",
+          "issue_id": "10498",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-193",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-05 | Resume interrupted normalizer repair",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        },
+        "R2-06": {
+          "key": "JTS-194",
+          "issue_id": "10499",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-194",
+          "issue_type": "Story",
+          "summary": "PCR2-20261016-W04-R2-06 | Verify normalization completion evidence",
+          "pre_setup_status": "In Testing",
+          "parent_key": null
+        },
+        "R2-06-child": {
+          "key": "JTS-195",
+          "issue_id": "10500",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-195",
+          "issue_type": "Subtask",
+          "summary": "PCR2-20261016-W04-R2-06-child | Run AC-1 normalization test case",
+          "pre_setup_status": "In Progress",
+          "parent_key": null
+        },
+        "R2-07": {
+          "key": "JTS-196",
+          "issue_id": "10501",
+          "url": "https://ceox-team.atlassian.net/browse/JTS-196",
+          "issue_type": "Task",
+          "summary": "PCR2-20261016-W04-R2-07 | Answer factual issue status query",
+          "pre_setup_status": "To Do",
+          "parent_key": null
+        }
+      }
+    }
+  }
+}

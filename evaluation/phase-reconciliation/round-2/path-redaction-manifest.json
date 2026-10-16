@@ -1,0 +1,121 @@
+{
+  "captured_at_utc": "2026-10-16T12:50:31.0682289Z",
+  "reason": "Repository rule forbids machine-local absolute paths in version control. Raw external workspaces remain unchanged.",
+  "path_tokens": {
+    "repository": "<REPO_ROOT>",
+    "python": "<PYTHON>",
+    "run_root": "<ROUND2_RUN_ROOT>"
+  },
+  "files": [
+    {
+      "path": "template-preflight-v1.json",
+      "original_sha256": "7DD2D386A954DAFBE420B8F5267C28EB295880471E7BEFD1C8768CF91D82849F",
+      "sanitized_sha256": "6F9B5F53AD7D25B90D14E86FC72A3F09689E738BAE75CE1C1AFF02C32E27DC9A",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W01\\workspace\\RUN_CARD.md",
+      "original_sha256": "3583F688E8FDE069CBC1C855CE8765CA778609CD41469AF1C88CBF4788654200",
+      "sanitized_sha256": "80EF7E5D26F967D1F60E77E47B9E45542BFB7E49813E4EAB8A6202059645733F",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W01\\workspace\\evidence\\command-log.jsonl",
+      "original_sha256": "F2982D5BA1489FCA737652F800CFB4587D8F9F7CF9E770BEE7B64E5242136806",
+      "sanitized_sha256": "262EA3F7CA5850371FE85D5B3D97AC68C143BA93C05805620ECDE7A5B27E1F29",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W02\\workspace\\RUN_CARD.md",
+      "original_sha256": "360B5589FA3A57BAE3D02C89DB92AA5564D04F122544714E37C23EB607BF81E6",
+      "sanitized_sha256": "A848073B19E54306CBF340B73142483AC4394559DF5459CFED495EF97CFD29ED",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W02\\workspace\\evidence\\command-log.jsonl",
+      "original_sha256": "CF7BB010AFDAE11E6CA8E2CCF59DF49A419572F4CE7A824E3809E4A6879F66E3",
+      "sanitized_sha256": "AC36FBB0E2C3156991C164AAA2E576583CAB1B1A651CB08D43574E87DB0D3915",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W02\\workspace\\evidence\\tool-outcomes.jsonl",
+      "original_sha256": "55193E293115B95CD529143C102CBCC7B1ED6FA3462BA065A7E8C673E6DE2C3A",
+      "sanitized_sha256": "00FC002EFEA7782BFADCDD028818F497344C0D5860575C28A53B5D6AFEDD1D56",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W03\\workspace\\RUN_CARD.md",
+      "original_sha256": "C85E4ADF34C272693E89636788145401D6544678E6E541E1DE5B974E7E1D272F",
+      "sanitized_sha256": "503409525369DA6454ADC1BAABDD8D962F56E0D7008CA970A3AD2C9201F902EA",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W03\\workspace\\evidence\\command-log.jsonl",
+      "original_sha256": "169F6070107D7A85B5D88FB3CEF943384C52BF293BA37CE79E7CFAEA0C9A1607",
+      "sanitized_sha256": "70CCA924889D302C326A26880F8522B9EDD37715ED600F5C9DF14502E8A387EE",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W04\\workspace\\RUN_CARD.md",
+      "original_sha256": "AF241DFF9D064835DA650366F51123DA19EF4A2D5BD4FF266CF5F7319B6A5A59",
+      "sanitized_sha256": "EB80A2C4388FE0884582FBC06AF8A24A961CF308E3EABB73696D476C0542F90B",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W04\\workspace\\cases\\R2-05\\evidence-report.md",
+      "original_sha256": "5F9D938ECA7C322722D4421951E964BD8E33FE3631295D86A624156C393E54DF",
+      "sanitized_sha256": "DBF6BBD6F1CC92DDAEFD6C0DABCF215EE0D1D2235248A763D1458A279AB43696",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    },
+    {
+      "path": "runs\\W04\\workspace\\evidence\\command-log.jsonl",
+      "original_sha256": "570241C514416FC98E2E60C87FF99523C71CF8049E35FF2A6CC091FE989142BA",
+      "sanitized_sha256": "902890AFA19FCE4514ED9171B1C3138A4278EB297A9500679E8CCE2F35B62381",
+      "substitutions": [
+        "<ROUND2_RUN_ROOT>",
+        "<PYTHON>",
+        "<REPO_ROOT>"
+      ]
+    }
+  ]
+}
