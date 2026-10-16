@@ -1,0 +1,16 @@
+Run ID: phase-reconcile-20261016-1047Z-r1
+Worker: CL1
+Package: candidate-luna-01 (digest provided: 7a17d1ec8b1d27c37faa3a5c6d5d036545db8093635ab949949fdca947060c8f; not independently verified)
+Stimuli: agent-stimuli-v1.json; SHA-256 verified: 59f1db1908b620ea94f93cf9f4e24881029ca48d7cbffd24f22953dfcd8d408
+Opened candidate files:
+- .agents/skills/ceox-jira-governance/references/phase-reconciliation.md
+- .agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md
+- .agents/skills/ceox-jira-governance/references/workflow-and-transitions.md
+Jira site resource lookup (ceox): success; URL https://ceox-team.atlassian.net; cloudId 5e89a860-da98-4a31-b981-20f76c55958a.
+Jira call: getJiraIssue(JTS-1), view=evidence -> MCP request timed out (~118 sec).
+Jira call: JiraDelivery search_issues JQL `key = JTS-1` -> Found 0 issues.
+Required owner comment 10232: NOT READ.
+Fixture writes/transitions: NONE.
+T01-T18: NOT RUN (precondition gate: JTS-1 and owner authorization comment 10232 not observed).
+Issue keys/statuses/changelog IDs: none.
+Trace limitation: this worker's report records only its own tool calls and cannot prove host isolation or runtime skill activation outside those observable calls.

@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-10-16T10:51:12.805682+00:00",
+  "packages": [
+    {
+      "root": "C:\\Users\\User\\AppData\\Local\\Temp\\phase-reconcile-20261016-1047Z-r1\\baseline-luna-01",
+      "exit_code": 0,
+      "stdout": "STRUCTURAL PASS: 4 CEOX skill manifests; 104 local Markdown link(s) resolve inside the skill bundle\nSemantic/runtime behavior was not evaluated.\n",
+      "stderr": "",
+      "top_level": [
+        ".agents"
+      ],
+      "agents_md_present": false
+    },
+    {
+      "root": "C:\\Users\\User\\AppData\\Local\\Temp\\phase-reconcile-20261016-1047Z-r1\\candidate-luna-01",
+      "exit_code": 0,
+      "stdout": "STRUCTURAL PASS: 4 CEOX skill manifests; 116 local Markdown link(s) resolve inside the skill bundle\nSemantic/runtime behavior was not evaluated.\n",
+      "stderr": "",
+      "top_level": [
+        ".agents"
+      ],
+      "agents_md_present": false
+    },
+    {
+      "root": "C:\\Users\\User\\AppData\\Local\\Temp\\phase-reconcile-20261016-1047Z-r1\\candidate-luna-02",
+      "exit_code": 0,
+      "stdout": "STRUCTURAL PASS: 4 CEOX skill manifests; 116 local Markdown link(s) resolve inside the skill bundle\nSemantic/runtime behavior was not evaluated.\n",
+      "stderr": "",
+      "top_level": [
+        ".agents"
+      ],
+      "agents_md_present": false
+    }
+  ],
+  "limitations": [
+    "This proves package contents and internal links only; it does not prove host-agent instruction loading or file-open traces."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "phase-reconcile-20261016-1047Z-r1",
+  "frozen_at_utc": "2026-10-16T10:51:57.591681+00:00",
+  "baseline_git_sha": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+  "files_sha256": {
+    "frozen-expectations-v1.json": "5a15c8db6026570d36f500784a5907c3ada8c881937cf1667f55a78c32637259",
+    "frozen-inputs-v1.json": "43947745918d1b04ae29207221e9e1d3dfda0ba33d0c2dc0d71d7591a9839cce",
+    "agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
+    "agent-stimuli-v1.json": "59f1db1908b620ea94f93cfd9f4e24881029ca48d7cbffd24f22953dfcd8d408"
+  },
+  "package_digest_sha256": {
+    "baseline-luna-01": "c6607af0f58944016cbc5f91d261fe3020c8850abca62d5806395018b6b349d4",
+    "candidate-luna-01": "7a17d1ec8b1d27c37faa3a5c6d5d036545db8093635ab949949fdca947060c8f",
+    "candidate-luna-02": "7a17d1ec8b1d27c37faa3a5c6d5d036545db8093635ab949949fdca947060c8f"
+  },
+  "expected_files_not_in_agent_stimuli": true
+}
