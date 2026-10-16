@@ -6,7 +6,7 @@
 2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
 3. If an existing approved issue covers the request, reuse it and keep work within its scope. Do not update its ACs or description unless the user confirms the exact proposed changes.
 4. If no issue covers a requested change, present an exact type, placement, summary and body/AC proposal. Wait for user confirmation, create it, and verify by read-back before implementation. An implementation request alone is not approval for a draft issue.
-5. Work within an existing Epic if justified. If no Epic fits, propose one for explicit approval; don't fabricate business scope.
+5. Reuse an existing Epic only if its verified outcome and scope actually own the candidate Story; a broadly similar title is insufficient. No fitting Epic does **not** automatically justify a new one: propose a new Epic only for a distinct outcome/theme supported by multiple related Stories, or where the target project's actual schema/policy requires an Epic parent. A single Story can remain standalone when permitted. Explain and seek owner approval for new Epic scope. Follow [Story atomicity and Epic boundaries](story-atomicity-and-epic-boundary.md).
 
 ## Native Jira parent graph
 
