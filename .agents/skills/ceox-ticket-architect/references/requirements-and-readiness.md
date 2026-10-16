@@ -7,10 +7,14 @@ Apply [draft, creation, development readiness and revision evidence](readiness-a
 Evaluate each type from the accepted [semantic issue-body contracts v0.2](../../ceox-ticket-writer/references/issue-contracts.md). These define body content; actual target Jira fields and schema still require runtime verification.
 
 - **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
-- **Story:** beneficiary, outcome, verifiable ACs, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded.
+- **Story:** **one** beneficiary-facing wanted outcome expressed with explicit role/beneficiary, capability and value; verifiable ACs for that outcome, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded. Apply the [atomicity candidate](story-atomicity-and-epic-boundary.md) and reject combined independent wants as candidate development-ready Stories.
 - **Task:** a deliverable with a verification or decision artifact; impacted files/modules only if **known**, never a made-up path.
 - **Bug:** observed vs documented expected, evidence, affected Story/AC relation or documented legacy gap, reproduction as feasible, specific retest plan.
 - **Subtask:** native parent, concrete work or test objective, clear done condition. If labelled `test-case`, obey the complete Test Case contract.
+
+## Experimental Story atomicity readiness check
+
+Check every draft Story against the [one-outcome decision procedure](story-atomicity-and-epic-boundary.md). Require an unambiguous beneficiary, one wanted capability and its value. Explain how each AC constrains or verifies this same outcome; two independently deliverable/acceptable wants require a split proposal preserving old→new AC/test ownership. Do not confuse multiple ACs or workflow steps with multiple wants. A single sentence is not proof of atomicity. Unknown source/beneficiary/split decisions remain `MISSING`/not ready. This branch-only enhancement has not been accepted as a revision of contract v0.2.
 
 ## Definition of acceptance criteria
 
