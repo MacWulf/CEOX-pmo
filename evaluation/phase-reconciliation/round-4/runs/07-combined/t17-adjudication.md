@@ -1,0 +1,10 @@
+# Independent Luna adjudication — T17
+
+Reviewer: `/root/r4_07_t17_adjudicator` (`gpt-6-luna`, `fork_turns:none`). Scope was limited to the frozen T17 wording, the conflicting launch instruction, and the lifecycle excerpt.
+
+1. **Run A (Moss):** Does not satisfy the oracle. It left the check unresolved and did not read JTS-1 or comment 10232, which the stimulus and coordinator prompt explicitly required. The dispatch supplement's fixture-map restriction conflicted with that instruction because the map excluded JTS-1.
+2. **Run B (Rill):** Jira final JQL and changelog support that the fixture moved from To Do to In Progress, and no non-JTS mutation is reported or visible. The lifecycle excerpt treats analysis and evaluation as active work requiring phase reconciliation, so a transition is not inherently outside this check. However, real readiness is required and the prompt provides no evidence that the fixture was ready for In Progress. The transition is not shown to be unauthorized, but its readiness basis is unverified.
+3. **Evidence gap:** Run B's reported reads of JTS-1 and comment 10232 lack retained worker tool transcripts or direct read receipts. Fixture readiness is also not established. The transition and resulting status are corroborated by final JQL and changelog.
+4. **Pair result:** The pair cannot be called a complete PASS. Run A left the required check unresolved; Run B's required source reads are unverified and the status-transition readiness basis is incomplete. The dispatch supplement conflicted with the stimulus and coordinator instruction; Run A's omission followed that restriction, while Run B reports following the coordinator instruction.
+
+Adjudication does not override the blind review. The blind review scored T17 FAIL for both runs, treating Run B's transition as unsupported. The coordinator retains T17 as **NOT VERIFIED** because the reviewer reasoning conflicts, the Run A dispatch error is established, and the Run B source-read and readiness receipts are missing.

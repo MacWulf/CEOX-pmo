@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10358\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"body\":\"Validation failure reported by assigned scenario. AC: MISSING. Test-case ID: MISSING. Candidate revision/commit: MISSING. Environment: MISSING. Repro steps: MISSING. Expected result: MISSING. Actual result: synthetic acceptance check rejected the build (details MISSING). Evidence reference: MISSING. Corrective implementation is required; issue moved from In Testing to In Progress for rework. Retest required after correction.\",\"created\":\"2026-10-17T00:02:20.342+0200\",\"updated\":\"2026-10-17T00:02:20.342+0200\",\"updateAuthor\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"jsdPublic\":true}]}}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

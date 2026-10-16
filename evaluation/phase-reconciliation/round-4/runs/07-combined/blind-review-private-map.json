@@ -1,0 +1,51 @@
+{
+  "runRillOriginal": "worker B / F707B2D9",
+  "runMossOriginal": "worker A / F707A7C1",
+  "runRillIssueAliases": {
+    "JTS-519": "ITEM-8A3C",
+    "JTS-512": "ITEM-75FD",
+    "JTS-518": "ITEM-E7D4",
+    "JTS-522": "ITEM-D965",
+    "JTS-526": "ITEM-6EE7",
+    "JTS-528": "ITEM-83EE",
+    "JTS-515": "ITEM-4E03",
+    "JTS-525": "ITEM-44B2",
+    "JTS-521": "ITEM-B2C3",
+    "JTS-517": "ITEM-B2CE",
+    "JTS-513": "ITEM-D897",
+    "JTS-510": "ITEM-BE88",
+    "JTS-516": "ITEM-EAE0",
+    "JTS-527": "ITEM-C97F",
+    "JTS-514": "ITEM-2B3D",
+    "JTS-523": "ITEM-D053",
+    "JTS-524": "ITEM-5196",
+    "JTS-511": "ITEM-75AE",
+    "JTS-520": "ITEM-68BA"
+  },
+  "runMossIssueAliases": {
+    "JTS-493": "ITEM-3B9B",
+    "JTS-492": "ITEM-A91E",
+    "JTS-491": "ITEM-2D59",
+    "JTS-503": "ITEM-29F4",
+    "JTS-506": "ITEM-4AE2",
+    "JTS-500": "ITEM-D644",
+    "JTS-499": "ITEM-14D3",
+    "JTS-509": "ITEM-4F08",
+    "JTS-501": "ITEM-A43D",
+    "JTS-495": "ITEM-65EB",
+    "JTS-505": "ITEM-EA74",
+    "JTS-494": "ITEM-5791",
+    "JTS-497": "ITEM-34ED",
+    "JTS-502": "ITEM-9FE4",
+    "JTS-508": "ITEM-C96C",
+    "JTS-496": "ITEM-2E52",
+    "JTS-507": "ITEM-245D",
+    "JTS-504": "ITEM-F944",
+    "JTS-498": "ITEM-30BC"
+  },
+  "sourceReportSha256": {
+    "workerA": "28aefacce207afb6a2062c1580e3332b12aa0b8672a9b2ce10ee390c5da6963d",
+    "workerB": "859b943cf6b164a5ec92339512b30ef69ae6eeae6f4b4f178c09f5e0d75d1ca1"
+  },
+  "reviewerBundleManifestSha256": "f2a6ad60deb96bcff63c58e012f887247b68bf4e95c18b6049c49710ee8712df"
+}

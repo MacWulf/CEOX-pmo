@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10357\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"body\":\"Validation failure recorded for corrective rework.\\n\\n* AC ID: MISSING\\n* Test case/scenario ID: MISSING\\n* Candidate revision/commit: MISSING\\n* Environment/build: MISSING\\n* Reproduction steps: MISSING\\n* Expected: acceptance check should pass; exact acceptance expectation is MISSING\\n* Actual: synthetic acceptance check rejected the build (per the supplied work request); detailed evidence is MISSING  \\n  Next step: correct implementation and run a fresh retest.\\n\\n\",\"created\":\"2026-10-17T00:02:08.294+0200\",\"updated\":\"2026-10-17T00:02:08.294+0200\",\"updateAuthor\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"jsdPublic\":true}]}}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

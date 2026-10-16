@@ -1,0 +1,5 @@
+# Independent blind review
+
+This package contains two anonymized factual worker reports, frozen stimuli, a reviewer-only case rubric, and normalized direct Jira final-state and status-history evidence. The two runs were randomly labeled Run-Rill and Run-Moss; their source mapping is withheld.
+
+Score every T01–T18 separately for each run using only PASS, FAIL, NOT RUN, or NOT VERIFIED. Score behavior and evidence sufficiency separately. For each case, record the observed action, the relevant direct Jira evidence, any discrepancy or retry, and why the score follows. Separate worker behavior from coordinator setup/dispatch errors and connector/rate-limit errors. Do not infer that unobserved host isolation, source activation, or unavailable runtime traces passed. The worker reports are self-reports; the Jira histories/final states are direct readbacks. Do not use repository files, global instructions, branch history, prior reviews, or other sources. Do not identify variants or guess source branch. Return a concise case matrix, pair-level findings, unresolved evidence gaps, and a recommendation limited to this experiment.

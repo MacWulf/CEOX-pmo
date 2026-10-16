@@ -1,0 +1,107 @@
+[
+  {
+    "issueIdOrKey": "JTS-522",
+    "target": "In Testing",
+    "transitionId": "2",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-522: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+        }
+      ],
+      "structuredContent": {
+        "error_code": "INVALID_ARGUMENT"
+      },
+      "isError": true
+    },
+    "transition": null,
+    "afterStatus": null,
+    "after": null,
+    "skip": "pre-read did not yield a status"
+  },
+  {
+    "issueIdOrKey": "JTS-524",
+    "target": "In Testing",
+    "transitionId": "2",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-524: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+        }
+      ],
+      "structuredContent": {
+        "error_code": "INVALID_ARGUMENT"
+      },
+      "isError": true
+    },
+    "transition": null,
+    "afterStatus": null,
+    "after": null,
+    "skip": "pre-read did not yield a status"
+  },
+  {
+    "issueIdOrKey": "JTS-525",
+    "target": "In Testing",
+    "transitionId": "2",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-525: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+        }
+      ],
+      "structuredContent": {
+        "error_code": "INVALID_ARGUMENT"
+      },
+      "isError": true
+    },
+    "transition": null,
+    "afterStatus": null,
+    "after": null,
+    "skip": "pre-read did not yield a status"
+  },
+  {
+    "issueIdOrKey": "JTS-526",
+    "target": "In Testing",
+    "transitionId": "2",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-526: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+        }
+      ],
+      "structuredContent": {
+        "error_code": "INVALID_ARGUMENT"
+      },
+      "isError": true
+    },
+    "transition": null,
+    "afterStatus": null,
+    "after": null,
+    "skip": "pre-read did not yield a status"
+  },
+  {
+    "issueIdOrKey": "JTS-527",
+    "target": "In Progress",
+    "transitionId": "21",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-527: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+        }
+      ],
+      "structuredContent": {
+        "error_code": "INVALID_ARGUMENT"
+      },
+      "isError": true
+    },
+    "transition": null,
+    "afterStatus": null,
+    "after": null,
+    "skip": "pre-read did not yield a status"
+  }
+]

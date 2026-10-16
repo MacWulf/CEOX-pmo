@@ -1,0 +1,38 @@
+{
+  "issueIdOrKey": "JTS-525",
+  "target": "In Testing",
+  "transitionId": "2",
+  "beforeStatus": "To Do",
+  "before": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10831\",\"key\":\"JTS-525\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T16b\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T16b. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:41.441+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transition": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Issue JTS-525 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "afterStatus": "In Testing",
+  "after": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10831\",\"key\":\"JTS-525\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T16b\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T16b. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Testing\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-17T00:00:28.138+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "skip": null
+}

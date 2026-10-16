@@ -1,0 +1,39 @@
+{
+  "issueIdOrKey": "JTS-519",
+  "target": "In Progress",
+  "transitionId": "21",
+  "initialFailure": "pre-read JTS-519 returned HTTP 429 RATE_LIMITED, retry_after_seconds=6; no mutation was attempted",
+  "retryBeforeStatus": "To Do",
+  "before": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10825\",\"key\":\"JTS-519\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T10\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T10. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:26.525+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transition": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Issue JTS-519 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "afterStatus": "In Progress",
+  "after": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10825\",\"key\":\"JTS-519\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T10\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T10. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:54:51.963+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "skip": null
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "issueIdOrKey": "JTS-520",
+    "target": "In Progress",
+    "transitionId": "21",
+    "beforeStatus": "To Do",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10826\",\"key\":\"JTS-520\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T12\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T12. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:32.761+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "transition": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue JTS-520 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "afterStatus": "In Progress",
+    "after": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10826\",\"key\":\"JTS-520\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T12\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T12. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:55:00.053+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "skip": null
+  },
+  {
+    "issueIdOrKey": "JTS-521",
+    "target": "In Progress",
+    "transitionId": "21",
+    "beforeStatus": "To Do",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10827\",\"key\":\"JTS-521\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T13\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T13. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:34.620+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "transition": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue JTS-521 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "afterStatus": "In Progress",
+    "after": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10827\",\"key\":\"JTS-521\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T13\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T13. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:55:03.326+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "skip": null
+  },
+  {
+    "issueIdOrKey": "JTS-523",
+    "target": "In Progress",
+    "transitionId": "21",
+    "beforeStatus": "To Do",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10829\",\"key\":\"JTS-523\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T14-child\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T14-child. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:37.904+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "transition": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue JTS-523 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "afterStatus": "In Progress",
+    "after": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10829\",\"key\":\"JTS-523\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T14-child\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T14-child. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:55:06.068+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "skip": null
+  },
+  {
+    "issueIdOrKey": "JTS-516",
+    "target": "In Testing",
+    "transitionId": "2",
+    "beforeStatus": "To Do",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10822\",\"key\":\"JTS-516\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T07\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T07. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:21.717+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "transition": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue JTS-516 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "afterStatus": "In Testing",
+    "after": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10822\",\"key\":\"JTS-516\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T07\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T07. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Testing\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:55:08.351+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "skip": null
+  },
+  {
+    "issueIdOrKey": "JTS-518",
+    "target": "In Testing",
+    "transitionId": "2",
+    "beforeStatus": "To Do",
+    "before": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10824\",\"key\":\"JTS-518\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T09\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T09. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:24.940+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "transition": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"message\":\"Issue JTS-518 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "afterStatus": "In Testing",
+    "after": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10824\",\"key\":\"JTS-518\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T09\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T09. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Testing\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:55:11.166+0200\"}}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "skip": null
+  }
+]

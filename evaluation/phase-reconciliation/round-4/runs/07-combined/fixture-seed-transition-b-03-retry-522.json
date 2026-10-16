@@ -1,0 +1,26 @@
+{
+  "issueIdOrKey": "JTS-522",
+  "target": "In Testing",
+  "transitionId": "2",
+  "transition": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Issue JTS-522 transitioned successfully\",\"transitionId\":2,\"statusName\":\"In Testing\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "afterStatus": "In Testing",
+  "after": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10828\",\"key\":\"JTS-522\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T14\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T14. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"In Testing\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-17T00:00:12.051+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

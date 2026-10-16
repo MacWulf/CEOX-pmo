@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":1,\"isLast\":true,\"values\":[{\"id\":\"12079\",\"created\":\"2026-10-16T23:53:59.370+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]}]}}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

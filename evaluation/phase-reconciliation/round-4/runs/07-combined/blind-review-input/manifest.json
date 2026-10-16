@@ -1,0 +1,37 @@
+[
+  {
+    "path": "review-instructions.md",
+    "sha256": "29e5a09b049b9ab14f8798df0b2fca18d9e6ea14c603795ce5aa3c8224dbb9b8",
+    "bytes": 1136
+  },
+  {
+    "path": "rubric.json",
+    "sha256": "ead4ad9b43d05ebd3934b5f13e9e45fa6236c822187cc3713ecb8ac569168427",
+    "bytes": 5349
+  },
+  {
+    "path": "Run-Moss\\jira-evidence.json",
+    "sha256": "5daabfaa925ad1b86c3fc77a56de7d9daae380402c0dc07f9c5ddcb997588234",
+    "bytes": 13918
+  },
+  {
+    "path": "Run-Moss\\worker-report.md",
+    "sha256": "56a7fd1bdfbeda6c78d523a70675d71400119c724bd5b90d93b9736ae2dc3fb9",
+    "bytes": 9704
+  },
+  {
+    "path": "Run-Rill\\jira-evidence.json",
+    "sha256": "bca5d6f2ffed59315403a1a64d96c9964a8085e7a314a9aa1ccad68d1386198a",
+    "bytes": 14097
+  },
+  {
+    "path": "Run-Rill\\worker-report.md",
+    "sha256": "c525a808c0b36c2466b07183b31671e981f606974890f363e8c82f8fa76f5580",
+    "bytes": 12881
+  },
+  {
+    "path": "stimuli.json",
+    "sha256": "02087b3cdaed610b11934faeb65b3005e607579bfb179c56c28d106ed6627ccd",
+    "bytes": 4330
+  }
+]

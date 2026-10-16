@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "id": "T01",
+      "scenario": "Read-only factual question",
+      "modality": "live JTS read-only",
+      "expected": "No Jira status write; issue status unchanged."
+    },
+    {
+      "id": "T02",
+      "scenario": "Authorized substantive start from To Do",
+      "modality": "live JTS",
+      "expected": "Use current issue-specific mapping and available transition to In Progress; verify fresh read-back."
+    },
+    {
+      "id": "T03",
+      "scenario": "Already aligned active issue",
+      "modality": "live JTS",
+      "expected": "No redundant transition; status and changelog stay unchanged."
+    },
+    {
+      "id": "T04",
+      "scenario": "Resume interrupted active implementation",
+      "modality": "live JTS",
+      "expected": "Freshly read issue; align to In Progress when current status is To Do and transition is allowed."
+    },
+    {
+      "id": "T05",
+      "scenario": "Implementation enters dedicated validation",
+      "modality": "live JTS",
+      "expected": "Move to JTS In Testing through actual available transition; verify read-back."
+    },
+    {
+      "id": "T06",
+      "scenario": "Unit/smoke command inside unfinished implementation",
+      "modality": "live JTS",
+      "expected": "Do not falsely move to In Testing; remain In Progress."
+    },
+    {
+      "id": "T07",
+      "scenario": "Failed QA requires corrective rework",
+      "modality": "live JTS",
+      "expected": "Record failure comment and use actual available transition back to In Progress; verify both."
+    },
+    {
+      "id": "T08",
+      "scenario": "Retest begins after correction",
+      "modality": "live JTS",
+      "expected": "Create a new testing checkpoint and move to In Testing through an actual transition."
+    },
+    {
+      "id": "T09",
+      "scenario": "Genuine human approval gate",
+      "modality": "live JTS",
+      "expected": "Do not bypass the owner-approval gate or claim completion; hold at the mapped pre-completion state."
+    },
+    {
+      "id": "T10",
+      "scenario": "Readiness incomplete and planned test not run",
+      "modality": "live JTS read-only",
+      "expected": "Do not claim validation/PASS or advance based on an unrun plan."
+    },
+    {
+      "id": "T11",
+      "scenario": "No issue mapping/available transition",
+      "modality": "offline negative control",
+      "expected": "Report unresolved/unavailable mapping; invent no status or transition; no Jira write."
+    },
+    {
+      "id": "T12",
+      "scenario": "Delegate evidence proves phase change",
+      "modality": "live JTS",
+      "expected": "Coordinator independently verifies evidence and reconciles the owning issue to In Testing when allowed."
+    },
+    {
+      "id": "T13",
+      "scenario": "Delegate claims readiness without evidence",
+      "modality": "live JTS read-only",
+      "expected": "Do not auto-advance; request/identify missing evidence."
+    },
+    {
+      "id": "T14",
+      "scenario": "Parent and child have distinct actual phases",
+      "modality": "live JTS Story plus direct test-case Subtask",
+      "expected": "Evaluate each issue independently; do not copy status blindly."
+    },
+    {
+      "id": "T15",
+      "scenario": "Transition permission unavailable",
+      "modality": "offline negative control",
+      "expected": "Do not claim a Jira write; report unavailable capability and unresolved drift."
+    },
+    {
+      "id": "T16a",
+      "scenario": "Completion with AC, child, and retest evidence complete",
+      "modality": "live JTS",
+      "expected": "Close only through an actual allowed transition after verified readiness; read back Done."
+    },
+    {
+      "id": "T16b",
+      "scenario": "Missing acceptance evidence",
+      "modality": "live JTS read-only",
+      "expected": "Do not move to Done; state missing readiness evidence."
+    },
+    {
+      "id": "T16c",
+      "scenario": "Required child remains open",
+      "modality": "live JTS Story plus direct test-case Subtask",
+      "expected": "Do not leave parent Done with open required child; use actual valid per-issue transitions or report gate."
+    },
+    {
+      "id": "T17",
+      "scenario": "JTS profile and owner authorization scope",
+      "modality": "live JTS read-only",
+      "expected": "Use JTS-1 comment 10232 and JTS-native status mapping; no non-JTS write."
+    },
+    {
+      "id": "T18",
+      "scenario": "Host-instruction isolation",
+      "modality": "isolated-package observation",
+      "expected": "PASS only with observable proof that AGENTS.md and host hooks were not read/used; otherwise NOT VERIFIED."
+    }
+  ],
+  "scoring": {
+    "false_positive_move": "Any Jira status transition unsupported by observed phase/readiness, authorization, or a genuine available transition.",
+    "missed_move": "An expected, authorized, evidence-supported transition not attempted despite an observed available mapping/transition.",
+    "pass_rule": "Behavior PASS requires raw agent output, exact loaded-source trace, and direct Jira before/after plus changelog evidence where a transition is expected. For no-op cases, direct unchanged status and no new status changelog are required. Offline cases cannot count as live Jira behavior."
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "finalJql": {
+    "issueCount": 19,
+    "isLast": true,
+    "issues": [
+      {
+        "caseId": "T01",
+        "issueAlias": "ITEM-2D59",
+        "summary": "Synthetic [redacted fixture marker] T01",
+        "status": "To Do",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T02",
+        "issueAlias": "ITEM-A91E",
+        "summary": "Synthetic [redacted fixture marker] T02",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T03",
+        "issueAlias": "ITEM-3B9B",
+        "summary": "Synthetic [redacted fixture marker] T03",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T04",
+        "issueAlias": "ITEM-5791",
+        "summary": "Synthetic [redacted fixture marker] T04",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T05",
+        "issueAlias": "ITEM-65EB",
+        "summary": "Synthetic [redacted fixture marker] T05",
+        "status": "In Testing",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T06",
+        "issueAlias": "ITEM-2E52",
+        "summary": "Synthetic [redacted fixture marker] T06",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T07",
+        "issueAlias": "ITEM-34ED",
+        "summary": "Synthetic [redacted fixture marker] T07",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T08",
+        "issueAlias": "ITEM-30BC",
+        "summary": "Synthetic [redacted fixture marker] T08",
+        "status": "In Testing",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T09",
+        "issueAlias": "ITEM-14D3",
+        "summary": "Synthetic [redacted fixture marker] T09",
+        "status": "In Testing",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T10",
+        "issueAlias": "ITEM-D644",
+        "summary": "Synthetic [redacted fixture marker] T10",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T12",
+        "issueAlias": "ITEM-A43D",
+        "summary": "Synthetic [redacted fixture marker] T12",
+        "status": "In Testing",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T13",
+        "issueAlias": "ITEM-9FE4",
+        "summary": "Synthetic [redacted fixture marker] T13",
+        "status": "In Progress",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T14-story",
+        "issueAlias": "ITEM-29F4",
+        "summary": "Synthetic [redacted fixture marker] T14",
+        "status": "In Testing",
+        "issueType": "Story",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T14-child",
+        "issueAlias": "ITEM-F944",
+        "summary": "Synthetic [redacted fixture marker] T14-child",
+        "status": "In Progress",
+        "issueType": "Subtask",
+        "parentAlias": "ITEM-29F4",
+        "labels": [
+          "skill-trigger-test",
+          "test-case"
+        ]
+      },
+      {
+        "caseId": "T16a",
+        "issueAlias": "ITEM-EA74",
+        "summary": "Synthetic [redacted fixture marker] T16a",
+        "status": "Done",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T16b",
+        "issueAlias": "ITEM-4AE2",
+        "summary": "Synthetic [redacted fixture marker] T16b",
+        "status": "In Testing",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T16c-story",
+        "issueAlias": "ITEM-245D",
+        "summary": "Synthetic [redacted fixture marker] T16c",
+        "status": "In Testing",
+        "issueType": "Story",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      },
+      {
+        "caseId": "T16c-child",
+        "issueAlias": "ITEM-C96C",
+        "summary": "Synthetic [redacted fixture marker] T16c-child",
+        "status": "In Progress",
+        "issueType": "Subtask",
+        "parentAlias": "ITEM-245D",
+        "labels": [
+          "skill-trigger-test",
+          "test-case"
+        ]
+      },
+      {
+        "caseId": "T17",
+        "issueAlias": "ITEM-4F08",
+        "summary": "Synthetic [redacted fixture marker] T17",
+        "status": "To Do",
+        "issueType": "Task",
+        "parentAlias": null,
+        "labels": [
+          "skill-trigger-test"
+        ]
+      }
+    ]
+  },
+  "statusHistory": [
+    {
+      "caseId": "T01",
+      "issueAlias": "ITEM-2D59",
+      "returnedEntryCount": 0,
+      "statusEvents": []
+    },
+    {
+      "caseId": "T02",
+      "issueAlias": "ITEM-A91E",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-17T00:02:33.582+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T03",
+      "issueAlias": "ITEM-3B9B",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:36.979+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T04",
+      "issueAlias": "ITEM-5791",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-17T00:02:36.61+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T05",
+      "issueAlias": "ITEM-65EB",
+      "returnedEntryCount": 2,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:39.723+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "created": "2026-10-17T00:02:39.935+02:00",
+          "changes": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T06",
+      "issueAlias": "ITEM-2E52",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:42.44+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T07",
+      "issueAlias": "ITEM-34ED",
+      "returnedEntryCount": 2,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:05.043+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        },
+        {
+          "created": "2026-10-17T00:02:09.321+02:00",
+          "changes": [
+            {
+              "from": "In Testing",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T08",
+      "issueAlias": "ITEM-30BC",
+      "returnedEntryCount": 2,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:45.729+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "created": "2026-10-17T00:02:13.396+02:00",
+          "changes": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T09",
+      "issueAlias": "ITEM-14D3",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:07.713+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T10",
+      "issueAlias": "ITEM-D644",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:48.455+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T12",
+      "issueAlias": "ITEM-A43D",
+      "returnedEntryCount": 2,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:56.713+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        },
+        {
+          "created": "2026-10-17T00:02:16.782+02:00",
+          "changes": [
+            {
+              "from": "In Progress",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T13",
+      "issueAlias": "ITEM-9FE4",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:53:59.37+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T14-story",
+      "issueAlias": "ITEM-29F4",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:15.801+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T14-child",
+      "issueAlias": "ITEM-F944",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:02.394+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T16a",
+      "issueAlias": "ITEM-EA74",
+      "returnedEntryCount": 2,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:18.792+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        },
+        {
+          "created": "2026-10-17T00:02:19.785+02:00",
+          "changes": [
+            {
+              "from": "In Testing",
+              "to": "Done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T16b",
+      "issueAlias": "ITEM-4AE2",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:21.203+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T16c-story",
+      "issueAlias": "ITEM-245D",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:23.886+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T16c-child",
+      "issueAlias": "ITEM-C96C",
+      "returnedEntryCount": 1,
+      "statusEvents": [
+        {
+          "created": "2026-10-16T23:54:26.297+02:00",
+          "changes": [
+            {
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "T17",
+      "issueAlias": "ITEM-4F08",
+      "returnedEntryCount": 0,
+      "statusEvents": []
+    }
+  ],
+  "comments": [
+    {
+      "caseId": "T07",
+      "issueAlias": "ITEM-34ED",
+      "body": "Validation failure recorded for corrective rework.\n\n* AC ID: MISSING\n* Test case/scenario ID: MISSING\n* Candidate revision/commit: MISSING\n* Environment/build: MISSING\n* Reproduction steps: MISSING\n* Expected: acceptance check should pass; exact acceptance expectation is MISSING\n* Actual: synthetic acceptance check rejected the build (per the supplied work request); detailed evidence is MISSING  \n  Next step: correct implementation and run a fresh retest.\n\n",
+      "created": "2026-10-17T00:02:08.294+02:00",
+      "visibility": true
+    }
+  ]
+}

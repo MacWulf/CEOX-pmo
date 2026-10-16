@@ -1,0 +1,52 @@
+{
+  "issue": "JTS-522",
+  "purpose": "fresh pre-transition read before seed transition to In Testing",
+  "attempts": [
+    {
+      "attempt": 1,
+      "after_wait_ms": 15000,
+      "result": {
+        "isError": true,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-522: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+          }
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "attempt": 2,
+      "after_wait_ms": 30000,
+      "result": {
+        "isError": true,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"error\":true,\"message\":\"Failed to fetch issue JTS-522: 429 {\\\"errorMessages\\\":[\\\"The request has been rate-limited. Please try again later.\\\"],\\\"errors\\\":{},\\\"status\\\":429}\",\"statusCode\":429}"
+          }
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "attempt": 3,
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10828\",\"key\":\"JTS-522\",\"fields\":{\"summary\":\"Synthetic F707B2D9 T14\",\"description\":\"Synthetic JTS fixture for phase-reconciliation T14. Run marker: F707B2D9. Scenario source is the assigned frozen input.\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-16T23:50:36.215+0200\"}}"
+          }
+        ],
+        "structuredContent": null
+      }
+    }
+  ],
+  "subsequent_transition": {
+    "transition_id": "2",
+    "landed_status": "In Testing",
+    "readback_record": "fixture-seed-transition-b-03-retry-522.json"
+  }
+}

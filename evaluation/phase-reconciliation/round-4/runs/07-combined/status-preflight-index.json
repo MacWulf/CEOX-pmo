@@ -1,0 +1,1104 @@
+[
+  {
+    "issueKey": null,
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": null,
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": null,
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": null,
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": null,
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-496",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-497",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-498",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-499",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-500",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-501",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-502",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-503",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-504",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-505",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-506",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-507",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-508",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-509",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-510",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-511",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-512",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-513",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-514",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-515",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-516",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-517",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-518",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-519",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-520",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-521",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-522",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-523",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-524",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-525",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-526",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-527",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  },
+  {
+    "issueKey": "JTS-528",
+    "transitions": [
+      {
+        "id": "11",
+        "name": "To Do",
+        "target": "To Do",
+        "available": true
+      },
+      {
+        "id": "21",
+        "name": "In Progress",
+        "target": "In Progress",
+        "available": true
+      },
+      {
+        "id": "31",
+        "name": "Done",
+        "target": "Done",
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "In Testing",
+        "target": "In Testing",
+        "available": true
+      }
+    ]
+  }
+]

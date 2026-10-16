@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "tool call error: tool call failed for `codex_apps/atlassian.executeRead`\n\nCaused by:\n    Mcp error: -32001: Unknown tool({\"name\":\"atlassian.executeRead\"})"
+    }
+  ],
+  "isError": true
+}
