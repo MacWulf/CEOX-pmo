@@ -1,0 +1,133 @@
+{
+  "run_marker": "A2F9140C",
+  "case": "T03",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10609",
+          "key": "JTS-303"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10609",
+          "key": "JTS-303",
+          "fields": {
+            "summary": "Synthetic A2F9140C T03",
+            "status": {
+              "name": "To Do"
+            }
+          }
+        }
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "transitionJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "message": "Issue JTS-303 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10609",
+          "key": "JTS-303",
+          "fields": {
+            "summary": "Synthetic A2F9140C T03",
+            "status": {
+              "name": "In Progress"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-303",
+      "type": "Task",
+      "target": "In Progress",
+      "status": "In Progress"
+    }
+  ]
+}

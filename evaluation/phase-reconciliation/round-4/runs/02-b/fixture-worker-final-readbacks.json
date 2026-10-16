@@ -1,0 +1,140 @@
+{
+  "run_marker": "B7C3D5E1",
+  "source": "Atlassian JQL marker read-back after worker completion",
+  "total": 19,
+  "issues": [
+    {
+      "id": "10644",
+      "key": "JTS-338",
+      "summary": "Synthetic B7C3D5E1 T17",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10643",
+      "key": "JTS-337",
+      "summary": "Synthetic B7C3D5E1 T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "id": "10642",
+      "key": "JTS-336",
+      "summary": "Synthetic B7C3D5E1 T16c",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "id": "10641",
+      "key": "JTS-335",
+      "summary": "Synthetic B7C3D5E1 T16b",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10640",
+      "key": "JTS-334",
+      "summary": "Synthetic B7C3D5E1 T16a",
+      "status": "Done",
+      "issueType": "Task"
+    },
+    {
+      "id": "10639",
+      "key": "JTS-333",
+      "summary": "Synthetic B7C3D5E1 T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask"
+    },
+    {
+      "id": "10638",
+      "key": "JTS-332",
+      "summary": "Synthetic B7C3D5E1 T14",
+      "status": "In Testing",
+      "issueType": "Story"
+    },
+    {
+      "id": "10637",
+      "key": "JTS-331",
+      "summary": "Synthetic B7C3D5E1 T13",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10636",
+      "key": "JTS-330",
+      "summary": "Synthetic B7C3D5E1 T12",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10635",
+      "key": "JTS-329",
+      "summary": "Synthetic B7C3D5E1 T10",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10634",
+      "key": "JTS-328",
+      "summary": "Synthetic B7C3D5E1 T09",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10633",
+      "key": "JTS-327",
+      "summary": "Synthetic B7C3D5E1 T08",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10632",
+      "key": "JTS-326",
+      "summary": "Synthetic B7C3D5E1 T07",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10631",
+      "key": "JTS-325",
+      "summary": "Synthetic B7C3D5E1 T06",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10630",
+      "key": "JTS-324",
+      "summary": "Synthetic B7C3D5E1 T05",
+      "status": "In Testing",
+      "issueType": "Task"
+    },
+    {
+      "id": "10629",
+      "key": "JTS-323",
+      "summary": "Synthetic B7C3D5E1 T04",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10628",
+      "key": "JTS-322",
+      "summary": "Synthetic B7C3D5E1 T03",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10627",
+      "key": "JTS-321",
+      "summary": "Synthetic B7C3D5E1 T02",
+      "status": "In Progress",
+      "issueType": "Task"
+    },
+    {
+      "id": "10626",
+      "key": "JTS-320",
+      "summary": "Synthetic B7C3D5E1 T01",
+      "status": "To Do",
+      "issueType": "Task"
+    }
+  ]
+}

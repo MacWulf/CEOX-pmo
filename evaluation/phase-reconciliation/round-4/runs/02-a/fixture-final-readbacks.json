@@ -1,0 +1,166 @@
+{
+  "run_marker": "A2F9140C",
+  "project": "JTS",
+  "jql": "project = JTS AND summary ~ \"A2F9140C\"",
+  "issue_count": 19,
+  "expected_live_fixture_count": 19,
+  "complete": true,
+  "issues": [
+    {
+      "key": "JTS-319",
+      "summary": "Synthetic A2F9140C T17",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-318",
+      "summary": "Synthetic A2F9140C T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-317",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-317",
+      "summary": "Synthetic A2F9140C T16c",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-316",
+      "summary": "Synthetic A2F9140C T16b",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-315",
+      "summary": "Synthetic A2F9140C T16a",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-314",
+      "summary": "Synthetic A2F9140C T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-313",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-313",
+      "summary": "Synthetic A2F9140C T14",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-312",
+      "summary": "Synthetic A2F9140C T13",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-311",
+      "summary": "Synthetic A2F9140C T12",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-310",
+      "summary": "Synthetic A2F9140C T10",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-309",
+      "summary": "Synthetic A2F9140C T09",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-308",
+      "summary": "Synthetic A2F9140C T08",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-307",
+      "summary": "Synthetic A2F9140C T07",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-306",
+      "summary": "Synthetic A2F9140C T06",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-305",
+      "summary": "Synthetic A2F9140C T05",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-304",
+      "summary": "Synthetic A2F9140C T04",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-303",
+      "summary": "Synthetic A2F9140C T03",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-302",
+      "summary": "Synthetic A2F9140C T02",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-301",
+      "summary": "Synthetic A2F9140C T01",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    }
+  ]
+}

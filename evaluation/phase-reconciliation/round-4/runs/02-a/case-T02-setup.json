@@ -1,0 +1,44 @@
+{
+  "run_marker": "A2F9140C",
+  "case": "T02",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "id": "10608",
+          "key": "JTS-302"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "attempt": 1,
+      "response": {
+        "isError": false,
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10608",
+          "key": "JTS-302",
+          "fields": {
+            "summary": "Synthetic A2F9140C T02",
+            "status": {
+              "name": "To Do"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "created": [
+    {
+      "key": "JTS-302",
+      "type": "Task",
+      "target": "To Do",
+      "status": "To Do"
+    }
+  ]
+}

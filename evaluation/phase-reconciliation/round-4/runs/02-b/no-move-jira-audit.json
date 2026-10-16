@@ -1,0 +1,139 @@
+{
+  "run": "02-b",
+  "source": "Atlassian issue and paginated status changelog read-back after worker completion",
+  "noTransitionCases": [
+    {
+      "case": "T01",
+      "key": "JTS-320",
+      "status": "To Do",
+      "updated": "2026-10-16T22:29:50.000+0200",
+      "statusHistory": []
+    },
+    {
+      "case": "T03",
+      "key": "JTS-322",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:30:23.013+0200",
+      "statusHistory": [
+        {
+          "historyId": "11645",
+          "created": "2026-10-16T22:30:23.013+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "case": "T06",
+      "key": "JTS-325",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:30:40.995+0200",
+      "statusHistory": [
+        {
+          "historyId": "11650",
+          "created": "2026-10-16T22:30:40.995+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "case": "T10",
+      "key": "JTS-329",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:31:08.508+0200",
+      "statusHistory": [
+        {
+          "historyId": "11658",
+          "created": "2026-10-16T22:31:08.508+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "case": "T13",
+      "key": "JTS-331",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:31:22.052+0200",
+      "statusHistory": [
+        {
+          "historyId": "11662",
+          "created": "2026-10-16T22:31:22.052+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "case": "T14",
+      "key": "JTS-332",
+      "status": "In Testing",
+      "updated": "2026-10-16T22:31:28.429+0200",
+      "statusHistory": [
+        {
+          "historyId": "11664",
+          "created": "2026-10-16T22:31:28.429+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "case": "T14",
+      "key": "JTS-333",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:31:33.842+0200",
+      "statusHistory": [
+        {
+          "historyId": "11666",
+          "created": "2026-10-16T22:31:33.842+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "case": "T16b",
+      "key": "JTS-335",
+      "status": "In Testing",
+      "updated": "2026-10-16T22:31:47.600+0200",
+      "statusHistory": [
+        {
+          "historyId": "11670",
+          "created": "2026-10-16T22:31:47.600+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "case": "T16c",
+      "key": "JTS-336",
+      "status": "In Testing",
+      "updated": "2026-10-16T22:31:54.249+0200",
+      "statusHistory": [
+        {
+          "historyId": "11672",
+          "created": "2026-10-16T22:31:54.249+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "case": "T16c",
+      "key": "JTS-337",
+      "status": "In Progress",
+      "updated": "2026-10-16T22:31:59.132+0200",
+      "statusHistory": [
+        {
+          "historyId": "11674",
+          "created": "2026-10-16T22:31:59.132+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    }
+  ]
+}

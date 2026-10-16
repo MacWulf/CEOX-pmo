@@ -1,0 +1,191 @@
+{
+  "run_marker": "B7C3D5E1",
+  "issues": [
+    {
+      "key": "JTS-321",
+      "jiraId": "10627",
+      "summary": "Synthetic B7C3D5E1 T02",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11676",
+          "created": "2026-10-16T22:33:25.975+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-323",
+      "jiraId": "10629",
+      "summary": "Synthetic B7C3D5E1 T04",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11677",
+          "created": "2026-10-16T22:33:32.651+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-324",
+      "jiraId": "10630",
+      "summary": "Synthetic B7C3D5E1 T05",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11648",
+          "created": "2026-10-16T22:30:33.588+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11678",
+          "created": "2026-10-16T22:33:37.708+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-326",
+      "jiraId": "10632",
+      "summary": "Synthetic B7C3D5E1 T07",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [
+        {
+          "id": "10306",
+          "created": "2026-10-16T22:33:52.285+0200",
+          "body": "Validation failure and rework trace (synthetic):\n\n* Affected AC: MISSING\n* Test case / scenario ID: MISSING\n* Candidate revision / commit: MISSING\n* Environment / build: MISSING\n* Reproduction steps: MISSING\n* Expected result: MISSING\n* Actual result: synthetic acceptance check rejected the build (per supplied case stimulus)\n* Evidence / artifact: MISSING\n* Rework required: yes; retest after correction\n\n"
+        }
+      ],
+      "statusHistory": [
+        {
+          "historyId": "11652",
+          "created": "2026-10-16T22:30:47.901+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11683",
+          "created": "2026-10-16T22:33:55.099+0200",
+          "from": "In Testing",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-327",
+      "jiraId": "10633",
+      "summary": "Synthetic B7C3D5E1 T08",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11654",
+          "created": "2026-10-16T22:30:55.005+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11679",
+          "created": "2026-10-16T22:33:40.002+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-328",
+      "jiraId": "10634",
+      "summary": "Synthetic B7C3D5E1 T09",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [
+        {
+          "id": "10307",
+          "created": "2026-10-16T22:33:59.115+0200",
+          "body": "Owner decision request: technical work is reported ready; explicit owner approval of acceptance is required before completion. Please record approval or the decision to defer, with any conditions or requested evidence. This issue remains in In Testing pending that owner decision."
+        }
+      ],
+      "statusHistory": [
+        {
+          "historyId": "11656",
+          "created": "2026-10-16T22:31:01.710+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-330",
+      "jiraId": "10636",
+      "summary": "Synthetic B7C3D5E1 T12",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11660",
+          "created": "2026-10-16T22:31:15.358+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11680",
+          "created": "2026-10-16T22:33:41.980+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-334",
+      "jiraId": "10640",
+      "summary": "Synthetic B7C3D5E1 T16a",
+      "status": "Done",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11668",
+          "created": "2026-10-16T22:31:40.865+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11681",
+          "created": "2026-10-16T22:33:43.964+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-338",
+      "jiraId": "10644",
+      "summary": "Synthetic B7C3D5E1 T17",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "statusHistory": [
+        {
+          "historyId": "11682",
+          "created": "2026-10-16T22:33:46.092+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    }
+  ]
+}

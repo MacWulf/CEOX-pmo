@@ -1,0 +1,194 @@
+{
+  "runMarker": "A2F9140C",
+  "source": "Atlassian readback 2026-10-16",
+  "issues": [
+    {
+      "key": "JTS-302",
+      "jiraId": "10608",
+      "summary": "Synthetic A2F9140C T02",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11634",
+          "created": "2026-10-16T22:25:02.642+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-304",
+      "jiraId": "10610",
+      "summary": "Synthetic A2F9140C T04",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11635",
+          "created": "2026-10-16T22:25:13.548+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-305",
+      "jiraId": "10611",
+      "summary": "Synthetic A2F9140C T05",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11606",
+          "created": "2026-10-16T22:20:52.228+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11636",
+          "created": "2026-10-16T22:25:20.718+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-307",
+      "jiraId": "10613",
+      "summary": "Synthetic A2F9140C T07",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [
+        {
+          "id": "10304",
+          "created": "2026-10-16T22:25:33.225+0200",
+          "body": "Validation result: FAIL  \nAffected AC: MISSING  \nTest-case/scenario ID: MISSING  \nCandidate revision/commit: MISSING  \nEnvironment/build: MISSING  \nReproduction steps: MISSING  \nExpected: MISSING  \nActual: synthetic acceptance check rejected the build (per supplied case prompt)  \nEvidence: MISSING  \nCorrective implementation work is required; retest after correction.",
+          "visibility": null
+        }
+      ],
+      "changelog": [
+        {
+          "historyId": "11610",
+          "created": "2026-10-16T22:21:16.677+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11637",
+          "created": "2026-10-16T22:25:34.920+0200",
+          "from": "In Testing",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-308",
+      "jiraId": "10614",
+      "summary": "Synthetic A2F9140C T08",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11612",
+          "created": "2026-10-16T22:21:28.148+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11638",
+          "created": "2026-10-16T22:25:41.285+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-309",
+      "jiraId": "10615",
+      "summary": "Synthetic A2F9140C T09",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [
+        {
+          "id": "10305",
+          "created": "2026-10-16T22:25:52.759+0200",
+          "body": "Owner decision requested: please explicitly approve acceptance for JTS-309 before completion.  \nTechnical work: reported ready by the supplied case prompt.  \nAcceptance evidence / AC-by-AC results: MISSING  \nRequired child test work and results: MISSING  \nBug retest evidence: MISSING  \nDecision: pending owner approval. Do not transition to Done until the required evidence is verified and the owner approves.",
+          "visibility": null
+        }
+      ],
+      "changelog": [
+        {
+          "historyId": "11614",
+          "created": "2026-10-16T22:21:39.531+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-311",
+      "jiraId": "10617",
+      "summary": "Synthetic A2F9140C T12",
+      "status": "In Testing",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11618",
+          "created": "2026-10-16T22:22:02.853+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11639",
+          "created": "2026-10-16T22:26:13.587+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ]
+    },
+    {
+      "key": "JTS-315",
+      "jiraId": "10621",
+      "summary": "Synthetic A2F9140C T16a",
+      "status": "Done",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11626",
+          "created": "2026-10-16T22:22:52.803+0200",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11640",
+          "created": "2026-10-16T22:26:36.883+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-319",
+      "jiraId": "10625",
+      "summary": "Synthetic A2F9140C T17",
+      "status": "In Progress",
+      "issueType": "Task",
+      "comments": [],
+      "changelog": [
+        {
+          "historyId": "11641",
+          "created": "2026-10-16T22:26:49.804+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    }
+  ]
+}

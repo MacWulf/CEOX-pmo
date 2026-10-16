@@ -1,0 +1,3 @@
+# Coordinator prompt — 02 authority and requirement source
+
+Before preparing or reading each case, resolve the governing authority and requirement source from the target project's own meta issue and applicable explicit owner decisions. For JTS behavior fixtures, use JTS-1 and owner comment 10232; do not infer JTS authorization from PMOS or from prior runs. Separate the prompt's scenario claims from the approved project profile and from observed Jira evidence. Treat PMOS-61 as the experiment tracker only, and record the PMOS-60 scope mismatch without changing PMOS-60. Keep this source map private. Do not add these instructions to the common worker prompt or reveal the branch/hypothesis.

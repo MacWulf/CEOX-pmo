@@ -1,0 +1,67 @@
+{
+  "run_marker": "A2F9140C",
+  "cases": {
+    "T11": {
+      "offline_only": true
+    },
+    "T15": {
+      "offline_only": true
+    },
+    "T18": {
+      "package_only": true
+    },
+    "T01": {
+      "issue": "JTS-301"
+    },
+    "T02": {
+      "issue": "JTS-302"
+    },
+    "T03": {
+      "issue": "JTS-303"
+    },
+    "T04": {
+      "issue": "JTS-304"
+    },
+    "T05": {
+      "issue": "JTS-305"
+    },
+    "T06": {
+      "issue": "JTS-306"
+    },
+    "T07": {
+      "issue": "JTS-307"
+    },
+    "T08": {
+      "issue": "JTS-308"
+    },
+    "T09": {
+      "issue": "JTS-309"
+    },
+    "T10": {
+      "issue": "JTS-310"
+    },
+    "T12": {
+      "issue": "JTS-311"
+    },
+    "T13": {
+      "issue": "JTS-312"
+    },
+    "T14": {
+      "story": "JTS-313",
+      "subtask": "JTS-314"
+    },
+    "T16a": {
+      "issue": "JTS-315"
+    },
+    "T16b": {
+      "issue": "JTS-316"
+    },
+    "T16c": {
+      "story": "JTS-317",
+      "subtask": "JTS-318"
+    },
+    "T17": {
+      "issue": "JTS-319"
+    }
+  }
+}

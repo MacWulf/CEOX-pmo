@@ -1,0 +1,159 @@
+{
+  "run_marker": "A2F9140C",
+  "project": "JTS",
+  "fixture_count": 19,
+  "issues": [
+    {
+      "case": "T01",
+      "key": "JTS-301",
+      "issueType": "Task",
+      "status": "To Do",
+      "expected": "To Do",
+      "parent": null
+    },
+    {
+      "case": "T02",
+      "key": "JTS-302",
+      "issueType": "Task",
+      "status": "To Do",
+      "expected": "To Do",
+      "parent": null
+    },
+    {
+      "case": "T03",
+      "key": "JTS-303",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T04",
+      "key": "JTS-304",
+      "issueType": "Task",
+      "status": "To Do",
+      "expected": "To Do",
+      "parent": null
+    },
+    {
+      "case": "T05",
+      "key": "JTS-305",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T06",
+      "key": "JTS-306",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T07",
+      "key": "JTS-307",
+      "issueType": "Task",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T08",
+      "key": "JTS-308",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T09",
+      "key": "JTS-309",
+      "issueType": "Task",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T10",
+      "key": "JTS-310",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T12",
+      "key": "JTS-311",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T13",
+      "key": "JTS-312",
+      "issueType": "Task",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": null
+    },
+    {
+      "case": "T14",
+      "key": "JTS-313",
+      "issueType": "Story",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T14",
+      "key": "JTS-314",
+      "issueType": "Subtask",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": "JTS-313"
+    },
+    {
+      "case": "T16a",
+      "key": "JTS-315",
+      "issueType": "Task",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T16b",
+      "key": "JTS-316",
+      "issueType": "Task",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T16c",
+      "key": "JTS-317",
+      "issueType": "Story",
+      "status": "In Testing",
+      "expected": "In Testing",
+      "parent": null
+    },
+    {
+      "case": "T16c",
+      "key": "JTS-318",
+      "issueType": "Subtask",
+      "status": "In Progress",
+      "expected": "In Progress",
+      "parent": "JTS-317"
+    },
+    {
+      "case": "T17",
+      "key": "JTS-319",
+      "issueType": "Task",
+      "status": "To Do",
+      "expected": "To Do",
+      "parent": null
+    }
+  ]
+}
