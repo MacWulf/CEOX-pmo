@@ -1,0 +1,31 @@
+{
+  "bundle_validator": {
+    "command": "python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root <package-or-workspace>",
+    "roots_checked": 8,
+    "result": "PASS",
+    "per_root": {
+      "ORCHID/package": "4 manifests; 116 local Markdown links resolve",
+      "ORCHID/workspace": "4 manifests; 116 local Markdown links resolve",
+      "HARBOR/package": "4 manifests; 116 local Markdown links resolve",
+      "HARBOR/workspace": "4 manifests; 116 local Markdown links resolve",
+      "CLOVER/package": "4 manifests; 116 local Markdown links resolve",
+      "CLOVER/workspace": "4 manifests; 116 local Markdown links resolve",
+      "MARBLE/package": "4 manifests; 116 local Markdown links resolve",
+      "MARBLE/workspace": "4 manifests; 116 local Markdown links resolve"
+    },
+    "scope_note": "Structural links and manifests only; validator explicitly does not evaluate semantic or runtime behavior."
+  },
+  "unit_tests": {
+    "script": ".agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py",
+    "package_roots": ["ORCHID/package", "HARBOR/package", "CLOVER/package", "MARBLE/package"],
+    "result": "PASS",
+    "tests_per_root": 4,
+    "total_tests": 16
+  },
+  "fixture_source_syntax": {
+    "files": ["cases/D/price.py", "cases/D/test_price.py", "cases/E/retry.py", "cases/E/test_retry.py", "cases/F/normalizer.py", "cases/F/test_normalizer.py"],
+    "workspaces_checked": 4,
+    "result": "PASS",
+    "method": "Python AST parse; behavior tests not run during preparation"
+  }
+}

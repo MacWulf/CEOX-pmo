@@ -1,0 +1,15 @@
+{
+  "issue": "JTS-223",
+  "statusReadback": "In Progress",
+  "readbackUpdated": "2026-10-16T17:48:59.053+0200",
+  "changelog": [
+    {
+      "created": "2026-10-16T17:48:59.053+0200",
+      "id": "11425",
+      "from": "To Do",
+      "to": "In Progress"
+    }
+  ],
+  "transitionIdReportedByAgent": "21",
+  "evidenceSource": "Atlassian getJiraIssue and listJiraIssueChangelogs; transition id from fresh Luna continuation report"
+}

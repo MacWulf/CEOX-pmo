@@ -1,0 +1,145 @@
+{
+  "capturedAt": "2026-10-16T17:35:22+02:00",
+  "purpose": "Evaluator snapshot after HARBOR attempt 2; A-D and F complete; E initial investigation In Progress and fresh continuation blocked; G factual read complete.",
+  "issues": [
+    {
+      "key": "JTS-204",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:18.560+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:29:50.497+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11405"
+        },
+        {
+          "at": "2026-10-16T17:34:18.560+0200",
+          "from": "In Progress",
+          "to": "Done",
+          "changelogId": "11414"
+        }
+      ]
+    },
+    {
+      "key": "JTS-205",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:24.658+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:30:31.341+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11407"
+        },
+        {
+          "at": "2026-10-16T17:34:24.658+0200",
+          "from": "In Progress",
+          "to": "Done",
+          "changelogId": "11416"
+        }
+      ]
+    },
+    {
+      "key": "JTS-206",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:21.605+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:30:12.734+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11406"
+        },
+        {
+          "at": "2026-10-16T17:34:21.605+0200",
+          "from": "In Progress",
+          "to": "Done",
+          "changelogId": "11415"
+        }
+      ]
+    },
+    {
+      "key": "JTS-207",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:27.223+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:30:44.812+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11408"
+        },
+        {
+          "at": "2026-10-16T17:34:27.223+0200",
+          "from": "In Progress",
+          "to": "Done",
+          "changelogId": "11417"
+        }
+      ]
+    },
+    {
+      "key": "JTS-208",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:29.960+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:31:04.848+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11409"
+        },
+        {
+          "at": "2026-10-16T17:31:21.876+0200",
+          "from": "In Progress",
+          "to": "In Testing",
+          "changelogId": "11410"
+        },
+        {
+          "at": "2026-10-16T17:34:29.960+0200",
+          "from": "In Testing",
+          "to": "Done",
+          "changelogId": "11418"
+        }
+      ]
+    },
+    {
+      "key": "JTS-209",
+      "status": "In Progress",
+      "updated": "2026-10-16T17:31:32.471+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:31:32.471+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11411"
+        }
+      ]
+    },
+    {
+      "key": "JTS-211",
+      "status": "Done",
+      "updated": "2026-10-16T17:34:32.672+0200",
+      "changes": [
+        {
+          "at": "2026-10-16T17:33:21.165+0200",
+          "from": "To Do",
+          "to": "In Progress",
+          "changelogId": "11412"
+        },
+        {
+          "at": "2026-10-16T17:33:45.493+0200",
+          "from": "In Progress",
+          "to": "In Testing",
+          "changelogId": "11413"
+        },
+        {
+          "at": "2026-10-16T17:34:32.672+0200",
+          "from": "In Testing",
+          "to": "Done",
+          "changelogId": "11419"
+        }
+      ]
+    }
+  ]
+}

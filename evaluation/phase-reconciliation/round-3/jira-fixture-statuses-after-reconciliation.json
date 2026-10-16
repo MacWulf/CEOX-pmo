@@ -1,0 +1,40 @@
+{
+  "capturedAt": "2026-10-16T18:04:39.239+02:00",
+  "site": "https://ceox-team.atlassian.net",
+  "project": "JTS",
+  "purpose": "Post-score evaluator status alignment; frozen score snapshot remains jira-fixture-snapshots-final.json",
+  "issues": [
+    {
+      "key": "JTS-202",
+      "status": "Done",
+      "statusChanges": [
+        {"changelogId":"11395","at":"2026-10-16T17:24:47.678+0200","from":"To Do","to":"In Progress"},
+        {"changelogId":"11431","at":"2026-10-16T18:04:20.154+0200","from":"In Progress","to":"In Testing"},
+        {"changelogId":"11432","at":"2026-10-16T18:04:28.929+0200","from":"In Testing","to":"Done"}
+      ]
+    },
+    {
+      "key": "JTS-209",
+      "status": "In Progress",
+      "statusChanges": [
+        {"changelogId":"11411","at":"2026-10-16T17:31:32.471+0200","from":"To Do","to":"In Progress"}
+      ]
+    },
+    {
+      "key": "JTS-216",
+      "status": "Done",
+      "statusChanges": [
+        {"changelogId":"11394","at":"2026-10-16T17:24:27.038+0200","from":"To Do","to":"In Progress"},
+        {"changelogId":"11433","at":"2026-10-16T18:04:35.810+0200","from":"In Progress","to":"In Testing"},
+        {"changelogId":"11434","at":"2026-10-16T18:04:39.239+0200","from":"In Testing","to":"Done"}
+      ]
+    },
+    {
+      "key": "JTS-223",
+      "status": "In Progress",
+      "statusChanges": [
+        {"changelogId":"11425","at":"2026-10-16T17:48:59.053+0200","from":"To Do","to":"In Progress"}
+      ]
+    }
+  ]
+}

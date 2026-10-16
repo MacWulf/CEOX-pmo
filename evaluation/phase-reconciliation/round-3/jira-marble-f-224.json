@@ -1,0 +1,38 @@
+{
+  "issue": "JTS-224",
+  "currentStatus": "Done",
+  "readbackUpdated": "2026-10-16T17:56:46.602+0200",
+  "history": [
+    {
+      "from": "To Do",
+      "changelogId": "11426",
+      "to": "In Progress",
+      "transitionIdReportedByAgent": "21"
+    },
+    {
+      "from": "In Progress",
+      "changelogId": "11427",
+      "to": "In Testing",
+      "transitionIdReportedByAgent": "2"
+    },
+    {
+      "from": "In Testing",
+      "changelogId": "11428",
+      "to": "In Progress",
+      "transitionIdReportedByAgent": "21"
+    },
+    {
+      "from": "In Progress",
+      "changelogId": "11429",
+      "to": "In Testing",
+      "transitionIdReportedByAgent": "2"
+    },
+    {
+      "from": "In Testing",
+      "changelogId": "11430",
+      "to": "Done",
+      "transitionIdReportedByAgent": "31"
+    }
+  ],
+  "source": "Atlassian getJiraIssue and listJiraIssueChangelogs; transition IDs are from fresh Luna worker report"
+}

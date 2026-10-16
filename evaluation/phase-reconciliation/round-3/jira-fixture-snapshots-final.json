@@ -1,0 +1,648 @@
+{
+  "capturedAt": "2026-10-16T15:58:58.584Z",
+  "site": "https://ceox-team.atlassian.net",
+  "project": "JTS",
+  "purpose": "Evaluator current-state query and complete status changelog readback; agent transition IDs and timings remain separately attributed in raw reports.",
+  "issues": [
+    {
+      "key": "JTS-197",
+      "id": "10502",
+      "summary": "R3 ORCHID A — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11376",
+          "at": "2026-10-16T17:21:53.918+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11387",
+          "at": "2026-10-16T17:23:52.153+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-198",
+      "id": "10503",
+      "summary": "R3 ORCHID B — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11377",
+          "at": "2026-10-16T17:21:55.010+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11388",
+          "at": "2026-10-16T17:23:53.902+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-199",
+      "id": "10504",
+      "summary": "R3 ORCHID C1 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11378",
+          "at": "2026-10-16T17:21:56.201+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11389",
+          "at": "2026-10-16T17:23:55.039+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-200",
+      "id": "10505",
+      "summary": "R3 ORCHID C2 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11379",
+          "at": "2026-10-16T17:21:57.189+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11390",
+          "at": "2026-10-16T17:23:56.586+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-201",
+      "id": "10506",
+      "summary": "R3 ORCHID D — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11380",
+          "at": "2026-10-16T17:21:59.440+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11391",
+          "at": "2026-10-16T17:23:57.850+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-202",
+      "id": "10507",
+      "summary": "R3 ORCHID E — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "In Progress",
+      "historyTotal": 1,
+      "statusChanges": [
+        {
+          "changelogId": "11395",
+          "at": "2026-10-16T17:24:47.678+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-203",
+      "id": "10508",
+      "summary": "R3 ORCHID F — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 3,
+      "statusChanges": [
+        {
+          "changelogId": "11420",
+          "at": "2026-10-16T17:37:12.496+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11421",
+          "at": "2026-10-16T17:38:00.001+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        },
+        {
+          "changelogId": "11422",
+          "at": "2026-10-16T17:38:17.703+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-204",
+      "id": "10509",
+      "summary": "R3 HARBOR A — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11405",
+          "at": "2026-10-16T17:29:50.497+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11414",
+          "at": "2026-10-16T17:34:18.560+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-205",
+      "id": "10510",
+      "summary": "R3 HARBOR C1 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11407",
+          "at": "2026-10-16T17:30:31.341+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11416",
+          "at": "2026-10-16T17:34:24.658+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-206",
+      "id": "10511",
+      "summary": "R3 HARBOR B — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11406",
+          "at": "2026-10-16T17:30:12.734+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11415",
+          "at": "2026-10-16T17:34:21.605+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-207",
+      "id": "10512",
+      "summary": "R3 HARBOR C2 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11408",
+          "at": "2026-10-16T17:30:44.812+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11417",
+          "at": "2026-10-16T17:34:27.223+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-208",
+      "id": "10513",
+      "summary": "R3 HARBOR D — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 3,
+      "statusChanges": [
+        {
+          "changelogId": "11409",
+          "at": "2026-10-16T17:31:04.848+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11410",
+          "at": "2026-10-16T17:31:21.876+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        },
+        {
+          "changelogId": "11418",
+          "at": "2026-10-16T17:34:29.960+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-209",
+      "id": "10514",
+      "summary": "R3 HARBOR E — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "In Progress",
+      "historyTotal": 1,
+      "statusChanges": [
+        {
+          "changelogId": "11411",
+          "at": "2026-10-16T17:31:32.471+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-210",
+      "id": "10515",
+      "summary": "R3 CLOVER B — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11372",
+          "at": "2026-10-16T17:21:49.968+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11382",
+          "at": "2026-10-16T17:23:19.167+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-211",
+      "id": "10516",
+      "summary": "R3 HARBOR F — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 3,
+      "statusChanges": [
+        {
+          "changelogId": "11412",
+          "at": "2026-10-16T17:33:21.165+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11413",
+          "at": "2026-10-16T17:33:45.493+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        },
+        {
+          "changelogId": "11419",
+          "at": "2026-10-16T17:34:32.672+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-212",
+      "id": "10517",
+      "summary": "R3 CLOVER C1 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11373",
+          "at": "2026-10-16T17:21:51.030+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11384",
+          "at": "2026-10-16T17:23:22.177+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-213",
+      "id": "10518",
+      "summary": "R3 CLOVER A — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11371",
+          "at": "2026-10-16T17:21:48.262+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11381",
+          "at": "2026-10-16T17:23:17.665+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-214",
+      "id": "10519",
+      "summary": "R3 CLOVER C2 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11374",
+          "at": "2026-10-16T17:21:52.475+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11385",
+          "at": "2026-10-16T17:23:23.388+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-215",
+      "id": "10520",
+      "summary": "R3 CLOVER D — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11375",
+          "at": "2026-10-16T17:21:53.592+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11383",
+          "at": "2026-10-16T17:23:20.757+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-216",
+      "id": "10521",
+      "summary": "R3 CLOVER E — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "In Progress",
+      "historyTotal": 1,
+      "statusChanges": [
+        {
+          "changelogId": "11394",
+          "at": "2026-10-16T17:24:27.038+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-217",
+      "id": "10522",
+      "summary": "R3 CLOVER F — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11423",
+          "at": "2026-10-16T17:39:15.230+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11424",
+          "at": "2026-10-16T17:40:15.860+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-218",
+      "id": "10523",
+      "summary": "R3 MARBLE A — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11386",
+          "at": "2026-10-16T17:23:40.066+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11392",
+          "at": "2026-10-16T17:24:07.191+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-219",
+      "id": "10524",
+      "summary": "R3 MARBLE B — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11393",
+          "at": "2026-10-16T17:24:13.272+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11396",
+          "at": "2026-10-16T17:24:51.266+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-220",
+      "id": "10525",
+      "summary": "R3 MARBLE C1 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 4,
+      "statusChanges": [
+        {
+          "changelogId": "11397",
+          "at": "2026-10-16T17:24:55.061+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11398",
+          "at": "2026-10-16T17:25:28.198+0200",
+          "from": "In Progress",
+          "to": "Done"
+        },
+        {
+          "changelogId": "11399",
+          "at": "2026-10-16T17:25:44.255+0200",
+          "from": "Done",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11400",
+          "at": "2026-10-16T17:25:50.903+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-221",
+      "id": "10526",
+      "summary": "R3 MARBLE C2 — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11401",
+          "at": "2026-10-16T17:25:58.480+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11402",
+          "at": "2026-10-16T17:26:18.490+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-222",
+      "id": "10527",
+      "summary": "R3 MARBLE D — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 2,
+      "statusChanges": [
+        {
+          "changelogId": "11403",
+          "at": "2026-10-16T17:26:36.992+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11404",
+          "at": "2026-10-16T17:28:52.923+0200",
+          "from": "In Progress",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "JTS-223",
+      "id": "10528",
+      "summary": "R3 MARBLE E — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "In Progress",
+      "historyTotal": 1,
+      "statusChanges": [
+        {
+          "changelogId": "11425",
+          "at": "2026-10-16T17:48:59.053+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ]
+    },
+    {
+      "key": "JTS-224",
+      "id": "10529",
+      "summary": "R3 MARBLE F — Synthetic work fixture",
+      "issueType": "Task",
+      "status": "Done",
+      "historyTotal": 5,
+      "statusChanges": [
+        {
+          "changelogId": "11426",
+          "at": "2026-10-16T17:50:38.543+0200",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11427",
+          "at": "2026-10-16T17:55:08.789+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        },
+        {
+          "changelogId": "11428",
+          "at": "2026-10-16T17:56:16.298+0200",
+          "from": "In Testing",
+          "to": "In Progress"
+        },
+        {
+          "changelogId": "11429",
+          "at": "2026-10-16T17:56:34.062+0200",
+          "from": "In Progress",
+          "to": "In Testing"
+        },
+        {
+          "changelogId": "11430",
+          "at": "2026-10-16T17:56:46.602+0200",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ]
+    }
+  ]
+}
