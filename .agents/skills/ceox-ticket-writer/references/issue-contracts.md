@@ -2,6 +2,10 @@
 
 **Acceptance:** The owner explicitly accepted v0.2 on 2026-10-13 after reviewing the contract and verification bundle at `1327b166a5ace3aed7eacd812922ba035e7b226b`. This is the accepted CEOX semantic issue-body baseline, including the linked test-case and readiness/revision contracts. Native Jira field provisioning and each target project's policy/capabilities are separate checks; this acceptance does not create fields, waive gates or authorize writes to other projects.
 
+## Candidate overlay — Story atomicity (NOT part of accepted v0.2)
+
+On the experimental branch, restore Teleprompter's **exactly one independently meaningful beneficiary-facing outcome per Story** rule. A Story must identify the **beneficiary/role**, **one wanted capability/outcome** and **its value**. Prefer `As a [role], I want [capability], so that [value]`, or an equally explicit, single-outcome equivalent. Do not combine separately acceptable wants into one sentence or fabricate a role to pass a template. Refer to [the candidate atomicity and Epic boundary procedure](../../ceox-ticket-architect/references/story-atomicity-and-epic-boundary.md). Existing v0.2 acceptance below remains unchanged: this additional gate still needs owner approval before adoption/merge.
+
 ## Common rendering rules
 
 - Required section, known: put the sourced text. Required and unknown: `MISSING: <specific missing item>`; not Ready.
@@ -46,13 +50,13 @@ Conditional: roadmap/dependencies, cross-project impacts, delivery acceptance; E
 ## Story
 
 Required:
-- **Beneficiary and outcome:** e.g. `As <role> I need <capability> so <value>`, without insisting on formula when a better unambiguous user-outcome sentence exists.
+- **Beneficiary and outcome:** explicitly one role/beneficiary, one wanted capability/outcome and its value: `As <role>, I want <capability>, so that <value>` or a semantically equivalent single-outcome formulation in the target language. Literal English wording is not required, but the three semantic parts and one-outcome boundary are. When any part is unknown, use `MISSING` rather than guessing.
 - **Context / source and boundaries**.
 - **Acceptance Criteria:** uniquely identifiable `AC-n`, verifiable, source-backed, not guessed.
 - **Test coverage:** each `AC-n` references corresponding `test-case` Subtask(s); draft references can use stable local IDs until real Jira keys exist. Never claim that coverage exists merely because text says it does.
 Conditional: dependencies/blockers when real; technical notes, design link, rollout, reliability/security/performance considerations that are actually relevant.
 
-A Story's complete proposed coverage can be draft-ready before native children exist. Schema-valid authorized Story creation precedes child creation. Development readiness requires the actual approved Story and read-back native test-case children with complete coverage. Partial creation is not development-ready; follow [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md).
+A proposed Story combining independent wants fails the experimental atomicity check and must be returned to Architect for a split/owner decision without automatically changing approved Jira content. Multiple ACs for one outcome remain permitted. A Story's complete proposed coverage can be draft-ready before native children exist. Schema-valid authorized Story creation precedes child creation. Development readiness requires the actual approved Story and read-back native test-case children with complete coverage. Partial creation is not development-ready; follow [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md).
 
 ## Task
 
