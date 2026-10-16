@@ -1,6 +1,6 @@
 # Story atomicity candidate — Teleprompter → CEOX
 
-**Status:** Proposed branch-only rule, not part of accepted CEOX semantic contract v0.2. The owner requested a separate GitHub branch and subsequent Codex evaluation/repairs; this alone does not approve a production policy change or any Jira issue mutation.
+**Status:** Owner accepted this rule for repository-local CEOX Architect/Writer skill guidance on 2026-10-16 and authorized merge. It remains a separate guidance overlay; it does not amend accepted semantic issue-body contract v0.2 or PMOS-38's Jira AC text. See [the owner decision](decisions.md#2026-10-16--story-atomicity-guidance-accepted-for-repository-integration).
 
 ## Provenance
 
@@ -23,6 +23,6 @@ Unchanged: CEOX's five native Jira types, `test-case` Story-child Subtask and pe
 4. A different reviewer grades the frozen responses against the expectations and checks for missed splits, false splits, fabricated intent, improper new Epics, incorrect CR classification, and lost AC/Test Case coverage. Preserve every failure.
 5. Repair only evidenced defects **on this branch**, no changing expected scores to create a PASS. Independently re-run all 18 cases, include additional adversarial cases for story bundling and over-splitting, and compare original vs repaired outputs.
 6. Report case-level evidence and metrics, exact loaded skill paths, branch/commit IDs, limitations, and whether the recommendation is to accept, revise or reject this candidate.
-7. Do not change Jira tickets, workflows, registries, other repositories, global Codex settings or the `main` branch. Do not merge or issue final v0.2 activation without separate explicit owner acceptance.
+7. The original evaluation run made no Jira issue, workflow, registry, other-repository or global Codex-setting changes. The owner later explicitly accepted repository integration and authorized this branch merge; no v0.2 issue-body contract activation or PMOS-38 AC edit is part of that decision.
 
 **No unearned claim:** the existing graph validator verifies structural shape, not meaning or user value. A static test cannot establish LLM splitting quality.

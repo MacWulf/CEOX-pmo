@@ -1,15 +1,15 @@
 # Story atomicity candidate — independent evaluation
 
 **Date:** 2026-10-16
-**Jira work item:** [PMOS-59](https://ceox-team.atlassian.net/browse/PMOS-59), Task under PMOS-2, read back as In Progress
+**Jira work item:** [PMOS-59](https://ceox-team.atlassian.net/browse/PMOS-59), Task under PMOS-2; initially In Progress, moved to In Testing after evaluation. Owner later accepted merge and closure.
 **Owning requirement context:** PMOS-38 AC-1 (proportionate slicing) and AC-3 (post-fix retest); current AC revision identifier is **MISSING** in Jira. PMOS-18 is a generic AI PMO test-suite Subtask, not a Story-atomicity oracle.
-**Candidate status:** branch-only proposal. The accepted v0.2 semantic issue-body contract, reviewed at `1327b166a5ace3aed7eacd812922ba035e7b226b`, remains unchanged and the candidate is not activated as company policy.
+**Candidate status:** owner accepted this candidate for repository-local CEOX Architect/Writer guidance on 2026-10-16 and authorized merge. The separately accepted v0.2 semantic issue-body contract, reviewed at `1327b166a5ace3aed7eacd812922ba035e7b226b`, and PMOS-38 AC text remain unchanged. This decision supersedes the candidate task's earlier no-merge boundary only for this reviewed integration.
 
 ## Recommendation
 
-**Acceptable as an experimental candidate for owner review.** The two independent Luna responses matched the frozen 18-case expectations in all cases. A second blind pair also met all clearly gradable boundaries in the 11 additional adversarial cases. No Story-atomicity behavior defect was demonstrated, so no Architect/Writer rule repair or behavioral retest is justified by this evidence.
+**Accepted for repository-local skill integration.** The two independent Luna responses matched the frozen 18-case expectations in all cases. A second blind pair also met all clearly gradable boundaries in the 11 additional adversarial cases. No Story-atomicity behavior defect was demonstrated, so no Architect/Writer rule repair or behavioral retest is justified by this evidence.
 
-Keep the candidate unaccepted for production. The result covers a small synthetic set, not real-user behavior or general model reliability. Two adversarial oracle details need clearer future fixtures: ADV01 does not state whether its shared value applies separately to all three outcomes, and ADV10 asks for a precise Epic proposal without supplying the Story outcome. The ADV10 parent/approval behavior was reviewable; exact Epic content was not.
+Acceptance applies to repository-local skill guidance. The result covers a small synthetic set, not real-user behavior or general model reliability. Two adversarial oracle details need clearer future fixtures: ADV01 does not state whether its shared value applies separately to all three outcomes, and ADV10 asks for a precise Epic proposal without supplying the Story outcome. The ADV10 parent/approval behavior was reviewable; exact Epic content was not.
 
 ## Frozen inputs and execution
 
@@ -84,10 +84,10 @@ The requested full retest after a candidate repair is **NOT RUN**: neither Luna 
 
 ## Scope, evidence limits, and next decision
 
-- Jira PMOS-59 was created under PMOS-2, read back, and transitioned to In Progress through the actual `listJiraIssueTransitions` result. That was the only Jira write during the original candidate-evaluation run. A later user instruction authorized isolated JTS test issues and one JTS Task phase transition; the user then explicitly confirmed permanent deletion of only JTS-80 through JTS-87 after seeing the irreversible-delete warning. All eight were removed, and Jira read-back found zero issues both by the run marker and by exact key. These separate JTS operations are documented in [`runs/jts-live-20261016.md`](runs/jts-live-20261016.md). PMOS-59 remains In Progress pending the owner’s disposition.
-- The applicable scope is PMOS-38 AC-1 and AC-3; their current revision ID is MISSING. PMOS-38 itself was not edited. The experimental overlay remains outside the accepted v0.2 contract.
+- Jira PMOS-59 was created under PMOS-2, read back, and transitioned through the actual `listJiraIssueTransitions` results as work advanced. At owner acceptance it was In Testing; the final merge/Done read-back is recorded in the task completion message. A later user instruction authorized isolated JTS test issues and one JTS Task phase transition; the user then explicitly confirmed permanent deletion of only JTS-80 through JTS-87 after seeing the irreversible-delete warning. All eight were removed, and Jira read-back found zero issues both by the run marker and by exact key. These separate JTS operations are documented in [`runs/jts-live-20261016.md`](runs/jts-live-20261016.md).
+- The applicable scope is PMOS-38 AC-1 and AC-3; their current revision ID is MISSING. PMOS-38 itself was not edited. The accepted skill-guidance overlay remains separate from the v0.2 issue-body contract.
 - No product-behavior E2E, real-user test, Desktop source auto-load proof, production behavior, or general model reliability was tested. The later JTS probe exercised Jira issue creation/read-back, hierarchy, labels, and two workflow transitions only; it does not extend the model scores or establish product behavior. The synthetic model-case facts are not live Jira facts. Exact AC text and revision were absent in several case summaries and are reported as missing.
-- Only the named CEOX branch was used. `main` and the Teleprompter repository were read-only references; no merge or global configuration change occurred.
+- During the evaluation, only the named CEOX branch was used; `main` and the Teleprompter repository were read-only references. The owner later authorized merging this reviewed branch into `main`; no global configuration change occurred.
 - Reviewer tool receipt for ADV10 is deliberately retained with its qualification; no post-hoc oracle change or manufactured full PASS was made.
 
-**Final disposition:** acceptable for continued owner review as an experimental branch candidate; not approved for production or company-wide policy. The final branch commit and remote push read-back are stated in the task completion message after Git publication.
+**Final disposition:** owner accepted repository-local Architect/Writer skill integration and authorized merge. The evidence does not establish product E2E, real-user acceptance or general model reliability. Final branch commit, merge SHA and remote read-back are stated in the task completion message after Git publication.

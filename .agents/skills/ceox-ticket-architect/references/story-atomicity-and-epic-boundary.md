@@ -1,12 +1,12 @@
-# Story atomicity and Epic/Story/Task boundary — experimental candidate
+# Story atomicity and Epic/Story/Task boundary
 
-**Status:** Proposed instruction-level refinement, 2026-10-16. NOT part of the already accepted CEOX v0.2 contract. Do not mutate existing approved Jira requirements without owner approval.
+**Status:** Owner accepted as repository-local CEOX Architect/Writer guidance on 2026-10-16. Separate from the accepted CEOX v0.2 semantic issue-body contract; do not mutate existing approved Jira requirements without owner approval. Decision record: `docs/decisions.md`.
 
 Ported from `teleprompter-pmo`: `skills/ticket-architect/references/ticket-types.md` (exactly one user-facing outcome), `skills/ticket-writer/references/compliance_matrix.md` (beneficiary/capability/value and verifiable ACs), `skills/ticket-architect/references/readiness-rules.md` (source-based ACs and proportional sizing).
 
 **Not ported:** Linear Project/Initiative structures and labels; UXDesign and TestCase as separate Jira types; one Task per dev team; rigid 3–7 Stories; mandatory customer quote/ID; unsupported new Jira fields or statuses.
 
-## Candidate invariant
+## Invariant
 
 **Exactly one independently meaningful, beneficiary-facing want/outcome per Story.** Express it in three sourced parts:
 
@@ -14,7 +14,7 @@ Ported from `teleprompter-pmo`: `skills/ticket-architect/references/ticket-types
 
 Natural Hungarian or equivalent wording is fine only when all three semantic elements are clear. A sentence with `and` is not automatically invalid; grammatical brevity does not prove atomicity. For a system/operations beneficiary, identify a real actor/outcome rather than inventing a fictitious user. If role, need or value is unknown, mark `MISSING`; do not fabricate it to satisfy the formula.
 
-## Decision procedure (candidate dry-run gate)
+## Decision procedure (dry-run gate)
 
 1. **Identify approved context:** verify target site/project, its own meta policy, relevant ACs/revisions and related open/Done Jira issues. Reuse an existing approved Story if it fully covers the outcome. Never manufacture new acceptance, duplicate an issue or silently edit its ACs.
 2. **Enumerate source-backed outcomes:** for each potential user want, record beneficiary, capability, resulting value, and the owner-visible acceptance boundary. Never derive additional wants solely from technical layers, UI screens, dev teams or a long AC list.
@@ -39,7 +39,7 @@ Natural Hungarian or equivalent wording is fine only when all three semantic ele
 
 **Epic decision:** “Account access” can group distinct registration, login and reset Stories. A sole login Story may be standalone if the project's actual parent rules allow it. An existing “Account billing” Epic is not a valid home merely because its title includes “Account.”
 
-## Candidate readiness / write gate
+## Readiness / write gate
 
 - Each Story has one *sourced* beneficiary, primary wanted outcome and value.
 - Each AC belongs to that outcome, not an independent second capability; all ACs retain H/E/N or reasoned N/A coverage as approved.

@@ -2,9 +2,9 @@
 
 **Acceptance:** The owner explicitly accepted v0.2 on 2026-10-13 after reviewing the contract and verification bundle at `1327b166a5ace3aed7eacd812922ba035e7b226b`. This is the accepted CEOX semantic issue-body baseline, including the linked test-case and readiness/revision contracts. Native Jira field provisioning and each target project's policy/capabilities are separate checks; this acceptance does not create fields, waive gates or authorize writes to other projects.
 
-## Candidate overlay — Story atomicity (NOT part of accepted v0.2)
+## Accepted skill-guidance overlay — Story atomicity (separate from v0.2)
 
-On the experimental branch, restore Teleprompter's **exactly one independently meaningful beneficiary-facing outcome per Story** rule. A Story must identify the **beneficiary/role**, **one wanted capability/outcome** and **its value**. Prefer `As a [role], I want [capability], so that [value]`, or an equally explicit, single-outcome equivalent. Do not combine separately acceptable wants into one sentence or fabricate a role to pass a template. Refer to [the candidate atomicity and Epic boundary procedure](../../ceox-ticket-architect/references/story-atomicity-and-epic-boundary.md). Existing v0.2 acceptance below remains unchanged: this additional gate still needs owner approval before adoption/merge.
+The owner accepted this repository-local Architect/Writer guidance on 2026-10-16, separate from the accepted semantic issue-body contract v0.2. Apply Teleprompter's **exactly one independently meaningful beneficiary-facing outcome per Story** rule. A Story must identify the **beneficiary/role**, **one wanted capability/outcome** and **its value**. Prefer `As a [role], I want [capability], so that [value]`, or an equally explicit, single-outcome equivalent. Do not combine separately acceptable wants into one sentence or fabricate a role to pass a template. Refer to [the atomicity and Epic boundary procedure](../../ceox-ticket-architect/references/story-atomicity-and-epic-boundary.md). This acceptance does not amend v0.2 or approve edits to existing Jira requirements.
 
 ## Common rendering rules
 
