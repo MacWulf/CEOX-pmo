@@ -1,6 +1,10 @@
 # Decision register — 2026-10-12 baseline
 
-Latest owner decision: 2026-10-15.
+Latest owner decision: 2026-10-16.
+
+### 2026-10-16 — Story atomicity guidance accepted for repository integration
+
+The owner accepted the evaluated Story/Epic atomicity candidate and authorized merge plus PMOS-59 closure after reviewing the results: “elfogadom, merge-elheted és zárhatod a jegyet”. Acceptance scope is the repository-local CEOX Architect/Writer skill guidance evaluated on `codex/story-atomicity-teleprompter-port-20261016` at `141c9c6dfc236eca8242d2e055d2f6c622861e99`. Owning requirement context: PMOS-38 AC-1 and AC-3; current AC revision identifier is `MISSING`. This integrates the one-sourced-beneficiary/outcome/value Story boundary and its Epic/Task/AC-preservation checks. PMOS-38 AC text and the separately accepted semantic issue-body contract v0.2 remain unchanged. This decision supersedes the candidate task's earlier no-merge/no-activation boundary only for this reviewed repository integration; it does not claim real-user, product-E2E, Desktop-autoload or general model-reliability proof. Evidence and limitations: [evaluation report](../evaluation/story-atomicity/report.md).
 
 ## Accepted by owner (implementation must respect)
 
