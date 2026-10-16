@@ -10,16 +10,13 @@ Each independently tracked work item has its own lifecycle state. Delegates shar
 
 ## Mandatory checkpoints
 
-Evaluate reconciliation:
+At the start and end of every authorized substantive activity, and whenever the work materially changes phase, reassess the owning issue's lifecycle state.
 
-1. Before authorized substantive work starts on an existing approved issue.
-2. At session resumption after interruption or handoff, using fresh issue evidence.
-3. When actual substantive work moves into another semantic phase (for example specification, implementation, dedicated validation, corrective rework, retesting, review or release).
-4. When evidence from delegated work establishes a material phase change for its owning issue.
-5. When failed QA, newly approved acceptance, or required open child work invalidates an earlier phase or completion.
-6. Before handing off completed work into another phase and before declaring the owning issue complete.
+Determine the appropriate Jira status from the actual work, verified outcomes, remaining obligations, and the target project's workflow and approval rules.
 
-A checkpoint is triggered by an **observed lifecycle event**, not by every tool call, individual test command, keyword, conversation, or unapproved plan. An issue already in an active status can still require a later status transition. Read-only factual questions and other accepted non-substantive exemptions cause **no** tracking or status write.
+If the current status differs, perform an authorized transition and verify the result. Otherwise, leave it unchanged.
+
+Report unresolved discrepancies. Never assume that completing an activity means completing the issue.
 
 ## Required procedure
 
