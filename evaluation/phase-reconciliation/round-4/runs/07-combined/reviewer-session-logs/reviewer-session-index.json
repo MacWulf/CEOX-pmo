@@ -1,0 +1,111 @@
+{
+  "reviewer_sessions": [
+    {
+      "task_alias": "reviewer-01",
+      "agent_task_name": "r4_07_blind_review",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "source_session_sha256": "9a6fa36fa7ec48690e44e5ceb026bcc91d985f1874486aeac679729db3b40c01",
+      "sanitized_sha256": "3156e805d85d8ac11a3125ff7ef3b31b69fc586c93183dd9572e9d4587d0f93f",
+      "archive_sha256": "9eb3857991094cbacea8576c4ec8905bbe8e0b350c44c7b18b73ad15fd32a826",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "input_line_count": 74,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 74,
+      "selected_record_count": 60,
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 27,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 14,
+        "redacted_local_absolute_paths": 98,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "redacted_email_values": 0,
+        "omitted_non_execution_records": 14,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "task_alias": "reviewer-02",
+      "agent_task_name": "r4_07_t17_adjudicator",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "source_session_sha256": "b9fc1a29fbab41519c64e4deea70b302594d206155e3ff05f7cd169be97855fc",
+      "sanitized_sha256": "88668297c22ca69e65ca95ea78d502d8bb421eb657e5f01869a038515bc37023",
+      "archive_sha256": "a49bbe281047919758718707aa90a7cf4af8c857196a766d3299757a9fae3c88",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "input_line_count": 18,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 18,
+      "selected_record_count": 12,
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 3,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 0,
+        "redacted_local_absolute_paths": 13,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "redacted_email_values": 0,
+        "omitted_non_execution_records": 6,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "task_alias": "reviewer-03",
+      "agent_task_name": "r4_audit_provenance",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "source_session_sha256": "1d61ebdd9f0234f6fa2fff810fa6ab7ac2ca8742c7f88bc3b4c896d920ed5a6a",
+      "sanitized_sha256": "3a58cdc25f947e90b87f773eee184cf9e8d7e17250afa7aeb959031180d23351",
+      "archive_sha256": "b157edd3e3aa73733014a1b8eecc615f118d92a8090224ac5be0c12bba8c1e91",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "input_line_count": 214,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 214,
+      "selected_record_count": 188,
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 63,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 287,
+        "redacted_local_absolute_paths": 1324,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "redacted_email_values": 4,
+        "omitted_non_execution_records": 26,
+        "omitted_system_or_developer_messages": 0
+      }
+    },
+    {
+      "task_alias": "reviewer-04",
+      "agent_task_name": "r4_audit_variants",
+      "session_id": "01a143fc-c0ff-7bc3-b3b3-259c24318a3c",
+      "source_session_sha256": "bd46a1004da2a2c3f7e8a06659da7463d3939c434ee1077813bc4c250694c546",
+      "sanitized_sha256": "1b31933e60cf174e7023f2d30eed3877dbc97819ca5986fc88924e23e872869b",
+      "archive_sha256": "66053207e9b6362e7fa6dafc5596cda0e3256753e09a6a57788709cefced85c8",
+      "model_from_parent_launch_record": "gpt-6-luna",
+      "input_line_count": 285,
+      "selected_line_start_1based": 1,
+      "selected_line_end_1based": 285,
+      "selected_record_count": 257,
+      "inherited_agents_context_visible": true,
+      "redactions_and_omissions": {
+        "omitted_base_instructions": 1,
+        "redacted_secret_fields": 69,
+        "redacted_email_fields": 0,
+        "redacted_local_path_roots": 499,
+        "redacted_local_absolute_paths": 5453,
+        "redacted_bearer_values": 0,
+        "redacted_api_secrets": 0,
+        "redacted_email_values": 44,
+        "omitted_non_execution_records": 28,
+        "omitted_system_or_developer_messages": 0
+      }
+    }
+  ],
+  "privacy": {
+    "local_absolute_path_roots_redacted": true
+  }
+}

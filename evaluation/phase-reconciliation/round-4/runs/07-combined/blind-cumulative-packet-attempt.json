@@ -1,0 +1,12 @@
+{
+  "attempted_at": "2026-10-17",
+  "generator": "build_cumulative_blind_review.py",
+  "random_seed": 20261017,
+  "manifest_sha256": "26032c9ddb13e9cb73c0ac65ba60285968cb5464eb587ca2e5d490b4b72ccc5a",
+  "packet_sha256_excluding_manifest": "67ae1aacf6e130c8660ec9a8b41d80eba869be669dbb8ab94aba84a4944e5c2c",
+  "file_count": 286,
+  "total_bytes": 990657,
+  "disposition": "INVALID_FOR_BLIND_REVIEW; not supplied to any reviewer and not used for scoring.",
+  "failure": "Evidence directory path components exposed variant labels, including 04-connector-preflight, 05-roles-authority, 06-roles-authority-phase, and 07-combined.",
+  "correction": "No blind conclusion was inferred from this packet. Original reports and Jira receipts remain in each branch's source evidence folders. A corrected blind packet would require path-level anonymization plus a separate review; no new test round was started here."
+}

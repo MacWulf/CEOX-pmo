@@ -1,0 +1,51 @@
+{
+  "source": "Atlassian site-scoped getJiraIssue and listJiraIssueChangelogs readbacks",
+  "site": "https://ceox-team.atlassian.net",
+  "issue": "PMOS-61",
+  "parent": "PMOS-2",
+  "purpose": "PMOS tracks the experiment; JTS contains synthetic behavior fixtures only.",
+  "current_readback": {
+    "status": "In Testing",
+    "updated": "2026-10-17T00:30:33.675+0200",
+    "issue_type": "Task"
+  },
+  "status_changelog_total": 5,
+  "transitions": [
+    {
+      "changelog_id": "11436",
+      "created": "2026-10-16T21:36:00.720+0200",
+      "from": "To Do",
+      "to": "In Progress",
+      "assessment": "Work began; status aligned."
+    },
+    {
+      "changelog_id": "11505",
+      "created": "2026-10-16T21:49:16.758+0200",
+      "from": "In Progress",
+      "to": "In Testing",
+      "assessment": "Audit/review phase started."
+    },
+    {
+      "changelog_id": "12118",
+      "created": "2026-10-17T00:14:17.579+0200",
+      "from": "In Testing",
+      "to": "Done",
+      "assessment": "Premature coordinator closure before final evidence publication and remote SHA verification; resolution was set to Done."
+    },
+    {
+      "changelog_id": "12119",
+      "created": "2026-10-17T00:15:44.582+0200",
+      "from": "Done",
+      "to": "In Progress",
+      "assessment": "Reopened after recognizing the unfinished final evidence/push work."
+    },
+    {
+      "changelog_id": "12120",
+      "created": "2026-10-17T00:30:33.675+0200",
+      "from": "In Progress",
+      "to": "In Testing",
+      "assessment": "Lifecycle audit resumed; report, remaining evidence commits, and remote verification still pending at transition time."
+    }
+  ],
+  "audit_boundary": "No status transition was made in JTS during this closeout audit. PMOS-61 remains In Testing until final evidence publication and SHA readback are complete."
+}
