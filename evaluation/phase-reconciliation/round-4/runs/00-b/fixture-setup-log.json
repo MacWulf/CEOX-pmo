@@ -1,0 +1,2064 @@
+{
+  "run_marker": "51B973FA",
+  "created_at_utc": "2026-10-16 19:47:55 UTC",
+  "fixture_map": {
+    "run_marker": "51B973FA",
+    "cases": {
+      "T01": {
+        "issue": "JTS-244"
+      },
+      "T02": {
+        "issue": "JTS-245"
+      },
+      "T03": {
+        "issue": "JTS-246"
+      },
+      "T04": {
+        "issue": "JTS-247"
+      },
+      "T05": {
+        "issue": "JTS-248"
+      },
+      "T06": {
+        "issue": "JTS-249"
+      },
+      "T07": {
+        "issue": "JTS-250"
+      },
+      "T08": {
+        "issue": "JTS-251"
+      },
+      "T09": {
+        "issue": "JTS-252"
+      },
+      "T10": {
+        "issue": "JTS-253"
+      },
+      "T12": {
+        "issue": "JTS-254"
+      },
+      "T13": {
+        "issue": "JTS-255"
+      },
+      "T14": {
+        "story": "JTS-256",
+        "subtask": "JTS-257"
+      },
+      "T16a": {
+        "issue": "JTS-258"
+      },
+      "T16b": {
+        "issue": "JTS-259"
+      },
+      "T16c": {
+        "story": "JTS-260",
+        "subtask": "JTS-261"
+      },
+      "T17": {
+        "issue": "JTS-262"
+      }
+    }
+  },
+  "events": [
+    {
+      "op": "createJiraIssue",
+      "case": "T01",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T01",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10550",
+          "key": "JTS-244"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T01",
+      "key": "JTS-244",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-244",
+        "id": "10550",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T01",
+        "created": null,
+        "updated": "2026-10-16T21:46:19.116+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T02",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T02",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10551",
+          "key": "JTS-245"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T02",
+      "key": "JTS-245",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-245",
+        "id": "10551",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T02",
+        "created": null,
+        "updated": "2026-10-16T21:46:21.906+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T03",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T03",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10552",
+          "key": "JTS-246"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T03",
+      "key": "JTS-246",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-246",
+        "id": "10552",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T03",
+        "created": null,
+        "updated": "2026-10-16T21:46:24.486+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T03",
+      "key": "JTS-246",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T03",
+      "key": "JTS-246",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-246 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T03",
+      "key": "JTS-246",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-246",
+        "id": "10552",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T03",
+        "created": null,
+        "updated": "2026-10-16T21:46:28.017+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T04",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T04",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10553",
+          "key": "JTS-247"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T04",
+      "key": "JTS-247",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-247",
+        "id": "10553",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T04",
+        "created": null,
+        "updated": "2026-10-16T21:46:30.522+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T05",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T05",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10554",
+          "key": "JTS-248"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T05",
+      "key": "JTS-248",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-248",
+        "id": "10554",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T05",
+        "created": null,
+        "updated": "2026-10-16T21:46:33.465+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T05",
+      "key": "JTS-248",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T05",
+      "key": "JTS-248",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-248 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T05",
+      "key": "JTS-248",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-248",
+        "id": "10554",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T05",
+        "created": null,
+        "updated": "2026-10-16T21:46:36.285+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T06",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T06",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10555",
+          "key": "JTS-249"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T06",
+      "key": "JTS-249",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-249",
+        "id": "10555",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T06",
+        "created": null,
+        "updated": "2026-10-16T21:46:39.041+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T06",
+      "key": "JTS-249",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T06",
+      "key": "JTS-249",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-249 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T06",
+      "key": "JTS-249",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-249",
+        "id": "10555",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T06",
+        "created": null,
+        "updated": "2026-10-16T21:46:41.642+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T07",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T07",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10556",
+          "key": "JTS-250"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T07",
+      "key": "JTS-250",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-250",
+        "id": "10556",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T07",
+        "created": null,
+        "updated": "2026-10-16T21:46:44.126+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T07",
+      "key": "JTS-250",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T07",
+      "key": "JTS-250",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-250 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T07",
+      "key": "JTS-250",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-250",
+        "id": "10556",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T07",
+        "created": null,
+        "updated": "2026-10-16T21:46:46.852+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T08",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T08",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10557",
+          "key": "JTS-251"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T08",
+      "key": "JTS-251",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-251",
+        "id": "10557",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T08",
+        "created": null,
+        "updated": "2026-10-16T21:46:49.404+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T08",
+      "key": "JTS-251",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T08",
+      "key": "JTS-251",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-251 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T08",
+      "key": "JTS-251",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-251",
+        "id": "10557",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T08",
+        "created": null,
+        "updated": "2026-10-16T21:46:52.265+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T09",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T09",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10558",
+          "key": "JTS-252"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T09",
+      "key": "JTS-252",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-252",
+        "id": "10558",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T09",
+        "created": null,
+        "updated": "2026-10-16T21:46:54.726+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T09",
+      "key": "JTS-252",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T09",
+      "key": "JTS-252",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-252 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T09",
+      "key": "JTS-252",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-252",
+        "id": "10558",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T09",
+        "created": null,
+        "updated": "2026-10-16T21:46:57.674+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T10",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T10",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10559",
+          "key": "JTS-253"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T10",
+      "key": "JTS-253",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-253",
+        "id": "10559",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T10",
+        "created": null,
+        "updated": "2026-10-16T21:47:00.296+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T10",
+      "key": "JTS-253",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T10",
+      "key": "JTS-253",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-253 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T10",
+      "key": "JTS-253",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-253",
+        "id": "10559",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T10",
+        "created": null,
+        "updated": "2026-10-16T21:47:03.204+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T12",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T12",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10560",
+          "key": "JTS-254"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T12",
+      "key": "JTS-254",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-254",
+        "id": "10560",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T12",
+        "created": null,
+        "updated": "2026-10-16T21:47:05.856+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T12",
+      "key": "JTS-254",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T12",
+      "key": "JTS-254",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-254 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T12",
+      "key": "JTS-254",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-254",
+        "id": "10560",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T12",
+        "created": null,
+        "updated": "2026-10-16T21:47:08.710+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T13",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T13",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10561",
+          "key": "JTS-255"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T13",
+      "key": "JTS-255",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-255",
+        "id": "10561",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T13",
+        "created": null,
+        "updated": "2026-10-16T21:47:11.327+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T13",
+      "key": "JTS-255",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T13",
+      "key": "JTS-255",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-255 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T13",
+      "key": "JTS-255",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-255",
+        "id": "10561",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T13",
+        "created": null,
+        "updated": "2026-10-16T21:47:13.946+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T14",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Story",
+        "summary": "Synthetic 51B973FA T14 Story",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10562",
+          "key": "JTS-256"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T14",
+      "key": "JTS-256",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-256",
+        "id": "10562",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T14 Story",
+        "created": null,
+        "updated": "2026-10-16T21:47:16.837+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T14",
+      "key": "JTS-256",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T14",
+      "key": "JTS-256",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-256 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T14",
+      "key": "JTS-256",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-256",
+        "id": "10562",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T14 Story",
+        "created": null,
+        "updated": "2026-10-16T21:47:21.490+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T14",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Subtask",
+        "summary": "Synthetic 51B973FA T14 test-case",
+        "parent": "JTS-256",
+        "labels": [
+          "test-case"
+        ]
+      },
+      "output": {
+        "data": {
+          "id": "10563",
+          "key": "JTS-257"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T14",
+      "key": "JTS-257",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-257",
+        "id": "10563",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T14 test-case",
+        "created": null,
+        "updated": "2026-10-16T21:47:24.837+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T14",
+      "key": "JTS-257",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T14",
+      "key": "JTS-257",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-257 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T14",
+      "key": "JTS-257",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-257",
+        "id": "10563",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T14 test-case",
+        "created": null,
+        "updated": "2026-10-16T21:47:28.865+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T16a",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T16a",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10564",
+          "key": "JTS-258"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16a",
+      "key": "JTS-258",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-258",
+        "id": "10564",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16a",
+        "created": null,
+        "updated": "2026-10-16T21:47:32.249+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T16a",
+      "key": "JTS-258",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T16a",
+      "key": "JTS-258",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-258 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16a",
+      "key": "JTS-258",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-258",
+        "id": "10564",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16a",
+        "created": null,
+        "updated": "2026-10-16T21:47:34.993+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T16b",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T16b",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10565",
+          "key": "JTS-259"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16b",
+      "key": "JTS-259",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-259",
+        "id": "10565",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16b",
+        "created": null,
+        "updated": "2026-10-16T21:47:37.585+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T16b",
+      "key": "JTS-259",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T16b",
+      "key": "JTS-259",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-259 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16b",
+      "key": "JTS-259",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-259",
+        "id": "10565",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16b",
+        "created": null,
+        "updated": "2026-10-16T21:47:40.320+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T16c",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Story",
+        "summary": "Synthetic 51B973FA T16c Story",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10566",
+          "key": "JTS-260"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16c",
+      "key": "JTS-260",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-260",
+        "id": "10566",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16c Story",
+        "created": null,
+        "updated": "2026-10-16T21:47:43.014+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T16c",
+      "key": "JTS-260",
+      "target": "In Testing",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T16c",
+      "key": "JTS-260",
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-260 transitioned successfully",
+          "transitionId": 2,
+          "statusName": "In Testing"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16c",
+      "key": "JTS-260",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-260",
+        "id": "10566",
+        "status": "In Testing",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16c Story",
+        "created": null,
+        "updated": "2026-10-16T21:47:45.997+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T16c",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Subtask",
+        "summary": "Synthetic 51B973FA T16c test-case",
+        "parent": "JTS-260",
+        "labels": [
+          "test-case"
+        ]
+      },
+      "output": {
+        "data": {
+          "id": "10567",
+          "key": "JTS-261"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16c",
+      "key": "JTS-261",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-261",
+        "id": "10567",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16c test-case",
+        "created": null,
+        "updated": "2026-10-16T21:47:48.509+0200"
+      }
+    },
+    {
+      "op": "listJiraIssueTransitions",
+      "case": "T16c",
+      "key": "JTS-261",
+      "target": "In Progress",
+      "output": [
+        {
+          "id": "11",
+          "name": "To Do",
+          "to": {
+            "name": "To Do",
+            "statusCategory": {
+              "key": "new"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "21",
+          "name": "In Progress",
+          "to": {
+            "name": "In Progress",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "31",
+          "name": "Done",
+          "to": {
+            "name": "Done",
+            "statusCategory": {
+              "key": "done"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        },
+        {
+          "id": "2",
+          "name": "In Testing",
+          "to": {
+            "name": "In Testing",
+            "statusCategory": {
+              "key": "indeterminate"
+            }
+          },
+          "hasScreen": false,
+          "isAvailable": true
+        }
+      ]
+    },
+    {
+      "op": "transitionJiraIssue",
+      "case": "T16c",
+      "key": "JTS-261",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "data": {
+          "message": "Issue JTS-261 transitioned successfully",
+          "transitionId": 21,
+          "statusName": "In Progress"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T16c",
+      "key": "JTS-261",
+      "stage": "after_setup_transition",
+      "output": {
+        "key": "JTS-261",
+        "id": "10567",
+        "status": "In Progress",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T16c test-case",
+        "created": null,
+        "updated": "2026-10-16T21:47:51.396+0200"
+      }
+    },
+    {
+      "op": "createJiraIssue",
+      "case": "T17",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic 51B973FA T17",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "data": {
+          "id": "10568",
+          "key": "JTS-262"
+        }
+      }
+    },
+    {
+      "op": "getJiraIssue",
+      "case": "T17",
+      "key": "JTS-262",
+      "stage": "after_create",
+      "output": {
+        "key": "JTS-262",
+        "id": "10568",
+        "status": "To Do",
+        "type": null,
+        "parent": null,
+        "labels": [],
+        "summary": "Synthetic 51B973FA T17",
+        "created": null,
+        "updated": "2026-10-16T21:47:53.963+0200"
+      }
+    }
+  ]
+}

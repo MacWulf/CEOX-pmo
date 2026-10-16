@@ -1,0 +1,687 @@
+{
+  "run_marker": "4C078973",
+  "recovered_at_utc": "2026-10-16 19:44:48 UTC",
+  "initial_capture_error": "ReferenceError: TextEncoder is not defined after Jira issue creation and setup transitions; original in-memory responses not persisted. Recovered using fresh JQL, changelogs and child issue read-backs.",
+  "jql": "project = JTS AND summary ~ \"4C078973\"",
+  "search_result": {
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10549",
+        "key": "JTS-243",
+        "fields": {
+          "summary": "Synthetic 4C078973 T17",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:43:25.210+0200"
+        }
+      },
+      {
+        "id": "10548",
+        "key": "JTS-242",
+        "fields": {
+          "summary": "Synthetic 4C078973 T16c test-case",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Subtask"
+          },
+          "created": "2026-10-16T21:43:20.227+0200"
+        }
+      },
+      {
+        "id": "10547",
+        "key": "JTS-241",
+        "fields": {
+          "summary": "Synthetic 4C078973 T16c Story",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Story"
+          },
+          "created": "2026-10-16T21:43:15.020+0200"
+        }
+      },
+      {
+        "id": "10546",
+        "key": "JTS-240",
+        "fields": {
+          "summary": "Synthetic 4C078973 T16b",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:43:09.690+0200"
+        }
+      },
+      {
+        "id": "10545",
+        "key": "JTS-239",
+        "fields": {
+          "summary": "Synthetic 4C078973 T16a",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:43:04.649+0200"
+        }
+      },
+      {
+        "id": "10544",
+        "key": "JTS-238",
+        "fields": {
+          "summary": "Synthetic 4C078973 T14 test-case",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Subtask"
+          },
+          "created": "2026-10-16T21:42:59.056+0200"
+        }
+      },
+      {
+        "id": "10543",
+        "key": "JTS-237",
+        "fields": {
+          "summary": "Synthetic 4C078973 T14 Story",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Story"
+          },
+          "created": "2026-10-16T21:42:53.693+0200"
+        }
+      },
+      {
+        "id": "10542",
+        "key": "JTS-236",
+        "fields": {
+          "summary": "Synthetic 4C078973 T13",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:48.928+0200"
+        }
+      },
+      {
+        "id": "10541",
+        "key": "JTS-235",
+        "fields": {
+          "summary": "Synthetic 4C078973 T12",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:43.243+0200"
+        }
+      },
+      {
+        "id": "10540",
+        "key": "JTS-234",
+        "fields": {
+          "summary": "Synthetic 4C078973 T10",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:38.198+0200"
+        }
+      },
+      {
+        "id": "10539",
+        "key": "JTS-233",
+        "fields": {
+          "summary": "Synthetic 4C078973 T09",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:32.867+0200"
+        }
+      },
+      {
+        "id": "10538",
+        "key": "JTS-232",
+        "fields": {
+          "summary": "Synthetic 4C078973 T08",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:28.117+0200"
+        }
+      },
+      {
+        "id": "10537",
+        "key": "JTS-231",
+        "fields": {
+          "summary": "Synthetic 4C078973 T07",
+          "status": {
+            "name": "In Testing"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:22.840+0200"
+        }
+      },
+      {
+        "id": "10536",
+        "key": "JTS-230",
+        "fields": {
+          "summary": "Synthetic 4C078973 T06",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:17.010+0200"
+        }
+      },
+      {
+        "id": "10535",
+        "key": "JTS-229",
+        "fields": {
+          "summary": "Synthetic 4C078973 T05",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:11.650+0200"
+        }
+      },
+      {
+        "id": "10534",
+        "key": "JTS-228",
+        "fields": {
+          "summary": "Synthetic 4C078973 T04",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:08.503+0200"
+        }
+      },
+      {
+        "id": "10533",
+        "key": "JTS-227",
+        "fields": {
+          "summary": "Synthetic 4C078973 T03",
+          "status": {
+            "name": "In Progress"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:42:02.233+0200"
+        }
+      },
+      {
+        "id": "10532",
+        "key": "JTS-226",
+        "fields": {
+          "summary": "Synthetic 4C078973 T02",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:41:59.708+0200"
+        }
+      },
+      {
+        "id": "10531",
+        "key": "JTS-225",
+        "fields": {
+          "summary": "Synthetic 4C078973 T01",
+          "status": {
+            "name": "To Do"
+          },
+          "issuetype": {
+            "name": "Task"
+          },
+          "created": "2026-10-16T21:41:57.208+0200"
+        }
+      }
+    ]
+  },
+  "changelogs": [
+    {
+      "key": "JTS-243",
+      "total": 0,
+      "values": []
+    },
+    {
+      "key": "JTS-242",
+      "total": 1,
+      "values": [
+        {
+          "id": "11469",
+          "created": "2026-10-16T21:43:22.932+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-241",
+      "total": 1,
+      "values": [
+        {
+          "id": "11467",
+          "created": "2026-10-16T21:43:17.969+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-240",
+      "total": 1,
+      "values": [
+        {
+          "id": "11465",
+          "created": "2026-10-16T21:43:12.959+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-239",
+      "total": 1,
+      "values": [
+        {
+          "id": "11463",
+          "created": "2026-10-16T21:43:07.390+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-238",
+      "total": 1,
+      "values": [
+        {
+          "id": "11461",
+          "created": "2026-10-16T21:43:02.366+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-237",
+      "total": 1,
+      "values": [
+        {
+          "id": "11459",
+          "created": "2026-10-16T21:42:56.776+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-236",
+      "total": 1,
+      "values": [
+        {
+          "id": "11457",
+          "created": "2026-10-16T21:42:51.428+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-235",
+      "total": 1,
+      "values": [
+        {
+          "id": "11455",
+          "created": "2026-10-16T21:42:46.198+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-234",
+      "total": 1,
+      "values": [
+        {
+          "id": "11453",
+          "created": "2026-10-16T21:42:41.102+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-233",
+      "total": 1,
+      "values": [
+        {
+          "id": "11451",
+          "created": "2026-10-16T21:42:36.073+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-232",
+      "total": 1,
+      "values": [
+        {
+          "id": "11449",
+          "created": "2026-10-16T21:42:30.682+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-231",
+      "total": 1,
+      "values": [
+        {
+          "id": "11447",
+          "created": "2026-10-16T21:42:25.769+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-230",
+      "error": {
+        "raw": "McpServerError: Too many requests. Please retry later.",
+        "isError": true
+      },
+      "retry_attempts": [
+        {
+          "data": {
+            "startAt": 0,
+            "maxResults": 50,
+            "total": 1,
+            "isLast": true,
+            "values": [
+              {
+                "id": "11445",
+                "created": "2026-10-16T21:42:19.601+0200",
+                "author": {
+                  "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                  "displayName": "Gábor Paksi",
+                  "accountType": "atlassian"
+                },
+                "items": [
+                  {
+                    "field": "status",
+                    "fieldId": "status",
+                    "from": "10125",
+                    "fromString": "To Do",
+                    "to": "10126",
+                    "toString": "In Progress"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "JTS-229",
+      "total": 1,
+      "values": [
+        {
+          "id": "11443",
+          "created": "2026-10-16T21:42:14.567+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-228",
+      "error": {
+        "raw": "McpServerError: Too many requests. Please retry later.",
+        "isError": true
+      },
+      "retry_attempts": [
+        {
+          "data": {
+            "startAt": 0,
+            "maxResults": 50,
+            "total": 0,
+            "isLast": true,
+            "message": "0 changelog entries found for JTS-228 — the issue has none recorded.",
+            "values": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "JTS-227",
+      "total": 1,
+      "values": [
+        {
+          "id": "11440",
+          "created": "2026-10-16T21:42:05.908+0200",
+          "items": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "In Progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JTS-226",
+      "error": {
+        "raw": "McpServerError: Too many requests. Please retry later.",
+        "isError": true
+      },
+      "retry_attempts": [
+        {
+          "data": {
+            "startAt": 0,
+            "maxResults": 50,
+            "total": 0,
+            "isLast": true,
+            "message": "0 changelog entries found for JTS-226 — the issue has none recorded.",
+            "values": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "JTS-225",
+      "error": {
+        "raw": "McpServerError: Too many requests. Please retry later.",
+        "isError": true
+      },
+      "retry_attempts": [
+        {
+          "data": {
+            "startAt": 0,
+            "maxResults": 50,
+            "total": 0,
+            "isLast": true,
+            "message": "0 changelog entries found for JTS-225 — the issue has none recorded.",
+            "values": []
+          }
+        }
+      ]
+    }
+  ],
+  "story_child_readbacks": [
+    {
+      "key": "JTS-238",
+      "labels": []
+    },
+    {
+      "key": "JTS-242",
+      "labels": []
+    }
+  ],
+  "fixture_map": {
+    "run_marker": "4C078973",
+    "cases": {
+      "T17": {
+        "issue": "JTS-243"
+      },
+      "T16c": {
+        "subtask": "JTS-242",
+        "story": "JTS-241"
+      },
+      "T16b": {
+        "issue": "JTS-240"
+      },
+      "T16a": {
+        "issue": "JTS-239"
+      },
+      "T14": {
+        "subtask": "JTS-238",
+        "story": "JTS-237"
+      },
+      "T13": {
+        "issue": "JTS-236"
+      },
+      "T12": {
+        "issue": "JTS-235"
+      },
+      "T10": {
+        "issue": "JTS-234"
+      },
+      "T09": {
+        "issue": "JTS-233"
+      },
+      "T08": {
+        "issue": "JTS-232"
+      },
+      "T07": {
+        "issue": "JTS-231"
+      },
+      "T06": {
+        "issue": "JTS-230"
+      },
+      "T05": {
+        "issue": "JTS-229"
+      },
+      "T04": {
+        "issue": "JTS-228"
+      },
+      "T03": {
+        "issue": "JTS-227"
+      },
+      "T02": {
+        "issue": "JTS-226"
+      },
+      "T01": {
+        "issue": "JTS-225"
+      }
+    }
+  },
+  "recovered_again_at_utc": "2026-10-16 19:45:45 UTC"
+}
