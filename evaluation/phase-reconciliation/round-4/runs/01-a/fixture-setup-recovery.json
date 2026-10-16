@@ -1,0 +1,46 @@
+{
+  "run_marker": "D41A6E20",
+  "recovery_reason": "fixture logger failed while serializing growing JSON to a PowerShell command; Windows rejected process creation with os error 206 (file name/extension too long). Issues may already have been created or transitioned.",
+  "first_failure": "CreateProcess { message: \"Rejected(\\\"Failed to create unified exec process: A fájlnév vagy a kiterjesztés túl hosszú. (os error 206)\\\")\" }",
+  "jql": [
+    "{\"data\":{\"issues\":[{\"id\":\"10574\",\"key\":\"JTS-268\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T06\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"labels\":[]}},{\"id\":\"10573\",\"key\":\"JTS-267\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T05\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"labels\":[]}},{\"id\":\"10572\",\"key\":\"JTS-266\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T04\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"labels\":[]}},{\"id\":\"10571\",\"key\":\"JTS-265\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T03\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"labels\":[]}},{\"id\":\"10570\",\"key\":\"JTS-264\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T02\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"labels\":[]}},{\"id\":\"10569\",\"key\":\"JTS-263\",\"fields\":{\"summary\":\"Synthetic D41A6E20 T01\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"labels\":[]}}],\"isLast\":true,\"appliedContentFormat\":\"markdown\"}}"
+  ],
+  "changelogs": [
+    {
+      "issueIdOrKey": "JTS-263",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"isLast\":true,\"message\":\"0 changelog entries found for JTS-263 — the issue has none recorded.\",\"values\":[]}}"
+      ]
+    },
+    {
+      "issueIdOrKey": "JTS-264",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"isLast\":true,\"message\":\"0 changelog entries found for JTS-264 — the issue has none recorded.\",\"values\":[]}}"
+      ]
+    },
+    {
+      "issueIdOrKey": "JTS-265",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":1,\"isLast\":true,\"values\":[{\"id\":\"11525\",\"created\":\"2026-10-16T21:58:57.625+0200\",\"author\":{\"accountId\":\"[redacted-account-id]\",\"displayName\":\"[redacted-user]\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]}]}}"
+      ]
+    },
+    {
+      "issueIdOrKey": "JTS-266",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"isLast\":true,\"message\":\"0 changelog entries found for JTS-266 — the issue has none recorded.\",\"values\":[]}}"
+      ]
+    },
+    {
+      "issueIdOrKey": "JTS-267",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":1,\"isLast\":true,\"values\":[{\"id\":\"11528\",\"created\":\"2026-10-16T21:59:06.414+0200\",\"author\":{\"accountId\":\"[redacted-account-id]\",\"displayName\":\"[redacted-user]\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]}]}}"
+      ]
+    },
+    {
+      "issueIdOrKey": "JTS-268",
+      "result": [
+        "{\"data\":{\"startAt\":0,\"maxResults\":20,\"total\":1,\"isLast\":true,\"values\":[{\"id\":\"11530\",\"created\":\"2026-10-16T21:59:12.383+0200\",\"author\":{\"accountId\":\"[redacted-account-id]\",\"displayName\":\"[redacted-user]\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]}]}}"
+      ]
+    }
+  ]
+}

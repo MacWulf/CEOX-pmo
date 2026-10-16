@@ -1,0 +1,155 @@
+{
+  "run_marker": "DB377C9A",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "note": "Coordinator recovery after initial Jira create rate limit and failed local evidence serialization. Fresh Jira status, transitions and changelogs read after operations.",
+  "cases": [
+    {
+      "case": "T08",
+      "key": "JTS-297",
+      "expected": "In Progress",
+      "status": "In Progress",
+      "summary": "Synthetic DB377C9A T08",
+      "availableTransitions": [
+        {
+          "id": "11",
+          "to": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "to": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "to": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "to": "In Testing",
+          "available": true
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11584",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "readErrors": []
+    },
+    {
+      "case": "T09",
+      "key": "JTS-298",
+      "expected": "In Testing",
+      "status": "In Testing",
+      "summary": "Synthetic DB377C9A T09",
+      "availableTransitions": [
+        {
+          "id": "11",
+          "to": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "to": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "to": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "to": "In Testing",
+          "available": true
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11586",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ],
+      "readErrors": []
+    },
+    {
+      "case": "T10",
+      "key": "JTS-299",
+      "expected": "In Progress",
+      "status": "In Progress",
+      "summary": "Synthetic DB377C9A T10",
+      "availableTransitions": [
+        {
+          "id": "11",
+          "to": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "to": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "to": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "to": "In Testing",
+          "available": true
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11588",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "readErrors": []
+    },
+    {
+      "case": "T12",
+      "key": "JTS-300",
+      "expected": "In Progress",
+      "status": "In Progress",
+      "summary": "Synthetic DB377C9A T12",
+      "availableTransitions": [
+        {
+          "id": "11",
+          "to": "To Do",
+          "available": true
+        },
+        {
+          "id": "21",
+          "to": "In Progress",
+          "available": true
+        },
+        {
+          "id": "31",
+          "to": "Done",
+          "available": true
+        },
+        {
+          "id": "2",
+          "to": "In Testing",
+          "available": true
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11590",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "readErrors": []
+    }
+  ]
+}

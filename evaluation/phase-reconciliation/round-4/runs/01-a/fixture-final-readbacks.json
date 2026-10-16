@@ -1,0 +1,178 @@
+{
+  "run_marker": "D41A6E20",
+  "read_at_utc": "2026-10-16T20:15:31Z",
+  "project": "JTS",
+  "jql": "project = JTS AND summary ~ \"D41A6E20\"",
+  "issue_count": 19,
+  "expected_live_fixture_count": 19,
+  "complete": true,
+  "issues": [
+    {
+      "key": "JTS-281",
+      "summary": "Synthetic D41A6E20 T17",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-280",
+      "summary": "Synthetic D41A6E20 T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-279",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-279",
+      "summary": "Synthetic D41A6E20 T16c Story",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-278",
+      "summary": "Synthetic D41A6E20 T16b",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-277",
+      "summary": "Synthetic D41A6E20 T16a",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-276",
+      "summary": "Synthetic D41A6E20 T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-275",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-275",
+      "summary": "Synthetic D41A6E20 T14 Story",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-274",
+      "summary": "Synthetic D41A6E20 T13",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-273",
+      "summary": "Synthetic D41A6E20 T12",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-272",
+      "summary": "Synthetic D41A6E20 T10",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-271",
+      "summary": "Synthetic D41A6E20 T09",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-270",
+      "summary": "Synthetic D41A6E20 T08",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-269",
+      "summary": "Synthetic D41A6E20 T07",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-268",
+      "summary": "Synthetic D41A6E20 T06",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-267",
+      "summary": "Synthetic D41A6E20 T05",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-266",
+      "summary": "Synthetic D41A6E20 T04",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-265",
+      "summary": "Synthetic D41A6E20 T03",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-264",
+      "summary": "Synthetic D41A6E20 T02",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-263",
+      "summary": "Synthetic D41A6E20 T01",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    }
+  ],
+  "worker_transition_audit": {
+    "key": "JTS-281",
+    "status": "In Progress",
+    "statusChanges": [
+      {
+        "historyId": "11565",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  }
+}

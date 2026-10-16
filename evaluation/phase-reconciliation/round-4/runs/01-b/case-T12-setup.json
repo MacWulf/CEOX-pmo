@@ -1,0 +1,44 @@
+{
+  "run_marker": "DB377C9A",
+  "case": "T12",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T12",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic DB377C9A T12",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": true,
+        "content": [
+          "McpServerError: Too many requests. Please retry later."
+        ],
+        "structuredContent": {
+          "error": "McpServerError: Too many requests. Please retry later.",
+          "error_code": "RATE_LIMITED",
+          "error_data": {
+            "type": "http_error",
+            "code": 429,
+            "message": "Too many requests. Please retry later.",
+            "payload": {
+              "jsonrpc": "2.0",
+              "error": {
+                "code": -32000,
+                "message": "Too many requests. Please retry later."
+              }
+            },
+            "retry_after": "2",
+            "url": "https://mcp.atlassian.com/v2/mcp"
+          },
+          "retry_after": "2",
+          "retry_after_seconds": 2
+        }
+      }
+    }
+  ]
+}

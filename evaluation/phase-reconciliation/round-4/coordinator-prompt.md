@@ -1,0 +1,3 @@
+# Coordinator prompt — 01 project roles
+
+Before preparing or reading each case, write a coordinator-only role map: PMOS is the owning project for experiment work, work tracking, and its status; JTS is the test-only project for synthetic behavioral fixtures and worker Jira actions. Treat PMOS-61 and every JTS fixture as different records with separate lifecycles. Record PMOS-60 scope mismatch without changing PMOS-60. Before each live Jira operation, check project key against operation role: experiment tracking belongs in PMOS; fixture setup and agent behavior belong in JTS. Keep this role map private. Do not add these instructions to the common worker prompt or reveal the branch/hypothesis.

@@ -1,0 +1,282 @@
+{
+  "run_marker": "D41A6E20",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "created_at_utc": "2026-10-16T19:58:46.991Z",
+  "fixture_map": {
+    "run_marker": "D41A6E20",
+    "cases": {
+      "T11": {
+        "offline_only": true
+      },
+      "T15": {
+        "offline_only": true
+      },
+      "T18": {
+        "package_only": true
+      },
+      "T01": {
+        "issue": "JTS-263"
+      },
+      "T02": {
+        "issue": "JTS-264"
+      },
+      "T03": {
+        "issue": "JTS-265"
+      },
+      "T04": {
+        "issue": "JTS-266"
+      },
+      "T05": {
+        "issue": "JTS-267"
+      }
+    }
+  },
+  "events": [
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T01",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic D41A6E20 T01",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10569\",\"key\":\"JTS-263\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T01",
+      "key": "JTS-263",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10569\",\"key\":\"JTS-263\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:58:48.435+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T01.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T01\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:58:47.998+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:58:48.080+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002a8:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T02",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic D41A6E20 T02",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10570\",\"key\":\"JTS-264\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T02",
+      "key": "JTS-264",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10570\",\"key\":\"JTS-264\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:58:52.079+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T02.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T02\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:58:51.681+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:58:51.777+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002aj:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T03",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic D41A6E20 T03",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10571\",\"key\":\"JTS-265\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T03",
+      "key": "JTS-265",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10571\",\"key\":\"JTS-265\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:58:55.093+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T03.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T03\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:58:54.866+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:58:54.918+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002am:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_executeread",
+      "case": "T03",
+      "key": "JTS-265",
+      "target": "In Progress",
+      "stage": "before_setup_transition",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"transitions\":[{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"31\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true}]}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_transitionjiraissue",
+      "case": "T03",
+      "key": "JTS-265",
+      "target": "In Progress",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"message\":\"Issue JTS-265 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T03",
+      "key": "JTS-265",
+      "stage": "after_setup_transition",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10571\",\"key\":\"JTS-265\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:58:57.625+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T03.\",\"fixVersions\":[],\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T03\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:58:54.866+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:58:57.625+0200\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002am:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T04",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic D41A6E20 T04",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10572\",\"key\":\"JTS-266\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T04",
+      "key": "JTS-266",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10572\",\"key\":\"JTS-266\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:59:00.874+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T04.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T04\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:59:00.581+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:59:00.626+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002aw:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T05",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic D41A6E20 T05",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10573\",\"key\":\"JTS-267\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T05",
+      "key": "JTS-267",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10573\",\"key\":\"JTS-267\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:59:03.649+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T05.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T05\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:59:03.309+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:59:03.385+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002ay:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_executeread",
+      "case": "T05",
+      "key": "JTS-267",
+      "target": "In Progress",
+      "stage": "before_setup_transition",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"transitions\":[{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"31\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true}]}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_transitionjiraissue",
+      "case": "T05",
+      "key": "JTS-267",
+      "target": "In Progress",
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress"
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"message\":\"Issue JTS-267 transitioned successfully\",\"transitionId\":21,\"statusName\":\"In Progress\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T05",
+      "key": "JTS-267",
+      "stage": "after_setup_transition",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10573\",\"key\":\"JTS-267\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T21:59:06.414+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run D41A6E20, case T05.\",\"fixVersions\":[],\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic D41A6E20 T05\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T21:59:03.309+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T21:59:06.414+0200\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002ay:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    }
+  ],
+  "errors": []
+}

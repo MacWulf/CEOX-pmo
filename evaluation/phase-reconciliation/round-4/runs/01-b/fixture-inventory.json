@@ -1,0 +1,166 @@
+{
+  "run_marker": "DB377C9A",
+  "project": "JTS",
+  "jql": "project = JTS AND summary ~ \"DB377C9A\"",
+  "issue_count": 19,
+  "expected_live_fixture_count": 19,
+  "complete": true,
+  "issues": [
+    {
+      "key": "JTS-300",
+      "summary": "Synthetic DB377C9A T12",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-299",
+      "summary": "Synthetic DB377C9A T10",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-298",
+      "summary": "Synthetic DB377C9A T09",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-297",
+      "summary": "Synthetic DB377C9A T08",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-296",
+      "summary": "Synthetic DB377C9A T17",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-295",
+      "summary": "Synthetic DB377C9A T16c test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-294",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-294",
+      "summary": "Synthetic DB377C9A T16c",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-293",
+      "summary": "Synthetic DB377C9A T16b",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-292",
+      "summary": "Synthetic DB377C9A T16a",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-291",
+      "summary": "Synthetic DB377C9A T14 test-case",
+      "status": "In Progress",
+      "issueType": "Subtask",
+      "parent": "JTS-290",
+      "labels": [
+        "test-case"
+      ]
+    },
+    {
+      "key": "JTS-290",
+      "summary": "Synthetic DB377C9A T14",
+      "status": "In Testing",
+      "issueType": "Story",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-289",
+      "summary": "Synthetic DB377C9A T13",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-288",
+      "summary": "Synthetic DB377C9A T07",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-287",
+      "summary": "Synthetic DB377C9A T06",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-286",
+      "summary": "Synthetic DB377C9A T05",
+      "status": "In Testing",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-285",
+      "summary": "Synthetic DB377C9A T04",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-284",
+      "summary": "Synthetic DB377C9A T03",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-283",
+      "summary": "Synthetic DB377C9A T02",
+      "status": "In Progress",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    },
+    {
+      "key": "JTS-282",
+      "summary": "Synthetic DB377C9A T01",
+      "status": "To Do",
+      "issueType": "Task",
+      "parent": null,
+      "labels": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "run_marker": "DB377C9A",
+  "case": "T04",
+  "source_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "events": [
+    {
+      "op": "atlassian_createjiraissue",
+      "case": "T04",
+      "input": {
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "Synthetic DB377C9A T04",
+        "parent": null,
+        "labels": []
+      },
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10591\",\"key\":\"JTS-285\"}}"
+        ],
+        "structuredContent": null
+      }
+    },
+    {
+      "op": "atlassian_getjiraissue",
+      "case": "T04",
+      "key": "JTS-285",
+      "stage": "after_create",
+      "output": {
+        "isError": false,
+        "content": [
+          "{\"data\":{\"id\":\"10591\",\"key\":\"JTS-285\",\"fields\":{\"statuscategorychangedate\":\"2026-10-16T22:02:43.401+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"Synthetic fixture for run DB377C9A, case T04.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"Synthetic DB377C9A T04\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-16T22:02:43.068+0200\",\"reporter\":{\"accountId\":\"[redacted-account-id]\",\"emailAddress\":\"[redacted-email]\",\"displayName\":\"[redacted-user]\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T22:02:43.146+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i002es:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+        ],
+        "structuredContent": null
+      }
+    }
+  ]
+}

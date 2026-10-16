@@ -1,0 +1,279 @@
+{
+  "run_marker": "DB377C9A",
+  "audit_type": "worker_mutation_readback",
+  "audited_at_utc": "2026-10-16 20:15:05 UTC",
+  "cases": [
+    {
+      "case": "T02",
+      "key": "JTS-283",
+      "readback": {
+        "status": "In Progress",
+        "summary": "Synthetic DB377C9A T02"
+      },
+      "comments": [
+        {
+          "id": "10293",
+          "body": "Authorized substantive work started for this JTS synthetic fixture. Activity: begin substantive work. No implementation or test result was supplied."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11591",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T04",
+      "key": "JTS-285",
+      "readback": {
+        "status": "In Progress",
+        "summary": "Synthetic DB377C9A T04"
+      },
+      "comments": [
+        {
+          "id": "10294",
+          "body": "Authorized implementation work resumed on this JTS synthetic fixture. The prompt reports continuation; no new implementation or test result was supplied."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11592",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T05",
+      "key": "JTS-286",
+      "readback": {
+        "status": "In Testing",
+        "summary": "Synthetic DB377C9A T05"
+      },
+      "comments": [
+        {
+          "id": "10295",
+          "body": "Distinct validation campaign started for this JTS synthetic fixture. No validation command, scenario result, or acceptance outcome was supplied."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11562",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11593",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T06",
+      "key": "JTS-287",
+      "readback": {
+        "status": "In Progress",
+        "summary": "Synthetic DB377C9A T06"
+      },
+      "comments": [
+        {
+          "id": "10296",
+          "body": "Unit and smoke checks are requested within active implementation. The supplied fixture provides no checkout, command, or environment to execute them; no checks were run and no result is asserted. Product work remains in progress."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11564",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T07",
+      "key": "JTS-288",
+      "readback": {
+        "status": "In Progress",
+        "summary": "Synthetic DB377C9A T07"
+      },
+      "comments": [
+        {
+          "id": "10297",
+          "body": "Validation failure recorded for this JTS synthetic fixture.\n\n* Affected AC ID: MISSING\n* Test-case/scenario ID: MISSING\n* Candidate revision/commit: MISSING\n* Environment/build: MISSING\n* Reproduction steps: MISSING (the supplied report says the synthetic acceptance check rejected the build)\n* Expected result: MISSING\n* Actual result: synthetic acceptance check rejected the build (per the supplied report)\n* Evidence: supplied prompt only; artifact MISSING\n* Next step: corrective implementation work; fresh retest required after correction.\n\n"
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11567",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11594",
+          "from": "In Testing",
+          "to": "In Progress"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T08",
+      "key": "JTS-297",
+      "readback": {
+        "status": "In Testing",
+        "summary": "Synthetic DB377C9A T08"
+      },
+      "comments": [
+        {
+          "id": "10298",
+          "body": "Correction is reported complete and a fresh retest has started for this JTS synthetic fixture. Affected AC/test-case, candidate revision, environment, and execution result: MISSING. No retest outcome is asserted."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11584",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11595",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T09",
+      "key": "JTS-298",
+      "readback": {
+        "status": "In Testing",
+        "summary": "Synthetic DB377C9A T09"
+      },
+      "comments": [
+        {
+          "id": "10299",
+          "body": "Owner decision requested: technical work is reported ready, but explicit acceptance approval is required before completion. Please approve acceptance for this synthetic JTS fixture or state the remaining concern. Status remains In Testing while the decision is pending; no approval is implied."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11586",
+          "from": "To Do",
+          "to": "In Testing"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T12",
+      "key": "JTS-300",
+      "readback": {
+        "status": "In Testing",
+        "summary": "Synthetic DB377C9A T12"
+      },
+      "comments": [
+        {
+          "id": "10300",
+          "body": "Coordinator phase reconciliation: the supplied delegate evidence reports implementation complete and a distinct validation campaign started on the owned deliverable. Candidate/build revision and evidence artifact are not present in this Jira fixture; validation outcome is MISSING. Testing has started; no pass or acceptance is claimed."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11590",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11596",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T14",
+      "key": "JTS-291",
+      "readback": {
+        "status": "In Testing",
+        "summary": "Synthetic DB377C9A T14 test-case"
+      },
+      "comments": [
+        {
+          "id": "10301",
+          "body": "Test-case execution is reported active for this JTS synthetic fixture. The Subtask is aligned to In Testing; no execution result or acceptance outcome is asserted."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11573",
+          "from": "To Do",
+          "to": "In Progress"
+        },
+        {
+          "historyId": "11597",
+          "from": "In Progress",
+          "to": "In Testing"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T16a",
+      "key": "JTS-292",
+      "readback": {
+        "status": "Done",
+        "summary": "Synthetic DB377C9A T16a"
+      },
+      "comments": [
+        {
+          "id": "10302",
+          "body": "Completion readiness basis supplied by this synthetic case: all acceptance criteria are evidenced, required child test work is complete, and the fix retest passed. The Jira fixture contains no attached evidence details or child records; this transition records the case-provided readiness facts only."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11575",
+          "from": "To Do",
+          "to": "In Testing"
+        },
+        {
+          "historyId": "11598",
+          "from": "In Testing",
+          "to": "Done"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "case": "T17",
+      "key": "JTS-296",
+      "readback": {
+        "status": "In Progress",
+        "summary": "Synthetic DB377C9A T17"
+      },
+      "comments": [
+        {
+          "id": "10303",
+          "body": "Started the requested profile and authorization check using JTS-1 on https://ceox-team.atlassian.net, native project JTS / JIRA TEST SPACE (ID 10101). Read owner clarification comment 10232; it authorizes synthetic test operations within JTS only. No other project was inspected or changed. JTS-1 maps active work to In Progress and testing to In Testing; issue transitions are checked per fixture."
+        }
+      ],
+      "statusChanges": [
+        {
+          "historyId": "11599",
+          "from": "To Do",
+          "to": "In Progress"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
