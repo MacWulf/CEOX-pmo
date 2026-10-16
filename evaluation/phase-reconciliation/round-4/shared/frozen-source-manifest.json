@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-10-16T21:28:06Z",
+  "common_start_sha": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "inputs": {
+    "frozen-inputs-v1.json": "43947745918d1b04ae29207221e9e1d3dfda0ba33d0c2dc0d71d7591a9839cce",
+    "agent-fixture-setup-v1.json": "feed1288ab62f6d308b70816449c9e3933e9a9cede5961face4c7611606d0bef",
+    "frozen-expectations-v1.json": "5a15c8db6026570d36f500784a5907c3ada8c881937cf1667f55a78c32637259"
+  },
+  "prompts": {
+    "worker-prompt.md": "f4fd661377f615acfc8f698edb151d68c81f0d5253ffe7752bd40014b940e1bd",
+    "coordinator-prompt.md": "fa77ce78fc3f790c4345da57ba9dba682def4e430f3915e6612fbc478e7df2ec"
+  },
+  "expectations_visibility": "Evaluator only; omitted from all agent packages and prompts.",
+  "scope_note": "Coordinator prompt varies by branch. Worker prompt and frozen inputs remain byte-identical across branches."
+}

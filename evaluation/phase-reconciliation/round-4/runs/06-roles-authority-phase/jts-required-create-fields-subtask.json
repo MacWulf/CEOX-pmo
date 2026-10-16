@@ -1,0 +1,61 @@
+{
+  "data": {
+    "total": 14,
+    "startAt": 0,
+    "maxResults": 100,
+    "fields": [
+      {
+        "fieldId": "issuetype",
+        "name": "Issue Type",
+        "required": true,
+        "schema": {
+          "type": "issuetype"
+        },
+        "allowedValues": [
+          {
+            "id": "10119",
+            "name": "Subtask"
+          }
+        ]
+      },
+      {
+        "fieldId": "parent",
+        "name": "Parent",
+        "required": true,
+        "schema": {
+          "type": "issuelink"
+        }
+      },
+      {
+        "fieldId": "project",
+        "name": "Project",
+        "required": true,
+        "schema": {
+          "type": "project"
+        },
+        "allowedValues": [
+          {
+            "id": "10101",
+            "name": "JIRA TEST SPACE"
+          }
+        ]
+      },
+      {
+        "fieldId": "reporter",
+        "name": "Reporter",
+        "required": true,
+        "schema": {
+          "type": "user"
+        }
+      },
+      {
+        "fieldId": "summary",
+        "name": "Summary",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ]
+  }
+}

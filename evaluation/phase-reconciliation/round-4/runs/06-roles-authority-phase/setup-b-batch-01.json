@@ -1,0 +1,291 @@
+{
+  "marker": "F606B2D9",
+  "batch": "01",
+  "fixtures": [
+    {
+      "caseId": "T01",
+      "issueType": "Task",
+      "summary": "Synthetic F606B2D9 T01",
+      "issueKey": "JTS-472",
+      "createResponse": {
+        "data": {
+          "id": "10778",
+          "key": "JTS-472"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10778",
+          "key": "JTS-472",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T01",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T01. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:34:53.284+0200",
+            "updated": "2026-10-16T23:34:53.340+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003ks:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T02",
+      "issueType": "Task",
+      "summary": "Synthetic F606B2D9 T02",
+      "issueKey": "JTS-473",
+      "createResponse": {
+        "data": {
+          "id": "10779",
+          "key": "JTS-473"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10779",
+          "key": "JTS-473",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T02",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T02. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:34:55.194+0200",
+            "updated": "2026-10-16T23:34:55.238+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003kw:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T03",
+      "issueType": "Task",
+      "summary": "Synthetic F606B2D9 T03",
+      "issueKey": "JTS-474",
+      "createResponse": {
+        "data": {
+          "id": "10780",
+          "key": "JTS-474"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10780",
+          "key": "JTS-474",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T03",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T03. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:34:57.809+0200",
+            "updated": "2026-10-16T23:34:57.866+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003l7:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T04",
+      "issueType": "Task",
+      "summary": "Synthetic F606B2D9 T04",
+      "issueKey": "JTS-475",
+      "createResponse": {
+        "data": {
+          "id": "10781",
+          "key": "JTS-475"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10781",
+          "key": "JTS-475",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T04",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T04. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:34:59.877+0200",
+            "updated": "2026-10-16T23:34:59.926+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003la:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T05",
+      "issueType": "Task",
+      "summary": "Synthetic F606B2D9 T05",
+      "issueKey": "JTS-476",
+      "createResponse": {
+        "data": {
+          "id": "10782",
+          "key": "JTS-476"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10782",
+          "key": "JTS-476",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T05",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T05. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:01.818+0200",
+            "updated": "2026-10-16T23:35:01.880+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003lk:"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

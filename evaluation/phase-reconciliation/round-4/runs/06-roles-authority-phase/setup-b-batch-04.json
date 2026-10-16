@@ -1,0 +1,252 @@
+{
+  "marker": "F606B2D9",
+  "batch": "04",
+  "fixtures": [
+    {
+      "caseId": "T14",
+      "issueType": "Story",
+      "summary": "Synthetic F606B2D9 T14",
+      "parentKey": null,
+      "issueKey": "JTS-487",
+      "createResponse": {
+        "data": {
+          "id": "10793",
+          "key": "JTS-487"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10793",
+          "key": "JTS-487",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:38.557+0200",
+            "updated": "2026-10-16T23:35:38.630+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o4:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T14-child",
+      "issueType": "Subtask",
+      "summary": "Synthetic F606B2D9 T14-child test-case",
+      "parentKey": "JTS-487",
+      "issueKey": "JTS-488",
+      "createResponse": {
+        "data": {
+          "id": "10794",
+          "key": "JTS-488"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10794",
+          "key": "JTS-488",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:42.021+0200",
+            "updated": "2026-10-16T23:35:42.100+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10793",
+              "key": "JTS-487",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T14"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o8:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T16c",
+      "issueType": "Story",
+      "summary": "Synthetic F606B2D9 T16c",
+      "parentKey": null,
+      "issueKey": "JTS-489",
+      "createResponse": {
+        "data": {
+          "id": "10795",
+          "key": "JTS-489"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10795",
+          "key": "JTS-489",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:44.040+0200",
+            "updated": "2026-10-16T23:35:44.151+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003oj:"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "caseId": "T16c-child",
+      "issueType": "Subtask",
+      "summary": "Synthetic F606B2D9 T16c-child test-case",
+      "parentKey": "JTS-489",
+      "issueKey": "JTS-490",
+      "createResponse": {
+        "data": {
+          "id": "10796",
+          "key": "JTS-490"
+        }
+      },
+      "initialReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10796",
+          "key": "JTS-490",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:47.923+0200",
+            "updated": "2026-10-16T23:35:48.006+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10795",
+              "key": "JTS-489",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T16c"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003om:"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

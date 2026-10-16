@@ -1,0 +1,26 @@
+{
+  "projectKey": "JTS",
+  "issueTypes": [
+    "Task",
+    "Story",
+    "Subtask"
+  ],
+  "source": "listJiraProjectIssueTypesMetadata",
+  "results": [
+    {
+      "id": "10119",
+      "name": "Subtask",
+      "subtask": true
+    },
+    {
+      "id": "10121",
+      "name": "Story",
+      "subtask": false
+    },
+    {
+      "id": "10123",
+      "name": "Task",
+      "subtask": false
+    }
+  ]
+}

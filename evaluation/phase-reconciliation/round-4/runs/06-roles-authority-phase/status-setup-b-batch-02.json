@@ -1,0 +1,746 @@
+{
+  "marker": "F606B2D9",
+  "batch": "02",
+  "setup": [
+    {
+      "caseId": "T06",
+      "issueKey": "JTS-477",
+      "target": "In Progress",
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress",
+        "response": {
+          "data": {
+            "message": "Issue JTS-477 transitioned successfully",
+            "transitionId": 21,
+            "statusName": "In Progress"
+          }
+        }
+      },
+      "transitionError": null,
+      "readback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10783",
+          "key": "JTS-477",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T06",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T06. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Progress",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:08.127+0200",
+            "updated": "2026-10-16T23:36:23.319+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003lm:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12006",
+              "created": "2026-10-16T23:36:23.319+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T07",
+      "issueKey": "JTS-478",
+      "target": "In Testing",
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing",
+        "response": {
+          "data": {
+            "message": "Issue JTS-478 transitioned successfully",
+            "transitionId": 2,
+            "statusName": "In Testing"
+          }
+        }
+      },
+      "transitionError": null,
+      "readback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10784",
+          "key": "JTS-478",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T07",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T07. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Testing",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:10.486+0200",
+            "updated": "2026-10-16T23:36:26.768+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003lv:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12007",
+              "created": "2026-10-16T23:36:26.768+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10128",
+                  "toString": "In Testing"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T08",
+      "issueKey": "JTS-479",
+      "target": "In Progress",
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress",
+        "response": {
+          "data": {
+            "message": "Issue JTS-479 transitioned successfully",
+            "transitionId": 21,
+            "statusName": "In Progress"
+          }
+        }
+      },
+      "transitionError": null,
+      "readback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10785",
+          "key": "JTS-479",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T08",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T08. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Progress",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:12.984+0200",
+            "updated": "2026-10-16T23:36:29.832+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003lw:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12008",
+              "created": "2026-10-16T23:36:29.832+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T09",
+      "issueKey": "JTS-480",
+      "target": "In Testing",
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing",
+        "response": {
+          "data": {
+            "message": "Issue JTS-480 transitioned successfully",
+            "transitionId": 2,
+            "statusName": "In Testing"
+          }
+        }
+      },
+      "transitionError": null,
+      "readback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10786",
+          "key": "JTS-480",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T09",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T09. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Testing",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:15.100+0200",
+            "updated": "2026-10-16T23:36:33.048+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003m4:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12009",
+              "created": "2026-10-16T23:36:33.048+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10128",
+                  "toString": "In Testing"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T10",
+      "issueKey": "JTS-481",
+      "target": "In Progress",
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress",
+        "response": {
+          "data": {
+            "message": "Issue JTS-481 transitioned successfully",
+            "transitionId": 21,
+            "statusName": "In Progress"
+          }
+        }
+      },
+      "transitionError": null,
+      "readback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10787",
+          "key": "JTS-481",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T10",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T10. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Progress",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10123",
+              "name": "Task"
+            },
+            "created": "2026-10-16T23:35:17.267+0200",
+            "updated": "2026-10-16T23:36:36.361+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003mj:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12010",
+              "created": "2026-10-16T23:36:36.361+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "purpose": "Recovery after interrupted setup audit script; direct status history readback",
+  "results": [
+    {
+      "issueKey": "JTS-462",
+      "response": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "11976",
+              "created": "2026-10-16T23:32:32.349+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "issueKey": "JTS-463",
+      "response": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "11977",
+              "created": "2026-10-16T23:32:37.246+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "issueKey": "JTS-464",
+      "response": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "11978",
+              "created": "2026-10-16T23:32:40.583+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "issueKey": "JTS-465",
+      "response": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "11979",
+              "created": "2026-10-16T23:32:43.981+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10128",
+                  "toString": "In Testing"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "issueKey": "JTS-466",
+      "response": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 0,
+          "isLast": true,
+          "message": "0 changelog entries found for JTS-466 — the issue has none recorded.",
+          "values": []
+        }
+      }
+    }
+  ]
+}

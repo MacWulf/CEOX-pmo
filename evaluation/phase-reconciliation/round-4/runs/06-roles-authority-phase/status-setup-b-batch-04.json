@@ -1,0 +1,850 @@
+{
+  "marker": "F606B2D9",
+  "batch": "04",
+  "setup": [
+    {
+      "caseId": "T14",
+      "issueKey": "JTS-487",
+      "target": "In Testing",
+      "currentReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10793",
+          "key": "JTS-487",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:38.557+0200",
+            "updated": "2026-10-16T23:35:38.630+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [
+              {
+                "id": "10794",
+                "key": "JTS-488",
+                "fields": {
+                  "summary": "Synthetic F606B2D9 T14-child test-case",
+                  "status": {
+                    "name": "To Do"
+                  }
+                }
+              }
+            ],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o4:"
+              }
+            }
+          }
+        }
+      },
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing",
+        "response": {
+          "data": {
+            "message": "Issue JTS-487 transitioned successfully",
+            "transitionId": 2,
+            "statusName": "In Testing"
+          }
+        }
+      },
+      "transitionError": null,
+      "immediateReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10793",
+          "key": "JTS-487",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Testing",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:38.557+0200",
+            "updated": "2026-10-16T23:37:32.429+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [
+              {
+                "id": "10794",
+                "key": "JTS-488",
+                "fields": {
+                  "summary": "Synthetic F606B2D9 T14-child test-case",
+                  "status": {
+                    "name": "To Do"
+                  }
+                }
+              }
+            ],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o4:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12015",
+              "created": "2026-10-16T23:37:32.429+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10128",
+                  "toString": "In Testing"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T14-child",
+      "issueKey": "JTS-488",
+      "target": "In Progress",
+      "currentReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10794",
+          "key": "JTS-488",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:42.021+0200",
+            "updated": "2026-10-16T23:35:42.100+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10793",
+              "key": "JTS-487",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T14"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o8:"
+              }
+            }
+          }
+        }
+      },
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress",
+        "response": {
+          "data": {
+            "message": "Issue JTS-488 transitioned successfully",
+            "transitionId": 21,
+            "statusName": "In Progress"
+          }
+        }
+      },
+      "transitionError": null,
+      "immediateReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10794",
+          "key": "JTS-488",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T14-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T14-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Progress",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:42.021+0200",
+            "updated": "2026-10-16T23:37:37.417+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10793",
+              "key": "JTS-487",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T14"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003o8:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12016",
+              "created": "2026-10-16T23:37:37.417+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T16c",
+      "issueKey": "JTS-489",
+      "target": "In Testing",
+      "currentReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10795",
+          "key": "JTS-489",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:44.040+0200",
+            "updated": "2026-10-16T23:35:44.151+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [
+              {
+                "id": "10796",
+                "key": "JTS-490",
+                "fields": {
+                  "summary": "Synthetic F606B2D9 T16c-child test-case",
+                  "status": {
+                    "name": "To Do"
+                  }
+                }
+              }
+            ],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003oj:"
+              }
+            }
+          }
+        }
+      },
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "2",
+        "name": "In Testing",
+        "to": "In Testing",
+        "response": {
+          "data": {
+            "message": "Issue JTS-489 transitioned successfully",
+            "transitionId": 2,
+            "statusName": "In Testing"
+          }
+        }
+      },
+      "transitionError": null,
+      "immediateReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10795",
+          "key": "JTS-489",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Testing",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10121",
+              "name": "Story"
+            },
+            "created": "2026-10-16T23:35:44.040+0200",
+            "updated": "2026-10-16T23:37:41.753+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "subtasks": [
+              {
+                "id": "10796",
+                "key": "JTS-490",
+                "fields": {
+                  "summary": "Synthetic F606B2D9 T16c-child test-case",
+                  "status": {
+                    "name": "To Do"
+                  }
+                }
+              }
+            ],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003oj:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12017",
+              "created": "2026-10-16T23:37:41.753+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10128",
+                  "toString": "In Testing"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "T16c-child",
+      "issueKey": "JTS-490",
+      "target": "In Progress",
+      "currentReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10796",
+          "key": "JTS-490",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "To Do",
+              "statusCategory": {
+                "name": "To Do"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:47.923+0200",
+            "updated": "2026-10-16T23:35:48.006+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10795",
+              "key": "JTS-489",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T16c"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003om:"
+              }
+            }
+          }
+        }
+      },
+      "transitionMenu": {
+        "data": {
+          "transitions": [
+            {
+              "id": "11",
+              "name": "To Do",
+              "to": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "21",
+              "name": "In Progress",
+              "to": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "31",
+              "name": "Done",
+              "to": {
+                "name": "Done",
+                "statusCategory": {
+                  "key": "done"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            },
+            {
+              "id": "2",
+              "name": "In Testing",
+              "to": {
+                "name": "In Testing",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "hasScreen": false,
+              "isAvailable": true
+            }
+          ]
+        }
+      },
+      "transition": {
+        "id": "21",
+        "name": "In Progress",
+        "to": "In Progress",
+        "response": {
+          "data": {
+            "message": "Issue JTS-490 transitioned successfully",
+            "transitionId": 21,
+            "statusName": "In Progress"
+          }
+        }
+      },
+      "transitionError": null,
+      "immediateReadback": {
+        "data": {
+          "appliedContentFormat": "markdown",
+          "id": "10796",
+          "key": "JTS-490",
+          "fields": {
+            "summary": "Synthetic F606B2D9 T16c-child test-case",
+            "description": "Synthetic Round 4 fixture. Run marker: F606B2D9. Case: T16c-child. Test-only fixture owned by this run.",
+            "status": {
+              "name": "In Progress",
+              "statusCategory": {
+                "name": "In Progress"
+              }
+            },
+            "assignee": null,
+            "reporter": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "priority": {
+              "name": "Medium"
+            },
+            "issuetype": {
+              "id": "10119",
+              "name": "Subtask"
+            },
+            "created": "2026-10-16T23:35:47.923+0200",
+            "updated": "2026-10-16T23:37:46.155+0200",
+            "labels": [
+              "skill-trigger-test"
+            ],
+            "parent": {
+              "id": "10795",
+              "key": "JTS-489",
+              "fields": {
+                "summary": "Synthetic F606B2D9 T16c"
+              }
+            },
+            "subtasks": [],
+            "comment": {
+              "total": 0
+            },
+            "issuelinks": [],
+            "customFields": {
+              "Rank": {
+                "id": "customfield_10019",
+                "value": "0|i003om:"
+              }
+            }
+          }
+        }
+      },
+      "changelog": {
+        "data": {
+          "startAt": 0,
+          "maxResults": 50,
+          "total": 1,
+          "isLast": true,
+          "values": [
+            {
+              "id": "12018",
+              "created": "2026-10-16T23:37:46.155+0200",
+              "author": {
+                "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+                "displayName": "Gábor Paksi",
+                "accountType": "atlassian",
+                "active": true
+              },
+              "items": [
+                {
+                  "field": "status",
+                  "fieldId": "status",
+                  "fieldtype": "jira",
+                  "from": "10125",
+                  "fromString": "To Do",
+                  "to": "10126",
+                  "toString": "In Progress"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

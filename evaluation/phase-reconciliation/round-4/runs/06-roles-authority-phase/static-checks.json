@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-10-16T21:44:57.038826+00:00",
+  "branch": "experiment/r4-06-roles-authority-phase",
+  "head": "8832b9880a7dc1397f8e2159a6a0afcef35a0f2b",
+  "results": [
+    {
+      "command": "python scripts/validate_repo.py",
+      "exit_code": 0,
+      "stdout": "PASS: 4 Codex skill manifests, all required docs and local Markdown links\n",
+      "stderr": ""
+    },
+    {
+      "command": "python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .",
+      "exit_code": 0,
+      "stdout": "STRUCTURAL PASS: 4 CEOX skill manifests; 116 local Markdown link(s) resolve inside the skill bundle\nSemantic/runtime behavior was not evaluated.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_approval_without_provenance_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_approval_without_provenance_is_rejected) ... ok\ntest_blank_provenance_cannot_support_approval (test_change_record.ChangeRecordIntegrityTests.test_blank_provenance_cannot_support_approval) ... ok\ntest_claimed_operation_without_receipt_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_claimed_operation_without_receipt_is_rejected) ... ok\ntest_duplicate_change_identity_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_duplicate_change_identity_is_rejected) ... ok\ntest_empty_ac_and_revision_reference_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_empty_ac_and_revision_reference_is_rejected) ... ok\ntest_non_text_source_or_classification_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_non_text_source_or_classification_is_rejected) ... ok\ntest_null_execution_facts_are_not_explicit_not_run (test_change_record.ChangeRecordIntegrityTests.test_null_execution_facts_are_not_explicit_not_run) ... ok\ntest_numeric_provenance_cannot_support_approval (test_change_record.ChangeRecordIntegrityTests.test_numeric_provenance_cannot_support_approval) ... ok\ntest_observed_missing_impact_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_observed_missing_impact_is_rejected) ... ok\ntest_pending_with_explicit_unknown_is_complete_not_approved (test_change_record.ChangeRecordIntegrityTests.test_pending_with_explicit_unknown_is_complete_not_approved) ... ok\ntest_receipt_without_an_operation_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_receipt_without_an_operation_is_rejected) ... ok\ntest_unlabelled_approval_content_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_unlabelled_approval_content_is_rejected) ... ok\ntest_unlabelled_scalar_expectation_or_impact_is_rejected (test_change_record.ChangeRecordIntegrityTests.test_unlabelled_scalar_expectation_or_impact_is_rejected) ... ok\ntest_existing_stable_identity_cannot_be_discarded (test_persist_change_record.PersistenceTests.test_existing_stable_identity_cannot_be_discarded) ... ok\ntest_failed_replacement_preserves_target_and_unknown_outcome (test_persist_change_record.PersistenceTests.test_failed_replacement_preserves_target_and_unknown_outcome) ... ok\ntest_invalid_new_record_creates_no_target (test_persist_change_record.PersistenceTests.test_invalid_new_record_creates_no_target) ... ok\ntest_invalid_producer_cannot_replace_existing_record (test_persist_change_record.PersistenceTests.test_invalid_producer_cannot_replace_existing_record) ... ok\ntest_nonobject_existing_record_is_preserved (test_persist_change_record.PersistenceTests.test_nonobject_existing_record_is_preserved) ... ok\ntest_out_of_scope_write_is_rejected (test_persist_change_record.PersistenceTests.test_out_of_scope_write_is_rejected) ... ok\ntest_post_write_receipt_failure_does_not_claim_no_write (test_persist_change_record.PersistenceTests.test_post_write_receipt_failure_does_not_claim_no_write) ... ok\ntest_relative_target_uses_owning_scope (test_persist_change_record.PersistenceTests.test_relative_target_uses_owning_scope) ... ok\ntest_success_reads_back_and_identical_retry_does_not_write (test_persist_change_record.PersistenceTests.test_success_reads_back_and_identical_retry_does_not_write) ... ok\ntest_unknown_or_duplicate_prior_identity_is_not_overwritten (test_persist_change_record.PersistenceTests.test_unknown_or_duplicate_prior_identity_is_not_overwritten) ... ok\ntest_duplicate_case_rejected (test_score_trigger_routing.ScoreIntegrityTests.test_duplicate_case_rejected) ... ok\ntest_known_full_name_is_same_role (test_score_trigger_routing.ScoreIntegrityTests.test_known_full_name_is_same_role) ... ok\ntest_manifest_correction_counted_separately (test_score_trigger_routing.ScoreIntegrityTests.test_manifest_correction_counted_separately) ... ok\ntest_missing_case_rejected (test_score_trigger_routing.ScoreIntegrityTests.test_missing_case_rejected) ... ok\ntest_unknown_role_rejected (test_score_trigger_routing.ScoreIntegrityTests.test_unknown_role_rejected) ... ok\ntest_wrong_variant_rejected (test_score_trigger_routing.ScoreIntegrityTests.test_wrong_variant_rejected) ... ok\ntest_adversarial_case_and_oracle_identities_are_aligned (test_story_atomicity_fixtures.StoryAtomicityFixtureIntegrity.test_adversarial_case_and_oracle_identities_are_aligned) ... ok\ntest_case_and_oracle_identities_are_aligned (test_story_atomicity_fixtures.StoryAtomicityFixtureIntegrity.test_case_and_oracle_identities_are_aligned) ... ok\ntest_fixture_presence_not_semantic_pass (test_story_atomicity_fixtures.StoryAtomicityFixtureIntegrity.test_fixture_presence_not_semantic_pass) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 0.080s\n\nOK\n"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

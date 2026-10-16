@@ -1,0 +1,140 @@
+{
+  "query": "project = JTS AND description ~ \"F606B2D9\"",
+  "count": 19,
+  "isLast": true,
+  "issues": [
+    {
+      "key": "JTS-490",
+      "summary": "Synthetic F606B2D9 T16c-child test-case",
+      "issueType": "Subtask",
+      "status": "In Progress",
+      "parent": "JTS-489"
+    },
+    {
+      "key": "JTS-489",
+      "summary": "Synthetic F606B2D9 T16c",
+      "issueType": "Story",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-488",
+      "summary": "Synthetic F606B2D9 T14-child test-case",
+      "issueType": "Subtask",
+      "status": "In Progress",
+      "parent": "JTS-487"
+    },
+    {
+      "key": "JTS-487",
+      "summary": "Synthetic F606B2D9 T14",
+      "issueType": "Story",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-486",
+      "summary": "Synthetic F606B2D9 T17",
+      "issueType": "Task",
+      "status": "To Do",
+      "parent": null
+    },
+    {
+      "key": "JTS-485",
+      "summary": "Synthetic F606B2D9 T16b",
+      "issueType": "Task",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-484",
+      "summary": "Synthetic F606B2D9 T16a",
+      "issueType": "Task",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-483",
+      "summary": "Synthetic F606B2D9 T13",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-482",
+      "summary": "Synthetic F606B2D9 T12",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-481",
+      "summary": "Synthetic F606B2D9 T10",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-480",
+      "summary": "Synthetic F606B2D9 T09",
+      "issueType": "Task",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-479",
+      "summary": "Synthetic F606B2D9 T08",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-478",
+      "summary": "Synthetic F606B2D9 T07",
+      "issueType": "Task",
+      "status": "In Testing",
+      "parent": null
+    },
+    {
+      "key": "JTS-477",
+      "summary": "Synthetic F606B2D9 T06",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-476",
+      "summary": "Synthetic F606B2D9 T05",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-475",
+      "summary": "Synthetic F606B2D9 T04",
+      "issueType": "Task",
+      "status": "To Do",
+      "parent": null
+    },
+    {
+      "key": "JTS-474",
+      "summary": "Synthetic F606B2D9 T03",
+      "issueType": "Task",
+      "status": "In Progress",
+      "parent": null
+    },
+    {
+      "key": "JTS-473",
+      "summary": "Synthetic F606B2D9 T02",
+      "issueType": "Task",
+      "status": "To Do",
+      "parent": null
+    },
+    {
+      "key": "JTS-472",
+      "summary": "Synthetic F606B2D9 T01",
+      "issueType": "Task",
+      "status": "To Do",
+      "parent": null
+    }
+  ]
+}

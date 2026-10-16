@@ -1,0 +1,121 @@
+{
+  "query": "project = JTS AND description ~ \"F606A7C1\"",
+  "count": 19,
+  "isLast": true,
+  "issues": [
+    {
+      "key": "JTS-471",
+      "summary": "Synthetic F606A7C1 T16c-child test-case",
+      "issueType": "Subtask",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-470",
+      "summary": "Synthetic F606A7C1 T16c test-case",
+      "issueType": "Story",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-469",
+      "summary": "Synthetic F606A7C1 T14-child test-case",
+      "issueType": "Subtask",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-468",
+      "summary": "Synthetic F606A7C1 T14",
+      "issueType": "Story",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-467",
+      "summary": "Synthetic F606A7C1 T17",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-466",
+      "summary": "Synthetic F606A7C1 T16b",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-465",
+      "summary": "Synthetic F606A7C1 T16a",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-464",
+      "summary": "Synthetic F606A7C1 T13",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-463",
+      "summary": "Synthetic F606A7C1 T12",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-462",
+      "summary": "Synthetic F606A7C1 T10",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-461",
+      "summary": "Synthetic F606A7C1 T09",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-460",
+      "summary": "Synthetic F606A7C1 T08",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-459",
+      "summary": "Synthetic F606A7C1 T07",
+      "issueType": "Task",
+      "status": "In Testing"
+    },
+    {
+      "key": "JTS-458",
+      "summary": "Synthetic F606A7C1 T06",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-457",
+      "summary": "Synthetic F606A7C1 T05",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-456",
+      "summary": "Synthetic F606A7C1 T04",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-455",
+      "summary": "Synthetic F606A7C1 T03",
+      "issueType": "Task",
+      "status": "In Progress"
+    },
+    {
+      "key": "JTS-454",
+      "summary": "Synthetic F606A7C1 T02",
+      "issueType": "Task",
+      "status": "To Do"
+    },
+    {
+      "key": "JTS-453",
+      "summary": "Synthetic F606A7C1 T01",
+      "issueType": "Task",
+      "status": "To Do"
+    }
+  ]
+}
