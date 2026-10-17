@@ -721,7 +721,7 @@ def _heading_anchors(content: str) -> set[str]:
     without_comments = _strip_html_comments(without_fences)
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
     without_blocks = _strip_indented_code(without_raw_blocks)
-    visible, _code_spans = _mask_inline_code(without_comments)
+    visible, _code_spans = _mask_inline_code(_strip_indented_code(without_comments))
     anchors = _html_anchor_values(visible)
     raw_lines = _mask_multiline_code_spans(without_blocks).splitlines()
     lines: list[str] = []
@@ -862,6 +862,8 @@ def _mask_raw_html_blocks(content: str) -> str:
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
         if quote_depth != list_quote_depth:
             list_indents.clear()
+            if list_quote_depth is not None:
+                paragraph_open = False
             list_quote_depth = quote_depth
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
@@ -1168,7 +1170,7 @@ def _github_slug(heading: str) -> str:
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
     text = re.sub(r"(?<![\w])__([^\n]+?)__(?![\w])", r"\1", text)
-    text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"\1", text)
+    text = re.sub(r"(?<![\w])_([^\n]+?)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
     for token, span in code_spans.items():
         text = text.replace(token, span)

@@ -407,6 +407,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_raw_html_block_after_blockquote_boundary_is_a_block(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "quoted-html-only.md"
+            orphan.write_text("# Quoted HTML only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n> <x-foo>\n"
+                + "> [obsolete](references/quoted-html-only.md)\n"
+                + "> </x-foo>\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_markdown_links_inside_raw_html_declaration_blocks_are_not_scanned(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1228,6 +1249,29 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertFalse(any("Missing anchor #real" in error for error in errors))
             self.assertTrue(any("Missing anchor #fake" in error for error in errors))
 
+    def test_html_anchor_shaped_text_in_indented_code_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "    <div id=\"fake\"></div>\n"
+                + '<div id="real"></div>\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[real](references/local.md#real)\n"
+                + "[fake](references/local.md#fake)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #real" in error for error in errors))
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
+
     def test_github_heading_slug_preserves_boundary_hyphens(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1269,6 +1313,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertFalse(any("Missing anchor #foo_bar in" in error for error in errors))
             self.assertFalse(any("Missing anchor #italic in" in error for error in errors))
             self.assertTrue(any("Missing anchor #foobar in" in error for error in errors))
+
+    def test_single_underscore_emphasis_preserves_inner_underscore(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# _foo_bar_\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[correct](references/local.md#foo_bar)\n"
+                + "[incorrect](references/local.md#_foo_bar_)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #foo_bar" in error for error in errors))
+            self.assertTrue(any("Missing anchor #_foo_bar_" in error for error in errors))
 
     def test_heading_slug_removes_double_underscore_emphasis(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
