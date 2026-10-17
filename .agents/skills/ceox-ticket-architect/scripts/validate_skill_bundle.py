@@ -49,6 +49,9 @@ LOCAL_HELPER = re.compile(
 )
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
+THEMATIC_BREAK = re.compile(
+    r"^ {0,3}(?:(?:\*[ \t]*){3,}|(?:-[ \t]*){3,}|(?:_[ \t]*){3,})$"
+)
 LIST_ITEM = re.compile(
     r"^(?P<indent> {0,3})(?P<marker>[-+*]|\d{1,9}[.)])(?P<spaces>[ \t]+)"
 )
@@ -422,7 +425,7 @@ def _strip_indented_code(content: str) -> str:
             previous_blank = False
             previous_paragraph = not bool(ATX_HEADING.match(code_line)) and not bool(
                 SETEXT_HEADING.match(code_line)
-            )
+            ) and not bool(THEMATIC_BREAK.match(code_line))
         else:
             previous_paragraph = False
     return "".join(result)
@@ -692,17 +695,22 @@ def _heading_anchors(content: str) -> set[str]:
     raw_lines = _mask_multiline_code_spans(without_raw_blocks).splitlines()
     lines: list[str] = []
     quote_depths: list[int] = []
+    list_contexts: list[tuple[int, ...]] = []
     list_indents: list[int] = []
+    list_item_ids: list[int] = []
+    next_list_item_id = 0
     list_quote_depth: int | None = None
     for original in raw_lines:
         line, quote_depth = _strip_blockquote_prefixes(original)
         if quote_depth != list_quote_depth:
             list_indents.clear()
+            list_item_ids.clear()
             list_quote_depth = quote_depth
         indent = len(line) - len(line.lstrip(" "))
         if line.strip():
             while list_indents and indent < list_indents[-1]:
                 list_indents.pop()
+                list_item_ids.pop()
         container_indent = (
             list_indents[-1] if list_indents and indent >= list_indents[-1] else 0
         )
@@ -714,15 +722,20 @@ def _heading_anchors(content: str) -> set[str]:
             if list_indents and container_indent == list_indents[-1]:
                 if item_indent > list_indents[-1]:
                     list_indents.append(item_indent)
+                    list_item_ids.append(next_list_item_id)
                 else:
                     list_indents[-1] = item_indent
+                    list_item_ids[-1] = next_list_item_id
             else:
                 list_indents.append(item_indent)
+                list_item_ids.append(next_list_item_id)
+            next_list_item_id += 1
             line = list_line[content_start:]
         else:
             line = list_line
         lines.append(line)
         quote_depths.append(quote_depth)
+        list_contexts.append(tuple(list_item_ids))
 
     headings: list[str] = []
 
@@ -738,6 +751,7 @@ def _heading_anchors(content: str) -> set[str]:
                 previous = previous.strip()
                 if (
                     previous_quote_depth != quote_depth
+                    or list_contexts[previous_index] != list_contexts[index]
                     or not previous
                     or ATX_HEADING.match(previous)
                     or SETEXT_HEADING.match(previous)
@@ -1061,12 +1075,26 @@ def _list_item_content_start(match: re.Match[str]) -> int:
 
 def _github_slug(heading: str) -> str:
     text = html.unescape(heading)
+    code_spans = {}
+    protected: list[str] = []
+    cursor = 0
+    for index, (start, end, span) in enumerate(_inline_code_spans(text)):
+        token = f"\ue000{index}\ue001"
+        protected.append(text[cursor:start])
+        protected.append(token)
+        code_spans[token] = span
+        cursor = end
+    if code_spans:
+        protected.append(text[cursor:])
+        text = "".join(protected)
     text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
     text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
+    for token, span in code_spans.items():
+        text = text.replace(token, span)
 
     punctuation = set(string.punctuation) - {"-", "_"}
     cleaned = []
