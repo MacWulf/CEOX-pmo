@@ -367,6 +367,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_incomplete_block_tag_masks_following_links(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "incomplete-div-only.md"
+            orphan.write_text("# Incomplete div only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n<div\n"
+                + "[obsolete](references/incomplete-div-only.md)\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_raw_html_after_thematic_break_is_a_block(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1122,6 +1142,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
             manifest.write_text(
                 manifest.read_text(encoding="utf-8")
                 + "\n>     [example](references/quoted-code.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_blockquote_boundary_allows_indented_code_after_paragraph(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "quoted-after-paragraph.md"
+            orphan.write_text("# Quoted after paragraph\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n"
+                + ">     [example](references/quoted-after-paragraph.md)\n",
                 encoding="utf-8",
             )
 

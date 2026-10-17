@@ -64,6 +64,12 @@ BLOCK_HTML_TAGS = frozenset(
 )
 RAW_TEXT_HTML_TAGS = frozenset({"script", "style", "textarea"})
 RAW_TEXT_HTML_BLOCK_TAGS = RAW_TEXT_HTML_TAGS | {"pre"}
+BLOCK_HTML_TAG_PATTERN = re.compile(
+    r"</?(?:"
+    + "|".join(re.escape(tag) for tag in sorted(BLOCK_HTML_TAGS, key=len, reverse=True))
+    + r")(?=\s|/?>|$)",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -387,6 +393,10 @@ def _strip_indented_code(content: str) -> str:
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
         if quote_depth != list_quote_depth:
             list_indents.clear()
+            if list_quote_depth is not None:
+                in_code = False
+                previous_blank = True
+                previous_paragraph = False
             list_quote_depth = quote_depth
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
@@ -966,6 +976,18 @@ def _mask_raw_html_blocks(content: str) -> str:
                 in_block = False
                 close_tag = None
                 block_list_indent = 0
+            continue
+
+        if indent <= 3 and ">" not in marker_text and BLOCK_HTML_TAG_PATTERN.match(
+            marker_text
+        ):
+            block_quote_depth = quote_depth
+            block_list_indent = opener_list_indent
+            in_block = True
+            close_tag = None
+            close_marker = None
+            paragraph_open = False
+            output.append(re.sub(r"[^\r\n]", " ", line))
             continue
 
         tags = _html_tag_ranges(block_line) if indent <= 3 else []
