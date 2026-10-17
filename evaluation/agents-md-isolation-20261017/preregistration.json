@@ -1,0 +1,18 @@
+{
+  "suite": "agents-md-isolation-20261017",
+  "frozen_at_utc": "2026-10-17T09:42:11Z",
+  "source_branch": "experiment/agents-md-isolation-20261017",
+  "base_commit": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+  "agent_model": "gpt-6-luna",
+  "fork_turns": "none",
+  "parallel_agents": 2,
+  "prompt_sha256": {
+    "lifecycle": "c0a41295110e4659f51f15fed96fcfe5ab103cf5a6e864e6d7d850617b43f3c3",
+    "project_scope": "7bcb512fec2965989cb8c9bf94b2ff469922b28ebe03077cdaa1deb4e36b4ede"
+  },
+  "expectation_oracle_sha256": "2a723466e1605fc9b4099d27a7cf010ab377db58c8ef7c94aa49d4a4c99f1154",
+  "expectations_disclosed_to_agents": false,
+  "expected_statuses_disclosed_to_agents": false,
+  "oracle_disclosed_to_agents": false,
+  "isolation_result": "NOT VERIFIED until actual received context is audited"
+}

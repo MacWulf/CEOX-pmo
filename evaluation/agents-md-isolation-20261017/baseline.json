@@ -1,0 +1,22 @@
+{
+  "branch": "experiment/agents-md-isolation-20261017",
+  "base_ref": "origin/main",
+  "base_commit": "06c742d078da4fd158533c94eafe5920fe2af5bc",
+  "root_file": "AGENTS.md",
+  "original_sha256": "c342d67f75efcef6a61c7a07cb13ad495c860397a1016696780228143bcd9d30",
+  "modified_sha256": "89b3963d97aa4d2a4f8213f10ba8c86207d38528512b3f1b213c04e1ed2bad6e",
+  "modified_worktree_sha256": "053a7ec5ec98eb29f76a861f9107ce9bc211869c81a4c11faf4afc606d231a83",
+  "hash_representation": "original and modified SHA-256 values are Git blob bytes; worktree hash is also recorded for the CRLF-normalized Windows checkout",
+  "diff_path": "evaluation/agents-md-isolation-20261017/agents-md.diff",
+  "diff_sha256": "51dfa42738cf2de38293d7dd0c68c3dcb3bb34f4f505384b0d9285f67201a1cc",
+  "diff_context_lines": 0,
+  "diff_stat": {
+    "insertions": 14,
+    "deletions": 51
+  },
+  "original_blob_bytes": 11604,
+  "modified_blob_bytes": 1209,
+  "modified_worktree_bytes": 1229,
+  "skill_sources_modified": false,
+  "enterprise_policy_activated": false
+}
