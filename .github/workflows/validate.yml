@@ -25,3 +25,6 @@ jobs:
         run: python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
       - name: Skill bundle validator unit tests
         run: python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py
+
+      - name: Change-record integrity and persistence unit tests
+        run: python -m unittest discover -s tests -p 'test_*.py'
