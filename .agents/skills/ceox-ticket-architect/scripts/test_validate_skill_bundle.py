@@ -144,6 +144,84 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Missing anchor #hidden-heading" in error for error in errors))
             self.assertTrue(any("Missing anchor #hidden-anchor" in error for error in errors))
 
+    def test_escaped_html_comment_opener_does_not_hide_a_broken_link(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n"
+                + r"\<!-- [broken](references/missing.md) -->"
+                + "\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_escaped_or_unterminated_html_anchor_is_not_a_target(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            reference = skill / "references" / "local.md"
+            reference.write_text(
+                "\\<a id=\"escaped-anchor\"></a>\n"
+                + "<a id=\"unterminated-anchor\"\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[escaped](references/local.md#escaped-anchor)\n"
+                + "[unterminated](references/local.md#unterminated-anchor)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #escaped-anchor" in error for error in errors))
+            self.assertTrue(
+                any("Missing anchor #unterminated-anchor" in error for error in errors)
+            )
+
+    def test_frontmatter_links_do_not_make_references_reachable(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "frontmatter-only.md"
+            orphan.write_text("# Frontmatter only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            body = manifest.read_text(encoding="utf-8")
+            body = body.replace(
+                "description: test skill",
+                'description: "See [old](references/frontmatter-only.md)"',
+            )
+            manifest.write_text(body, encoding="utf-8")
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_external_symlinked_package_root_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            package = root / ".agents" / "skills" / EXPECTED[-1]
+            external = root / "external-package"
+            package.rename(external)
+            package.symlink_to(external, target_is_directory=True)
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(
+                any("Skill directory leaves bundle" in error for error in audit.errors)
+            )
+
     def test_real_comment_after_inline_code_comment_opener_is_ignored(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -417,6 +495,45 @@ class SkillBundleValidatorTests(unittest.TestCase):
             errors, _ = validate_bundle(root)
 
             self.assertEqual(errors, [])
+
+    def test_escaped_parentheses_in_link_destination_resolve(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "a(b).md").write_text(
+                "# Parentheses\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + r"[paren](references/a\(b\).md)"
+                + "\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertEqual(errors, [])
+
+    def test_multiline_inline_code_heading_is_not_an_anchor(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "`\n# Fake\n`\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[fake](references/local.md#fake)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
 
     def test_percent_encoded_path_and_fragment_resolve(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

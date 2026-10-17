@@ -48,7 +48,7 @@ LOCAL_HELPER = re.compile(
     re.IGNORECASE,
 )
 HTML_ANCHOR = re.compile(
-    r"<[A-Za-z][^>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1",
+    r"<[A-Za-z][^<>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1[^<>]*>",
     re.IGNORECASE,
 )
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
@@ -88,11 +88,21 @@ def audit_bundle(root: Path) -> BundleAudit:
     for missing in sorted(set(EXPECTED) - actual_ceox):
         errors.append(f"Missing CEOX skill directory: {missing}")
 
-    package_roots = tuple(directory.resolve() for directory in package_dirs)
+    skill_root_resolved = skill_root.resolve()
+    package_roots_list: list[Path] = []
+    valid_package_dirs: set[Path] = set()
+    for directory in package_dirs:
+        resolved = directory.resolve()
+        if not _is_within(resolved, skill_root_resolved):
+            errors.append(f"Skill directory leaves bundle: {directory.relative_to(root)}")
+            continue
+        package_roots_list.append(resolved)
+        valid_package_dirs.add(directory)
+    package_roots = tuple(package_roots_list)
     entrypoints: list[Path] = []
     markdown_files: list[Path] = []
     for directory in package_dirs:
-        if not directory.is_dir():
+        if directory not in valid_package_dirs or not directory.is_dir():
             continue
         manifest = directory / "SKILL.md"
         if not manifest.is_file():
@@ -239,6 +249,7 @@ def validate_bundle(root: Path) -> tuple[list[str], int]:
 
 
 def _document_text(content: str) -> tuple[str, list[str]]:
+    content = _strip_frontmatter(content)
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
     return _mask_inline_code(without_comments)
@@ -311,7 +322,9 @@ def _strip_html_comments(content: str) -> str:
     masked = list(content)
     cursor = 0
     while cursor < len(content):
-        if content.startswith("<!--", cursor):
+        if content.startswith("<!--", cursor) and not _has_odd_backslash_escape(
+            content, cursor
+        ):
             closing = content.find("-->", cursor + 4)
             end = len(content) if closing == -1 else closing + 3
             for index in range(cursor, end):
@@ -396,9 +409,27 @@ def _extract_links(content: str) -> list[MarkdownLink]:
         if parsed is None:
             continue
         target, _end = parsed
+        target = _unescape_markdown_destination(target)
         line = content.count("\n", 0, link_start) + 1
         links.append(MarkdownLink(target=target, line=line, is_image=is_image))
     return links
+
+
+def _unescape_markdown_destination(destination: str) -> str:
+    output: list[str] = []
+    cursor = 0
+    while cursor < len(destination):
+        if (
+            destination[cursor] == "\\"
+            and cursor + 1 < len(destination)
+            and destination[cursor + 1] in string.punctuation
+        ):
+            output.append(destination[cursor + 1])
+            cursor += 2
+        else:
+            output.append(destination[cursor])
+            cursor += 1
+    return "".join(output)
 
 
 def _parse_link_destination(content: str, position: int) -> tuple[str, int] | None:
@@ -473,15 +504,16 @@ def _finish_link_title(
 
 
 def _heading_anchors(content: str) -> set[str]:
-    frontmatter = FRONTMATTER.match(content)
-    if frontmatter:
-        content = content[frontmatter.end() :]
-
+    content = _strip_frontmatter(content)
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
     visible, _code_spans = _mask_inline_code(without_comments)
-    anchors = {match.group(2) for match in HTML_ANCHOR.finditer(visible)}
-    lines = without_comments.splitlines()
+    anchors = {
+        match.group(2)
+        for match in HTML_ANCHOR.finditer(visible)
+        if not _has_odd_backslash_escape(visible, match.start())
+    }
+    lines = visible.splitlines()
     headings: list[str] = []
 
     for index, original in enumerate(lines):
@@ -533,6 +565,11 @@ def _strip_blockquote_prefixes(line: str) -> tuple[str, int]:
             return line, depth
         line = line[match.end() :]
         depth += 1
+
+
+def _strip_frontmatter(content: str) -> str:
+    frontmatter = FRONTMATTER.match(content)
+    return content[frontmatter.end() :] if frontmatter else content
 
 
 def _github_slug(heading: str) -> str:
