@@ -412,6 +412,7 @@ def _strip_indented_code(content: str) -> str:
             list_quote_depth = quote_depth
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
+        had_list_context = bool(list_indents)
         while list_indents and not blank and line_indent < list_indents[-1]:
             list_indents.pop()
         container_indent = (
@@ -421,6 +422,14 @@ def _strip_indented_code(content: str) -> str:
         )
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
+        if (
+            marker
+            and previous_paragraph
+            and not had_list_context
+            and marker.group("marker")[0].isdigit()
+            and int(marker.group("marker")[:-1]) != 1
+        ):
+            marker = None
         if marker:
             in_code = False
             previous_blank = True
@@ -1040,7 +1049,7 @@ def _mask_raw_html_blocks(
                 block_list_indent = 0
             continue
 
-        if mask_element_blocks and indent <= 3 and ">" not in marker_text and BLOCK_HTML_TAG_PATTERN.match(
+        if mask_element_blocks and indent <= 3 and BLOCK_HTML_TAG_PATTERN.match(
             marker_text
         ):
             block_quote_depth = quote_depth
