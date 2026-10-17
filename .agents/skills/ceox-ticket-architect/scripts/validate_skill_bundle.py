@@ -40,7 +40,7 @@ EXPECTED = (
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
 LINK_START = re.compile(r"!?(?:\[[^\]\n]*\])\(")
 FENCE_START = re.compile(r"^ {0,3}(`{3,}|~{3,})")
-INLINE_CODE = re.compile(r"(?<!`)(?P<ticks>`+)(?P<code>.+?)(?<!`)(?P=ticks)(?!`)", re.DOTALL)
+BACKTICK_RUN = re.compile(r"(?<!`)(?P<ticks>`+)(?!`)")
 LOCAL_HELPER = re.compile(
     r"(?<![A-Za-z0-9_./<>$-])"
     r"(?P<path>(?:\.{1,2}/)?(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+\.(?:json|py))"
@@ -51,7 +51,6 @@ HTML_ANCHOR = re.compile(
     r"<[A-Za-z][^>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1",
     re.IGNORECASE,
 )
-HTML_COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.DOTALL)
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 
@@ -60,6 +59,7 @@ SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 class MarkdownLink:
     target: str
     line: int
+    is_image: bool = False
 
 
 @dataclass
@@ -177,7 +177,8 @@ def audit_bundle(root: Path) -> BundleAudit:
                 )
                 continue
             if destination.suffix.lower() == ".md" and destination in known_markdown:
-                graph[source_resolved].add(destination)
+                if not link.is_image:
+                    graph[source_resolved].add(destination)
                 fragment = unquote(parsed.fragment)
                 if fragment and fragment not in anchors_by_file.get(destination, set()):
                     errors.append(
@@ -307,14 +308,28 @@ def _strip_indented_code(content: str) -> str:
 
 def _strip_html_comments(content: str) -> str:
     """Mask HTML comments while preserving line positions and inline code."""
-    inline_code_ranges = [match.span() for match in INLINE_CODE.finditer(content)]
     masked = list(content)
-    for match in HTML_COMMENT.finditer(content):
-        if any(start <= match.start() < end for start, end in inline_code_ranges):
+    cursor = 0
+    while cursor < len(content):
+        if content.startswith("<!--", cursor):
+            closing = content.find("-->", cursor + 4)
+            end = len(content) if closing == -1 else closing + 3
+            for index in range(cursor, end):
+                if masked[index] not in "\r\n":
+                    masked[index] = " "
+            cursor = end
             continue
-        for index in range(*match.span()):
-            if masked[index] not in "\r\n":
-                masked[index] = " "
+
+        opening = BACKTICK_RUN.match(content, cursor)
+        if opening:
+            if not _has_odd_backslash_escape(content, opening.start()):
+                closing = _find_backtick_closer(content, opening.end(), len(opening.group()))
+                if closing:
+                    cursor = closing.end()
+                    continue
+            cursor = opening.end()
+            continue
+        cursor += 1
     return "".join(masked)
 
 
@@ -322,28 +337,58 @@ def _mask_inline_code(content: str) -> tuple[str, list[str]]:
     code_spans: list[str] = []
     output: list[str] = []
     cursor = 0
-    for match in INLINE_CODE.finditer(content):
-        output.append(content[cursor : match.start()])
-        span = match.group("code")
+    for start, end, span in _inline_code_spans(content):
+        output.append(content[cursor:start])
         code_spans.append(span)
-        output.append(re.sub(r"[^\n]", " ", match.group(0)))
-        cursor = match.end()
+        output.append(re.sub(r"[^\n]", " ", content[start:end]))
+        cursor = end
     output.append(content[cursor:])
     return "".join(output), code_spans
+
+
+def _has_odd_backslash_escape(content: str, position: int) -> bool:
+    count = 0
+    before = position - 1
+    while before >= 0 and content[before] == "\\":
+        count += 1
+        before -= 1
+    return count % 2 == 1
+
+
+def _find_backtick_closer(content: str, position: int, tick_count: int) -> re.Match[str] | None:
+    cursor = position
+    while match := BACKTICK_RUN.search(content, cursor):
+        if len(match.group()) == tick_count:
+            return match
+        cursor = match.end()
+    return None
+
+
+def _inline_code_spans(content: str) -> list[tuple[int, int, str]]:
+    spans: list[tuple[int, int, str]] = []
+    cursor = 0
+    while opening := BACKTICK_RUN.search(content, cursor):
+        if _has_odd_backslash_escape(content, opening.start()):
+            cursor = opening.end()
+            continue
+        closing = _find_backtick_closer(content, opening.end(), len(opening.group()))
+        if closing is None:
+            cursor = opening.end()
+            continue
+        spans.append((opening.start(), closing.end(), content[opening.end():closing.start()]))
+        cursor = closing.end()
+    return spans
 
 
 def _extract_links(content: str) -> list[MarkdownLink]:
     links: list[MarkdownLink] = []
     for match in LINK_START.finditer(content):
         link_start = match.start()
-        backslash_count = 0
-        before = link_start - 1
-        while before >= 0 and content[before] == "\\":
-            backslash_count += 1
-            before -= 1
-        if backslash_count % 2:
+        is_image = content[link_start] == "!"
+        if _has_odd_backslash_escape(content, link_start):
             if content[link_start] == "!":
                 link_start += 1
+                is_image = False
             else:
                 continue
 
@@ -352,7 +397,7 @@ def _extract_links(content: str) -> list[MarkdownLink]:
             continue
         target, _end = parsed
         line = content.count("\n", 0, link_start) + 1
-        links.append(MarkdownLink(target=target, line=line))
+        links.append(MarkdownLink(target=target, line=line, is_image=is_image))
     return links
 
 
@@ -440,13 +485,20 @@ def _heading_anchors(content: str) -> set[str]:
     headings: list[str] = []
 
     for index, original in enumerate(lines):
-        line = _strip_blockquote(original)
+        line, quote_depth = _strip_blockquote_prefixes(original)
         setext = SETEXT_HEADING.match(line)
         if setext:
             previous_index = index - 1
-            if previous_index >= 0 and _strip_blockquote(lines[previous_index]).strip():
-                previous = _strip_blockquote(lines[previous_index]).strip()
-                if not ATX_HEADING.match(previous):
+            if previous_index >= 0:
+                previous, previous_quote_depth = _strip_blockquote_prefixes(
+                    lines[previous_index]
+                )
+                previous = previous.strip()
+                if (
+                    previous_quote_depth == quote_depth
+                    and previous
+                    and not ATX_HEADING.match(previous)
+                ):
                     headings.append(previous)
             continue
 

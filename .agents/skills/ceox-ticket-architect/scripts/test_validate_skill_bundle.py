@@ -144,6 +144,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Missing anchor #hidden-heading" in error for error in errors))
             self.assertTrue(any("Missing anchor #hidden-anchor" in error for error in errors))
 
+    def test_real_comment_after_inline_code_comment_opener_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "comment-after-code.md"
+            orphan.write_text("# Comment target\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n`<!--` <!-- [obsolete](references/comment-after-code.md) -->\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_json_and_python_paths_in_html_comment_are_not_dependencies(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -224,6 +243,42 @@ class SkillBundleValidatorTests(unittest.TestCase):
             )
             self.assertEqual(audit.link_count, 6)
 
+    def test_escaped_backticks_do_not_hide_a_real_link(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n"
+                + r"\`[broken](references/missing.md)\`"
+                + "\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_image_target_does_not_make_reference_reachable(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "image-only.md"
+            orphan.write_text("# Image only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "![diagram](references/image-only.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 5)
+
     def test_backtick_in_fence_info_does_not_hide_following_link(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -256,6 +311,21 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(
                 any("Missing anchor #description-test-skill" in error for error in errors)
             )
+
+    def test_setext_underline_must_share_its_blockquote_depth(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n> ---\n[bogus](SKILL.md#text)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #text" in error for error in errors))
 
     def test_unquoted_link_after_blockquote_fence_is_still_checked(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
