@@ -105,6 +105,76 @@ class SkillBundleValidatorTests(unittest.TestCase):
             errors, _ = validate_bundle(root)
             self.assertTrue(any("Unreachable reference" in error for error in errors))
 
+    def test_reference_linked_only_in_html_comment_is_orphaned(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "comment-only.md"
+            orphan.write_text("# Comment only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n<!-- this comment spans lines\n"
+                + "[obsolete](references/comment-only.md)\n-->\n",
+                encoding="utf-8",
+            )
+            audit = audit_bundle(root)
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_html_comment_heading_and_anchor_are_not_targets(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            reference = skill / "references" / "local.md"
+            reference.write_text(
+                "<!--\n# Hidden heading\n<a id=\"hidden-anchor\"></a>\n-->\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[heading](references/local.md#hidden-heading)\n"
+                + "[anchor](references/local.md#hidden-anchor)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertTrue(any("Missing anchor #hidden-heading" in error for error in errors))
+            self.assertTrue(any("Missing anchor #hidden-anchor" in error for error in errors))
+
+    def test_json_and_python_paths_in_html_comment_are_not_dependencies(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n<!-- dependency examples\n"
+                + "Run `scripts/missing.py` and `references/missing.json`.\n-->\n",
+                encoding="utf-8",
+            )
+            audit = audit_bundle(root)
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.helper_dependency_count, 0)
+
+    def test_real_links_outside_html_comments_still_pass(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[real](references/local.md#local-reference)\n"
+                + "<!--\n[dead](missing.md#nope)\n`references/missing.json`\n-->\n",
+                encoding="utf-8",
+            )
+            audit = audit_bundle(root)
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.link_count, 5)
+            self.assertEqual(audit.helper_dependency_count, 0)
+
     def test_duplicate_headings_use_github_suffix(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

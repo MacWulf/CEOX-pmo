@@ -13,6 +13,7 @@ a bounded parser, not a full Markdown renderer. Reference-style links,
 autolinks, HTML `href` attributes, unquoted HTML anchors, nested labels and
 renderer-specific extensions are not parsed. Fenced code, simple top-level
 indented code blocks, and inline code are excluded from Markdown link scanning;
+HTML comments are excluded from link, anchor and dependency scanning.
 basic relative `.json`/`.py` paths in inline code are checked as local
 dependencies. Local paths and fragments are URL-decoded; external HTTP links
 are not fetched.
@@ -50,6 +51,7 @@ HTML_ANCHOR = re.compile(
     r"<[A-Za-z][^>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1",
     re.IGNORECASE,
 )
+HTML_COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.DOTALL)
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 
@@ -237,7 +239,8 @@ def validate_bundle(root: Path) -> tuple[list[str], int]:
 
 def _document_text(content: str) -> tuple[str, list[str]]:
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
-    return _mask_inline_code(without_blocks)
+    without_comments = _strip_html_comments(without_blocks)
+    return _mask_inline_code(without_comments)
 
 
 def _strip_fenced_code(content: str) -> str:
@@ -284,6 +287,19 @@ def _strip_indented_code(content: str) -> str:
         elif not indented or not in_code:
             previous_blank = False
     return "".join(result)
+
+
+def _strip_html_comments(content: str) -> str:
+    """Mask HTML comments while preserving line positions and inline code."""
+    inline_code_ranges = [match.span() for match in INLINE_CODE.finditer(content)]
+    masked = list(content)
+    for match in HTML_COMMENT.finditer(content):
+        if any(start <= match.start() < end for start, end in inline_code_ranges):
+            continue
+        for index in range(*match.span()):
+            if masked[index] not in "\r\n":
+                masked[index] = " "
+    return "".join(masked)
 
 
 def _mask_inline_code(content: str) -> tuple[str, list[str]]:
@@ -385,9 +401,10 @@ def _finish_link_title(
 
 def _heading_anchors(content: str) -> set[str]:
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
-    visible, _code_spans = _mask_inline_code(without_blocks)
+    without_comments = _strip_html_comments(without_blocks)
+    visible, _code_spans = _mask_inline_code(without_comments)
     anchors = {match.group(2) for match in HTML_ANCHOR.finditer(visible)}
-    lines = without_blocks.splitlines()
+    lines = without_comments.splitlines()
     headings: list[str] = []
 
     for index, original in enumerate(lines):
