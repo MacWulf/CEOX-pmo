@@ -1,4 +1,4 @@
-4f185333f21e806c1b012baeacbdc190c773478edf7d3f07860269b51a1c086d  ./FINAL-REPORT.md
+3089ba9c0c752df49be0a72f8c2faec75e64619ccdee6abc3314c7809bc954e5  ./FINAL-REPORT.md
 39a87efbe97da64747f7549426556e8cd1dc255c89f97970f5b0ab4351733c12  ./comparison/README.md
 5ac49e6eae728c0025577d8ff880e7ad1993d1acca505148910f02e0977d2b3e  ./comparison/agents-md-isolation-20261017-report.md
 54989b98441756d506b2bdfb8a009f1f9d712e31565113ea9a290c0e1458746d  ./comparison/round-4-critical-audit.md
