@@ -279,8 +279,8 @@ def _document_text(content: str) -> tuple[str, list[str]]:
     without_comments = _strip_html_comments(without_fences)
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
     without_blocks = _strip_indented_code(without_raw_blocks)
-    visible, code_spans = _mask_inline_code(without_blocks)
-    return _mask_html_tag_attributes(visible), code_spans
+    attribute_masked = _mask_html_tag_attributes(without_blocks)
+    return _mask_inline_code(attribute_masked)
 
 
 def _strip_fenced_code(content: str) -> str:
@@ -830,7 +830,15 @@ def _mask_multiline_code_spans(content: str) -> str:
 def _html_anchor_values(content: str) -> set[str]:
     anchors: set[str] = set()
     raw_text_tag: str | None = None
-    for start, end, attributes_start, is_closing in _html_tag_ranges(content):
+    tags = _html_tag_ranges(content)
+    complete_starts = {start for start, _end, _attributes_start, _is_closing in tags}
+    for match in re.finditer(
+        r"<(script|style|textarea)(?=\s|/?>|$)", content, re.IGNORECASE
+    ):
+        if match.start() not in complete_starts:
+            tags.append((match.start(), match.end(), match.end(), False))
+    tags.sort(key=lambda tag: tag[0])
+    for start, end, attributes_start, is_closing in tags:
         name_match = re.match(r"</?([A-Za-z][A-Za-z0-9:-]*)", content[start:end])
         name = name_match.group(1).lower() if name_match else ""
         if raw_text_tag:

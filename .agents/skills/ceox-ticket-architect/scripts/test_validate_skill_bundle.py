@@ -367,6 +367,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_incomplete_raw_text_block_does_not_create_anchors(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "<script\n<div id=\"fake\"></div>\n</script>\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[fake](references/local.md#fake)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
+
     def test_incomplete_block_tag_masks_following_links(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1506,6 +1526,22 @@ class SkillBundleValidatorTests(unittest.TestCase):
             audit = audit_bundle(root)
             self.assertEqual(audit.errors, [])
             self.assertEqual(audit.helper_dependency_count, 2)
+
+    def test_html_attribute_code_paths_are_not_dependencies(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '\n<span title="`scripts/missing.py`">example</span>\n',
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.helper_dependency_count, 0)
 
     def test_missing_explicit_python_dependency_fails(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
