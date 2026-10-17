@@ -498,6 +498,46 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_incomplete_block_tag_with_attributes_masks_links(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "incomplete-attribute-only.md"
+            orphan.write_text("# Incomplete attribute only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '\n<div title="unterminated\n'
+                + "[obsolete](references/incomplete-attribute-only.md)\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_nav_is_a_type_six_html_block(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "nav-only.md"
+            orphan.write_text("# Nav only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n<nav>\n"
+                + "[obsolete](references/nav-only.md)\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_raw_html_after_thematic_break_is_a_block(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1183,6 +1223,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Unreachable reference" in error and "orphan.md" in error for error in errors)
             )
 
+    def test_eol_empty_ordered_item_uses_marker_width_plus_one_indent(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n1. Text\n1.\n"
+                + "      [broken](references/missing-eol-list-item.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any(
+                    "Broken local link references/missing-eol-list-item.md" in error
+                    for error in errors
+                )
+            )
+
     def test_empty_sibling_list_item_keeps_following_indented_code(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1622,6 +1683,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
             errors, _ = validate_bundle(root)
             self.assertEqual(errors, [])
 
+    def test_self_closing_html_tags_preserve_anchors_and_heading_slugs(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '# <span/>Visible\n\n<a id="self-close"/>\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[anchor](references/local.md#self-close)\n"
+                + "[heading](references/local.md#visible)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertEqual(errors, [])
+
     def test_github_heading_slugs_keep_uri_and_email_autolink_text(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1669,7 +1751,8 @@ class SkillBundleValidatorTests(unittest.TestCase):
             make_bundle(root)
             skill = root / ".agents" / "skills" / EXPECTED[0]
             (skill / "references" / "local.md").write_text(
-                '<div foo! id="fake"></div>\n'
+                '<div foo! id="fake"></div>\n\n'
+                '<span foo! id="fake-visible"></span>\n'
                 '# <span foo! id="visible">\n',
                 encoding="utf-8",
             )
@@ -1687,6 +1770,28 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertFalse(
                 any("Missing anchor #span-foo-idvisible" in error for error in errors)
             )
+
+    def test_colon_is_not_valid_in_html_tag_names(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '<m:abc id="fake"></m:abc>\n# <m:abc>\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[invalid anchor](references/local.md#fake)\n"
+                + "[visible text](references/local.md#mabc)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
+            self.assertFalse(any("Missing anchor #mabc" in error for error in errors))
 
     def test_escaped_raw_text_opener_does_not_hide_html_anchor(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

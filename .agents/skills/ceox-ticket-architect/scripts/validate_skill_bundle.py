@@ -62,12 +62,18 @@ BLOCK_HTML_TAGS = frozenset(
     "address article aside base basefont blockquote body caption center col colgroup "
     "dd details dialog dir div dl dt fieldset figcaption figure footer form frame "
     "frameset h1 h2 h3 h4 h5 h6 head header hr html iframe legend li link main menu "
-    "menuitem meta noframes ol optgroup option p param search section source summary "
+    "menuitem meta nav noframes ol optgroup option p param search section source summary "
     "table tbody td tfoot th thead title tr track ul".split()
 )
 RAW_TEXT_HTML_TAGS = frozenset({"script", "style", "textarea"})
 RAW_TEXT_HTML_BLOCK_TAGS = RAW_TEXT_HTML_TAGS | {"pre"}
 HTML_ATTRIBUTE_NAME = re.compile(r"[A-Za-z_:][A-Za-z0-9_.:-]*")
+BLOCK_HTML_TAG_PATTERN = re.compile(
+    r"</?(?:"
+    + "|".join(re.escape(tag) for tag in sorted(BLOCK_HTML_TAGS, key=len, reverse=True))
+    + r")(?=\s|/?>|$)",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -523,7 +529,7 @@ def _strip_html_comments(content: str) -> str:
         html_tags[start] = end
         if is_closing:
             continue
-        name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", content[start:end])
+        name_match = re.match(r"<[A-Za-z][A-Za-z0-9-]*", content[start:end])
         if name_match:
             name = name_match.group(0)[1:].lower()
             if name in RAW_TEXT_HTML_TAGS:
@@ -587,7 +593,7 @@ def _advance_html_comment_state(
         for start, end, _attributes_start, is_closing in _html_tag_ranges(line)
         if (
             name_match := re.match(
-                r"</?([A-Za-z][A-Za-z0-9:-]*)", line[start:end]
+                r"</?([A-Za-z][A-Za-z0-9-]*)", line[start:end]
             )
         )
         and (name := name_match.group(1).lower())
@@ -972,7 +978,7 @@ def _html_anchor_values(content: str) -> set[str]:
             tags.append((match.start(), match.end(), match.end(), False))
     tags.sort(key=lambda tag: tag[0])
     for start, end, attributes_start, is_closing in tags:
-        name_match = re.match(r"</?([A-Za-z][A-Za-z0-9:-]*)", content[start:end])
+        name_match = re.match(r"</?([A-Za-z][A-Za-z0-9-]*)", content[start:end])
         name = name_match.group(1).lower() if name_match else ""
         if raw_text_tag:
             if is_closing and name == raw_text_tag:
@@ -1144,24 +1150,10 @@ def _mask_raw_html_blocks(
                 block_list_indent = 0
             continue
 
-        block_tag_scanning = mask_element_blocks and indent <= 3
-        block_tags = _html_tag_ranges(marker_text) if block_tag_scanning else []
-        block_tag_name = (
-            re.match(r"</?([A-Za-z][A-Za-z0-9:-]*)", marker_text)
-            if block_tag_scanning
-            else None
-        )
-        complete_block_tag = bool(block_tags and block_tags[0][0] == 0)
-        incomplete_bare_block_tag = bool(
-            block_tag_name
-            and block_tag_scanning
-            and not block_tags
-            and not marker_text[block_tag_name.end() :].strip()
-        )
         if (
-            block_tag_name
-            and block_tag_name.group(1).lower() in BLOCK_HTML_TAGS
-            and (complete_block_tag or incomplete_bare_block_tag)
+            mask_element_blocks
+            and indent <= 3
+            and BLOCK_HTML_TAG_PATTERN.match(marker_text)
         ):
             block_quote_depth = quote_depth
             block_list_indent = opener_list_indent
@@ -1176,7 +1168,7 @@ def _mask_raw_html_blocks(
         if tags and tags[0][0] == indent:
             start, end, _attributes_start, is_closing = tags[0]
             name_match = re.match(
-                r"</?([A-Za-z][A-Za-z0-9:-]*)", block_line[start:]
+                r"</?([A-Za-z][A-Za-z0-9-]*)", block_line[start:]
             )
             name = name_match.group(1).lower() if name_match else ""
             is_block_tag = name in BLOCK_HTML_TAGS or (
@@ -1225,7 +1217,7 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
         if autolink_end is not None:
             cursor = autolink_end
             continue
-        tag_name = re.match(r"</?[A-Za-z][A-Za-z0-9:-]*", content[start:])
+        tag_name = re.match(r"</?[A-Za-z][A-Za-z0-9-]*", content[start:])
         if not tag_name:
             cursor = start + 1
             continue
@@ -1277,13 +1269,13 @@ def _valid_html_tag_attributes(
             cursor += 1
         if cursor == end:
             return True
-        if cursor == whitespace_start:
-            return False
         if content[cursor] == "/":
             cursor += 1
             while cursor < end and content[cursor].isspace():
                 cursor += 1
             return cursor == end
+        if cursor == whitespace_start:
+            return False
 
         attribute = HTML_ATTRIBUTE_NAME.match(content, cursor, end)
         if attribute is None:
@@ -1431,9 +1423,17 @@ def _list_item_content_start(
     marker_column = (
         base_column + len(match.group("indent")) + len(match.group("marker"))
     )
-    padding_columns = _visual_column_after(spaces, marker_column) - marker_column
+    padding_columns = (
+        _visual_column_after(spaces, marker_column) - marker_column
+        if spaces
+        else 1
+    )
     padding = spaces if padding_columns <= 4 else spaces[:1]
-    padding_end_column = _visual_column_after(padding, marker_column)
+    padding_end_column = (
+        _visual_column_after(padding, marker_column)
+        if spaces
+        else marker_column + 1
+    )
     return ListIndentation(
         character_offset=len(match.group("indent"))
         + len(match.group("marker"))
