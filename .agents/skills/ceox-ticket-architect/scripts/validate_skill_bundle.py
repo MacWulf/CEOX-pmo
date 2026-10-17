@@ -62,7 +62,8 @@ BLOCK_HTML_TAGS = frozenset(
     "menuitem meta noframes ol optgroup option p param search section source summary "
     "table tbody td tfoot th thead title tr track ul".split()
 )
-RAW_TEXT_HTML_TAGS = frozenset({"pre", "script", "style", "textarea"})
+RAW_TEXT_HTML_TAGS = frozenset({"script", "style", "textarea"})
+RAW_TEXT_HTML_BLOCK_TAGS = RAW_TEXT_HTML_TAGS | {"pre"}
 
 
 @dataclass(frozen=True)
@@ -755,6 +756,7 @@ def _heading_anchors(content: str) -> set[str]:
                     or not previous
                     or ATX_HEADING.match(previous)
                     or SETEXT_HEADING.match(previous)
+                    or THEMATIC_BREAK.match(previous)
                 ):
                     break
                 paragraph.insert(0, previous)
@@ -809,7 +811,7 @@ def _html_anchor_values(content: str) -> set[str]:
             anchors.update(
                 _quoted_anchor_attributes(content, attributes_start, end - 1)
             )
-            if name in {"pre", "script", "style", "textarea"}:
+            if name in RAW_TEXT_HTML_TAGS:
                 raw_text_tag = name
     return anchors
 
@@ -920,22 +922,48 @@ def _mask_raw_html_blocks(content: str) -> str:
                 block_list_indent = 0
             continue
 
+        raw_text_opener = (
+            re.match(
+                r"<(script|pre|style|textarea)(?=\s|/?>|$)",
+                marker_text,
+                re.IGNORECASE,
+            )
+            if indent <= 3
+            else None
+        )
+        if raw_text_opener:
+            name = raw_text_opener.group(1).lower()
+            block_quote_depth = quote_depth
+            block_list_indent = opener_list_indent
+            in_block = True
+            close_tag = name
+            close_marker = None
+            paragraph_open = False
+            output.append(re.sub(r"[^\r\n]", " ", line))
+            if re.search(rf"</{re.escape(name)}\s*>", marker_text, re.IGNORECASE):
+                in_block = False
+                close_tag = None
+                block_list_indent = 0
+            continue
+
         tags = _html_tag_ranges(block_line) if indent <= 3 else []
         if tags and tags[0][0] == indent:
             start, end, _attributes_start, is_closing = tags[0]
-            name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", block_line[start:])
-            name = (
-                re.sub(r"^<", "", name_match.group(0)).lower()
-                if name_match and not is_closing
-                else ""
+            name_match = re.match(
+                r"</?([A-Za-z][A-Za-z0-9:-]*)", block_line[start:]
             )
-            is_block_tag = name in BLOCK_HTML_TAGS or name in RAW_TEXT_HTML_TAGS
+            name = name_match.group(1).lower() if name_match else ""
+            is_block_tag = name in BLOCK_HTML_TAGS or (
+                not is_closing and name in RAW_TEXT_HTML_BLOCK_TAGS
+            )
             is_standalone_tag = not block_line[end:].strip()
             if is_block_tag or (is_standalone_tag and not paragraph_open):
                 block_quote_depth = quote_depth
                 block_list_indent = opener_list_indent
                 in_block = True
-                close_tag = name if name in RAW_TEXT_HTML_TAGS else None
+                close_tag = (
+                    name if not is_closing and name in RAW_TEXT_HTML_BLOCK_TAGS else None
+                )
                 close_marker = None
                 paragraph_open = False
                 output.append(re.sub(r"[^\r\n]", " ", line))
@@ -1091,6 +1119,7 @@ def _github_slug(heading: str) -> str:
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"(?<![\w])__([^_\n]+)__(?![\w])", r"\1", text)
     text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
     for token, span in code_spans.items():
