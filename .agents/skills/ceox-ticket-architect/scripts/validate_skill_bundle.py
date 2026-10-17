@@ -293,6 +293,7 @@ def _strip_fenced_code(content: str) -> str:
     list_quote_depth: int | None = None
     inline_code_ranges = [(start, end) for start, end, _span in _inline_code_spans(content)]
     in_html_comment = False
+    raw_text_tag: str | None = None
     line_offset = 0
     for line in content.splitlines(keepends=True):
         current_line_offset = line_offset
@@ -303,6 +304,17 @@ def _strip_fenced_code(content: str) -> str:
             list_quote_depth = quote_depth
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
+
+        if raw_text_tag is not None:
+            in_html_comment, raw_text_tag = _advance_html_comment_state(
+                line,
+                current_line_offset,
+                False,
+                raw_text_tag,
+                inline_code_ranges,
+            )
+            result.append(line)
+            continue
 
         if fence_char is not None and (
             quote_depth < fence_quote_depth
@@ -330,8 +342,8 @@ def _strip_fenced_code(content: str) -> str:
             continue
 
         if in_html_comment:
-            in_html_comment = _advance_html_comment_state(
-                line, current_line_offset, True, inline_code_ranges
+            in_html_comment, raw_text_tag = _advance_html_comment_state(
+                line, current_line_offset, True, None, inline_code_ranges
             )
             result.append(line)
             continue
@@ -376,8 +388,8 @@ def _strip_fenced_code(content: str) -> str:
             result.append("\n" if line.endswith("\n") else "")
         else:
             result.append(line)
-            in_html_comment = _advance_html_comment_state(
-                line, current_line_offset, False, inline_code_ranges
+            in_html_comment, raw_text_tag = _advance_html_comment_state(
+                line, current_line_offset, False, None, inline_code_ranges
             )
     return "".join(result)
 
@@ -505,53 +517,78 @@ def _advance_html_comment_state(
     line: str,
     line_offset: int,
     in_comment: bool,
+    raw_text_tag: str | None,
     inline_code_ranges: list[tuple[int, int]],
-) -> bool:
+) -> tuple[bool, str | None]:
     cursor = 0
-    html_tags = _html_tag_ranges(line)
+    html_tags = {
+        start: (end, is_closing, name)
+        for start, end, _attributes_start, is_closing in _html_tag_ranges(line)
+        if (
+            name_match := re.match(
+                r"</?([A-Za-z][A-Za-z0-9:-]*)", line[start:end]
+            )
+        )
+        and (name := name_match.group(1).lower())
+    }
     while cursor < len(line):
+        if raw_text_tag:
+            closing = re.search(
+                rf"</{re.escape(raw_text_tag)}\s*>", line[cursor:], re.IGNORECASE
+            )
+            if closing is None:
+                return in_comment, raw_text_tag
+            cursor += closing.end()
+            raw_text_tag = None
+            continue
+
         if in_comment:
             closing = line.find("-->", cursor)
             if closing == -1:
-                return True
+                return True, None
             cursor = closing + 3
             in_comment = False
             continue
 
-        opening = line.find("<!--", cursor)
-        if opening == -1:
-            return False
-        absolute_opening = line_offset + opening
-        if _has_odd_backslash_escape(line, opening):
-            cursor = opening + 4
-            continue
-        tag_end = next(
-            (
-                end
-                for start, end, _attributes_start, _is_closing in html_tags
-                if start <= opening < end
-            ),
-            None,
-        )
-        if tag_end is not None:
-            cursor = tag_end
-            continue
         protected = next(
             (
                 end
                 for start, end in inline_code_ranges
-                if start <= absolute_opening < end
+                if start <= line_offset + cursor < end
             ),
             None,
         )
         if protected is not None:
             cursor = min(len(line), protected - line_offset)
             continue
-        closing = line.find("-->", opening + 4)
-        if closing == -1:
-            return True
-        cursor = closing + 3
-    return in_comment
+
+        tag = html_tags.get(cursor)
+        if tag:
+            end, is_closing, name = tag
+            if not is_closing and name in RAW_TEXT_HTML_TAGS:
+                raw_text_tag = name
+            cursor = end
+            continue
+
+        if line.startswith("<!--", cursor) and not _has_odd_backslash_escape(
+            line, cursor
+        ):
+            closing = line.find("-->", cursor + 4)
+            if closing == -1:
+                return True, None
+            cursor = closing + 3
+            continue
+
+        raw_opener = re.match(
+            r"<(script|style|textarea)(?=\s|/?>|$)", line[cursor:], re.IGNORECASE
+        )
+        if raw_opener:
+            raw_text_tag = raw_opener.group(1).lower()
+            cursor += raw_opener.end()
+            continue
+
+        cursor += 1
+    return in_comment, raw_text_tag
 
 
 def _mask_inline_code(content: str) -> tuple[str, list[str]]:
@@ -721,7 +758,12 @@ def _heading_anchors(content: str) -> set[str]:
     without_comments = _strip_html_comments(without_fences)
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
     without_blocks = _strip_indented_code(without_raw_blocks)
-    visible, _code_spans = _mask_inline_code(_strip_indented_code(without_comments))
+    anchor_source = _mask_raw_html_blocks(
+        without_comments, mask_element_blocks=False
+    )
+    visible, _code_spans = _mask_inline_code(
+        _strip_indented_code(anchor_source)
+    )
     anchors = _html_anchor_values(visible)
     raw_lines = _mask_multiline_code_spans(without_blocks).splitlines()
     lines: list[str] = []
@@ -831,11 +873,15 @@ def _html_anchor_values(content: str) -> set[str]:
     anchors: set[str] = set()
     raw_text_tag: str | None = None
     tags = _html_tag_ranges(content)
-    complete_starts = {start for start, _end, _attributes_start, _is_closing in tags}
+    complete_ranges = [
+        (start, end) for start, end, _attributes_start, _is_closing in tags
+    ]
     for match in re.finditer(
         r"<(script|style|textarea)(?=\s|/?>|$)", content, re.IGNORECASE
     ):
-        if match.start() not in complete_starts:
+        if not any(
+            start <= match.start() < end for start, end in complete_ranges
+        ):
             tags.append((match.start(), match.end(), match.end(), False))
     tags.sort(key=lambda tag: tag[0])
     for start, end, attributes_start, is_closing in tags:
@@ -856,7 +902,9 @@ def _html_anchor_values(content: str) -> set[str]:
     return anchors
 
 
-def _mask_raw_html_blocks(content: str) -> str:
+def _mask_raw_html_blocks(
+    content: str, *, mask_element_blocks: bool = True
+) -> str:
     output: list[str] = []
     in_block = False
     block_quote_depth = 0
@@ -970,7 +1018,7 @@ def _mask_raw_html_blocks(content: str) -> str:
                 marker_text,
                 re.IGNORECASE,
             )
-            if indent <= 3
+            if mask_element_blocks and indent <= 3
             else None
         )
         if raw_text_opener:
@@ -988,7 +1036,7 @@ def _mask_raw_html_blocks(content: str) -> str:
                 block_list_indent = 0
             continue
 
-        if indent <= 3 and ">" not in marker_text and BLOCK_HTML_TAG_PATTERN.match(
+        if mask_element_blocks and indent <= 3 and ">" not in marker_text and BLOCK_HTML_TAG_PATTERN.match(
             marker_text
         ):
             block_quote_depth = quote_depth
@@ -1000,7 +1048,7 @@ def _mask_raw_html_blocks(content: str) -> str:
             output.append(re.sub(r"[^\r\n]", " ", line))
             continue
 
-        tags = _html_tag_ranges(block_line) if indent <= 3 else []
+        tags = _html_tag_ranges(block_line) if mask_element_blocks and indent <= 3 else []
         if tags and tags[0][0] == indent:
             start, end, _attributes_start, is_closing = tags[0]
             name_match = re.match(
@@ -1074,6 +1122,16 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
         ranges.append((start, end + 1, attributes_start, is_closing))
         cursor = end + 1
     return ranges
+
+
+def _remove_html_tags(content: str) -> str:
+    output: list[str] = []
+    cursor = 0
+    for start, end, _attributes_start, _is_closing in _html_tag_ranges(content):
+        output.append(content[cursor:start])
+        cursor = end
+    output.append(content[cursor:])
+    return "".join(output)
 
 
 def _mask_html_tag_attributes(content: str) -> str:
@@ -1176,7 +1234,7 @@ def _github_slug(heading: str) -> str:
     text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
-    text = re.sub(r"<[^>]+>", "", text)
+    text = _remove_html_tags(text)
     text = re.sub(r"(?<![\w])__([^\n]+?)__(?![\w])", r"\1", text)
     text = re.sub(r"(?<![\w])_([^\n]+?)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
