@@ -1,10 +1,32 @@
 from __future__ import annotations
 
+import contextlib
+import io
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
-from validate_skill_bundle import EXPECTED, validate_bundle
+import validate_skill_bundle as validator
+
+EXPECTED = validator.EXPECTED
+main = validator.main
+validate_bundle = validator.validate_bundle
+
+
+def audit_bundle(root: Path):
+    if hasattr(validator, "audit_bundle"):
+        return validator.audit_bundle(root)
+    errors, link_count = validator.validate_bundle(root)
+    return SimpleNamespace(
+        errors=errors,
+        link_count=link_count,
+        reference_count=0,
+        reachable_reference_count=0,
+        helper_dependency_count=0,
+    )
 
 
 def make_bundle(root: Path) -> None:
@@ -12,7 +34,9 @@ def make_bundle(root: Path) -> None:
     for name in EXPECTED:
         folder = skills / name
         (folder / "references").mkdir(parents=True)
-        (folder / "references" / "local.md").write_text("Local reference.\n", encoding="utf-8")
+        (folder / "references" / "local.md").write_text(
+            "# Local reference\n", encoding="utf-8"
+        )
         (folder / "SKILL.md").write_text(
             f"---\nname: {name}\ndescription: test skill\n---\n\n"
             "[local](references/local.md)\n",
@@ -21,13 +45,212 @@ def make_bundle(root: Path) -> None:
 
 
 class SkillBundleValidatorTests(unittest.TestCase):
-    def test_valid_four_skill_bundle_passes(self) -> None:
+    def test_valid_file_and_anchor_pass(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[anchor](references/local.md#local-reference)\n",
+                encoding="utf-8",
+            )
+            errors, link_count = validate_bundle(root)
+            self.assertEqual(errors, [])
+            self.assertEqual(link_count, 5)
+
+    def test_missing_anchor_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[missing anchor](references/local.md#not-present)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertTrue(any("Missing anchor #not-present" in error for error in errors))
+
+    def test_indirect_reference_is_reachable(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "middle.md").write_text(
+                "[leaf](leaf.md#leaf)\n", encoding="utf-8"
+            )
+            (skill / "references" / "leaf.md").write_text(
+                "# Leaf\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[middle](references/middle.md)\n",
+                encoding="utf-8",
+            )
+            audit = audit_bundle(root)
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.reference_count, 6)
+            self.assertEqual(audit.reachable_reference_count, 6)
+
+    def test_orphan_reference_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            orphan = (
+                root / ".agents" / "skills" / EXPECTED[0] / "references" / "orphan.md"
+            )
+            orphan.write_text("Never linked.\n", encoding="utf-8")
+            errors, _ = validate_bundle(root)
+            self.assertTrue(any("Unreachable reference" in error for error in errors))
+
+    def test_duplicate_headings_use_github_suffix(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# Repeated\n\n# Repeated\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[second](references/local.md#repeated-1)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertEqual(errors, [])
+
+    def test_github_heading_punctuation_and_raw_html_anchor(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# What's changed?\n\n<a id=\"custom-anchor\"></a>\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[slug](references/local.md#whats-changed)\n"
+                + "[html](references/local.md#custom-anchor)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertEqual(errors, [])
+
+    def test_percent_encoded_path_and_fragment_resolve(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "café notes.md").write_text(
+                "# Café tea\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '[encoded](references/caf%C3%A9%20notes.md#caf%C3%A9-tea "title")\n',
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertEqual(errors, [])
+
+    def test_package_escape_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            (root / "AGENTS.md").write_text("Outside bundle.\n", encoding="utf-8")
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[outside](../../../AGENTS.md)\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertTrue(any("leaves skill bundle" in error for error in errors))
+
+    def test_link_like_text_inside_fenced_code_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n\x60\x60\x60markdown\n[example](missing.md#missing)\n"
+                + "\x60\x60\x60\n\n    [indented example](also-missing.md)\n",
+                encoding="utf-8",
+            )
             errors, link_count = validate_bundle(root)
             self.assertEqual(errors, [])
             self.assertEqual(link_count, 4)
+
+    def test_explicit_json_and_python_dependencies_are_checked(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "scripts").mkdir()
+            (skill / "scripts" / "helper.py").write_text("pass\n", encoding="utf-8")
+            (skill / "references" / "template.json").write_text("{}\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[helper](scripts/helper.py)\n"
+                + "[template](references/template.json)\n"
+                + "Paths: `scripts/helper.py` and `references/template.json`.\n",
+                encoding="utf-8",
+            )
+            audit = audit_bundle(root)
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.helper_dependency_count, 2)
+
+    def test_missing_explicit_python_dependency_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "Run `scripts/missing.py`.\n",
+                encoding="utf-8",
+            )
+            errors, _ = validate_bundle(root)
+            self.assertTrue(any("Missing local JSON/Python dependency" in e for e in errors))
+
+    def test_external_http_links_are_not_fetched_or_checked(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[external](https://example.invalid/missing#nope)\n",
+                encoding="utf-8",
+            )
+            errors, link_count = validate_bundle(root)
+            self.assertEqual(errors, [])
+            self.assertEqual(link_count, 4)
+
+    def test_structural_pass_does_not_claim_semantic_success(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            output = io.StringIO()
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8") + "Behavior result: `NOT VERIFIED`.\n",
+                encoding="utf-8",
+            )
+            with patch.object(sys, "argv", ["validate_skill_bundle.py", "--root", str(root)]):
+                with contextlib.redirect_stdout(output):
+                    exit_code = main()
+            self.assertEqual(exit_code, 0)
+            self.assertIn("STRUCTURAL PASS", output.getvalue())
+            self.assertIn("Semantic/runtime behavior was not evaluated.", output.getvalue())
+            self.assertNotIn("SEMANTIC PASS", output.getvalue())
 
     def test_missing_skill_manifest_fails(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -36,28 +259,6 @@ class SkillBundleValidatorTests(unittest.TestCase):
             (root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md").unlink()
             errors, _ = validate_bundle(root)
             self.assertTrue(any("Missing skill manifest" in error for error in errors))
-
-    def test_broken_local_link_fails(self) -> None:
-        with tempfile.TemporaryDirectory() as temporary:
-            root = Path(temporary)
-            make_bundle(root)
-            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
-            manifest.write_text(manifest.read_text(encoding="utf-8") + "[missing](missing.md)\n", encoding="utf-8")
-            errors, _ = validate_bundle(root)
-            self.assertTrue(any("Broken local link" in error for error in errors))
-
-    def test_link_outside_skill_bundle_fails(self) -> None:
-        with tempfile.TemporaryDirectory() as temporary:
-            root = Path(temporary)
-            make_bundle(root)
-            (root / "AGENTS.md").write_text("Outside file.\n", encoding="utf-8")
-            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
-            manifest.write_text(
-                manifest.read_text(encoding="utf-8") + "[outside](../../../AGENTS.md)\n",
-                encoding="utf-8",
-            )
-            errors, _ = validate_bundle(root)
-            self.assertTrue(any("leaves skill bundle" in error for error in errors))
 
 
 if __name__ == "__main__":

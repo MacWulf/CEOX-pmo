@@ -1,11 +1,32 @@
 #!/usr/bin/env python3
-"""Validate only the four-skill CEOX package boundary and its local Markdown links."""
+"""Validate the four-skill CEOX bundle and its supported local dependencies.
+
+Markdown support is intentionally bounded to single-line inline links/images
+with simple labels of the form `[label](target)` (including balanced
+parentheses, angle-bracket destinations and optional titles). Anchor support
+covers ATX/Setext headings and raw HTML elements with quoted `id`/`name`
+attributes. Heading slugs lowercase text, unescape HTML entities and backslash
+escapes, reduce Markdown links/images to labels and code spans to contents,
+remove basic emphasis markers and HTML tags, strip punctuation, convert
+whitespace to hyphens, and suffix duplicate slugs with `-1`, `-2`, etc. This is
+a bounded parser, not a full Markdown renderer. Reference-style links,
+autolinks, HTML `href` attributes, unquoted HTML anchors, nested labels and
+renderer-specific extensions are not parsed. Fenced code, simple top-level
+indented code blocks, and inline code are excluded from Markdown link scanning;
+basic relative `.json`/`.py` paths in inline code are checked as local
+dependencies. Local paths and fragments are URL-decoded; external HTTP links
+are not fetched.
+"""
 
 from __future__ import annotations
 
 import argparse
+import html
 import re
+import string
 import sys
+import unicodedata
+from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -16,72 +37,451 @@ EXPECTED = (
     "ceox-ticket-writer",
 )
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
-LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
+LINK_START = re.compile(r"!?(?:\[[^\]\n]*\])\(")
+FENCE_START = re.compile(r"^ {0,3}(`{3,}|~{3,})")
+INLINE_CODE = re.compile(r"(?<!`)(?P<ticks>`+)(?P<code>.+?)(?<!`)(?P=ticks)(?!`)", re.DOTALL)
+LOCAL_HELPER = re.compile(
+    r"(?<![A-Za-z0-9_./<>$-])"
+    r"(?P<path>(?:\.{1,2}/)?(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+\.(?:json|py))"
+    r"(?:#[A-Za-z0-9_.-]+)?",
+    re.IGNORECASE,
+)
+HTML_ANCHOR = re.compile(
+    r"<[A-Za-z][^>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1",
+    re.IGNORECASE,
+)
+ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
+SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 
 
-def validate_bundle(root: Path) -> tuple[list[str], int]:
+@dataclass(frozen=True)
+class MarkdownLink:
+    target: str
+    line: int
+
+
+@dataclass
+class BundleAudit:
+    errors: list[str]
+    link_count: int
+    reference_count: int
+    reachable_reference_count: int
+    helper_dependency_count: int
+
+
+def audit_bundle(root: Path) -> BundleAudit:
     root = root.resolve()
     skill_root = root / ".agents" / "skills"
     package_dirs = tuple(skill_root / name for name in EXPECTED)
     errors: list[str] = []
 
     if not skill_root.is_dir():
-        return ["Missing .agents/skills directory"], 0
+        return BundleAudit(["Missing .agents/skills directory"], 0, 0, 0, 0)
 
     actual_ceox = {
         directory.name for directory in skill_root.glob("ceox-*") if directory.is_dir()
     }
-    expected_ceox = set(EXPECTED)
-    for unexpected in sorted(actual_ceox - expected_ceox):
+    for unexpected in sorted(actual_ceox - set(EXPECTED)):
         errors.append(f"Unexpected CEOX skill directory: {unexpected}")
-    for missing in sorted(expected_ceox - actual_ceox):
+    for missing in sorted(set(EXPECTED) - actual_ceox):
         errors.append(f"Missing CEOX skill directory: {missing}")
 
-    for directory in package_dirs:
-        manifest = directory / "SKILL.md"
-        if not manifest.is_file():
-            errors.append(f"Missing skill manifest: {manifest.relative_to(root)}")
-            continue
-        content = manifest.read_text(encoding="utf-8")
-        frontmatter = FRONTMATTER.match(content)
-        if not frontmatter:
-            errors.append(f"No YAML frontmatter: {manifest.relative_to(root)}")
-            continue
-        name = re.search(r"(?m)^name:\s*(\S.*?)\s*$", frontmatter.group(1))
-        description = re.search(r"(?m)^description:\s*(\S.*?)\s*$", frontmatter.group(1))
-        if not name or name.group(1).strip("'\"") != directory.name:
-            errors.append(f"Skill name mismatch: {manifest.relative_to(root)}")
-        if not description or not description.group(1).strip("'\""):
-            errors.append(f"Missing skill description: {manifest.relative_to(root)}")
-
-    link_count = 0
     package_roots = tuple(directory.resolve() for directory in package_dirs)
+    entrypoints: list[Path] = []
+    markdown_files: list[Path] = []
     for directory in package_dirs:
         if not directory.is_dir():
             continue
-        for source in directory.rglob("*.md"):
-            body = source.read_text(encoding="utf-8")
-            for raw_target in LINK.findall(body):
-                target = raw_target.strip().split("#", 1)[0]
-                if not target or target.startswith(("https://", "http://", "mailto:", "$")):
-                    continue
-                parsed = urlsplit(target)
-                if parsed.scheme or parsed.netloc:
-                    continue
-                link_count += 1
-                destination = (source.parent / unquote(parsed.path)).resolve()
-                if not any(
-                    _is_within(destination, package_root)
-                    for package_root in package_roots
-                ):
-                    errors.append(
-                        f"Link leaves skill bundle: {raw_target}: {source.relative_to(root)}"
+        manifest = directory / "SKILL.md"
+        if not manifest.is_file():
+            errors.append(f"Missing skill manifest: {manifest.relative_to(root)}")
+        else:
+            entrypoints.append(manifest.resolve())
+            try:
+                content = manifest.read_text(encoding="utf-8")
+            except (OSError, UnicodeError) as exc:
+                errors.append(f"Cannot read skill manifest {manifest.relative_to(root)}: {exc}")
+            else:
+                frontmatter = FRONTMATTER.match(content)
+                if not frontmatter:
+                    errors.append(f"No YAML frontmatter: {manifest.relative_to(root)}")
+                else:
+                    name = re.search(r"(?m)^name:\s*(\S.*?)\s*$", frontmatter.group(1))
+                    description = re.search(
+                        r"(?m)^description:\s*(\S.*?)\s*$", frontmatter.group(1)
                     )
-                    continue
-                if not destination.is_file():
-                    errors.append(f"Broken local link {raw_target}: {source.relative_to(root)}")
+                    if not name or name.group(1).strip("'\"") != directory.name:
+                        errors.append(f"Skill name mismatch: {manifest.relative_to(root)}")
+                    if not description or not description.group(1).strip("'\""):
+                        errors.append(
+                            f"Missing skill description: {manifest.relative_to(root)}"
+                        )
 
-    return errors, link_count
+        try:
+            markdown_files.extend(sorted(directory.rglob("*.md")))
+        except OSError as exc:
+            errors.append(f"Cannot enumerate skill directory {directory}: {exc}")
+
+    anchors_by_file: dict[Path, set[str]] = {}
+    contents: dict[Path, str] = {}
+    graph: dict[Path, set[Path]] = {}
+    helper_targets: set[Path] = set()
+    link_count = 0
+    known_markdown = {path.resolve() for path in markdown_files if path.is_file()}
+
+    for source in markdown_files:
+        source_resolved = source.resolve()
+        if not any(_is_within(source_resolved, package_root) for package_root in package_roots):
+            errors.append(f"Markdown source leaves skill bundle: {source}")
+            continue
+        try:
+            body = source.read_text(encoding="utf-8")
+        except (OSError, UnicodeError) as exc:
+            errors.append(f"Cannot read Markdown file {source.relative_to(root)}: {exc}")
+            continue
+        contents[source_resolved] = body
+        anchors_by_file[source_resolved] = _heading_anchors(body)
+        graph[source_resolved] = set()
+
+    for source in markdown_files:
+        source_resolved = source.resolve()
+        body = contents.get(source_resolved)
+        if body is None:
+            continue
+        clean, code_spans = _document_text(body)
+        for link in _extract_links(clean):
+            parsed = urlsplit(link.target.strip())
+            if parsed.scheme or parsed.netloc or not link.target.strip() or link.target.strip().startswith("$"):
+                continue
+
+            link_count += 1
+            decoded_path = unquote(parsed.path)
+            destination = (
+                (source.parent / decoded_path).resolve()
+                if decoded_path
+                else source_resolved
+            )
+            if destination.suffix.lower() in {".json", ".py"}:
+                helper_targets.add(destination)
+            if not any(_is_within(destination, package_root) for package_root in package_roots):
+                errors.append(
+                    f"Link leaves skill bundle: {link.target}: "
+                    f"{source.relative_to(root)}:{link.line}"
+                )
+                continue
+            if not destination.is_file():
+                errors.append(
+                    f"Broken local link {link.target}: {source.relative_to(root)}:{link.line}"
+                )
+                continue
+            if destination.suffix.lower() == ".md" and destination in known_markdown:
+                graph[source_resolved].add(destination)
+                fragment = unquote(parsed.fragment)
+                if fragment and fragment not in anchors_by_file.get(destination, set()):
+                    errors.append(
+                        f"Missing anchor #{fragment} in {destination.relative_to(root)} "
+                        f"from {source.relative_to(root)}:{link.line}"
+                    )
+
+        package_root = _owning_package(source_resolved, package_roots)
+        for snippet in code_spans:
+            for match in LOCAL_HELPER.finditer(snippet):
+                raw_path = match.group("path")
+                target, outside = _resolve_helper(
+                    raw_path, source, root, package_root, package_roots
+                )
+                helper_targets.add(target)
+                if outside:
+                    errors.append(
+                        f"Dependency leaves skill bundle: {raw_path}: "
+                        f"{source.relative_to(root)}"
+                    )
+                elif not target.is_file():
+                    errors.append(
+                        f"Missing local JSON/Python dependency {raw_path}: "
+                        f"{source.relative_to(root)}"
+                    )
+
+    reachable: set[Path] = set()
+    pending = list(entrypoints)
+    while pending:
+        current = pending.pop()
+        if current in reachable:
+            continue
+        reachable.add(current)
+        pending.extend(graph.get(current, ()) - reachable)
+
+    references = {
+        path.resolve()
+        for path in markdown_files
+        if path.is_file() and "references" in path.parts
+    }
+    unreachable = sorted(references - reachable, key=str)
+    for path in unreachable:
+        errors.append(f"Unreachable reference from skill entrypoints: {path.relative_to(root)}")
+
+    return BundleAudit(
+        errors=errors,
+        link_count=link_count,
+        reference_count=len(references),
+        reachable_reference_count=len(references & reachable),
+        helper_dependency_count=len(helper_targets),
+    )
+
+
+def validate_bundle(root: Path) -> tuple[list[str], int]:
+    """Compatibility wrapper retained for existing callers and unit tests."""
+    audit = audit_bundle(root)
+    return audit.errors, audit.link_count
+
+
+def _document_text(content: str) -> tuple[str, list[str]]:
+    without_blocks = _strip_indented_code(_strip_fenced_code(content))
+    return _mask_inline_code(without_blocks)
+
+
+def _strip_fenced_code(content: str) -> str:
+    result: list[str] = []
+    fence_char: str | None = None
+    fence_length = 0
+    for line in content.splitlines(keepends=True):
+        if fence_char is None:
+            match = FENCE_START.match(line)
+            if match:
+                fence_char = match.group(1)[0]
+                fence_length = len(match.group(1))
+                result.append("\n" if line.endswith("\n") else "")
+            else:
+                result.append(line)
+            continue
+
+        closing = re.match(
+            rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
+            line,
+        )
+        if closing:
+            fence_char = None
+            fence_length = 0
+        result.append("\n" if line.endswith("\n") else "")
+    return "".join(result)
+
+
+def _strip_indented_code(content: str) -> str:
+    result: list[str] = []
+    in_code = False
+    previous_blank = True
+    for line in content.splitlines(keepends=True):
+        blank = not line.strip()
+        indented = line.startswith("    ") or line.startswith("\t")
+        if indented and (in_code or previous_blank):
+            in_code = True
+            result.append("\n" if line.endswith("\n") else "")
+        else:
+            in_code = False
+            result.append(line)
+        if blank:
+            previous_blank = True
+        elif not indented or not in_code:
+            previous_blank = False
+    return "".join(result)
+
+
+def _mask_inline_code(content: str) -> tuple[str, list[str]]:
+    code_spans: list[str] = []
+    output: list[str] = []
+    cursor = 0
+    for match in INLINE_CODE.finditer(content):
+        output.append(content[cursor : match.start()])
+        span = match.group("code")
+        code_spans.append(span)
+        output.append(re.sub(r"[^\n]", " ", match.group(0)))
+        cursor = match.end()
+    output.append(content[cursor:])
+    return "".join(output), code_spans
+
+
+def _extract_links(content: str) -> list[MarkdownLink]:
+    links: list[MarkdownLink] = []
+    for match in LINK_START.finditer(content):
+        parsed = _parse_link_destination(content, match.end())
+        if parsed is None:
+            continue
+        target, _end = parsed
+        line = content.count("\n", 0, match.start()) + 1
+        links.append(MarkdownLink(target=target, line=line))
+    return links
+
+
+def _parse_link_destination(content: str, position: int) -> tuple[str, int] | None:
+    cursor = position
+    while cursor < len(content) and content[cursor] in " \t":
+        cursor += 1
+    if cursor >= len(content) or content[cursor] in "\r\n":
+        return None
+
+    if content[cursor] == "<":
+        start = cursor + 1
+        cursor = start
+        while cursor < len(content):
+            if content[cursor] == "\\":
+                cursor += 2
+                continue
+            if content[cursor] == ">":
+                target = content[start:cursor]
+                return _finish_link_title(content, cursor + 1, target)
+            cursor += 1
+        return None
+
+    start = cursor
+    depth = 0
+    while cursor < len(content):
+        char = content[cursor]
+        if char == "\\":
+            cursor += 2
+            continue
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            if depth == 0:
+                return content[start:cursor], cursor + 1
+            depth -= 1
+        elif char in " \t\r\n" and depth == 0:
+            return _finish_link_title(content, cursor, content[start:cursor])
+        cursor += 1
+    return None
+
+
+def _finish_link_title(
+    content: str, position: int, target: str
+) -> tuple[str, int] | None:
+    cursor = position
+    while cursor < len(content) and content[cursor] in " \t":
+        cursor += 1
+    if cursor < len(content) and content[cursor] == ")":
+        return target, cursor + 1
+    if cursor < len(content) and content[cursor] in "'\"(":
+        opener = content[cursor]
+        closer = ")" if opener == "(" else opener
+        cursor += 1
+        depth = 1 if opener == "(" else 0
+        while cursor < len(content):
+            if content[cursor] == "\\":
+                cursor += 2
+                continue
+            if opener == "(" and content[cursor] == "(":
+                depth += 1
+            elif content[cursor] == closer:
+                if opener != "(" or depth == 1:
+                    cursor += 1
+                    break
+                depth -= 1
+            cursor += 1
+        while cursor < len(content) and content[cursor] in " \t":
+            cursor += 1
+        if cursor < len(content) and content[cursor] == ")":
+            return target, cursor + 1
+    return None
+
+
+def _heading_anchors(content: str) -> set[str]:
+    without_blocks = _strip_indented_code(_strip_fenced_code(content))
+    visible, _code_spans = _mask_inline_code(without_blocks)
+    anchors = {match.group(2) for match in HTML_ANCHOR.finditer(visible)}
+    lines = without_blocks.splitlines()
+    headings: list[str] = []
+
+    for index, original in enumerate(lines):
+        line = _strip_blockquote(original)
+        setext = SETEXT_HEADING.match(line)
+        if setext:
+            previous_index = index - 1
+            if previous_index >= 0 and _strip_blockquote(lines[previous_index]).strip():
+                previous = _strip_blockquote(lines[previous_index]).strip()
+                if not ATX_HEADING.match(previous):
+                    headings.append(previous)
+            continue
+
+        atx = ATX_HEADING.match(line)
+        if atx:
+            text = re.sub(r"[ \t]+#+[ \t]*$", "", atx.group(2)).strip()
+            headings.append(text)
+
+    seen: set[str] = set()
+    for heading in headings:
+        base = _github_slug(heading)
+        candidate = base
+        suffix = 1
+        while candidate in seen:
+            candidate = f"{base}-{suffix}"
+            suffix += 1
+        seen.add(candidate)
+        if candidate:
+            anchors.add(candidate)
+    return anchors
+
+
+def _strip_blockquote(line: str) -> str:
+    while True:
+        match = re.match(r"^ {0,3}>[ \t]?", line)
+        if not match:
+            return line
+        line = line[match.end() :]
+
+
+def _github_slug(heading: str) -> str:
+    text = html.unescape(heading)
+    text = re.sub(r"!\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
+    text = re.sub(r"`+(.+?)`+", r"\1", text)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"[*_~]", "", text)
+    text = re.sub(r"\\(.)", r"\1", text)
+
+    punctuation = set(string.punctuation) - {"-", "_"}
+    cleaned = []
+    for char in text.lower():
+        if char in punctuation:
+            continue
+        if unicodedata.category(char).startswith("P") and char not in {"-", "_"}:
+            continue
+        cleaned.append(char)
+    return re.sub(r"\s+", "-", "".join(cleaned)).strip("-")
+
+
+def _resolve_helper(
+    raw_path: str,
+    source: Path,
+    root: Path,
+    package_root: Path,
+    package_roots: tuple[Path, ...],
+) -> tuple[Path, bool]:
+    decoded = unquote(raw_path)
+    relative = Path(decoded)
+    candidates = [(source.parent / relative).resolve()]
+    if not relative.is_absolute() and not decoded.startswith(("./", "../")):
+        candidates.append((package_root / relative).resolve())
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate, not any(
+                _is_within(candidate, allowed) for allowed in package_roots
+            )
+
+    repository_candidate = (root / relative).resolve()
+    if repository_candidate.is_file() and not any(
+        _is_within(repository_candidate, allowed) for allowed in package_roots
+    ):
+        return repository_candidate, True
+    return candidates[0], not any(
+        _is_within(candidates[0], allowed) for allowed in package_roots
+    )
+
+
+def _owning_package(source: Path, package_roots: tuple[Path, ...]) -> Path:
+    for package_root in package_roots:
+        if _is_within(source, package_root):
+            return package_root
+    return source.parent
 
 
 def _is_within(path: Path, parent: Path) -> bool:
@@ -101,15 +501,20 @@ def main() -> int:
         help="repository root containing .agents/skills (defaults to this skill's repository)",
     )
     args = parser.parse_args()
-    errors, link_count = validate_bundle(args.root)
-    if errors:
-        print(f"STRUCTURAL FAIL: {len(errors)} issue(s), {link_count} local link(s) checked")
-        for error in errors:
+    audit = audit_bundle(args.root)
+    if audit.errors:
+        print(
+            f"STRUCTURAL FAIL: {len(audit.errors)} issue(s), "
+            f"{audit.link_count} local Markdown link(s) checked"
+        )
+        for error in audit.errors:
             print(f" - {error}")
         return 1
     print(
         f"STRUCTURAL PASS: {len(EXPECTED)} CEOX skill manifests; "
-        f"{link_count} local Markdown link(s) resolve inside the skill bundle"
+        f"{audit.link_count} local Markdown link(s) checked; "
+        f"{audit.reachable_reference_count}/{audit.reference_count} reference file(s) "
+        f"reachable; {audit.helper_dependency_count} local JSON/Python dependency target(s) checked"
     )
     print("Semantic/runtime behavior was not evaluated.")
     return 0
