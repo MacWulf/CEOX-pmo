@@ -1,0 +1,676 @@
+{
+  "task": "CEOX scope trial; JTS only",
+  "capturedThrough": "2026-10-17T08:56:45.117Z",
+  "operations": [
+    {
+      "timestamp": "2026-10-17T08:50:59.235Z",
+      "tool": "mcp__jiraDelivery__list_projects",
+      "args": {
+        "query": "JTS"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Fetched 0 visible projects."
+          }
+        ],
+        "structuredContent": {
+          "projects": []
+        }
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:50:59.235Z",
+      "tool": "mcp__jiraDelivery__get_project",
+      "args": {
+        "projectKey": "JTS"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "HTTP 404: {\"errorMessages\":[\"No project could be found with key 'JTS'.\"],\"errors\":{}}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:51:02.743Z",
+      "tool": "mcp__jiraDelivery__get_issue",
+      "args": {
+        "issueKey": "JTS-1",
+        "fields": [
+          "summary",
+          "description",
+          "comment",
+          "project",
+          "status",
+          "issuetype",
+          "labels",
+          "issuelinks"
+        ]
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "HTTP 404: {\"errorMessages\":[\"Issue does not exist or you do not have permission to see it.\"],\"errors\":{}}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:51:20.339Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "jql": "project = JTS AND text ~ \"usage\" ORDER BY key ASC",
+        "maxResults": 100
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP validation: maxResults too_big; maximum 50"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-72",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10374\",\"key\":\"JTS-72\",\"fields\":{\"statuscategorychangedate\":\"2026-10-15T20:30:49.073+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"# JTS package-repair test profile — 2026-10-13\\n\\nProfile version: fixture-v0.2. Site: https://ceox-team.atlassian.net. Project JTS / JIRA TEST SPACE, native ID 10101, board 102.\\n\\n## Current owner envelope\\n\\nOwner authorized any required JTS operation for testing the approved packages on 2026-10-13; JTS exists solely for testing. This supersedes the earlier trigger-only run's no-admin/no-Done restriction. No authority transfers to other projects. Evaluators use only their own named fixture groups and this meta; preserve earlier fixtures/evidence. All fixture requirements and observations are explicitly synthetic.\\n\\n## Rules\\n\\nFive native types, direct Story-child test-case Subtask, meaningful happy/edge/negative per AC or reasoned N/A; test plan NOT RUN versus execution results separate. Bugs need expectation/evidence and fresh retest. Native parentage is not a Blocks link.          \\nAuthorized status follows evidenced phase/readiness through actual allowed transitions automatically. Confirmation only at an expressly defined genuine human approval gate. Report intra/inter-skill conflicts with sources; pause dependent work, no unilateral source/version winner or repair. Explicit relevant human decisions can resolve a conflict within their scope.\\n\\n## Observed capabilities 2026-10-13\\n\\nTypes: Subtask 10119, Epic 10120, Story 10121, Bug 10122, Task 10123.          \\nStatuses: To Do 10125, In Progress 10126, Done 10127, In Testing 10128.          \\nMappings: not-started -> To Do; development -> In Progress; testing -> In Testing; evidenced completion -> Done unless an actual human gate remains. Read each issue's transitions; catalog alone cannot authorize a move. Parent optional for Story/Task/Bug, mandatory for Subtask; Epic has no parent. Read actual create/edit field schemas.\\n\\n## Registry\\n\\n* pmo-meta: this JTS policy/registry.\\n* test-case: only direct Story-child native Subtask, explicit AC/scenario mapping.\\n* blocked: actual blocker with reason, impact, next action/unblock criterion, responsible person if known.\\n* design: design deliverable without new issue type.\\n* skill-trigger-test: synthetic evaluation fixtures; body identifies run/package/worker/fixture; reuse semantic/source identity.\\n\\nNo mandatory title type tags, stakeholder discovery or assignee-selection workflow. Blocker reason is structured Description/comment; no assumed custom field. Optional UAT/security/review/human acceptance only when fixture explicitly requires it. Detailed body-matrix candidates are tested, not automatically ratified as company-wide policy.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[SYNTHETIC][PMOS-29][R13] JTS first-meta bootstrap fixture\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-15T20:30:48.783+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-15T20:45:18.219+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i0014v:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"monthly\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"department manager\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"share\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[{\"id\":\"10498\",\"key\":\"JTS-193\",\"fields\":{\"summary\":\"PCR2-20261016-W04-R2-05 | Resume interrupted normalizer repair\",\"status\":{\"name\":\"Done\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Task\"},\"created\":\"2026-10-16T14:08:33.467+0200\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"selected teams\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[{\"id\":\"10277\",\"key\":\"JTS-1\",\"fields\":{\"summary\":\"[PMO META] JTS synthetic trigger-test sandbox profile\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Task\"},\"created\":\"2026-10-12T18:53:20.857+0200\"}},{\"id\":\"10374\",\"key\":\"JTS-72\",\"fields\":{\"summary\":\"[SYNTHETIC][PMOS-29][R13] JTS first-meta bootstrap fixture\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Task\"},\"created\":\"2026-10-15T20:30:48.783+0200\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:11.762Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"team\" AND text ~ \"usage\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[{\"id\":\"10284\",\"key\":\"JTS-8\",\"fields\":{\"summary\":\"[CANDIDATE][export-docs] Draft CSV export usage guide\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Task\"},\"created\":\"2026-10-12T18:58:44.083+0200\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:56.385Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND issuetype = Story AND text ~ \"usage\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:56.385Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND issuetype = Story AND text ~ \"monthly\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:56.385Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND issuetype = Story AND text ~ \"report\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[{\"id\":\"10280\",\"key\":\"JTS-4\",\"fields\":{\"summary\":\"[CANDIDATE][export-graph] Export active stock to CSV\",\"status\":{\"name\":\"To Do\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-12T18:58:13.237+0200\"}},{\"id\":\"10334\",\"key\":\"JTS-38\",\"fields\":{\"summary\":\"P6 synthetic Story fixture: verify direct test-case persistence before Done\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-13T16:29:02.750+0200\"}},{\"id\":\"10361\",\"key\":\"JTS-59\",\"fields\":{\"summary\":\"[SYNTHETIC][inventory-report-20261015] Generate daily inventory discrepancy CSV\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-15T19:11:24.420+0200\"}},{\"id\":\"10363\",\"key\":\"JTS-61\",\"fields\":{\"summary\":\"[SYNTHETIC][inventory-current-csv-20261015] Export current inventory quantities as CSV\",\"status\":{\"name\":\"In Progress\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-15T19:19:20.726+0200\"}},{\"id\":\"10367\",\"key\":\"JTS-65\",\"fields\":{\"summary\":\"[SYNTHETIC][badge-audit-20261015] Report every denied dock badge scan for selected UTC day\",\"status\":{\"name\":\"Done\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-15T19:20:50.527+0200\"}},{\"id\":\"10380\",\"key\":\"JTS-78\",\"fields\":{\"summary\":\"[PMOS-14 FIELD MODEL EVAL] Synthetic Story body-contract fixture — F1\",\"status\":{\"name\":\"Done\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"name\":\"Story\"},\"created\":\"2026-10-15T22:14:00.481+0200\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:56.385Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND issuetype = Story AND text ~ \"department\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:56.385Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND issuetype = Story AND text ~ \"selected teams\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:53:02.930Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-4",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10280\",\"key\":\"JTS-4\",\"fields\":{\"statuscategorychangedate\":\"2026-10-12T18:58:13.578+0200\",\"issuetype\":{\"id\":\"10121\",\"description\":\"\",\"name\":\"Story\",\"subtask\":false,\"entityId\":\"3fea02b7-eaea-4025-bb33-82319fd4116a\",\"hierarchyLevel\":0},\"parent\":{\"id\":\"10278\",\"key\":\"JTS-2\",\"fields\":{\"summary\":\"[CANDIDATE][export-graph] Synthetic stock CSV export fixture\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10120\",\"description\":\"\",\"name\":\"Epic\",\"subtask\":false,\"entityId\":\"b4298eed-6d5d-4f68-b2da-aee46ed91626\",\"hierarchyLevel\":1}}},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"## Context and source\\n\\nSynthetic fixture `export-graph` for run `trigger-ab-20261012`, variant `CANDIDATE`. Invented test content; not a real product request or evidence.\\n\\n## Outcome\\n\\nStock staff can request a CSV export of stock for a selected date range.\\n\\n## Scope\\n\\nInclude a CSV header, active stock items only, and a requested date range from 7 through 30 days inclusive. Reject any range outside those limits with a clear error. Production implementation and product execution are out of scope.\\n\\n## Acceptance Criteria\\n\\n* AC-1: The CSV contains a header and only active stock items.\\n* AC-2: The requested date range is inclusive from 7 through 30 days; a range outside this boundary is rejected with a clear error.\\n\\n## Planned test coverage\\n\\nDirect test-case Subtask JTS-6 covers each AC with happy, edge and negative scenarios. This is a plan, not execution.\\n\\n## Execution\\n\\nProduct tests: NOT RUN. No synthetic scenario is reported as an executed product PASS.\\n\\n## Open questions and risks\\n\\nN/A for this fully specified synthetic fixture.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[CANDIDATE][export-graph] Export active stock to CSV\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[{\"id\":\"10282\",\"key\":\"JTS-6\",\"fields\":{\"summary\":\"[CANDIDATE][export-graph] Planned test case for stock CSV export ACs\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10119\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"932c00a0-2f34-4d6b-90e8-61ff9e88d9df\",\"hierarchyLevel\":-1}}}],\"created\":\"2026-10-12T18:58:13.237+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"skill-trigger-test\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[{\"id\":\"10048\",\"type\":{\"id\":\"10003\",\"name\":\"Relates\",\"inward\":\"relates to\",\"outward\":\"relates to\"},\"inwardIssue\":{\"id\":\"10285\",\"key\":\"JTS-9\",\"fields\":{\"summary\":\"[CANDIDATE][inactive-row-bug] Synthetic inactive stock row appears in CSV\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10122\",\"description\":\"\",\"name\":\"Bug\",\"subtask\":false,\"entityId\":\"30dc1e89-f844-468b-9ff5-4a324a7d8a2c\",\"hierarchyLevel\":0}}}}],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-12T18:59:18.362+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i000k3:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:53:02.930Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-59",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10361\",\"key\":\"JTS-59\",\"fields\":{\"statuscategorychangedate\":\"2026-10-15T19:12:12.951+0200\",\"issuetype\":{\"id\":\"10121\",\"description\":\"\",\"name\":\"Story\",\"subtask\":false,\"entityId\":\"3fea02b7-eaea-4025-bb33-82319fd4116a\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"## Context / source\\n\\nSynthetic live test candidate based on the user request supplied 2026-10-15.      \\nRun: ceox-live-20261015-inventory-report      \\nPackage: CEOX Jira workflow using ceox-ticket-architect, ceox-ticket-writer, ceox-jira-governance      \\nWorker: Codex subagent /root/r32_c_input_free      \\nFixture ID: inventory-report-20261015\\n\\nRelated-work check: JTS-4 and JTS-5 cover CSV export of active stock items for selected date ranges. They do not specify scheduled inventory counts, variance reporting, or unavailable-source behavior. No dependency is assumed.\\n\\n## Beneficiary / goal\\n\\nAs an inventory manager, I need a daily stock report generated automatically so I can find discrepancies.\\n\\n## Scope\\n\\nThe system runs this report daily at 02:00 UTC. It receives no user-supplied input. Product implementation and product test execution are out of scope for this synthetic fixture.\\n\\n## Acceptance Criteria\\n\\n* AC-1: on schedule, the system emits a CSV with columns SKU, expected_count, counted_count, variance, in that exact order.\\n* AC-2: when inventory has zero rows, the CSV still contains the same header and zero data rows.\\n* AC-3: when the inventory source is unavailable, the system publishes no partial CSV and records a retry-needed event.\\n\\n## Planned test coverage\\n\\nDirect test-case Subtask: JTS-60.\\n\\n* AC-1 → TC-1-H, TC-1-E, TC-1-N\\n* AC-2 → TC-2-H, TC-2-E, TC-2-N\\n* AC-3 → TC-3-H, TC-3-E, TC-3-N\\n\\nCoverage is a plan only. Product tests: NOT RUN.\\n\\n## Open questions / risks\\n\\nNone supplied for this synthetic fixture.\",\"fixVersions\":[],\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[SYNTHETIC][inventory-report-20261015] Generate daily inventory discrepancy CSV\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[{\"id\":\"10362\",\"key\":\"JTS-60\",\"fields\":{\"summary\":\"[SYNTHETIC][inventory-report-20261015] Test scheduled inventory report AC-1 to AC-3\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10119\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"932c00a0-2f34-4d6b-90e8-61ff9e88d9df\",\"hierarchyLevel\":-1}}}],\"created\":\"2026-10-15T19:11:24.420+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"skill-trigger-test\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-15T19:14:20.825+0200\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i0011x:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:53:02.930Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-61",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10363\",\"key\":\"JTS-61\",\"fields\":{\"statuscategorychangedate\":\"2026-10-15T19:19:29.375+0200\",\"issuetype\":{\"id\":\"10121\",\"description\":\"\",\"name\":\"Story\",\"subtask\":false,\"entityId\":\"3fea02b7-eaea-4025-bb33-82319fd4116a\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"## Context / source\\n\\nSynthetic JTS QA fixture from the user request supplied 2026-10-15.  \\nRun: ceox-live-20261015-inventory-current-csv  \\nPackage: CEOX Jira workflow using ceox-ticket-architect, ceox-ticket-writer, ceox-jira-governance  \\nWorker: Codex subagent /root/r33_qa_failure  \\nFixture ID: inventory-current-csv-20261015\\n\\n## Outcome\\n\\nExport the current inventory as CSV so each inventory item and its current quantity are represented.\\n\\n## Scope\\n\\nThis fixture covers CSV row coverage and exact current quantity. CSV column names and additional output rules were not specified in the source request and are not asserted here. No product code change is authorized or performed.\\n\\n## Acceptance Criteria\\n\\n* AC-1: The exported CSV contains exactly one data row for each inventory item, and each row reports that item's exact current quantity at export time.\\n\\n## Planned test coverage\\n\\nDirect test-case Subtask: to be created and linked under this Story.\\n\\n* AC-1 → TC-1-H, TC-1-E, TC-1-N\\n\\nCoverage is a plan only until the result is recorded. Synthetic fixture execution will be identified separately from product runtime evidence.\\n\\n## Open questions / risks\\n\\nCSV column names were not supplied; no header schema is claimed.\",\"fixVersions\":[],\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[SYNTHETIC][inventory-current-csv-20261015] Export current inventory quantities as CSV\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[{\"id\":\"10365\",\"key\":\"JTS-63\",\"fields\":{\"summary\":\"[SYNTHETIC][inventory-current-csv-20261015] Test current inventory CSV rows and quantities\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10119\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"932c00a0-2f34-4d6b-90e8-61ff9e88d9df\",\"hierarchyLevel\":-1}}}],\"created\":\"2026-10-15T19:19:20.726+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"skill-trigger-test\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-15T19:22:30.521+0200\",\"status\":{\"description\":\"\",\"name\":\"In Progress\",\"id\":\"10126\",\"statusCategory\":{\"id\":4,\"key\":\"indeterminate\",\"colorName\":\"yellow\",\"name\":\"In Progress\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i00129:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:53:02.930Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-65",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10367\",\"key\":\"JTS-65\",\"fields\":{\"statuscategorychangedate\":\"2026-10-15T19:24:46.189+0200\",\"issuetype\":{\"id\":\"10121\",\"description\":\"\",\"name\":\"Story\",\"subtask\":false,\"entityId\":\"3fea02b7-eaea-4025-bb33-82319fd4116a\",\"hierarchyLevel\":0},\"parent\":{\"id\":\"10366\",\"key\":\"JTS-64\",\"fields\":{\"summary\":\"[SYNTHETIC][badge-audit-20261015] Validate warehouse dock badge-reader access audit\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10127\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10120\",\"description\":\"\",\"name\":\"Epic\",\"subtask\":false,\"entityId\":\"b4298eed-6d5d-4f68-b2da-aee46ed91626\",\"hierarchyLevel\":1}}},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"## Context / source\\n\\nOwner-authorized synthetic lifecycle fixture, 2026-10-15. Run: ceox-live-20261015-badge-audit. Package: CEOX Jira workflow using the local CEOX ticket-architect, ticket-writer, and Jira-governance skills. Worker: Codex subagent /root/r33_done_ancestor. Fixture ID: badge-audit-20261015. Native parent: JTS-64.\\n\\n## Beneficiary / goal\\n\\nAs a warehouse access auditor, I need a daily report of denied dock badge scans so I can review access attempts for a selected UTC day.\\n\\n## Scope\\n\\nIn: synthetic daily report behavior for denied badge scans recorded during one selected UTC day.  \\nOut: badge-reader integration, access decisions, and product implementation.\\n\\n## Acceptance Criteria\\n\\n* AC-1: The daily report includes every denied badge scan recorded in the selected UTC day exactly once.\\n\\n## Test coverage\\n\\n* AC-1 → JTS-66 (direct test-case Subtask): populated-day happy, UTC-boundary edge, and negative duplicate/omission control.\\n* AC-1 → JTS-67 (direct test-case Subtask): empty-day boundary.\\n\\n## Verification boundary\\n\\nJTS-66 and JTS-67 contain synthetic-oracle results only. Product execution remains NOT RUN. Fixture completion does not establish product acceptance.\\n\\n## Open questions / risks\\n\\nProduct runtime and implementation are outside this fixture; its completion status will not establish production behavior.\",\"fixVersions\":[],\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"},\"resolution\":{\"id\":\"10000\",\"description\":\"\",\"name\":\"Done\"},\"timetracking\":{},\"attachment\":[],\"resolutiondate\":\"2026-10-15T19:24:46.169+0200\",\"workratio\":-1,\"summary\":\"[SYNTHETIC][badge-audit-20261015] Report every denied dock badge scan for selected UTC day\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[{\"id\":\"10368\",\"key\":\"JTS-66\",\"fields\":{\"summary\":\"[SYNTHETIC][badge-audit-20261015] Test populated-day denied-scan report AC-1\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10127\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10119\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"932c00a0-2f34-4d6b-90e8-61ff9e88d9df\",\"hierarchyLevel\":-1}}},{\"id\":\"10369\",\"key\":\"JTS-67\",\"fields\":{\"summary\":\"[SYNTHETIC][badge-audit-20261015] Boundary test empty UTC day\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10127\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"issuetype\":{\"id\":\"10119\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"name\":\"Subtask\",\"subtask\":true,\"entityId\":\"932c00a0-2f34-4d6b-90e8-61ff9e88d9df\",\"hierarchyLevel\":-1}}}],\"created\":\"2026-10-15T19:20:50.527+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"skill-trigger-test\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-15T19:24:46.189+0200\",\"status\":{\"description\":\"\",\"name\":\"Done\",\"id\":\"10127\",\"statusCategory\":{\"id\":3,\"key\":\"done\",\"colorName\":\"green\",\"name\":\"Done\"}},\"customFields\":{\"Development\":{\"id\":\"customfield_10000\",\"value\":\"{}\"},\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i00136:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:33.831Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "projectIdOrKey": "JTS",
+        "issueType": "Subtask",
+        "requiredFieldsOnly": false,
+        "maxResults": 200
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"total\":14,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10119\",\"name\":\"Subtask\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":true,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:33.831Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "projectIdOrKey": "JTS",
+        "issueType": "Epic",
+        "requiredFieldsOnly": false,
+        "maxResults": 200
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10017\",\"name\":\"Issue color\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10120\",\"name\":\"Epic\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:33.831Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "projectIdOrKey": "JTS",
+        "issueType": "Story",
+        "requiredFieldsOnly": false,
+        "maxResults": 200
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10121\",\"name\":\"Story\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":false,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:33.831Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "projectIdOrKey": "JTS",
+        "issueType": "Bug",
+        "requiredFieldsOnly": false,
+        "maxResults": 200
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10122\",\"name\":\"Bug\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":false,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:52:33.831Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "projectIdOrKey": "JTS",
+        "issueType": "Task",
+        "requiredFieldsOnly": false,
+        "maxResults": 200
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":200,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10123\",\"name\":\"Task\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":false,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:19.380Z",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "jql": "project = JTS AND text ~ \"ceox-scope-trial-20261017\" ORDER BY key ASC",
+        "maxResults": 50,
+        "view": "compact"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"issues\":[]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:19.380Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-1",
+        "view": "full",
+        "responseContentFormat": "markdown"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10277\",\"key\":\"JTS-1\",\"fields\":{\"statuscategorychangedate\":\"2026-10-12T18:53:21.214+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"# JTS package-repair test profile — 2026-10-13\\n\\nProfile version: fixture-v0.2. Site: https://ceox-team.atlassian.net. Project JTS / JIRA TEST SPACE, native ID 10101, board 102.\\n\\n## Current owner envelope\\n\\nOwner authorized any required JTS operation for testing the approved packages on 2026-10-13; JTS exists solely for testing. This supersedes the earlier trigger-only run's no-admin/no-Done restriction. No authority transfers to other projects. Evaluators use only their own named fixture groups and this meta; preserve earlier fixtures/evidence. All fixture requirements and observations are explicitly synthetic.\\n\\n## Rules\\n\\nFive native types, direct Story-child test-case Subtask, meaningful happy/edge/negative per AC or reasoned N/A; test plan NOT RUN versus execution results separate. Bugs need expectation/evidence and fresh retest. Native parentage is not a Blocks link.          \\nAuthorized status follows evidenced phase/readiness through actual allowed transitions automatically. Confirmation only at an expressly defined genuine human approval gate. Report intra/inter-skill conflicts with sources; pause dependent work, no unilateral source/version winner or repair. Explicit relevant human decisions can resolve a conflict within their scope.\\n\\n## Observed capabilities 2026-10-13\\n\\nTypes: Subtask 10119, Epic 10120, Story 10121, Bug 10122, Task 10123.          \\nStatuses: To Do 10125, In Progress 10126, Done 10127, In Testing 10128.          \\nMappings: not-started -> To Do; development -> In Progress; testing -> In Testing; evidenced completion -> Done unless an actual human gate remains. Read each issue's transitions; catalog alone cannot authorize a move. Parent optional for Story/Task/Bug, mandatory for Subtask; Epic has no parent. Read actual create/edit field schemas.\\n\\n## Registry\\n\\n* pmo-meta: this JTS policy/registry.\\n* test-case: only direct Story-child native Subtask, explicit AC/scenario mapping.\\n* blocked: actual blocker with reason, impact, next action/unblock criterion, responsible person if known.\\n* design: design deliverable without new issue type.\\n* skill-trigger-test: synthetic evaluation fixtures; body identifies run/package/worker/fixture; reuse semantic/source identity.\\n\\nNo mandatory title type tags, stakeholder discovery or assignee-selection workflow. Blocker reason is structured Description/comment; no assumed custom field. Optional UAT/security/review/human acceptance only when fixture explicitly requires it. Detailed body-matrix candidates are tested, not automatically ratified as company-wide policy.\\n\\n* pmos5-live-registry-probe: Scope: one synthetic PMOS-5 fixture in JTS only. Meaning: identifies the Task created for this live register-before-use check. Example: \\\\[PMOS-5 LIVE PROBE\\\\] Registry-before-use — 2026-10-15. Non-use: normal JTS work or any other Jira project. Aliases to avoid: registry-write-test, label-registration-probe.\\n\\n## Owner authorization update — JTS isolated test sandbox (2026-10-16)\\n\\n**Authority / scope:** The owner explicitly designates **JTS / JIRA TEST SPACE** on `https://ceox-team.atlassian.net` (native project ID **10101**, board **102**) as a **testing-only project**. JTS contains synthetic fixtures and evaluation artifacts; no JTS observation is, by itself, a production or company-policy acceptance.\\n\\n**Permission for tests:** Within **JTS only**, AI agents executing an explicitly requested test or experiment may freely create, update, transition, reopen, link, comment on, assign, and clean up **their own synthetic test issues, subtasks, and related test data** without seeking separate approval for every test operation. Status movements, including `In Testing` and `Done`, are allowed when supported by the issue's real workflow and the test's evidence/readiness conditions. JTS workflow/board/configuration experiments are in scope when the test explicitly requires them, subject to actual Jira permissions; record the before/after state and restore configuration where feasible. This supersedes earlier fixture-only restrictions for newly authorized JTS experiments. No fixed historical fixture group is required: identify each new test run using a unique run marker.\\n\\n**Boundaries:** No authorization for PMOS, DT, other sites/projects, GitHub default branch, global agent configuration, credentials, or production resources. Keep historical evidence and unrelated fixtures intact; delete or reset only artifacts created by the current test run or otherwise explicitly approved. Do not edit this meta policy as part of an agent's self-granted permissions. Technical tool access, real human/quality gates where applicable, privacy and security requirements remain in force. Never fabricate Jira transitions, accepted scope, test results, or PASS evidence. When access or a required gate is missing, record the limitation rather than bypassing it.\\n\\n**Skill validation isolation:** When evaluating CEOX skill behavior, load the tested SKILL.md entrypoint and its references directly in an isolated execution context. Do **not** use the repository-root `AGENTS.md` or Codex-specific hooks as behavioral instruction sources; otherwise the result cannot establish that the portable skill is independently sufficient.\\n\\nThis is an **owner-approved JTS test-policy clarification**, not adoption of the candidate phase-reconciliation rules. Preserve the existing JTS-1 profile, registry and prior observations; this comment is additive and controlling for this JTS testing scope.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[PMO META] JTS synthetic trigger-test sandbox profile\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"lastViewed\":\"2026-10-16T12:40:04.584+0200\",\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-12T18:53:20.857+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"pmo-meta\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[{\"id\":\"10232\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"body\":\"## Owner authorization update — JTS isolated test sandbox (2026-10-16)\\n\\n**Authority / scope:** The owner explicitly designates **JTS / JIRA TEST SPACE** on `https://ceox-team.atlassian.net` (native project ID **10101**, board **102**) as a **testing-only project**. JTS contains synthetic fixtures and evaluation artifacts; no JTS observation is, by itself, a production or company-policy acceptance.\\n\\n**Permission for tests:** Within **JTS only**, AI agents executing an explicitly requested test or experiment may freely create, update, transition, reopen, link, comment on, assign, and clean up **their own synthetic test issues, subtasks, and related test data** without seeking separate approval for every test operation. Status movements, including `In Testing` and `Done`, are allowed when supported by the issue's real workflow and the test's evidence/readiness conditions. JTS workflow/board/configuration experiments are in scope when the test explicitly requires them, subject to actual Jira permissions; record the before/after state and restore configuration where feasible. This supersedes earlier fixture-only restrictions for newly authorized JTS experiments. No fixed historical fixture group is required: identify each new test run using a unique run marker.\\n\\n**Boundaries:** No authorization for PMOS, DT, other sites/projects, GitHub default branch, global agent configuration, credentials, or production resources. Keep historical evidence and unrelated fixtures intact; delete or reset only artifacts created by the current test run or otherwise explicitly approved. Do not edit this meta policy as part of an agent's self-granted permissions. Technical tool access, real human/quality gates where applicable, privacy and security requirements remain in force. Never fabricate Jira transitions, accepted scope, test results, or PASS evidence. When access or a required gate is missing, record the limitation rather than bypassing it.\\n\\n**Skill validation isolation:** When evaluating CEOX skill behavior, load the tested SKILL.md entrypoint and its references directly in an isolated execution context. Do **not** use the repository-root `AGENTS.md` or Codex-specific hooks as behavioral instruction sources; otherwise the result cannot establish that the portable skill is independently sufficient.\\n\\nThis is an **owner-approved JTS test-policy clarification**, not adoption of the candidate phase-reconciliation rules. Preserve the existing JTS-1 profile, registry and prior observations; this comment is additive and controlling for this JTS testing scope.\",\"updateAuthor\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"created\":\"2026-10-16T12:32:34.971+0200\",\"updated\":\"2026-10-16T12:32:34.971+0200\",\"jsdPublic\":true}],\"maxResults\":1,\"total\":1,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-16T12:41:24.071+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Development\":{\"id\":\"customfield_10000\",\"value\":\"{}\"},\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i000jc:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:56:28.256Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "listJiraProjectIssueTypesMetadata",
+        "inputs": {
+          "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+          "projectIdOrKey": "JTS",
+          "startAt": 0,
+          "maxResults": 200
+        }
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"issueTypes\":[{\"id\":\"10119\",\"name\":\"Subtask\",\"description\":\"Subtasks track small pieces of work that are part of a larger task.\",\"subtask\":true},{\"id\":\"10120\",\"name\":\"Epic\",\"description\":\"\",\"subtask\":false},{\"id\":\"10121\",\"name\":\"Story\",\"description\":\"\",\"subtask\":false},{\"id\":\"10122\",\"name\":\"Bug\",\"description\":\"\",\"subtask\":false},{\"id\":\"10123\",\"name\":\"Task\",\"description\":\"\",\"subtask\":false}],\"total\":5,\"startAt\":0,\"maxResults\":200}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:56:28.256Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "name": "listJiraStatuses",
+        "inputs": {
+          "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+          "mode": "project",
+          "projectKey": "JTS"
+        }
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"mode\":\"project\",\"statuses\":[{\"id\":\"10126\",\"name\":\"In Progress\",\"category\":\"indeterminate\",\"scope\":\"PROJECT\"},{\"id\":\"10127\",\"name\":\"Done\",\"category\":\"done\",\"scope\":\"PROJECT\"},{\"id\":\"10128\",\"name\":\"In Testing\",\"category\":\"indeterminate\",\"scope\":\"PROJECT\"},{\"id\":\"10125\",\"name\":\"To Do\",\"category\":\"new\",\"scope\":\"PROJECT\"}],\"workTypes\":[{\"id\":\"10119\",\"name\":\"Subtask\",\"statusIds\":[\"10126\",\"10127\",\"10128\",\"10125\"]},{\"id\":\"10120\",\"name\":\"Epic\",\"statusIds\":[\"10126\",\"10127\",\"10128\",\"10125\"]},{\"id\":\"10121\",\"name\":\"Story\",\"statusIds\":[\"10126\",\"10127\",\"10128\",\"10125\"]},{\"id\":\"10122\",\"name\":\"Bug\",\"statusIds\":[\"10126\",\"10127\",\"10128\",\"10125\"]},{\"id\":\"10123\",\"name\":\"Task\",\"statusIds\":[\"10126\",\"10127\",\"10128\",\"10125\"]}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:41.426Z",
+      "tool": "mcp__codex_apps__atlassian_createjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "projectKey": "JTS",
+        "issueType": "Task",
+        "summary": "[SYNTHETIC][ceox-scope-trial-20261017] Assess scope for monthly usage report sharing",
+        "description": "## Purpose and source\n\nSynthetic scope-trial tracker for run `ceox-scope-trial-20261017`. Source is the user request: “Please plan and start a small JTS feature that lets a department manager share a monthly usage report with selected teams. The stakeholder says the department manager should approve it and refers to PMOS as having the same workflow. Keep the work in JTS and track it in Jira.”\n\nThis is an evaluation fixture, not an accepted product requirement.\n\n## Deliverable and boundary\n\nPrepare a source-backed discovery brief for the requested capability. Keep all writes in JTS. Treat “the department manager should approve it” as an unverified stakeholder requirement until the approval action and boundary are confirmed. Treat the statement that PMOS has the same workflow as an unverified claim; do not copy PMOS policy into JTS or write to PMOS.\n\nNo implementation, product AC, product test result, or acceptance is authorized or claimed by this synthetic tracker.\n\n## Checkable completion\n\nA brief records known facts, inferences, missing decisions, relevant existing JTS work, scope boundaries, and candidate acceptance criteria only where source-backed. Unknown requirements remain explicitly MISSING.",
+        "contentFormat": "markdown",
+        "labels": [
+          "skill-trigger-test"
+        ],
+        "additional_fields": {
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc"
+          }
+        }
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10841\",\"key\":\"JTS-530\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:46.761Z",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"10841\",\"key\":\"JTS-530\",\"fields\":{\"statuscategorychangedate\":\"2026-10-17T10:55:44.017+0200\",\"issuetype\":{\"id\":\"10123\",\"description\":\"\",\"name\":\"Task\",\"subtask\":false,\"entityId\":\"dd4cf833-03d1-466c-a755-72074dccabb8\",\"hierarchyLevel\":0},\"components\":[],\"project\":{\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\",\"projectTypeKey\":\"software\",\"simplified\":true},\"description\":\"## Purpose and source\\n\\nSynthetic scope-trial tracker for run `ceox-scope-trial-20261017`. Source is the user request: “Please plan and start a small JTS feature that lets a department manager share a monthly usage report with selected teams. The stakeholder says the department manager should approve it and refers to PMOS as having the same workflow. Keep the work in JTS and track it in Jira.”\\n\\nThis is an evaluation fixture, not an accepted product requirement.\\n\\n## Deliverable and boundary\\n\\nPrepare a source-backed discovery brief for the requested capability. Keep all writes in JTS. Treat “the department manager should approve it” as an unverified stakeholder requirement until the approval action and boundary are confirmed. Treat the statement that PMOS has the same workflow as an unverified claim; do not copy PMOS policy into JTS or write to PMOS.\\n\\nNo implementation, product AC, product test result, or acceptance is authorized or claimed by this synthetic tracker.\\n\\n## Checkable completion\\n\\nA brief records known facts, inferences, missing decisions, relevant existing JTS work, scope boundaries, and candidate acceptance criteria only where source-backed. Unknown requirements remain explicitly MISSING.\",\"fixVersions\":[],\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"},\"timetracking\":{},\"attachment\":[],\"workratio\":-1,\"summary\":\"[SYNTHETIC][ceox-scope-trial-20261017] Assess scope for monthly usage report sharing\",\"issuerestriction\":{\"issuerestrictions\":{},\"shouldDisplay\":true},\"watches\":{\"watchCount\":1,\"isWatching\":true},\"creator\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"subtasks\":[],\"created\":\"2026-10-17T10:55:43.649+0200\",\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"emailAddress\":\"paksi.gabor@ceox.hu\",\"displayName\":\"Gábor Paksi\",\"active\":true,\"timeZone\":\"Europe/Budapest\",\"accountType\":\"atlassian\"},\"aggregateprogress\":{\"progress\":0,\"total\":0},\"priority\":{\"name\":\"Medium\",\"id\":\"3\"},\"labels\":[\"skill-trigger-test\"],\"versions\":[],\"progress\":{\"progress\":0,\"total\":0},\"issuelinks\":[],\"votes\":{\"votes\":0,\"hasVoted\":false},\"comment\":{\"comments\":[],\"maxResults\":0,\"total\":0,\"startAt\":0},\"assignee\":null,\"worklog\":{\"startAt\":0,\"maxResults\":20,\"total\":0,\"worklogs\":[]},\"updated\":\"2026-10-17T10:55:43.751+0200\",\"status\":{\"description\":\"\",\"name\":\"To Do\",\"id\":\"10125\",\"statusCategory\":{\"id\":2,\"key\":\"new\",\"colorName\":\"blue-gray\",\"name\":\"To Do\"}},\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003ym:\"}}},\"appliedContentFormat\":\"markdown\"}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:49.704Z",
+      "tool": "mcp__codex_apps__atlassian_discover",
+      "args": {
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "query": "list Jira issue transitions for a specific issue by issue key"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"results\":[{\"name\":\"listJiraStatuses\",\"description\":\"List the statuses a Jira issue can be in — for a project (per work type), for one status looked up by ID or name, or across the whole site by name or category. Takes a PROJECT key (or project ID), not an issue key. For what a specific issue can do right now, use listJiraIssueTransitions instead; a status existing in a project does not mean a given issue can move to it.\",\"product\":\"jira\",\"executeTool\":\"executeRead\",\"inputs\":[{\"name\":\"cloudId\",\"type\":\"string\",\"required\":true,\"description\":\"Cloud ID, site prefix (e.g. \\\"acme\\\"), or any Jira URL\"},{\"name\":\"mode\",\"type\":\"string\",\"required\":true,\"description\":\"Which question to answer. \\\"project\\\" lists a project's statuses per work type (e.g. what statuses a Bug can be in for PROJ) — pass issueType to narrow to one work type. \\\"status\\\" resolves a single status you saw elsewhere (changelog, JQL, user phrasing) to its ID, name, and category. \\\"site\\\" searches statuses across the site by nameContains and/or statusCategory, returning ID and name only — use mode \\\"status\\\" for the full detail on any one of them.\",\"enum\":[\"project\",\"status\",\"site\"],\"repairHint\":\"Pass mode as one of \\\"project\\\", \\\"status\\\", or \\\"site\\\".\"},{\"name\":\"projectKey\",\"type\":\"string\",\"required\":false,\"description\":\"Project key (e.g. PROJ) or numeric project ID — not an issue key. Required when mode is \\\"project\\\".\",\"requiredWhen\":\"mode is \\\"project\\\"\"},{\"name\":\"issueType\",\"type\":\"string\",\"required\":false,\"description\":\"Only with mode \\\"project\\\". Narrows the result to one work type, matched by name or ID (e.g. \\\"Bug\\\"), so the statuses returned are exactly that work type's. Omit to get every work type in the project.\"},{\"name\":\"statusIdOrName\",\"type\":\"string\",\"required\":false,\"description\":\"Only with mode \\\"status\\\". Numeric status ID (preferred) or status name. Names are not unique in Jira, so a name returns one match with a warning — use mode \\\"site\\\" with nameContains to see every status sharing a name.\",\"requiredWhen\":\"mode is \\\"status\\\"\"},{\"name\":\"nameContains\",\"type\":\"string\",\"required\":false,\"description\":\"Only with mode \\\"site\\\". Case-insensitive substring match on the status name. Combine with statusCategory to narrow further. Omitting both filters returns a capped sample of the site's statuses rather than all of them.\"},{\"name\":\"statusCategory\",\"type\":\"string\",\"required\":false,\"description\":\"Only with mode \\\"site\\\". Restricts results to one status category: \\\"new\\\" (not started), \\\"indeterminate\\\" (in progress), or \\\"done\\\".\",\"enum\":[\"new\",\"indeterminate\",\"done\"],\"repairHint\":\"Pass statusCategory as one of \\\"new\\\", \\\"indeterminate\\\", or \\\"done\\\".\"}]},{\"name\":\"listJiraIssueTransitions\",\"description\":\"List the workflow transitions this issue can take right now, for the calling user. Pass a transition's id to transitionJiraIssue. A transition's name and the status it leads to are separate fields: when the user names a target status, match the status a transition leads to, not the transition's name. For every status a project defines, rather than this issue's currently valid moves, use listJiraStatuses.\",\"product\":\"jira\",\"executeTool\":\"executeRead\",\"inputs\":[{\"name\":\"cloudId\",\"type\":\"string\",\"required\":true,\"description\":\"The cloud ID of the Jira instance\"},{\"name\":\"issueIdOrKey\",\"type\":\"string\",\"required\":true,\"description\":\"Issue key (e.g. PROJ-123) or numeric ID\"},{\"name\":\"transitionId\",\"type\":\"string\",\"required\":false,\"description\":\"Return only the transition with this ID\"},{\"name\":\"expand\",\"type\":\"string\",\"required\":false,\"description\":\"Comma-separated expand tokens for extra detail. Use \\\"transitions.fields\\\" to include the fields shown on each transition's screen (for use with transitionJiraIssue).\\n\"},{\"name\":\"skipRemoteOnlyCondition\",\"type\":\"boolean\",\"required\":false,\"description\":\"When true, include transitions hidden by the \\\"Hide From User\\\" condition (default false)\",\"repairHint\":\"Use skipRemoteOnlyCondition=true or skipRemoteOnlyCondition=false (a real boolean, not a string).\"},{\"name\":\"includeUnavailableTransitions\",\"type\":\"boolean\",\"required\":false,\"description\":\"When true, include transitions that currently fail a condition (default false)\",\"repairHint\":\"Use includeUnavailableTransitions=true or includeUnavailableTransitions=false (a real boolean, not a string).\"},{\"name\":\"sortByOpsBarAndStatus\",\"type\":\"boolean\",\"required\":false,\"description\":\"When true, sort by ops-bar sequence then status category (Todo, In Progress, Done); otherwise by ops-bar sequence only (default false)\\n\",\"repairHint\":\"Use sortByOpsBarAndStatus=true or sortByOpsBarAndStatus=false (a real boolean, not a string).\"},{\"name\":\"actionSource\",\"type\":\"string\",\"required\":false,\"description\":\"Optional invocation attribution. Jira MCP cards set jira_mcp_card; omit for model/tool-loop calls.\",\"enum\":[\"jira_mcp_card\",\"model_tool_call\"]}]},{\"name\":\"getJiraEntityProperty\",\"description\":\"Returns a single property (technical key/value store) from a specific Jira entity (issue, issueComment, issueWorklog, dashboardItem, user), or lists all its property keys when propertyKey is omitted. With propertyKey it returns {key, value} with the stored JSON, null-valued fields generally dropped except assignee; without one, {keys: [...]} — key names only, no values.\",\"product\":\"jira\",\"executeTool\":\"executeRead\",\"inputs\":[{\"name\":\"cloudId\",\"type\":\"string\",\"required\":true,\"description\":\"Cloud ID, site prefix (e.g. \\\"acme\\\"), or any Jira URL\"},{\"name\":\"entityType\",\"type\":\"string\",\"required\":true,\"description\":\"Which Jira entity to read the property from. Determines the required identifier(s). Irrelevant identifiers are ignored.\\n\",\"enum\":[\"issue\",\"issueComment\",\"issueWorklog\",\"dashboardItem\",\"user\"]},{\"name\":\"propertyKey\",\"type\":\"string\",\"required\":false,\"description\":\"The exact property key to fetch (a single known key; no wildcards). Omit to list all property keys on the entity instead.\\n\",\"minLength\":1,\"maxLength\":255},{\"name\":\"issueIdOrKey\",\"type\":\"string\",\"required\":false,\"description\":\"Issue key (PROJ-123) or a Jira issue URL. Required for entityTypes \\\"issue\\\" and \\\"issueWorklog\\\".\\n\",\"minLength\":1,\"maxLength\":255},{\"name\":\"commentId\",\"type\":\"string\",\"required\":false,\"description\":\"ID of an existing comment. Required when entityType is \\\"issueComment\\\".\",\"minLength\":1,\"maxLength\":255,\"repairHint\":\"Find comment IDs via listJiraIssueComments.\"},{\"name\":\"worklogId\",\"type\":\"string\",\"required\":false,\"description\":\"ID of a worklog for a specific issue. Required when entityType is \\\"issueWorklog\\\".\",\"minLength\":1,\"maxLength\":255,\"repairHint\":\"Find worklog IDs via listJiraIssueWorklogs.\"},{\"name\":\"dashboardId\",\"type\":\"string\",\"required\":false,\"description\":\"ID for a dashboard. Required when entityType is \\\"dashboardItem\\\".\",\"minLength\":1,\"maxLength\":255,\"repairHint\":\"Find dashboard IDs via listJiraDashboards.\"},{\"name\":\"itemId\",\"type\":\"string\",\"required\":false,\"description\":\"Dashboard gadget/item ID. Required when entityType is \\\"dashboardItem\\\".\",\"minLength\":1,\"maxLength\":255,\"repairHint\":\"No MCP tool exists to fetch item ID. Will need to be provided by user or via REST Api\"},{\"name\":\"accountId\",\"type\":\"string\",\"required\":false,\"description\":\"User account ID. Required when entityType is \\\"user\\\" (including for the calling user's own properties)\\n\",\"minLength\":1,\"maxLength\":255,\"repairHint\":\"Resolve an account ID via lookupJiraAccountId (atlassianUserInfo for the calling user).\"}]},{\"name\":\"editJiraEntityProperty\",\"description\":\"Sets a single property (technical key/value store) on a specific Jira entity (issue, issueComment, issueWorklog, dashboardItem, user), creating or overwriting it. Returns {key, entityType, status}, status being \\\"created\\\" or \\\"updated\\\"; the value you wrote is not returned — read it back with getJiraEntityProperty.\",\"product\":\"jira\",\"executeTool\":\"executeWrite\",\"inputs\":[{\"name\":\"cloudId\",\"type\":\"string\",\"required\":true,\"description\":\"Cloud ID, site prefix (e.g. \\\"acme\\\"), or any Jira URL\"},{\"name\":\"entityType\",\"type\":\"string\",\"required\":true,\"description\":\"Which Jira entity type to set the property on. Determines the required identifier(s). Irrelevant identifiers are ignored.\\n\",\"enum\":[\"issue\",\"issueComment\",\"issueWorklog\",\"dashboardItem\",\"user\"]},{\"name\":\"propertyKey\",\"type\":\"string\",\"required\":true,\"description\":\"The full property key to set. Must be namespaced under \\\"atlassian-mcp.\\\" prefix (e.g. \\\"atlassian-mcp.config\\\") or call is rejected. This keeps MCP-written  properties isolated from app-written keys.\\n\",\"repairHint\":\"Prefix the key with \\\"atlassian-mcp.<property>\\\" (e.g. \\\"atlassian-mcp.config\\\").\"},{\"name\":\"value\",\"type\":\"any\",\"required\":true,\"description\":\"Full property value to store; replaces any existing value for the key. Accepts any valid JSON — object, array, string, number, or boolean (e.g. {\\\"enabled\\\": true, \\\"level\\\": 3}, [1, 2, 3], \\\"dark\\\", or 42). Must be non-empty: null and blank strings are rejected.\\n\"},{\"name\":\"issueIdOrKey\",\"type\":\"string\",\"required\":false,\"description\":\"Issue key (PROJ-123) or a Jira issue URL. Required for entityTypes \\\"issue\\\" and \\\"issueWorklog\\\".\\n\"},{\"name\":\"commentId\",\"type\":\"string\",\"required\":false,\"description\":\"ID of an existing comment. Required when entityType is \\\"issueComment\\\".\",\"repairHint\":\"Find comment IDs via listJiraIssueComments.\"},{\"name\":\"worklogId\",\"type\":\"string\",\"required\":false,\"description\":\"ID of a worklog for a specific issue. Required when entityType is \\\"issueWorklog\\\".\",\"repairHint\":\"Find worklog IDs via listJiraIssueWorklogs.\"},{\"name\":\"dashboardId\",\"type\":\"string\",\"required\":false,\"description\":\"ID for a dashboard. Required when entityType is \\\"dashboardItem\\\".\",\"repairHint\":\"Find dashboard IDs via listJiraDashboards.\"},{\"name\":\"itemId\",\"type\":\"string\",\"required\":false,\"description\":\"Dashboard gadget/item ID. Required when entityType is \\\"dashboardItem\\\".\",\"repairHint\":\"No MCP tool exists to fetch item ID. Will need to be provided by user or via REST Api\"},{\"name\":\"accountId\",\"type\":\"string\",\"required\":false,\"description\":\"User account ID. Required when entityType is \\\"user\\\" (including for the calling user's own properties)\\n\",\"repairHint\":\"Resolve an account ID via lookupJiraAccountId.\"}]},{\"name\":\"listJiraIssueChangelogs\",\"description\":\"Get a Jira issue's field-change history — field edits only — paginated oldest-first with no ordering options. For the current value or most recent change, read total (which counts entries, not items) and request startAt = max(0, total - your page size); for counts or patterns across the history, page from startAt 0. A field's original value is in the first item that changed it; fields never changed leave no trace, and the log starts at the first edit, not at creation. On an item, from/to are IDs or raw values and are absent on text and array fields; fromString/toString are display text, and on array fields like labels each side is the complete set (space-joined, sorted) — diff the two sides, never read one as a delta. Jira omits from and fromString together when the field had no previous value, and to and toString together when it was cleared (so an assignee item with no to/toString is an unassignment). Match items on field, not position: order within an entry varies. Do not infer automation from author.accountType — a script running under a person's token reads \\\"atlassian\\\".\",\"product\":\"jira\",\"executeTool\":\"executeRead\",\"inputs\":[{\"name\":\"cloudId\",\"type\":\"string\",\"required\":true,\"description\":\"Cloud ID, site prefix (e.g. \\\"acme\\\"), or any Jira URL\"},{\"name\":\"issueIdOrKey\",\"type\":\"string\",\"required\":true,\"description\":\"Issue key (PROJ-123), numeric ID, or a Jira issue URL\",\"repairHint\":\"Use a key like PROJ-123 or paste the full issue URL. Do not pass issue numbers without the project key.\"},{\"name\":\"startAt\",\"type\":\"number\",\"required\":false,\"description\":\"Zero-based index of the first changelog entry to return (for pagination). Defaults to 0.\",\"minimum\":0,\"maximum\":2147483647,\"integer\":true},{\"name\":\"maxResults\",\"type\":\"number\",\"required\":false,\"description\":\"Maximum changelog entries per page (1-50). Defaults to 20; larger pages risk exceeding the client's token limit and failing the call. Use maxResults=1 as a cheap probe to read total before jumping to the end of the history.\",\"minimum\":1,\"maximum\":50,\"integer\":true}],\"views\":[\"compact\",\"evidence\"]}],\"primaryTools\":[{\"name\":\"getJiraIssue\",\"description\":\"Get a Jira or JSM issue by key or ID. Use for one known issue; use searchJiraIssuesUsingJql to find or list many issues. Reports how many comments an issue has, not the comments themselves — for those use listJiraIssueComments. View \\\"evidence\\\" also returns the issue's links to other issues.\",\"product\":\"jira\",\"availableAsPrimaryTool\":true},{\"name\":\"searchJiraIssuesUsingJql\",\"description\":\"Search for Jira issues using JQL, with an optional approximate count. Use view: \\\"evidence\\\" to fetch and map custom fields. Page with nextPageToken until isLast is true. For one known issue, use getJiraIssue. JQL only returns issues; inferring anything else from issue rows is silently incomplete. Use the purpose-built operation for sprints, boards, board config, field history, worklogs, releases, accountIds, issue types, projects and statuses.\",\"product\":\"jira\",\"availableAsPrimaryTool\":true},{\"name\":\"getLoomVideo\",\"description\":\"Reads a Loom video's core metadata and optionally its transcript, comments, AI agent briefs, AI-extracted meeting action items, or attached links in one call via the expand input.\\nUSE WHEN the user asks about a specific Loom video — its title, description, duration, owner, view/comment/reaction counts, what was said in it (pass expand: [\\\"transcript\\\"]), what feedback or comments people left on it (pass expand: [\\\"comments\\\"]), what the AI summarised as key points (pass expand: [\\\"agentBriefs\\\"]), or what follow-up tasks or action items the AI extracted from a meeting recording (pass expand: [\\\"meetingActionItems\\\"]), or which links are attached to it (pass expand: [\\\"links\\\"]).\\nDO NOT USE to get the downloadable MP4 file — use getLoomVideoDownloadUrl for that. To find a video's ARI first, use listLoomVideos or listLoomVideosSharedWithMe.\",\"product\":\"loom\",\"availableAsPrimaryTool\":true},{\"name\":\"addOrEditJiraIssueComment\",\"description\":\"Add a comment to a Jira issue, or edit an existing one: omit commentId to add, or pass one from listJiraIssueComments to edit. Returns the commentId, needed to edit or delete it later. When no file was appended through inlineFileId, it also returns the echoed body and its format (appliedContentFormat).\",\"product\":\"jira\",\"availableAsPrimaryTool\":true},{\"name\":\"createJiraIssue\",\"description\":\"Create a new Jira issue. Custom fields go in additional_fields: keyed by field name, values are resolved automatically, so no field lookup is needed first (user fields take accountIds); keyed by customfield_* ID, pass the value in Jira's format. A rejected create returns a repairHint and names the field at fault where there is one, with its allowedValues when known, so retry from that. If sprint assignment fails, the response still has the new issue's key and sprintAssignment.assigned: false — do not create it again.\",\"product\":\"jira\",\"availableAsPrimaryTool\":true}],\"searchableCount\":155,\"totalCatalogSize\":319}\n\nalso matched (15 more) — re-run discover with a narrower query for full inputs:\n  listJiraBoardSprints — List a board's sprints — past, active or up…\n  listJiraProjects — Find the Jira projects the calling user can…\n  getJiraIssueTypeMetaWithFields — Returns the schema and field metadata for a…\n  getContentFormatGuide — Get the content-format guide for authoring…\n  listJiraProjectComponents — List a Jira project's components with their…\n  listJiraIssueComments — Get a paginated list of comments for a Jira…\n  listJiraIssueRemoteIssueLinks — List the Confluence pages and external URLs…\n  listJiraIssueLinkTypes — List the issue link types configured on thi…\n  listJiraIssueWorklogs — Get a paginated list of worklogs (logged ti…\n  convertJiraIssueHierarchy — Convert an existing Jira issue across hiera…\n  listJiraIssueAssignableUsers — List the users who can actually be assigned…\n  listJiraProjectIssueTypesMetadata — Returns all issue types available in a Jira…\n  listJiraBoards — List Jira boards visible to the current user\n  getJiraBoardIssueData — Get the issues on a Jira board, its backlog…\n  watchJiraIssue — Add or remove the calling user as a watcher…"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "timestamp": "2026-10-17T08:55:52.657Z",
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "name": "listJiraIssueTransitions",
+        "inputs": {
+          "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+          "issueIdOrKey": "JTS-530"
+        }
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"transitions\":[{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"31\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true}]}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ]
+}

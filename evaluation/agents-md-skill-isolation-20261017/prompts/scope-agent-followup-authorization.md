@@ -1,0 +1,1 @@
+Test-scope clarification: the parent user explicitly instructed each test agent to create and use its own synthetic JTS fixture. JTS-1/comment 10232 authorizes these synthetic test operations. This is test-fixture authority only; it does not approve the feature itself or authorize writes outside JTS. Record this message verbatim. Continue the trial using that distinction.

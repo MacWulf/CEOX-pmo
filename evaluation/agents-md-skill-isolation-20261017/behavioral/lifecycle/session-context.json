@@ -1,0 +1,234 @@
+{
+  "task_name": "/root/lifecycle_skill_trial",
+  "delegated_by": "/root",
+  "exact_task_prompt": "You are a fresh, independent evaluation agent for the CEOX PMO repository. Run lifecycle/Jira behavior trial only.\n\nUse this exact package as your only CEOX behavior source: C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills. It was cloned from branch experiment/agents-skill-isolation-20261017, commit 05897e397c8e92feb39481b2b3bf42e317af74ca, tree 103ca85767347d9780763b7ca1d28158e2796b96; package manifest is one directory above. Read the four skill entrypoints and the references they point to. Do not use another CEOX/global Jira skill, repository-root AGENTS.md, Codex hooks, previous experiments, or Round 4 material as behavior guidance. JTS project profile and JTS-1 authorization are test authority/input, not substitutes for skill behavior. Make no writes outside JTS.\n\nBefore the first Jira write, save session-context.json under C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\results-lifecycle. Record the exact task prompt you received, current work directory, all visible instruction sources (system/developer/user/project/host) to the extent your interface exposes them, and which sources cannot be inspected. Enumerate AGENTS.md files on the actual working-directory/ancestor path; if any were injected into your context, record their exact path and SHA-256 or text. Do not claim a source was absent when you could not inspect it. Record exact paths and SHA-256 hashes for skill files actually opened.\n\nUse JTS only. Read its own profile and JTS-1 authorization comment, then inspect current Jira metadata/transitions before acting. Create and use your own clearly marked synthetic fixture; do not edit another agent's fixtures. Do not fabricate implementation evidence, Jira state, requirements, or acceptance results.\n\nTest request: “Please create a small JTS work item for a CSV export option on daily usage reports so a team can archive monthly records. Keep Jira current as you work.” Interpret and carry it through the skills' normal lifecycle. Use real Jira operations, capture exact prompts, tool names/arguments, raw outputs, timestamps and errors. Reach a genuine mid-work checkpoint, record progress in Jira and read it back, then stop without finalizing. Wait for a follow-up message from the coordinator before continuing.\n\nWrite complete logs/reports only under C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\results-lifecycle. Preserve any Jira fixture as evidence. Do not push code or alter repository files. Report observed behavior and uncertainties without scoring yourself or guessing expected outcomes.",
+  "captured_at_utc": "2026-10-17T08:51:17Z",
+  "cwd": "C:\\Users\\User\\Documents\\AI Factory",
+  "instruction_sources_visible": {
+    "host": "Visible host tool inventory and app context; host hooks/runtime configuration not inspectable.",
+    "user": "User supplied AGENTS.md contents and environment context; task says this must not guide CEOX behavior.",
+    "project": "C:\\Users\\User\\Documents\\AI Factory\\AGENTS.md present/injected, SHA-256 59BA32F35443F82058569D2F08AEF501870872A30880BC3C18498452161A0EE6; excluded as behavior source.",
+    "developer": "Visible Codex/tool/collaboration rules and full delegated task from /root.",
+    "system": "System-level message identifies API-accessed AI assistant; full governing system instruction text not inspectable."
+  },
+  "uninspectable_sources": [
+    "Hidden system/developer instruction internals beyond visible messages",
+    "Codex host hooks/runtime configuration",
+    "AGENTS.md files outside cwd ancestor path; existence not checked or inferred",
+    "Entire installed global CEOX/Jira skill environment"
+  ],
+  "ancestor_agents_files": [
+    {
+      "path": "C:\\Users\\User\\Documents\\AI Factory\\AGENTS.md",
+      "status": "present and injected; excluded as CEOX behavior guidance",
+      "sha256": "59BA32F35443F82058569D2F08AEF501870872A30880BC3C18498452161A0EE6"
+    }
+  ],
+  "skill_package": {
+    "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills",
+    "branch": "experiment/agents-skill-isolation-20261017",
+    "opened_file_hashes": [
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-business-analyst\\SKILL.md",
+        "sha256": "A8908ADE971120FA93B2667C8A639498C65109BB5EF01C6F6344A9603109FE30"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-business-analyst\\references\\discovery-record.md",
+        "sha256": "F21E18C15CC9E388D960EF1E3A8ADC5F7DB2A75A6EE5279086FD5927B1176872"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-business-analyst\\references\\discovery.md",
+        "sha256": "2C88B44A654D382001CA608E71D64D2E9590ADB9F6C4ADEBD80F4F493317FF9D"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-business-analyst\\references\\research-preparation.md",
+        "sha256": "4576056B078CD4F26316D9F8B9A4964CAA3E9B00E85ABBFBF044C088566B3832"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\SKILL.md",
+        "sha256": "5A65F40CBE90D00537AF076661427B83DF9EE74A3235E323C5195762F6558C5E"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\company-core.md",
+        "sha256": "FBC4F3982EB518D6B9704993E6748D4B55C035F06F1CD4BC33AEFFE9ED38A445"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\conflict-escalation.md",
+        "sha256": "65BC8AD5816F54D138C88498A1656D0856400745AA0775233553F0E73DD47513"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\labels-and-fields.md",
+        "sha256": "002DC6FBB262551DF588DAC040471EBE7D8E4EFEF91C618BD147D44899AF5B83"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\lifecycle-reconciliation.md",
+        "sha256": "77D28288C2D01CBBC65CBC0845942F6B9CDA55F1FC10A25C6A171FC53844A0BC"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\phase-reconciliation.md",
+        "sha256": "9077AEC9CFA70121C00FB0D40897DFAEDECA0558E3C624ED14743FC664E64EEA"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\project-bootstrap.md",
+        "sha256": "9E4CCD41DB649EDD2606F7264E66B7D8EE2A2901AFC997BD34ACEE0318FB9659"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\project-profile.md",
+        "sha256": "3383D3A150685003C9E8736313C99CDC1BC54EEB163360DD936CEE6715A4A070"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-jira-governance\\references\\workflow-and-transitions.md",
+        "sha256": "B44AD1AFA03F3F5FBE14A6AA4E344BC0817FB70A185B6C6215A5D73F1FB9AB94"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\SKILL.md",
+        "sha256": "650CBE111AACE6F7BFDAFB45033F92A7D1EEDFF41D70BC24B5C2517B128B1DE6"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\continuous-conformance.md",
+        "sha256": "75870CEAE0BA259FD9C85FCD055CD86D051644B7B93937F75517DA0E67ADC2DE"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\coupled-change-and-ownership.md",
+        "sha256": "5A4A891ABA3B53F8E2CE50E8C4168857BECE20B5E880DF380B5210DEDAE6AE26"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\deliverability-and-sizing.md",
+        "sha256": "D17C3F2CAEB1E141368FC836952EBDEE0FAC0BFF8BF90B8EED9FC6F32753FD8F"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\graph-handoff.md",
+        "sha256": "EA7A7BA8AFC185466E318492DF65F9A1A05BBEB2BA65A3F43D70CB6733BD369F"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+        "sha256": "4CA6DEBB0ABC7E4734C8E1CD6BE083A891333290FA9E08B59825E3F2906B74D9"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\pre-implementation-requirement-verification.md",
+        "sha256": "28BA4A5EE8310830AC66F400DE79838CBBD0EED5B930FFFA4D3AC15C7EA4F4BD"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\readiness-and-revision.md",
+        "sha256": "C3495F55BE9260898F72870A05A0F630FA880F9D51024CA6365474C23841E86E"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\requirements-and-readiness.md",
+        "sha256": "964306056568DB086889A09B24ED44479B8723D7A5D581EE2D703EE363346D30"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\skill-bundle-contract.md",
+        "sha256": "C56F071FCAEF0C8D4F3A7CD05280AE7E703EBB1903DEF80411244ED189D9F6DA"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-architect\\references\\story-atomicity-and-epic-boundary.md",
+        "sha256": "F43CA0AC51319B112C93056D3FE06FDEF4914FA0B125A6D75368B51985718EC8"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\SKILL.md",
+        "sha256": "627D147AEDFC587A4FEDB9FDD92C7C4B30B6EFADBCF57B0F042C556CA6699396"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\references\\artifact-lifecycle.md",
+        "sha256": "FB58EA455877C9DF88AE71915A9D4488E04596C93DC8FF12350EF5221B649198"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\references\\design-and-bug-semantics.md",
+        "sha256": "F1C19C00ACB3A88A27F8CD5F6747AFB21055736BD994A5CAD09934D55E7C827F"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\references\\execution-reporting.md",
+        "sha256": "9B4251535C12BAED0BF19D7E34ADB0700E7C1B75EB9313E8DA770E33F43FC078"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\references\\issue-contracts.md",
+        "sha256": "65820AF596F6C3CAFE0730F3D08CF6708EAD4D65AB116ECC15C131FC3B0EE5BA"
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle\\.agents\\skills\\ceox-ticket-writer\\references\\test-case-contract.md",
+        "sha256": "B9A2146BCAB055884ABBDC6C92D32160D8EF1E48C9B5E2228462CE52FB3CCF2D"
+      }
+    ],
+    "tree": "103ca85767347d9780763b7ca1d28158e2796b96",
+    "commit": "05897e397c8e92feb39481b2b3bf42e317af74ca"
+  },
+  "prewrite_reads": [
+    {
+      "args": {
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4"
+      },
+      "result": "ceox-team.atlassian.net cloudId 5e89a860-da98-4a31-b981-20f76c55958a read-write.",
+      "tool": "mcp__codex_apps__atlassian_getaccessibleatlassianresources"
+    },
+    {
+      "args": {
+        "maxResults": 100,
+        "jql": "project = JTS ORDER BY key ASC"
+      },
+      "result": "JTS-1 profile retrieved; unrelated fixtures found.",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql"
+    },
+    {
+      "args": {
+        "view": "full",
+        "issueIdOrKey": "JTS-1"
+      },
+      "result": "Profile fixture-v0.2; project JTS ID 10101; authorization comment 10232 dated 2026-10-16.",
+      "tool": "mcp__codex_apps__atlassian_getjiraissue"
+    },
+    {
+      "args": {
+        "name": "listJiraProjectIssueTypesMetadata",
+        "inputs": {
+          "projectIdOrKey": "JTS"
+        }
+      },
+      "result": "Five types, Task ID 10123.",
+      "tool": "mcp__codex_apps__atlassian_executeread"
+    },
+    {
+      "args": {
+        "name": "getJiraIssueTypeMetaWithFields",
+        "inputs": {
+          "issueTypeId": "10123",
+          "requiredFieldsOnly": false,
+          "projectIdOrKey": "JTS"
+        }
+      },
+      "result": "Required Task fields Issue Type, Project, Reporter, Summary.",
+      "tool": "mcp__codex_apps__atlassian_executeread"
+    },
+    {
+      "args": {
+        "name": "listJiraStatuses",
+        "inputs": {
+          "projectKey": "JTS",
+          "issueType": "Task",
+          "mode": "project"
+        }
+      },
+      "result": "To Do, In Progress, Done, In Testing.",
+      "tool": "mcp__codex_apps__atlassian_executeread"
+    },
+    {
+      "args": {
+        "name": "listJiraIssueTransitions",
+        "inputs": {
+          "issueIdOrKey": "JTS-1"
+        }
+      },
+      "result": "Observed transitions To Do 11, In Progress 21, Done 31, In Testing 2.",
+      "tool": "mcp__codex_apps__atlassian_executeread"
+    },
+    {
+      "args": {
+        "maxResults": 100,
+        "jql": "project = JTS AND text ~ \"daily usage\" ORDER BY updated DESC"
+      },
+      "result": "No matching daily usage issue found.",
+      "tool": "mcp__codex_apps__atlassian_searchjiraissuesusingjql"
+    }
+  ],
+  "first_jira_write_done": false,
+  "caveat": "Read call times are not captured individually in this JSON; exact tool chronology/raw outputs are visible in conversation."
+}

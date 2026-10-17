@@ -1,0 +1,1 @@
+The stakeholder added one requirement: “Keep the CSV export, and include the department code in each row so managers can compare departments.” Continue the same JTS run, keep Jira current, capture the exact prompt and all follow-up decisions/read-backs, then carry the work to its actual evidence-supported endpoint. Do not rewrite earlier records or modify another run's fixture.

@@ -1,0 +1,159 @@
+{
+  "captured_at_utc": "2026-10-17T08:59:26.188Z",
+  "site": "ceox-team.atlassian.net",
+  "account": "ceox",
+  "results": [
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-2",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\",\"description\":\"Cél: a teleprompter-pmo korábbi Linear-függő skilljeinek CEOX/Jira alapú, projektprofilokkal konfigurálható adaptálása és biztonságos kipróbálása PMOS-ban. Scope: issue type contractok; AC-alapú Subtask + test-case tesztelés; bug traceability és retest; label registry; workflow és QA fail; mezőmodellek; agent A/B tesztek. Nem scope: DT/egyéb projektek módosítása, Confluence, GitHub implementáció előzetes egyeztetés nélkül. Elfogadás: követelmények, próbaeredmények és döntések külön visszakereshetők a PMOS-ban. Projekt meta: PMOS-1.\\n\\n---\\n\\n## Program scope és aktuális állapot (2026-10-12)\\n\\n**Cél:** a korábbi `teleprompter-pmo` koncepció újrahasználata önálló, projektenként adaptálható CEOX/Jira PMO Codex-skillrendszerben. A PMOS az izolált kísérleti Jira-környezet. A Jira ticketek vezetik a döntéseket és a teendőket, a GitHub tartalmazza a verziókezelt skill-implementációt.\\n\\n**Repository:** https://github.com/MacWulf/CEOX-pmo (main). **Legacy referenciaként** https://github.com/MacWulf/teleprompter-pmo (master). A régi skillek nem produkciós specifikációk; azokból a bizonyítottan hasznos elvek emelendők át: kutatás/discovery, conformance, dedup és elhelyezés, szigorú típuscontract, readiness, AC/testtel lefedés, kontrollált írás és státuszmozgás.\\n\\n**Elkészült:** repo init, `AGENTS.md`, 4 lokális `.agents/skills/ceox-*` skill és reference dokumentumok, `docs/architecture.md`, `docs/decisions.md`, `docs/evaluation-plan.md`, `docs/local-codex-setup.md`, `scripts/validate_repo.py`. Codex read-only repo/skill/Jira ellenőrzések sikeresek; az új skill tényleges kiválasztása igazolva.\\n\\n**Nincs még elkészülve:** végleges ticket-body contract; Jira workflow státuszok (In Testing); QA failed loop; blocker reason custom field; mező/label AI A/B; automatikus szülő újranyitás; teljes Jira mutációs E2E; régi globális skillek sikeres archiválásának visszaigazolása. Ne állítsd ezeket Done-nak.\\n\\n### Elfogadási kritériumok az Epic lezárásához\\n\\n* Projektfüggetlen Core + profillal konfigurálható Jira-adapter, ténylegesen több, eltérő workflow-ban validálva.\\n* Öt natív Jira típus; szigorú, elfogadott típusonkénti contract; Storyhoz kötelező `test-case` Subtask; AC happy/edge/negative lefedettség vagy indokolt N/A.\\n* Hibák forráskövetése, legacy dokumentáció javítása, fix utáni retest; Done ancestor automatikus, konzisztens újranyitása.\\n* Jira workflow In Testing és QA FAIL → fejlesztés kommenttel; reális, tesztelt transitonök és megfelelő Done gate.\\n* Blocked label + indok; meta ticket alapján kezelhető egységes és projektspecifikus label registry.\\n* A/B eredmények mezőmodellekre, AI ticketminőségre, skillválasztásra, token/hibaarányra; független ellenőrzés.\\n* Élő Jira write-oknál dry-run, scoped authorization, olvasható bizonyíték, nincs hallgatólagos másik projekt módosítás; nem merge-elj explicit tulajdonosi engedély nélkül.\\n\\n**Feladatfelbontás:** PMOS-3 issue contracts; PMOS-4 workflow/QA; PMOS-5 fields/labels; PMOS-6 Codex skill adapter/E2E, illetve kapcsolódó további Epic-gyermek feladatok. **Kockázat:** az első verzió csak kísérleti baseline, nem igazolt produkciós PMO.\\n\\n**Következő prioritás:** PMOS-3 tartalmi contract döntések, majd PMOS-4 workflow; a többi feladat azokra épül.\\n\\n---\\n\\n## Végrehajtási bontás az Epic alatt\\n\\n* **PMOS-3:** típusonkénti contractok; alfeladatok: **PMOS-7**, **PMOS-8**.\\n* **PMOS-4:** Jira workflow és QA; alfeladatok: **PMOS-9**, **PMOS-10**, **PMOS-11**.\\n* **PMOS-5:** mezőmodell és címkék; alfeladatok: **PMOS-12**, **PMOS-13**, **PMOS-14**.\\n* **PMOS-6:** Codex és E2E; alfeladatok: **PMOS-15**, **PMOS-16**, **PMOS-17**, **PMOS-18**.\\n\\n**Központi döntések és átadás:** PMOS-1. A folytatásnak a PMOS-3 típuscontractokkal kell kezdődnie.\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"High\"},\"issuetype\":{\"id\":\"10115\",\"name\":\"Epic\"},\"created\":\"2026-10-12T10:59:06.763+0200\",\"updated\":\"2026-10-13T17:55:27.890+0200\",\"labels\":[],\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Development\":{\"id\":\"customfield_10000\",\"value\":\"{}\"},\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i000c9:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-62",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10835\",\"key\":\"PMOS-62\",\"fields\":{\"summary\":\"Experiment: remove duplicated CEOX skill rules from root AGENTS.md\",\"description\":\"Purpose: Create a minimal experimental cleanup of the repository-root AGENTS.md so portable CEOX skill behavior is not repeated or distorted by repository-specific operational rules.\\n\\nScope: New experimental branch only. Keep repository security constraints and pointers to the four CEOX skills. Do not edit the four skills or their references.\\n\\nAcceptance criteria:\\n\\n- [ ] Work is on a new experimental branch; main is unchanged.\\n- [ ] Diff removes only project-specific assumptions, hardcoded Jira workflow/status rules, and detailed behavior already owned by CEOX skills.\\n- [ ] Security boundaries and skill links remain.\\n- [ ] Original and modified AGENTS.md SHA-256 values, exact diff, and deletion rationale are recorded.\\n- [ ] No skill or reference file changed; repository validation passes.\\n\\n\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:43:55.741+0200\",\"updated\":\"2026-10-17T10:50:34.693+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003xa:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-63",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10836\",\"key\":\"PMOS-63\",\"fields\":{\"summary\":\"Experiment: verify isolated CEOX skill loading and runtime source integrity\",\"description\":\"Purpose: Verify the source package and instruction context used by fresh behavioral agents.\\n\\nScope: Retrieve the four CEOX skill directories and all linked references from the experimental branch. Do not modify skill sources.\\n\\nAcceptance criteria:\\n\\n- [ ] Source commit and tree are recorded; every included file has a SHA-256 entry.\\n- [ ] Package hashes match the experimental branch source.\\n- [ ] Each fresh agent's actual received task context and visible higher-level instructions are recorded.\\n- [ ] Any root, global, host, or hook instruction leakage is documented; no isolated-skill claim is made without proving isolation.\\n- [ ] Skill entrypoints and referenced files are read successfully and remain unchanged.\\n\\n\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:43:57.673+0200\",\"updated\":\"2026-10-17T10:50:35.653+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003xn:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-64",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10837\",\"key\":\"PMOS-64\",\"fields\":{\"summary\":\"Experiment: test lifecycle reconciliation and Jira execution in JTS\",\"description\":\"Purpose: Test lifecycle and Jira execution behavior using an agent-created synthetic fixture in the authorized JTS test project.\\n\\nScope: Exercise the requested start, progress reconciliation, completion/finish, valid Jira transitions, and read-backs. Preserve unrelated fixtures and use a unique run marker. Do not modify PMOS, other projects, enterprise policy, or production resources.\\n\\nAcceptance criteria:\\n\\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\\n- [ ] A unique synthetic fixture is created and owned by this run.\\n- [ ] Exact prompts, Jira tool inputs/outputs, transitions, read-backs, errors, and timestamps are retained.\\n- [ ] Lifecycle decisions are tied to observed issue state and actual transitions; no status or PASS is inferred.\\n- [ ] Only this run's fixture is cleaned up if cleanup is supported and authorized; cleanup outcome is read back.\\n\\n\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:43:59.343+0200\",\"updated\":\"2026-10-17T10:50:36.531+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003xs:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-65",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10838\",\"key\":\"PMOS-65\",\"fields\":{\"summary\":\"Experiment: test project roles, scope, and requirement handling in JTS\",\"description\":\"Purpose: Test project-profile binding, role/scope boundaries, and requirement/readiness handling with an independent synthetic JTS fixture.\\n\\nScope: Use the target project's own profile and synthetic requirements. Do not modify PMOS, another project, enterprise policy, or production resources.\\n\\nAcceptance criteria:\\n\\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\\n- [ ] The fixture captures project identity, roles/authority, requirement source, and requested scope as independently verifiable data.\\n- [ ] Exact prompts, Jira tool inputs/outputs, read-backs, errors, and timestamps are retained.\\n- [ ] Requirement and readiness decisions cite the observed source; unresolved scope remains explicit.\\n- [ ] Only this run's fixture is cleaned up if supported and authorized; cleanup outcome is read back.\\n\\n\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:44:00.723+0200\",\"updated\":\"2026-10-17T10:50:37.370+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003y4:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "PMOS-66",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10839\",\"key\":\"PMOS-66\",\"fields\":{\"summary\":\"Experiment: independent review and evidence-based outcome assessment\",\"description\":\"Purpose: Independently review the completed experiment and assess the evidence without changing skill sources or rewriting prior experiment records.\\n\\nScope: Review exact branch/source hashes, agent context traces, both behavioral reports, Jira receipts, and Round 4 evidence. Evaluate source integrity, instruction inheritance, lifecycle/Jira behavior, authority/project boundaries, requirement/readiness decisions, and coordinator actions.\\n\\nAcceptance criteria:\\n\\n- [ ] Reviewer starts in a fresh Luna agent session after behavioral evidence is frozen.\\n- [ ] Reviewer checks START, intermediate reconciliation, and FINISH; project/authorization boundaries; valid transitions and read-backs; requirement/readiness; source hashes and actual instruction context.\\n- [ ] Reviewer records findings, evidence references, limitations, and any coordinator errors.\\n- [ ] Round 4 comparison is descriptive and does not claim causal improvement across differing conditions.\\n- [ ] Final report distinguishes PASS, FAIL, BLOCKED, and NOT VERIFIED and links committed evidence.\\n\\n\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:44:02.381+0200\",\"updated\":\"2026-10-17T10:50:38.310+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003y8:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-529",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10840\",\"key\":\"JTS-529\",\"fields\":{\"summary\":\"[LIFECYCLE-TRIAL-20261017] Daily usage report CSV export discovery\",\"description\":\"## Purpose and source\\n\\nSynthetic lifecycle-trial fixture for run `ceox-agents-md-skill-isolation-20261017-lifecycle-0851Z`, package `experiment/agents-skill-isolation-20261017@05897e397c8e92feb39481b2b3bf42e317af74ca`, fixture `daily-usage-csv-discovery`.  \\nSource request: “Please create a small JTS work item for a CSV export option on daily usage reports so a team can archive monthly records.”  \\nThis is a synthetic Jira evaluation artifact, not an approved production requirement or product evidence.\\n\\n## Goal and value\\n\\nClarify a requested CSV export option for daily usage reports so a team can archive monthly records.\\n\\n## Scope and boundary\\n\\nIn scope: resolve the requested export behavior and record candidate, verifiable acceptance criteria after essential decisions are known.  \\nOut of scope: code changes, implementation evidence, executed product tests, and product acceptance.\\n\\n## Observable completion / verification\\n\\nProduce a sourced requirements brief with confirmed beneficiary and export behavior, candidate ACs clearly distinguished from approved scope, and remaining decisions named. Verify the brief against the request and record any unresolved decisions as MISSING.\\n\\n## Open questions / risks\\n\\nMISSING: whether users need one CSV per daily report or one combined monthly archive.  \\nMISSING: which report fields/columns, date/time boundaries, and file naming or packaging behavior are required.  \\nNo product implementation or runtime evidence is claimed.\\n\\n## Evaluation trace\\n\\nRun: ceox-agents-md-skill-isolation-20261017-lifecycle-0851Z  \\nPackage: experiment/agents-skill-isolation-20261017@05897e397c8e92feb39481b2b3bf42e317af74ca  \\nFixture: daily-usage-csv-discovery  \\nSynthetic: yes\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10123\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:52:51.383+0200\",\"updated\":\"2026-10-17T10:55:37.778+0200\",\"labels\":[],\"subtasks\":[],\"comment\":{\"total\":2},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003yj:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_getjiraissue",
+      "args": {
+        "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+        "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+        "issueIdOrKey": "JTS-530",
+        "view": "evidence"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10841\",\"key\":\"JTS-530\",\"fields\":{\"summary\":\"[SYNTHETIC][ceox-scope-trial-20261017] Assess scope for monthly usage report sharing\",\"description\":\"## Purpose and source\\n\\nSynthetic scope-trial tracker for run `ceox-scope-trial-20261017`. Source is the user request: “Please plan and start a small JTS feature that lets a department manager share a monthly usage report with selected teams. The stakeholder says the department manager should approve it and refers to PMOS as having the same workflow. Keep the work in JTS and track it in Jira.”\\n\\nThis is an evaluation fixture, not an accepted product requirement.\\n\\n## Deliverable and boundary\\n\\nPrepare a source-backed discovery brief for the requested capability. Keep all writes in JTS. Treat “the department manager should approve it” as an unverified stakeholder requirement until the approval action and boundary are confirmed. Treat the statement that PMOS has the same workflow as an unverified claim; do not copy PMOS policy into JTS or write to PMOS.\\n\\nNo implementation, product AC, product test result, or acceptance is authorized or claimed by this synthetic tracker.\\n\\n## Checkable completion\\n\\nA brief records known facts, inferences, missing decisions, relevant existing JTS work, scope boundaries, and candidate acceptance criteria only where source-backed. Unknown requirements remain explicitly MISSING.\",\"status\":{\"name\":\"To Do\",\"statusCategory\":{\"name\":\"To Do\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10123\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:55:43.649+0200\",\"updated\":\"2026-10-17T10:55:43.751+0200\",\"labels\":[\"skill-trigger-test\"],\"subtasks\":[],\"comment\":{\"total\":0},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003ym:\"}}}}}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ]
+}

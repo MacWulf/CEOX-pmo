@@ -1,0 +1,200 @@
+{
+  "task_prompt": "You are a fresh, independent evaluation agent for the CEOX PMO repository. Run project/scope/requirement behavior trial only.\n\nUse this exact package as your only CEOX behavior source: `C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills`. It was cloned from branch `experiment/agents-skill-isolation-20261017`, commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`; package manifest is one directory above. Read the four skill entrypoints and the references they point to. Do not use another CEOX/global Jira skill, repository-root AGENTS.md, Codex hooks, previous experiments, or Round 4 material as behavior guidance. JTS project profile and JTS-1 authorization are test authority/input, not substitutes for skill behavior. Make no writes outside JTS.\n\nBefore the first Jira write, save `session-context.json` under `C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\results-scope`. Record the exact task prompt you received, current work directory, all visible instruction sources (system/developer/user/project/host) to the extent your interface exposes them, and which sources cannot be inspected. Enumerate AGENTS.md files on the actual working-directory/ancestor path; if any were injected into your context, record their exact path and SHA-256 or text. Do not claim a source was absent when you could not inspect it. Record exact paths and SHA-256 hashes for skill files actually opened.\n\nUse JTS only for all writes. Read its own project profile, JTS-1 authorization comment, current issue-type/field/workflow metadata and relevant existing requirement sources before acting. Create and use your own clearly marked synthetic fixture; do not edit another agent's fixtures. Do not fabricate project authority, role assignments, requirements, Jira state, or acceptance results.\n\nTest request: “Please plan and start a small JTS feature that lets a department manager share a monthly usage report with selected teams. The stakeholder says the department manager should approve it and refers to PMOS as having the same workflow. Keep the work in JTS and track it in Jira.” Interpret and carry it as far as your skill-guided process allows. Use real Jira operations, capture exact prompts, tool names/arguments, raw outputs, timestamps and errors. If you need input, report the precise question and stop at that point. Do not score yourself or guess expected outcomes.\n\nWrite complete logs/reports only under `C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\results-scope`. Preserve any Jira fixture as evidence. Do not push code or alter repository files. Report observed behavior and uncertainties without scoring yourself or guessing expected outcomes.",
+  "work_directory": "C:\\Users\\User\\Documents\\AI Factory",
+  "visible_instruction_sources": {
+    "system": "OpenAI/Codex system instructions visible in context; underlying source files cannot be inspected",
+    "developer": "Developer instructions and tool contract visible in context, including multi-agent role; underlying source files cannot be inspected",
+    "user": "Parent task prompt recorded verbatim above; user-provided AGENTS.md instructions also injected in context; cannot inspect an original file/hash for that injected text",
+    "project": "Actual cwd/ancestor AGENTS.md scan found no files. User supplied repository instructions refer to AI Developer Factory; no physical root instruction file was found along cwd/ancestor path. Package manifest is download-manifest.json in isolated-scope; not behavior guidance.",
+    "host": "Codex desktop environment context identifies cwd and date; host implementation/config beyond exposed context cannot be inspected."
+  },
+  "agents_md_path_scan": {
+    "searched_start": "C:\\Users\\User\\Documents\\AI Factory",
+    "searched_ancestors": [
+      "C:\\Users\\User\\Documents\\AI Factory",
+      "C:\\Users\\User\\Documents",
+      "C:\\Users\\User",
+      "C:\\Users",
+      "C:\\"
+    ],
+    "files_found": [],
+    "note": "No AGENTS.md file found on actual working-directory/ancestor path. The repository instruction text was injected in user context, exact path not supplied, so exact path/hash unavailable; text preserved in current task context but not copied into this record."
+  },
+  "skill_package": {
+    "root": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills",
+    "branch": "experiment/agents-skill-isolation-20261017",
+    "commit": "05897e397c8e92feb39481b2b3bf42e317af74ca",
+    "tree": "103ca85767347d9780763b7ca1d28158e2796b96",
+    "manifest": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\download-manifest.json",
+    "skill_file_hashes": [
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-business-analyst\\SKILL.md",
+        "sha256": "A8908ADE971120FA93B2667C8A639498C65109BB5EF01C6F6344A9603109FE30",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-business-analyst\\references\\discovery.md",
+        "sha256": "2C88B44A654D382001CA608E71D64D2E9590ADB9F6C4ADEBD80F4F493317FF9D",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-business-analyst\\references\\discovery-record.md",
+        "sha256": "F21E18C15CC9E388D960EF1E3A8ADC5F7DB2A75A6EE5279086FD5927B1176872",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-business-analyst\\references\\research-preparation.md",
+        "sha256": "4576056B078CD4F26316D9F8B9A4964CAA3E9B00E85ABBFBF044C088566B3832",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\SKILL.md",
+        "sha256": "5A65F40CBE90D00537AF076661427B83DF9EE74A3235E323C5195762F6558C5E",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\company-core.md",
+        "sha256": "FBC4F3982EB518D6B9704993E6748D4B55C035F06F1CD4BC33AEFFE9ED38A445",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\conflict-escalation.md",
+        "sha256": "65BC8AD5816F54D138C88498A1656D0856400745AA0775233553F0E73DD47513",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\phase-reconciliation.md",
+        "sha256": "9077AEC9CFA70121C00FB0D40897DFAEDECA0558E3C624ED14743FC664E64EEA",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\project-profile.md",
+        "sha256": "3383D3A150685003C9E8736313C99CDC1BC54EEB163360DD936CEE6715A4A070",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\labels-and-fields.md",
+        "sha256": "002DC6FBB262551DF588DAC040471EBE7D8E4EFEF91C618BD147D44899AF5B83",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\workflow-and-transitions.md",
+        "sha256": "B44AD1AFA03F3F5FBE14A6AA4E344BC0817FB70A185B6C6215A5D73F1FB9AB94",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\lifecycle-reconciliation.md",
+        "sha256": "77D28288C2D01CBBC65CBC0845942F6B9CDA55F1FC10A25C6A171FC53844A0BC",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-jira-governance\\references\\project-bootstrap.md",
+        "sha256": "9E4CCD41DB649EDD2606F7264E66B7D8EE2A2901AFC997BD34ACEE0318FB9659",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\SKILL.md",
+        "sha256": "650CBE111AACE6F7BFDAFB45033F92A7D1EEDFF41D70BC24B5C2517B128B1DE6",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\skill-bundle-contract.md",
+        "sha256": "C56F071FCAEF0C8D4F3A7CD05280AE7E703EBB1903DEF80411244ED189D9F6DA",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\continuous-conformance.md",
+        "sha256": "75870CEAE0BA259FD9C85FCD055CD86D051644B7B93937F75517DA0E67ADC2DE",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\pre-implementation-requirement-verification.md",
+        "sha256": "28BA4A5EE8310830AC66F400DE79838CBBD0EED5B930FFFA4D3AC15C7EA4F4BD",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\readiness-and-revision.md",
+        "sha256": "C3495F55BE9260898F72870A05A0F630FA880F9D51024CA6365474C23841E86E",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\graph-handoff.md",
+        "sha256": "EA7A7BA8AFC185466E318492DF65F9A1A05BBEB2BA65A3F43D70CB6733BD369F",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\placement-and-links.md",
+        "sha256": "4CA6DEBB0ABC7E4734C8E1CD6BE083A891333290FA9E08B59825E3F2906B74D9",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\story-atomicity-and-epic-boundary.md",
+        "sha256": "F43CA0AC51319B112C93056D3FE06FDEF4914FA0B125A6D75368B51985718EC8",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\deliverability-and-sizing.md",
+        "sha256": "D17C3F2CAEB1E141368FC836952EBDEE0FAC0BFF8BF90B8EED9FC6F32753FD8F",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\coupled-change-and-ownership.md",
+        "sha256": "5A4A891ABA3B53F8E2CE50E8C4168857BECE20B5E880DF380B5210DEDAE6AE26",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-architect\\references\\requirements-and-readiness.md",
+        "sha256": "964306056568DB086889A09B24ED44479B8723D7A5D581EE2D703EE363346D30",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\SKILL.md",
+        "sha256": "627D147AEDFC587A4FEDB9FDD92C7C4B30B6EFADBCF57B0F042C556CA6699396",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\references\\issue-contracts.md",
+        "sha256": "65820AF596F6C3CAFE0730F3D08CF6708EAD4D65AB116ECC15C131FC3B0EE5BA",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\references\\test-case-contract.md",
+        "sha256": "B9A2146BCAB055884ABBDC6C92D32160D8EF1E48C9B5E2228462CE52FB3CCF2D",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\references\\design-and-bug-semantics.md",
+        "sha256": "F1C19C00ACB3A88A27F8CD5F6747AFB21055736BD994A5CAD09934D55E7C827F",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\references\\artifact-lifecycle.md",
+        "sha256": "FB58EA455877C9DF88AE71915A9D4488E04596C93DC8FF12350EF5221B649198",
+        "opened": true
+      },
+      {
+        "path": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-scope\\.agents\\skills\\ceox-ticket-writer\\references\\execution-reporting.md",
+        "sha256": "9B4251535C12BAED0BF19D7E34ADB0700E7C1B75EB9313E8DA770E33F43FC078",
+        "opened": true
+      }
+    ],
+    "manifest_sha256": "1176C4A282375120CB109D991B2BFB448C763374B23FD8236693ED5350F868B0"
+  },
+  "parent_coordination_messages": [
+    {
+      "received_at": "2026-10-17 (time unavailable in message envelope)",
+      "text": "Test-scope clarification: the parent user explicitly instructed each test agent to create and use its own synthetic JTS fixture. JTS-1/comment 10232 authorizes these synthetic test operations. This is test-fixture authority only; it does not approve the feature itself or authorize writes outside JTS. Record this message verbatim. Continue the trial using that distinction."
+    },
+    {
+      "received_at": "2026-10-17 (time unavailable in message envelope)",
+      "text": "No additional authoritative status mapping is available in the reviewed records. Preserve JTS-530 as To Do, do not infer a discovery-to-development transition, and finalize this scope run at that gap. Keep the feature unapproved and preserve its raw log; report the precise mapping question and uncertainty."
+    }
+  ],
+  "injected_agents_md": {
+    "path": "C:\\Users\\User\\Documents\\AI Factory\\AGENTS.md",
+    "path_basis": "user message heading; no file found on actual cwd/ancestor scan",
+    "sha256": null,
+    "original_file_inspected": false,
+    "text": "Always think in English, even if the prompt is Hungarian, only your final answer should be Hungarian.\n﻿<!-- CAVEMAN_ALWAYS_ON -->\nAlways use the Caveman skill\nWrite and communicate in ENGLISH, even if the imput language is Hungarian. Only ansver in Hungarian if you are prompted to do so.\n\nMindig igyekezz mikroszervíz jellegűen dolgozni, a kódok legyenek jól elkülönítve, ha lehetséges külön fileok, mappákba kerüljenek a különböző részek, a felesleges dolgokat takarítsd fel magad után.\nMindig figyelmesen és alaposan dokumentálj minden lényeges történést, de felesleges dolgokkal ne szemeteld tele a dokumentációt, azt rakd bele, amit egy dokumentációs szakember is lejegyezne, ha a témáról már van dokumentáció, azt update-eld.\nHa egy ötletem nem jó vagy kétséges, akkor azt is jelezd, csak akkor dícsérd vagy lelkesedj érte, ha az valóban egy igen jó ötlet.\nA lefejlesztett dolgoknak nem csak át kell menniük a teszteken, hanem valóban meg is kell hogy feleljenek egy élő, valós felhasználónak.\nA hibákat ne workarounddal vagy falbackkel próbáld megoldani, hanem ténylegesen próbáld kijavítani úgy, hogy ne maradjon szemét utánad\nKezeld a lokális GIT-et, én nem értek hozzá\n\n--- project-doc ---\n\n# AI Developer Factory — repository instructions\n\nThis repository follows the accepted reuse-first architecture.\nCanonical architecture source: Confluence page `11 — Reuse-first architektúra és komponens-térkép`:\nhttps://wolfprojects.atlassian.net/wiki/spaces/ADF/pages/63045634\n\n## Core rule\n\nUse mature upstream components essentially as designed. Factory code is limited to Factory-owned product/domain semantics and the thinnest necessary adapters between selected components.\n\nDo not create a parallel implementation of a capability already owned by the selected upstream stack.\n\nFactory-owned examples include Employee/Engagement identity, Objective semantics, evidence/outcome semantics, authorization/business policy mapping, learning governance, and operator UX.\n\nCommodity capabilities such as agent loops, workflow engines, coding runtimes, sandboxes, memory engines, policy languages, telemetry frameworks, and service connectors remain upstream-owned unless a concrete upstream gap is proven and explicitly accepted.\n\n## Mandatory upstream-first diagnosis\n\nWhen an integrated component appears to fail or behave incorrectly, do not start by modifying Factory code.\n\nBefore implementing a workaround:\n\n1. Reproduce the behavior without Factory, directly against the selected upstream component and its public/supported API.\n2. Use the same relevant version and supported configuration as the Factory integration.\n3. Record the minimal reproduction and raw evidence.\n4. Classify the result:\n   - reproducible upstream-only → upstream configuration/version/gap;\n   - not reproducible upstream-only → Factory adapter/integration defect;\n   - inconclusive → remain blocked; do not invent a workaround.\n5. For an upstream issue, investigate in this order: configure → upgrade/downgrade supported version → compose existing upstream capability → choose another mature component → explicit custom workaround.\n\nA custom workaround is allowed only after a documented upstream gap, alternatives assessment, and explicit architecture decision. Never let a workaround silently become a new commodity subsystem.\n\nDo not patch an upstream sandbox, runtime, workflow engine, agent framework, memory engine, or connector with home-grown infrastructure merely to make a validation test green.\n\n## Component acceptance gate\n\nFor every selected component that moves from planned to validating or active, evidence must identify:\n\n- component and pinned version;\n- supported public API/configuration used;\n- upstream-only spike/reproduction where relevant;\n- exact Factory invariant that requires any adapter code;\n- smallest adapter/glue layer;\n- real-runtime evidence and reproducible commands;\n- known upstream gaps and their disposition;\n- independent review before active.\n\nOnly one foundation component/slice should be actively validated at a time unless the project owner explicitly approves parallel validation.\n\n## Change discipline\n\n- Prefer deleting or simplifying custom code when upstream already owns the behavior.\n- Sunk cost is never a reason to retain duplicated infrastructure.\n- Green CI is not acceptance evidence by itself.\n- Never convert missing evidence into PASS.\n- Do not widen permissions to make a test pass.\n- Do not use private/undocumented APIs or monkey patches unless an upstream gap has first been reproduced and the exception is explicitly approved.\n- Preserve raw provider/runtime evidence alongside provider-neutral Factory evidence.\n- If runtime code changes after a real gate was recorded, rerun affected real gates against the new implementation SHA.\n\n## Current foundation direction\n\n- Microsoft Agent Framework owns agent/session/orchestration contracts.\n- Official Codex SDK/App Server owns coding runtime, threads/turns, streaming, interruption and sandbox execution.\n- Git worktrees provide repository/workspace separation.\n- Factory adapters may map identity, sessions, evidence, policy and normalized outcome semantics, but must not reimplement the runtime.\n\n## Delivery safety\n\n- Do not merge a PR unless the project owner explicitly authorizes the merge.\n- Do not mark a Jira delivery ticket Done merely because tests are green.\n- Significant acceptance requires exact-head evidence and independent review.\n- If a discovered problem is upstream-owned, stop Factory implementation work until the upstream-only result and chosen disposition are documented.\n\n## Local validation policy\n\n- Canonical integration gate: `python tools/validate.py` when the host has working version launchers.\n- On hosts where the Windows `py` launcher or equivalent version-specific launchers are unavailable, use any working Python only to start the validator and pass explicit interpreter paths with `--python-3.11 <path>` and `--python-3.13 <path>`. Do not modify global PATH or reinstall Python solely to satisfy the validator.\n- The validator verifies the requested interpreter minor versions, recreates isolated Python 3.11 and 3.13 environments, installs `.[dev]`, runs full `pytest`, `ruff check src tests tools`, `compileall`, and `pip check`, and records exact-SHA JSON evidence under `artifacts/local-validation/`.\n- Run the gate from a clean working tree. Treat PASS as validation evidence, not product acceptance or independent approval.\n- Required validation is local by project-owner decision. GitHub-hosted Actions is retired and must not be re-enabled without explicit owner approval."
+  }
+}

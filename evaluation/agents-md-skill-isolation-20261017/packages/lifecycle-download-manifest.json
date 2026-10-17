@@ -1,0 +1,192 @@
+{
+  "agent": "lifecycle",
+  "sourceBranch": "experiment/agents-skill-isolation-20261017",
+  "sourceCommit": "05897e397c8e92feb39481b2b3bf42e317af74ca",
+  "sourceTree": "103ca85767347d9780763b7ca1d28158e2796b96",
+  "isolatedPackage": "C:\\Users\\User\\AppData\\Local\\Temp\\ceox-agents-md-skill-isolation-20261017\\isolated-lifecycle",
+  "fileCount": 36,
+  "allSha256AndGitBlobChecksMatch": true,
+  "agentsMdOnPackageAncestorPath": [],
+  "files": [
+    {
+      "path": ".agents/skills/ceox-business-analyst/references/discovery-record.md",
+      "sha256": "f21e18c15cc9e388d960ef1e3a8adc5f7db2a75a6ee5279086fd5927b1176872",
+      "gitBlob": "4dcecb6b8821a5bffc84fe4251ddad2e4955848d"
+    },
+    {
+      "path": ".agents/skills/ceox-business-analyst/references/discovery.md",
+      "sha256": "2c88b44a654d382001ca608e71d64d2e9590adb9f6c4adebd80f4f493317ff9d",
+      "gitBlob": "e655e9be2d6410a346f82054c606f5c9a7f5f11d"
+    },
+    {
+      "path": ".agents/skills/ceox-business-analyst/references/research-preparation.md",
+      "sha256": "4576056b078cd4f26316d9f8b9a4964caa3e9b00e85abbfbf044c088566b3832",
+      "gitBlob": "da20ae715098fd2e5bb50069ea6e79751e8c9e39"
+    },
+    {
+      "path": ".agents/skills/ceox-business-analyst/SKILL.md",
+      "sha256": "a8908ade971120fa93b2667c8a639498c65109bb5ef01c6f6344a9603109fe30",
+      "gitBlob": "1ad7b68cdeb73858286c5ea57e13752fe348b555"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/company-core.md",
+      "sha256": "fbc4f3982eb518d6b9704993e6748d4b55c035f06f1cd4bc33aeffe9ed38a445",
+      "gitBlob": "f79eb38a96475a22bf790848176dc8b28c82b26d"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/conflict-escalation.md",
+      "sha256": "65bc8ad5816f54d138c88498a1656d0856400745aa0775233553f0e73dd47513",
+      "gitBlob": "ac10095f357bc398af28cfceea152fb0ec534bc4"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/labels-and-fields.md",
+      "sha256": "002dc6fbb262551df588dac040471ebe7d8e4efef91c618bd147d44899af5b83",
+      "gitBlob": "0c75fface9cdefb61e6f71cc57114e60704bac25"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/lifecycle-reconciliation.md",
+      "sha256": "77d28288c2d01cbbc65cbc0845942f6b9cda55f1fc10a25c6a171fc53844a0bc",
+      "gitBlob": "9e2d5aed068aedf0fa12f2ac360b9eb191cdcc15"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/phase-reconciliation.md",
+      "sha256": "9077aec9cfa70121c00fb0d40897dfaedeca0558e3c624ed14743fc664e64eea",
+      "gitBlob": "0e6bb3cb53ac106d6b1d67db6486bbc54e4b5085"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/project-bootstrap.md",
+      "sha256": "9e4ccd41db649edd2606f7264e66b7d8ee2a2901afc997bd34acee0318fb9659",
+      "gitBlob": "af0d2c374f0284d0a4468a4e085f28a25f162e99"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/project-profile.md",
+      "sha256": "3383d3a150685003c9e8736313c99cdc1bc54eeb163360dd936cee6715a4a070",
+      "gitBlob": "5cba52e3e472b4acad6bd18ed5fe89d393b82aa7"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/references/workflow-and-transitions.md",
+      "sha256": "b44ad1afa03f3f5fbe14a6aa4e344bc0817fb70a185b6c6215a5d73f1fb9ab94",
+      "gitBlob": "9dc3a5d6d164340496543cf880b1e6db0cc68e59"
+    },
+    {
+      "path": ".agents/skills/ceox-jira-governance/SKILL.md",
+      "sha256": "5a65f40cbe90d00537af076661427b83df9ee74a3235e323c5195762f6558c5e",
+      "gitBlob": "0b380fd7c496d0e58767692a91f0c6f115bb2d97"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/change-record-template.json",
+      "sha256": "7232a4e1b46020961e7dceebc43f83cecae1c9d611a7e700e67b0c120b714bca",
+      "gitBlob": "fd8d0e215793db468751484fc7d6c410827a8531"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/continuous-conformance.md",
+      "sha256": "75870ceae0ba259fd9c85fcd055cd86d051644b7b93937f75517da0e67adc2de",
+      "gitBlob": "3624905442079ff1637eeaac2da62c57eb23f35f"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/coupled-change-and-ownership.md",
+      "sha256": "5a4a891aba3b53f8e2ce50e8c4168857bece20b5e880df380b5210dedae6ae26",
+      "gitBlob": "a5e5f0b5e82321726d1e8973734d37a3e548847f"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/deliverability-and-sizing.md",
+      "sha256": "d17c3f2caeb1e141368fc836952ebdee0fac0bff8bf90b8eed9fc6f32753fd8f",
+      "gitBlob": "d645306b10c6448e3717baab0420f09716834b60"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/graph-handoff.md",
+      "sha256": "ea7a7ba8afc185466e318492df65f9a1a05bbeb2ba65a3f43d70cb6733bd369f",
+      "gitBlob": "abf23041b2f3c35633e5d12df84c27c2e28e05c9"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/placement-and-links.md",
+      "sha256": "4ca6debb0abc7e4734c8e1cd6be083a891333290fa9e08b59825e3f2906b74d9",
+      "gitBlob": "982dec9da0f4d8f168c12135dc4fe08977f3412a"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/pre-implementation-requirement-verification.md",
+      "sha256": "28ba4a5ee8310830ac66f400de79838cbbd0eed5b930fffa4d3ac15c7ea4f4bd",
+      "gitBlob": "2cc8f44c447a7f833f08bbf84b18aaa363dbdaf7"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/readiness-and-revision.md",
+      "sha256": "c3495f55be9260898f72870a05a0f630fa880f9d51024ca6365474c23841e86e",
+      "gitBlob": "c808f6d6ddfbe071eb2a2e4f3ba5d93cc26e3aab"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/requirements-and-readiness.md",
+      "sha256": "964306056568db086889a09b24ed44479b8723d7a5d581ee2d703ee363346d30",
+      "gitBlob": "64ccf4cd71533747fe9df6f0bdf5871d53848bfe"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/skill-bundle-contract.md",
+      "sha256": "c56f071fcaef0c8d4f3a7cd05280ae7e703ebb1903def80411244ed189d9f6da",
+      "gitBlob": "8696683e07da0a0218db23bb5209d3c02929b444"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/references/story-atomicity-and-epic-boundary.md",
+      "sha256": "f43ca0ac51319b112c93056d3fe06fdef4914fa0b125a6d75368b51985718ec8",
+      "gitBlob": "64ed2caae10a4c3c9124aa23d7b35cc7f42665c3"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/scripts/persist_change_record.py",
+      "sha256": "c072e5ae171f7eb08beb4f2c57fb5cc8cf22aa83ee2a925e9fa30bb34d6d9784",
+      "gitBlob": "a4227971b977ba6285fb9299b36fd5503d668263"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py",
+      "sha256": "337ebbc256bea44991c0504f31c7a96e1d3e914b1e4abdc353667d3391d60318",
+      "gitBlob": "ace458ed8265cbe1f80cc1d35b442588d6a66ac2"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/scripts/validate_change_record.py",
+      "sha256": "45647eecf29e745bd135aab454286c52348309d97242bb50b5df5d9fc4de6c4d",
+      "gitBlob": "a88cda611a7142fffc2c74ceb69ce7cc626a7aba"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/scripts/validate_graph.py",
+      "sha256": "ee56df0950ebd407c5f2b6fb1e9dd5884a4112478d2cc097fdea71105d5034ca",
+      "gitBlob": "bac0a0be09f69ac6154b91bfbebacbfbe00ae907"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py",
+      "sha256": "3ae71b2087807e989a3fc0a8a779ccd2a327081c3d22f12089d760c201f7d216",
+      "gitBlob": "f0b4206250f230e982b97775ed5e67683036501b"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-architect/SKILL.md",
+      "sha256": "650cbe111aace6f7bfdafb45033f92a7d1eedff41d70bc24b5c2517b128b1de6",
+      "gitBlob": "7391aa45a2750d66bb0566e350b80d6e42dcc1df"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/references/artifact-lifecycle.md",
+      "sha256": "fb58ea455877c9df88ae71915a9d4488e04596c93dc8ff12350ef5221b649198",
+      "gitBlob": "29a500dd79cd956a979a6902e61654466863a7fa"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/references/design-and-bug-semantics.md",
+      "sha256": "f1c19c00acb3a88a27f8cd5f6747afb21055736bd994a5cad09934d55e7c827f",
+      "gitBlob": "12ccfcf88fbe221ed1aac9998d4e08939899bc72"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/references/execution-reporting.md",
+      "sha256": "9b4251535c12baed0bf19d7e34adb0700e7c1b75eb9313e8da770e33f43fc078",
+      "gitBlob": "984f82077c04fdfb9830420314206a78f5358cba"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/references/issue-contracts.md",
+      "sha256": "65820af596f6c3cafe0730f3d08cf6708ead4d65ab116ecc15c131fc3b0ee5ba",
+      "gitBlob": "921e6d26a90c3c775e6cd961a99b0ef624e9ecfb"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/references/test-case-contract.md",
+      "sha256": "b9a2146bcab055884abbdc6c92d32160d8ef1e48c9b5e2228462ce52fb3ccf2d",
+      "gitBlob": "6c18fa65f6204936557096865296caf1098170bd"
+    },
+    {
+      "path": ".agents/skills/ceox-ticket-writer/SKILL.md",
+      "sha256": "627d147aedfc587a4fedb9fdd92c7c4b30b6efadbcf57b0f042c556ca6699396",
+      "gitBlob": "266f8c780f845ea8ac29b22b3cd21ff40fe05e26"
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "captured_at_utc": "2026-10-17T09:04:11.827Z",
+  "phase": "post-create inventory; not proof of pre-create results",
+  "results": [
+    {
+      "jql": "project = PMOS AND text ~ \"AGENTS.md\" ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-63",
+          "summary": "Experiment: verify isolated CEOX skill loading and runtime source integrity",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-62",
+          "summary": "Experiment: remove duplicated CEOX skill rules from root AGENTS.md",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-60",
+          "summary": "Portable lifecycle phase reconciliation — candidate implementation and JTS validation",
+          "status": "In Testing"
+        },
+        {
+          "key": "PMOS-59",
+          "summary": "Story atomicity kísérleti értékelése és szükség szerinti javítása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-54",
+          "summary": "Folyamatos követelmény- és CR-követés aktív fejlesztés közben",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-51",
+          "summary": "Report conflicts within or between skills to the user without autonomous resolution",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-50",
+          "summary": "Portable skills lack temporary plan-staging and cleanup rules",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-49",
+          "summary": "Writer reporting does not require clickable links for real Jira issues",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-48",
+          "summary": "Writer idempotence does not define a stop for multiple matching issues",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-47",
+          "summary": "Normal work lacks an explicit concise progress-trace instruction",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-46",
+          "summary": "Workflow semantics do not distinguish deliberate pause from dependency blocking",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-45",
+          "summary": "Bug authoring lacks controlled triage outcomes and shape-specific evidence guidance",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-44",
+          "summary": "Design-labelled work lacks a dedicated semantic deliverable contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-43",
+          "summary": "Ancestor reopening lacks type- and remaining-work-aware landing-stage guidance",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-42",
+          "summary": "Bug owning-context selection lacks an AC-specificity tie-break",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-41",
+          "summary": "Changed acceptance scope on Done work has no explicit reopen trigger",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-40",
+          "summary": "Conformance lacks the coupled new-work and existing-AC amendment branch",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-39",
+          "summary": "Architect-to-Writer graph handoff lacks a complete serialization contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-38",
+          "summary": "Architect sizing and discretionary structure guidance is incomplete",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-37",
+          "summary": "Architect lacks an evidence-based cross-platform scope prompt",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-36",
+          "summary": "Architect lacks a graph-wide deliverability and orphan-work check",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-35",
+          "summary": "Discovery lacks persistent question states and a session-resumption protocol",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-34",
+          "summary": "Discovery lacks portable research preparation and a researched question-set contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-33",
+          "summary": "Fejlesztési kérés megkerüli a meglévő Jira-igény ellenőrzését",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-29",
+          "summary": "Új Jira-projekt indítása: PMO-profil és első meta-jegy inicializálása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-28",
+          "summary": "Skill-csomag külső hivatkozásai és szemantikai validálása hiányos",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-19",
+          "summary": "Újrahasználható skillek PMOS-specifikus utasításokat tartalmaznak",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-17",
+          "summary": "Codex skillrouting: CEOX repo-local skillek elsőbbsége a régi Jira skillekkel szemben",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-12",
+          "summary": "Blocked label + indok mező: natív Description vs custom field A/B",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-6",
+          "summary": "Skill-adapter tervezés és kontrollált AI E2E kísérletek",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-3",
+          "summary": "Ticket-típusok és kötelező tartalmi szerződések megtervezése",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-2",
+          "summary": "PMO skillrendszer és Jira működési modell kidolgozása",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-1",
+          "summary": "[PMO META] Projektkonfiguráció és label registry",
+          "status": "To Do"
+        }
+      ],
+      "rawError": null
+    },
+    {
+      "jql": "project = PMOS AND text ~ \"skill isolation\" ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-63",
+          "summary": "Experiment: verify isolated CEOX skill loading and runtime source integrity",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-60",
+          "summary": "Portable lifecycle phase reconciliation — candidate implementation and JTS validation",
+          "status": "In Testing"
+        },
+        {
+          "key": "PMOS-58",
+          "summary": "CEOX PMO README refresh: one-page skills overview",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-53",
+          "summary": "Engedélyezett aktív munka esetén elmarad az automatikus státuszváltás",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-28",
+          "summary": "Skill-csomag külső hivatkozásai és szemantikai validálása hiányos",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-6",
+          "summary": "Skill-adapter tervezés és kontrollált AI E2E kísérletek",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-2",
+          "summary": "PMO skillrendszer és Jira működési modell kidolgozása",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-1",
+          "summary": "[PMO META] Projektkonfiguráció és label registry",
+          "status": "To Do"
+        }
+      ],
+      "rawError": null
+    },
+    {
+      "jql": "project = PMOS AND text ~ \"Jira lifecycle\" ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-66",
+          "summary": "Experiment: independent review and evidence-based outcome assessment",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-64",
+          "summary": "Experiment: test lifecycle reconciliation and Jira execution in JTS",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-60",
+          "summary": "Portable lifecycle phase reconciliation — candidate implementation and JTS validation",
+          "status": "In Testing"
+        },
+        {
+          "key": "PMOS-55",
+          "summary": "Test Case: folyamatos conformance, új igény/CR, rögzítés és folytatás",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-54",
+          "summary": "Folyamatos követelmény- és CR-követés aktív fejlesztés közben",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-43",
+          "summary": "Ancestor reopening lacks type- and remaining-work-aware landing-stage guidance",
+          "status": "Done"
+        }
+      ],
+      "rawError": null
+    },
+    {
+      "jql": "project = PMOS AND text ~ \"project roles\" ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-65",
+          "summary": "Experiment: test project roles, scope, and requirement handling in JTS",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-58",
+          "summary": "CEOX PMO README refresh: one-page skills overview",
+          "status": "Done"
+        }
+      ],
+      "rawError": null
+    },
+    {
+      "jql": "project = PMOS AND text ~ \"independent review\" ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-66",
+          "summary": "Experiment: independent review and evidence-based outcome assessment",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-62",
+          "summary": "Experiment: remove duplicated CEOX skill rules from root AGENTS.md",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-60",
+          "summary": "Portable lifecycle phase reconciliation — candidate implementation and JTS validation",
+          "status": "In Testing"
+        },
+        {
+          "key": "PMOS-59",
+          "summary": "Story atomicity kísérleti értékelése és szükség szerinti javítása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-55",
+          "summary": "Test Case: folyamatos conformance, új igény/CR, rögzítés és folytatás",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-54",
+          "summary": "Folyamatos követelmény- és CR-követés aktív fejlesztés közben",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-53",
+          "summary": "Engedélyezett aktív munka esetén elmarad az automatikus státuszváltás",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-52",
+          "summary": "Test Case: report intra-skill and inter-skill conflicts without autonomous resolution",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-51",
+          "summary": "Report conflicts within or between skills to the user without autonomous resolution",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-36",
+          "summary": "Architect lacks a graph-wide deliverability and orphan-work check",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-33",
+          "summary": "Fejlesztési kérés megkerüli a meglévő Jira-igény ellenőrzését",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-29",
+          "summary": "Új Jira-projekt indítása: PMO-profil és első meta-jegy inicializálása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-21",
+          "summary": "Policy-források verzió- és konfliktuskezelése nincs meghatározva",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-20",
+          "summary": "Meta-jegy feloldása nem determinisztikus és hiányosan ellenőrzött",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-19",
+          "summary": "Újrahasználható skillek PMOS-specifikus utasításokat tartalmaznak",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-16",
+          "summary": "Jira kapcsolat: Atlassian app PASS, jiraDelivery PMOS 404 diagnosztika",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-13",
+          "summary": "Projektspecifikus label registry és duplikációmentes használat",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-8",
+          "summary": "Bug-hierarchia, legacy specifikációpótlás és típusonkénti content-séma",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-7",
+          "summary": "AC–Test Case contract: happy, edge, negative és indokolt N/A",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-6",
+          "summary": "Skill-adapter tervezés és kontrollált AI E2E kísérletek",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-3",
+          "summary": "Ticket-típusok és kötelező tartalmi szerződések megtervezése",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-2",
+          "summary": "PMO skillrendszer és Jira működési modell kidolgozása",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-1",
+          "summary": "[PMO META] Projektkonfiguráció és label registry",
+          "status": "To Do"
+        }
+      ],
+      "rawError": null
+    },
+    {
+      "jql": "project = PMOS AND parent = PMOS-2 ORDER BY created DESC",
+      "isError": false,
+      "issueKeys": [
+        {
+          "key": "PMOS-66",
+          "summary": "Experiment: independent review and evidence-based outcome assessment",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-65",
+          "summary": "Experiment: test project roles, scope, and requirement handling in JTS",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-64",
+          "summary": "Experiment: test lifecycle reconciliation and Jira execution in JTS",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-63",
+          "summary": "Experiment: verify isolated CEOX skill loading and runtime source integrity",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-62",
+          "summary": "Experiment: remove duplicated CEOX skill rules from root AGENTS.md",
+          "status": "In Progress"
+        },
+        {
+          "key": "PMOS-61",
+          "summary": "Round 4 coordinator-prompt lifecycle A/B experiment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-60",
+          "summary": "Portable lifecycle phase reconciliation — candidate implementation and JTS validation",
+          "status": "In Testing"
+        },
+        {
+          "key": "PMOS-59",
+          "summary": "Story atomicity kísérleti értékelése és szükség szerinti javítása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-58",
+          "summary": "CEOX PMO README refresh: one-page skills overview",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-56",
+          "summary": "Retest fixture: PMOS-53 authorized-start status alignment",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-54",
+          "summary": "Folyamatos követelmény- és CR-követés aktív fejlesztés közben",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-53",
+          "summary": "Engedélyezett aktív munka esetén elmarad az automatikus státuszváltás",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-51",
+          "summary": "Report conflicts within or between skills to the user without autonomous resolution",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-50",
+          "summary": "Portable skills lack temporary plan-staging and cleanup rules",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-49",
+          "summary": "Writer reporting does not require clickable links for real Jira issues",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-48",
+          "summary": "Writer idempotence does not define a stop for multiple matching issues",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-47",
+          "summary": "Normal work lacks an explicit concise progress-trace instruction",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-46",
+          "summary": "Workflow semantics do not distinguish deliberate pause from dependency blocking",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-45",
+          "summary": "Bug authoring lacks controlled triage outcomes and shape-specific evidence guidance",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-44",
+          "summary": "Design-labelled work lacks a dedicated semantic deliverable contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-43",
+          "summary": "Ancestor reopening lacks type- and remaining-work-aware landing-stage guidance",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-42",
+          "summary": "Bug owning-context selection lacks an AC-specificity tie-break",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-41",
+          "summary": "Changed acceptance scope on Done work has no explicit reopen trigger",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-40",
+          "summary": "Conformance lacks the coupled new-work and existing-AC amendment branch",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-39",
+          "summary": "Architect-to-Writer graph handoff lacks a complete serialization contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-38",
+          "summary": "Architect sizing and discretionary structure guidance is incomplete",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-37",
+          "summary": "Architect lacks an evidence-based cross-platform scope prompt",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-36",
+          "summary": "Architect lacks a graph-wide deliverability and orphan-work check",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-35",
+          "summary": "Discovery lacks persistent question states and a session-resumption protocol",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-34",
+          "summary": "Discovery lacks portable research preparation and a researched question-set contract",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-33",
+          "summary": "Fejlesztési kérés megkerüli a meglévő Jira-igény ellenőrzését",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-31",
+          "summary": "Külön kérhető PMO-kísérletezési és értékelési folyamat",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-29",
+          "summary": "Új Jira-projekt indítása: PMO-profil és első meta-jegy inicializálása",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-28",
+          "summary": "Skill-csomag külső hivatkozásai és szemantikai validálása hiányos",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-27",
+          "summary": "AC/teszteset azonosítók és korábbi PASS érvényessége nincs definiálva",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-26",
+          "summary": "Tervezett és már létrehozott Test Case readiness összemosódik",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-25",
+          "summary": "Ticket-content contract feltételei és opcionális tartalmai ellentmondásosak",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-24",
+          "summary": "Kísérleti contract módosítása körkörösen elfogadáshoz kötött",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-23",
+          "summary": "Ügyféljelentéshez indokolatlanul kötelező idézet és ügyfélazonosító",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-22",
+          "summary": "Bug readiness érvényes Epic-szülő nélküli hibát is megállít",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-21",
+          "summary": "Policy-források verzió- és konfliktuskezelése nincs meghatározva",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-20",
+          "summary": "Meta-jegy feloldása nem determinisztikus és hiányosan ellenőrzött",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-19",
+          "summary": "Újrahasználható skillek PMOS-specifikus utasításokat tartalmaznak",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-6",
+          "summary": "Skill-adapter tervezés és kontrollált AI E2E kísérletek",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-5",
+          "summary": "Mezőmodell, blocker kezelés és label registry összehasonlító tesztek",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-4",
+          "summary": "Workflow és QA-visszacsatolás kialakítása és tesztelése",
+          "status": "Done"
+        },
+        {
+          "key": "PMOS-3",
+          "summary": "Ticket-típusok és kötelező tartalmi szerződések megtervezése",
+          "status": "Done"
+        }
+      ],
+      "rawError": null
+    }
+  ]
+}

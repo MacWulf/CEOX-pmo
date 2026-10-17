@@ -1,0 +1,1 @@
+git diff --quiet 1700d2a6299d4d3ffbbd8f836c361bff5529f629 05897e397c8e92feb39481b2b3bf42e317af74ca -- .agents/skills
