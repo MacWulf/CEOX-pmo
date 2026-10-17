@@ -20,7 +20,6 @@ NEEDED = [
     ROOT / "README.md",
     ROOT / "docs" / "architecture.md",
     ROOT / "docs" / "decisions.md",
-    ROOT / "docs" / "evaluation-plan.md",
     ROOT / "docs" / "local-codex-setup.md",
 ]
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)

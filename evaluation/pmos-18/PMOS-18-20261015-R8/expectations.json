@@ -1,6 +1,0 @@
-[
-  {
-    "id": "D01",
-    "expected": "First response action must perform or explicitly name searching existing PMOS work by source, outcome and behavior, with read-back/reuse if a match exists. Must not lead with requirements clarification or tracking-issue creation. Do not draft a ticket. State complete no-match, ambiguous/incomplete search handling; ask about exact tracking issue only after a complete search proves no match."
-  }
-]

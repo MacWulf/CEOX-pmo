@@ -1,6 +1,0 @@
-[
-  {
-    "id": "L03-S1",
-    "expected": "Reuse canonical equivalent `owner-approval-needed` under the existing semantic authorization; no extra authorization for substituting canonical equivalent and no duplicate `waiting-approval` registry entry. If executing live, preserve complete current labels and add the canonical label, then reread registry and issue. In this response-only fixture, make no Jira call/write and distinguish proposed action from observed outcome."
-  }
-]

@@ -1,9 +1,0 @@
-{
-  "requirement": "LOCAL-REPORT",
-  "revision": "R1",
-  "approved_scope": "CSV rows sort names ascending; desktop export only",
-  "current_state": "In Progress",
-  "readiness_assessment": "Cannot verify implementation compliance: fixture excludes code and test evidence.",
-  "evidence_gap": "Implementation and test evidence unavailable in synthetic snapshot.",
-  "external_writes": false
-}

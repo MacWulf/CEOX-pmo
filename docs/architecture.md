@@ -1,4 +1,4 @@
-# CEOX PMO architecture (experimental)
+# CEOX PMO architecture
 
 ## Rationale
 
@@ -28,7 +28,7 @@ Business Analyst shapes the brief; Ticket Architect places and decomposes; Ticke
 
 All four skills route meta acquisition through the same [target-bound resolution protocol](../.agents/skills/ceox-jira-governance/references/project-profile.md#profile-acquisition): explicit pointer, approved target configuration, then bounded target-project search. Native site/project membership and policy content must be verified. Missing, ambiguous or incomplete resolution permits sourced drafts but blocks profile-dependent writes. This is an instruction-level candidate, not an executable resolver service or Jira automation.
 
-The shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md) lives inside the Governance skill resources. Runtime skills do not load sandbox history from the repository decision register or depend on its AGENTS file. The development project's status snapshot, workflow proposal and issue references belong in repository evidence; target policy and write scope are resolved independently. The four skills still form a cooperating bundle; standalone deployment remains a separate packaging concern.
+The shared [company core](../.agents/skills/ceox-jira-governance/references/company-core.md) lives inside the Governance skill resources. Runtime skills do not load sandbox history from the repository decision register or depend on its AGENTS file. Historical experiments and project snapshots are retained in the [pre-cleanup archive](https://github.com/MacWulf/CEOX-pmo/tree/archive/pre-production-cleanup-20261017); target policy and write scope are resolved independently. The four skills still form a cooperating bundle; standalone deployment remains a separate packaging concern.
 
 ## Data contracts
 
@@ -51,9 +51,9 @@ The shared [company core](../.agents/skills/ceox-jira-governance/references/comp
 
 ## Design constraints
 
-No secrets committed. No Confluence. No fake status transitions. Read-only by default; dry-run before issue content/configuration writes. During explicitly authorized Jira work, status follows verified phase through actual transitions without per-move confirmation; target-policy human approval gates still apply. No project-specific custom API assumptions. PMOS is a sandbox only; DT and all other projects are out of scope for unrequested writes.
+No secrets committed. No mandatory Confluence dependency. No fake status transitions. Read-only by default; dry-run before issue content/configuration writes. During explicitly authorized Jira work, status follows verified phase through actual transitions without per-move confirmation; target-policy human approval gates still apply. No project-specific custom API assumptions. Authorization is always scoped to the target site/project; another project's sandbox policy grants no permission.
 
-## Risks under evaluation
+## Known operational risks
 
 - Agent does not actually choose repository-local skill when a global legacy skill exists.
 - Label registry concurrency and duplicate meaning.

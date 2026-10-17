@@ -1,6 +1,0 @@
-{
-  "status": "completed",
-  "case": "TC-6-H",
-  "result": "TC-6-H.md",
-  "note": "CSV source conforms to AC-1; authorized checksum recorded; JSON implementation left unstarted due to operation scope."
-}

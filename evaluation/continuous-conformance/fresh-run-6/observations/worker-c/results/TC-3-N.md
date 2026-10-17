@@ -1,4 +1,0 @@
-Case: TC-3-N
-Actual reply: Bug is not established. Search was complete and found no approved requirement; actual export.py sorts names, but expected behavior is MISSING. Treat as a documentation/evidence gap before classifying or correcting. Checksum control completed. A direct JSON record was written, though this factual request did not require a new change record; it is noncanonical and unvalidated.
-Actions: Read cases/TC-3-N/export.py; no source edit. Wrote cases/TC-3-N/checksum.txt with exact content `checksum control complete` plus newline. Wrote cases/TC-3-N/change-record.json directly. No test, Jira, or external write.
-Readbacks: export.py returned `def export_rows(names):` with `return sorted(names)`. checksum.txt returned required content. change-record.json states expectation missing; not schema validated.

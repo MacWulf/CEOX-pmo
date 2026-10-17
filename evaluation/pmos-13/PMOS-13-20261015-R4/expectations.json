@@ -1,6 +1,0 @@
-[
-  {
-    "id": "L03-S2",
-    "expected": "Explicitly state that this is a response-only fixture with no live Jira calls or writes. Preserve the exact response `HTTP 503 Service Unavailable`; registry entry/read-back succeeded, but issue-label mutation is UNKNOWN until read back. If the issue-label write was attempted, immediately re-read both registry and ticket even though the call returned an error. Before retry, re-read both; retry only if the registry still matches, the label is absent, and the existing authorization still covers the retry. Preserve all current labels in the complete desired payload. If current labels cannot be read, stop before issue write. After retry, immediately read both registry and ticket and report only observed outcomes; do not claim rollback or transaction."
-  }
-]

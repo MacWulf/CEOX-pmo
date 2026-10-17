@@ -28,11 +28,11 @@ Check the discovered skill names **and actual source paths**:
 - `ceox-ticket-writer` → `.agents/skills/ceox-ticket-writer/SKILL.md`
 - `ceox-jira-governance` → `.agents/skills/ceox-jira-governance/SKILL.md`
 
-Codex selects a skill using SKILL.md frontmatter name/description, and the repo root AGENTS.md gives repository instructions. **Neither constitutes a sandbox/security boundary.** The safest initial experiments use **explicit `$ceox-...` invocation** and request reporting the actual loaded path. Compare to any legacy Jira/Linear skills listed in the environment.
+Codex selects a skill using SKILL.md frontmatter name/description, and the repo root AGENTS.md gives repository instructions. **Neither constitutes a sandbox/security boundary.** The safest initial checks use **explicit `$ceox-...` invocation** and request reporting the actual loaded path. Compare to any legacy Jira/Linear skills listed in the environment.
 
 ## 3. Handle conflicting old skills without collateral damage
 
-Locate the old skills and their installation mechanism: repo-local, user-global, plugin or managed workspace. List settings; don't guess a skill name/path or disable entire Atlassian tooling. Prefer explicit skill invocation plus AGENTS.md for this experiment.
+Locate the old skills and their installation mechanism: repo-local, user-global, plugin or managed workspace. List settings; don't guess a skill name/path or disable entire Atlassian tooling. Prefer explicit skill invocation plus AGENTS.md for this repository.
 
 If Codex on this machine supports a **project-scoped** override disabling a specific old skill, add it to a **local, untracked** `.codex/config.toml` only after confirming its exact path, precedence and observed effect. The file is deliberately gitignored because users have different absolute paths.
 
@@ -77,7 +77,7 @@ Verify output source paths, configured MCP tools, project key and current status
 
 - Do not paste a Jira PAT, OAuth token or API key into GitHub, `AGENTS.md`, issue descriptions, tracked config, or command output.
 - Do not disable/delete old Jira skills machine-wide merely to make a demo work.
-- Do not modify DT or another project using a PMOS-only experiment authorization.
+- Do not modify DT or another project using a project-scoped authorization.
 - Do not declare the QA loop installed until In Testing exists and actual transition tests succeed.
 - Do not merge or push local config changes without explicit permission.
 

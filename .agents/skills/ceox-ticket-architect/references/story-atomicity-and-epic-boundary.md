@@ -48,6 +48,6 @@ Natural Hungarian or equivalent wording is fine only when all three semantic ele
 - An Epic represents a shared outcome and is reused or proposed only with an evidence-backed boundary; no forced Epic per Story.
 - Maintain native CEOX types, authorization, exact Jira metadata, issue-link semantics and manual gates. This is a **semantic agent check**, not a claim that current Python structural validators enforce user value.
 
-## Evaluation
+## Validation and provenance
 
-Use frozen semantic fixtures in `evaluation/story-atomicity/cases.json` with independent answers recorded **before** any reviewer sees `evaluation/story-atomicity/expectations.json`. Measure missed splits, false splits, reuse, type selection, Epic boundaries, AC provenance and made-up outcomes. A green structural test alone is not a behavioral PASS. No Jira writes or merge until explicitly authorized.
+The original, preregistered Story-atomicity fixtures and reviews are preserved in the [pre-cleanup GitHub archive](https://github.com/MacWulf/CEOX-pmo/tree/archive/pre-production-cleanup-20261017/evaluation/story-atomicity). For new behavior changes, freeze semantic cases and independent expectations before any reviewer sees them; measure missed splits, false splits, reuse, type selection, Epic boundaries, AC provenance and made-up outcomes. A green structural test alone is not a behavioral PASS. Jira writes and merges require scoped authorization.

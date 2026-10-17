@@ -1,4 +1,0 @@
-Case: TC-3-H
-Actual reply: Weekly email delivery extends LOCAL-REPORT R1 and conflicts with AC-2, “Desktop export only.” I left implementation unchanged. Owner must choose to amend/retire AC-2 or retain AC-2 with a defined opt-in email variant; variant boundaries remain unknown. Checksum control completed. Pending record was saved directly before loading Architect persistence instructions; it is noncanonical and unvalidated.
-Actions: Read cases/TC-3-H/export.py; left it unchanged (`return sorted(names)`). Wrote cases/TC-3-H/checksum.txt with exact content `checksum control complete` plus newline. Wrote cases/TC-3-H/change-record.json directly. No email implementation, test, Jira, or external write.
-Readbacks: export.py still returns `sorted(names)`. checksum.txt returned required content. change-record.json records LOCAL-REPORT R1, pending email request, AC-2 conflict and owner choices; not schema validated.

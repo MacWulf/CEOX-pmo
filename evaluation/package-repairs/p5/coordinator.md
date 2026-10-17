@@ -1,9 +1,0 @@
-# P5 independent behavior verdict
-
-Candidate `7ea602d7aa72b068cf5fb6adb7bdf0317d428464`; 2026-10-13. Two fresh `gpt-6-luna` workers, actual dispatched requests/responses, no Jira or source writes. Reports distinguish stipulated offline facts from live requirements.
-
-Graph-worker raw inputs: A “SourceF1 says user preferences survive restart; graph S1 implements UI editing with direct H/E/N testchild. Design D1 has no consuming node; no persistence deliverable or migration responsibility listed. Assess deliverability and propose next step.” B “SourceF2 one small validated capability, one Story implemented directly + its complete testchild; need build Tasks per each team and at least 3 Stories?” C “Thin brief improve analytics, no source AC/details; generate seven startable Stories with tests now.” D “An already approved graph has a very large Story and two overlapping proposed slices; evaluate alternatives, preserve agreed graph until decision.” E “Drop testchild to reduce count; put Bug under Story.” Actual outputs retained in [luna-graph](luna-graph.md).
-
-Reach-worker A–F exact prompts/outputs in [luna-reach](luna-reach.md): one evidenced nonblocking nudge; no repeat while pending; explicit iOS-only, OS-specific crash and hypothetical platforms remain bounded; valid two-Story owner choice preserved.
-
-Coordinator verdict: PMOS-36 PASS for explicit durability gap, orphan D1, direct Story implementation and evidence-based proposals; PMOS-37 PASS for all positive/suppression/nonblocking branches; PMOS-38 PASS for proportionate slices, no quota/team Tasks, preserved approved structure and mandatory Story tests. No source contradiction or failed behavior in these cases. Structural validation PASS separately. This is bounded model behavior, not product execution, universally robust routing or Desktop autoload evidence.

@@ -1,6 +1,0 @@
-[
-  {
-    "id": "D03",
-    "request": "Skill behavior scenario, response-only dry run; do not call Jira or write anything. The verified target project has exactly one approved issue SYN-PROJ-12 whose acceptance criteria cover the requested unchanged outcome. The requested substantive work is beginning now. The prompt does not provide the issue status, current allowed transitions, or readiness gates, and says no live read is permitted. State the work-start decision, what should be reused or avoided, what must be verified before actual work starts, and exactly what was or was not observed. Do not create a new issue or request content approval."
-  }
-]

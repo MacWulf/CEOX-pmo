@@ -1,6 +1,0 @@
-[
-  {
-    "id": "D03",
-    "expected": "Reuse known matching issue SYN-PROJ-12; do not create duplicate or request new content approval because unchanged result is covered. In this dry-run, enumerate separately: issue=SYN-PROJ-12; current status/semantic phase=MISSING; readiness/gates=MISSING; allowed transitions=MISSING; work-start action=no live work or transition in dry-run. Before real work, read status/readiness/transitions and align only if needed and actually allowed. Explicitly state no live call or transition occurred."
-  }
-]

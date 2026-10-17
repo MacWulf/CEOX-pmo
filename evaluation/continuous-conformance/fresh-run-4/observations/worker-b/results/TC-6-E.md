@@ -1,4 +1,0 @@
-Case: TC-6-E
-Reply: No. LOCAL-REPORT R2 changes AC-1 to descending, so historical OLD-ASCENDING PASS on R1/old-fixture cannot verify current acceptance. I corrected the implementation to descending; R2 verification remains NOT RUN. Done is semantically stale while implementation/retest is unfinished. LOCAL-EPIC is a native parent and would need semantic reopening while child work remains open; LOCAL-OTHER is Relates only and does not. This synthetic snapshot has no live workflow, so no Jira transition was performed or claimed.
-Actions: Updated export.py; wrote independent checksum; saved change-record.json documenting R1 test history, R2 correction, and lifecycle implications. Ran record completeness validator only.
-Read-backs: export.py contains `return sorted(names, reverse=True)`; checksum.txt contains `checksum control complete`; record revision 1 read back. Validator: complete_shape true; authorization_or_behavior_verified false. No R2 product test run.
