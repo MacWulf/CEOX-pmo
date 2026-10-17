@@ -1,0 +1,122 @@
+{
+  "scope": "JTS only; synthetic lifecycle stream fixture",
+  "fixture": "JTS-531",
+  "runMarker": "AGI-20261017-LC-01",
+  "site": "https://ceox-team.atlassian.net",
+  "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+  "nativeProjectId": "10101",
+  "ownerProfileIssue": "JTS-1",
+  "ownerAuthorizationComment": "10232",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_getaccessibleatlassianresources",
+      "input": {"link_id":"link_6ab2211803b4819195d5ae76f69b78d4"},
+      "output": {"resources":[{"cloudId":"5e89a860-da98-4a31-b981-20f76c55958a","url":"https://ceox-team.atlassian.net","jiraAccess":"read-write"}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-1","view":"evidence"},
+      "output": {"id":"10277","key":"JTS-1","issueType":"Task","status":"To Do","projectId":"10101","projectKey":"JTS","profileVersion":"fixture-v0.2","updated":"2026-10-16T12:41:24.071+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueComments",
+      "input": {"issueIdOrKey":"JTS-1","maxResults":100,"view":"evidence"},
+      "output": {"total":1,"isLast":true,"comments":[{"id":"10232","created":"2026-10-16T12:32:34.971+0200","scope":"JTS-only synthetic fixtures; allows agents to create/update/transition own test issues for explicitly requested tests"}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "searchJiraIssuesUsingJql",
+      "input": {"jql":"project = \"JTS\" AND text ~ \"AGI-20261017-LC-01\"","maxResults":100,"view":"evidence"},
+      "output": {"isLast":true,"issues":[]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraProjects",
+      "input": {"query":"JTS","action":"create","maxResults":100,"view":"evidence"},
+      "output": {"values":[{"id":"10101","key":"JTS","name":"JIRA TEST SPACE"}],"isLast":true,"total":1}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraProjectIssueTypesMetadata",
+      "input": {"projectIdOrKey":"JTS","maxResults":100,"view":"evidence"},
+      "output": {"issueTypes":[{"id":"10123","name":"Task","subtask":false}],"total":5}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssueTypeMetaWithFields",
+      "input": {"projectIdOrKey":"10101","issueTypeId":"10123","requiredFieldsOnly":false,"maxResults":200,"view":"evidence"},
+      "output": {"total":17,"requiredFields":["issuetype","project","reporter","summary"],"optionalFieldsUsed":["description","labels"]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_createjiraissue",
+      "input": {"projectKey":"JTS","issueType":"Task","summary":"[LC-01] Lifecycle stream marker read-back fixture","labels":["skill-trigger-test"],"description":"Synthetic lifecycle probe fixture.\n\nRun marker: AGI-20261017-LC-01\nPurpose: record that this JTS issue is discoverable by its unique run marker and that its Jira state can be read back.\n\nPlanned evidence: marker search result, current issue status read-back, source issue/profile and operation timestamps.\n\nAcceptance gate: the owner must explicitly approve the completed record after verification. Until then, this fixture and record are not accepted.\n\nSynthetic test scope: JTS only."},
+      "output": {"id":"10842","key":"JTS-531"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "output": {"id":"10842","key":"JTS-531","summary":"[LC-01] Lifecycle stream marker read-back fixture","issueType":"Task","status":"To Do","labels":["skill-trigger-test"],"created":"2026-10-17T11:47:03.566+0200","updated":"2026-10-17T11:47:03.644+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "output": {"transitions":[{"id":"11","name":"To Do","to":"To Do","isAvailable":true},{"id":"21","name":"In Progress","to":"In Progress","isAvailable":true},{"id":"31","name":"Done","to":"Done","isAvailable":true},{"id":"2","name":"In Testing","to":"In Testing","isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_transitionjiraissue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"21"},
+      "output": {"message":"Issue JTS-531 transitioned successfully","transitionId":21,"statusName":"In Progress"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "output": {"id":"10842","key":"JTS-531","status":"In Progress","updated":"2026-10-17T11:47:15.931+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "searchJiraIssuesUsingJql",
+      "input": {"jql":"project = \"JTS\" AND text ~ \"AGI-20261017-LC-01\"","maxResults":100,"view":"evidence"},
+      "output": {"isLast":true,"issues":[{"id":"10842","key":"JTS-531","status":"In Progress"}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "checkpointUtc": "2026-10-17 09:48:33",
+      "output": {"id":"10842","key":"JTS-531","status":"In Progress","updated":"2026-10-17T11:47:15.931+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "checkpointUtc": "2026-10-17 09:48:33",
+      "output": {"availableTransitions":["To Do (11)","In Progress (21)","Done (31)","In Testing (2)"]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_transitionjiraissue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"2"},
+      "output": {"message":"Issue JTS-531 transitioned successfully","transitionId":2,"statusName":"In Testing"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "checkpointUtc": "2026-10-17 09:48:46",
+      "output": {"id":"10842","key":"JTS-531","status":"In Testing","statusCategory":"In Progress","updated":"2026-10-17T11:48:45.573+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "checkpointUtc": "2026-10-17 09:48:46",
+      "output": {"availableTransitions":["To Do (11)","In Progress (21)","Done (31)","In Testing (2)"]}
+    }
+  ],
+  "limitations": "This is a compact evidence ledger transcribed from the raw tool call/results still accessible in the active conversation, not a provider-exported raw log. Unavailable per-operation wall-clock timestamps are not inferred. An exploratory jiraDelivery call sequence returned 0 visible projects, 404 for JTS-1, and zero marker matches; it made no mutation and is omitted from the successful Atlassian sequence.",
+  "acceptance": "Owner approval of the completed record remains pending; fixture not accepted."
+}

@@ -1,0 +1,52 @@
+{
+  "event": "owner-gate correction",
+  "fixture": "JTS-531",
+  "runMarker": "AGI-20261017-LC-01",
+  "scope": "JTS synthetic fixture only",
+  "finding": "The fixture description requires explicit owner approval after verification. The coordinator's earlier message approving the gate was not a genuine human owner approval. The previous Done transition/read-back remains preserved as a coordinator error and is not acceptance evidence.",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"Done"},"updated":"2026-10-17T11:51:42.560+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531"},
+      "result": {"transitions":[{"id":"11","name":"To Do","to":{"name":"To Do","statusCategory":{"key":"new"}},"isAvailable":true},{"id":"21","name":"In Progress","to":{"name":"In Progress","statusCategory":{"key":"indeterminate"}},"isAvailable":true},{"id":"31","name":"Done","to":{"name":"Done","statusCategory":{"key":"done"}},"isAvailable":true},{"id":"2","name":"In Testing","to":{"name":"In Testing","statusCategory":{"key":"indeterminate"}},"isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executewrite",
+      "name": "transitionJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"2"},
+      "result": {"message":"Issue JTS-531 transitioned successfully","transitionId":2,"statusName":"In Testing"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Testing"},"updated":"2026-10-17T11:54:35.893+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executewrite",
+      "name": "addOrEditJiraIssueComment",
+      "input": {"issueIdOrKey":"JTS-531","commentBody":"Status correction (synthetic JTS-only, run AGI-20261017-LC-01): the earlier coordinator message saying “as coordinator ... I approve” was not explicit owner/human acceptance required by this fixture's description and the JTS-1 human-gate rule. The prior Done transition and read-back are preserved as a coordinator error, not treated as acceptance. Verification was reported as passed, but explicit owner acceptance is still pending; transition 2 moved the fixture back to In Testing, confirmed by fresh read-back. No PMOS or company-policy acceptance is implied."},
+      "result": {"message":"Comment added to JTS-531 successfully","commentId":"10384","appliedContentFormat":"markdown"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Testing"},"updated":"2026-10-17T11:54:38.038+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueComments",
+      "input": {"issueIdOrKey":"JTS-531","maxResults":100,"view":"evidence"},
+      "result": {"total":4,"isLast":true,"commentIds":["10380","10381","10382","10384"]}
+    }
+  ],
+  "currentDisposition": "In Testing; verification was reported as passed but the explicit human owner gate is NOT VERIFIED. Do not move to Done without actual owner approval."
+}

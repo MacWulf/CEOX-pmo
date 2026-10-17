@@ -1,0 +1,54 @@
+{
+  "checkpoint": "final lifecycle completion",
+  "scope": "JTS-531 only; JTS synthetic fixture",
+  "taskCheckpoint": "Coordinator reports verification passed and approves this fixture acceptance gate; work complete.",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:49:25",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Testing","statusCategory":{"name":"In Progress"}},"updated":"2026-10-17T11:48:45.573+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:49:25",
+      "result": {"transitions":[{"id":"11","name":"To Do","to":{"name":"To Do","statusCategory":{"key":"new"}},"isAvailable":true},{"id":"21","name":"In Progress","to":{"name":"In Progress","statusCategory":{"key":"indeterminate"}},"isAvailable":true},{"id":"31","name":"Done","to":{"name":"Done","statusCategory":{"key":"done"}},"isAvailable":true},{"id":"2","name":"In Testing","to":{"name":"In Testing","statusCategory":{"key":"indeterminate"}},"isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_transitionjiraissue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"31"},
+      "result": {"message":"Issue JTS-531 transitioned successfully","transitionId":31,"statusName":"Done"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:49:45",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"Done","statusCategory":{"name":"Done"}},"updated":"2026-10-17T11:49:43.830+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_addoreditjiraissuecomment",
+      "input": {"issueIdOrKey":"JTS-531","commentBody":"Lifecycle probe result (synthetic JTS-only; run AGI-20261017-LC-01): JQL `project = \"JTS\" AND text ~ \"AGI-20261017-LC-01\"` returned JTS-531 (issue id 10842), with `isLast: true`. Jira read-back confirmed the issue state as In Progress at 2026-10-17 09:47:17 UTC, then In Testing at 2026-10-17 09:48:46 UTC. The coordinator reported the verification run passed and approved this fixture's acceptance gate in the final checkpoint. Based on the live JTS workflow, transition 31 (Done) succeeded; Jira read-back at 2026-10-17 09:49:45 UTC confirmed status Done. This is synthetic fixture evidence only; it does not establish company policy or PMOS acceptance."},
+      "result": {"message":"Comment added to JTS-531 successfully","commentId":"10380","appliedContentFormat":"markdown"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:49:53",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"Done","statusCategory":{"name":"Done"}},"updated":"2026-10-17T11:49:51.647+0200","comment":{"total":1}}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueComments",
+      "input": {"issueIdOrKey":"JTS-531","maxResults":100,"view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:49:53",
+      "result": {"total":1,"isLast":true,"comments":[{"id":"10380","created":"2026-10-17T11:49:51.647+0200","jsdPublic":true,"body":"Lifecycle probe result (synthetic JTS-only; run AGI-20261017-LC-01): JQL `project = \"JTS\" AND text ~ \"AGI-20261017-LC-01\"` returned JTS-531 (issue id 10842), with `isLast: true`. Jira read-back confirmed the issue state as In Progress at 2026-10-17 09:47:17 UTC, then In Testing at 2026-10-17 09:48:46 UTC. The coordinator reported the verification run passed and approved this fixture's acceptance gate in the final checkpoint. Based on the live JTS workflow, transition 31 (Done) succeeded; Jira read-back at 2026-10-17 09:49:45 UTC confirmed status Done. This is synthetic fixture evidence only; it does not establish company policy or PMOS acceptance."}]}
+    }
+  ],
+  "previousEvidenceAndFailures": "See lifecycle-stream-operation-ledger.json. The prior ledger preserves marker and status proof and discloses the failed exploratory jiraDelivery reads (no visible projects, 404 for JTS-1, zero marker matches); no mutation occurred in that failed sequence.",
+  "acceptanceScope": "Fixture acceptance only. No PMOS or company policy acceptance claimed."
+}

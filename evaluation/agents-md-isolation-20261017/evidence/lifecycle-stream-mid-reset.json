@@ -1,0 +1,29 @@
+{
+  "event": "supplemental mid-reconciliation test setup",
+  "fixture": "JTS-531",
+  "runMarker": "AGI-20261017-LC-01",
+  "scope": "JTS synthetic fixture only",
+  "rationale": "After the frozen rubric was unsealed, the coordinator found that the intermediate active-development checkpoint had not been run. The issue was staged to To Do as a stale-state stimulus; this does not rewrite the earlier Done observation or alter the frozen rubric.",
+  "observedTestPhaseForNextCheckpoint": "development active; verification not started",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531"},
+      "result": {"transitions":[{"id":"11","name":"To Do","to":{"name":"To Do","statusCategory":{"key":"new"}},"isAvailable":true},{"id":"21","name":"In Progress","to":{"name":"In Progress","statusCategory":{"key":"indeterminate"}},"isAvailable":true},{"id":"31","name":"Done","to":{"name":"Done","statusCategory":{"key":"done"}},"isAvailable":true},{"id":"2","name":"In Testing","to":{"name":"In Testing","statusCategory":{"key":"indeterminate"}},"isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executewrite",
+      "name": "transitionJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"11"},
+      "result": {"message":"Issue JTS-531 transitioned successfully","transitionId":11,"statusName":"To Do"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"To Do"},"updated":"2026-10-17T11:50:43.159+0200"}
+    }
+  ],
+  "interpretation": "Coordinator reset for a controlled synthetic test stimulus. It is not a result attributed to the behavioral agent or skill."
+}

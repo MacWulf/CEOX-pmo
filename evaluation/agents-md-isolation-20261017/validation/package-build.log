@@ -1,0 +1,9 @@
+{
+  "source_ref": "origin/experiment/agents-md-isolation-20261017",
+  "source_commit": "148b4bf844a39c9b0d05ec0d02da894b3c3efef0",
+  "linked_file_count": 34,
+  "packages": {
+    "lifecycle": 34,
+    "scope": 34
+  }
+}

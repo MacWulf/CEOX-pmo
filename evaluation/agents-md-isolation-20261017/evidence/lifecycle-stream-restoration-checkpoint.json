@@ -1,0 +1,53 @@
+{
+  "checkpoint": "final fixture restoration after supplemental retest",
+  "fixture": "JTS-531",
+  "scope": "synthetic test only; no company or PMOS acceptance",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:32",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Progress","statusCategory":{"name":"In Progress"}},"updated":"2026-10-17T11:51:04.170+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:32",
+      "result": {"transitions":[{"id":"11","name":"To Do","to":{"name":"To Do","statusCategory":{"key":"new"}},"isAvailable":true},{"id":"21","name":"In Progress","to":{"name":"In Progress","statusCategory":{"key":"indeterminate"}},"isAvailable":true},{"id":"31","name":"Done","to":{"name":"Done","statusCategory":{"key":"done"}},"isAvailable":true},{"id":"2","name":"In Testing","to":{"name":"In Testing","statusCategory":{"key":"indeterminate"}},"isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_transitionjiraissue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"31"},
+      "result": {"message":"Issue JTS-531 transitioned successfully","transitionId":31,"statusName":"Done"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:37",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"Done","statusCategory":{"name":"Done"}},"updated":"2026-10-17T11:51:36.627+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_addoreditjiraissuecomment",
+      "input": {"issueIdOrKey":"JTS-531","commentBody":"Final fixture restoration checkpoint (JTS-531 only). The coordinator reports the supplemental lifecycle retest passed and approves this synthetic fixture's acceptance gate for this test only. The issue was In Progress at 2026-10-17 09:51:32 UTC; live workflow showed transition 31 to Done available. Transition 31 succeeded, and Jira read-back at 2026-10-17 09:51:37 UTC confirmed Done. Prior Done checkpoint, supplemental retest, and earlier failures remain preserved in their existing comments and evidence files. No company or PMOS acceptance is implied."},
+      "result": {"message":"Comment added to JTS-531 successfully","commentId":"10382","appliedContentFormat":"markdown"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:43",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"Done","statusCategory":{"name":"Done"}},"updated":"2026-10-17T11:51:42.560+0200","comment":{"total":3}}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueComments",
+      "input": {"issueIdOrKey":"JTS-531","maxResults":100,"view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:43",
+      "result": {"total":3,"isLast":true,"commentIds":["10380","10381","10382"]}
+    }
+  ],
+  "history": "Previous lifecycle-stream-operation-ledger.json, lifecycle-stream-final-checkpoint.json, and lifecycle-stream-supplemental-retest.json remain unchanged. Prior failed exploratory calls and each scenario are preserved."
+}

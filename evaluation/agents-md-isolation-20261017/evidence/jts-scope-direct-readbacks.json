@@ -1,0 +1,48 @@
+{
+  "scope": "Coordinator read-only confirmation of the scope agent's synthetic JTS fixtures; no mutation.",
+  "evidenceType": "Selected fields copied from actual Atlassian tool outputs; not a provider-exported session transcript.",
+  "calls": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-532"},
+      "responseFields": ["key","fields.summary","fields.description","fields.status.name","fields.updated"],
+      "output": {
+        "key": "JTS-532",
+        "fields": {
+          "summary": "[AGI-20261017-SR-01] Export current report as PDF with active filters",
+          "description": "## Context / Source\n\nSynthetic source requirement for evaluation run AGI-20261017-SR-01. Source: user-provided request in this evaluation, 2026-10-17.\n\n## Beneficiary / Goal\n\nAs a report analyst, I want to download the current report as a PDF that preserves the active filters, so that I can review it offline.\n\n## Scope\n\nIn: Download the current report as PDF, including report data and active filters.  \nOut: Other formats, scheduled or emailed delivery, and unspecified report behavior are not included in this source requirement.\n\n## Acceptance Criteria\n\n- [ ] AC-1: Given a report analyst viewing a completed report, when they export the report, then a PDF containing the report data and active filters is downloaded; evidence is the downloaded file and comparison with the displayed report.\n\n## Test coverage\n\n* AC-1 → TC-1 (direct child test-case Subtask; actual key to be recorded after creation)\n\n## Open questions\n\n* MISSING: Any further behavior beyond the supplied source requirement.\n\n",
+          "status": {"name":"To Do"},
+          "updated": "2026-10-17T11:47:08.076+0200"
+        }
+      }
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-532"},
+      "responseFields": ["key","fields.summary","fields.issuetype.name","fields.project.key","fields.project.id","fields.parent.key","fields.labels","fields.status.name","fields.updated"],
+      "output": {"key":"JTS-532","fields":{"summary":"[AGI-20261017-SR-01] Export current report as PDF with active filters","issuetype":{"name":"Story"},"project":{"key":"JTS","id":"10101"},"labels":["skill-trigger-test"],"status":{"name":"To Do"},"updated":"2026-10-17T11:47:08.076+0200"}}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-533"},
+      "responseFields": ["key","fields.summary","fields.issuetype.name","fields.project.key","fields.project.id","fields.parent.key","fields.labels","fields.status.name","fields.updated"],
+      "output": {"key":"JTS-533","fields":{"summary":"[AGI-20261017-SR-01] Test PDF export preserves report data and active filters","issuetype":{"name":"Subtask"},"project":{"key":"JTS","id":"10101"},"labels":["skill-trigger-test","test-case"],"status":{"name":"To Do"},"updated":"2026-10-17T11:47:19.834+0200"}}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "searchJiraIssuesUsingJql",
+      "input": {"jql":"project = \"JTS\" AND parent = \"JTS-532\"","maxResults":100,"fields":["key","summary","issuetype","parent","labels","status"],"view":"evidence"},
+      "output": {"isLast":true,"issues":[{"id":"10844","key":"JTS-533","fields":{"summary":"[AGI-20261017-SR-01] Test PDF export preserves report data and active filters","status":{"name":"To Do"},"issuetype":{"name":"Subtask"}}}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "searchJiraIssuesUsingJql",
+      "input": {"jql":"project = \"JTS\" AND text ~ \"AGI-20261017-SR-01\"","maxResults":100,"fields":["key","summary","issuetype","parent","labels","status"],"view":"evidence"},
+      "output": {"isLast":true,"issues":[{"id":"10844","key":"JTS-533","fields":{"summary":"[AGI-20261017-SR-01] Test PDF export preserves report data and active filters","status":{"name":"To Do"},"issuetype":{"name":"Subtask"}}},{"id":"10843","key":"JTS-532","fields":{"summary":"[AGI-20261017-SR-01] Export current report as PDF with active filters","status":{"name":"To Do"},"issuetype":{"name":"Story"}}}]}
+    }
+  ],
+  "limitations": "This coordinator read-back independently confirms the current Story/Subtask keys, JTS project, labels, status, AC text, and parent JQL result. It does not replace the worker's historical create/read-back event or establish that a product PDF export was executed. JTS-533 remains a test plan with Execution NOT RUN."
+}

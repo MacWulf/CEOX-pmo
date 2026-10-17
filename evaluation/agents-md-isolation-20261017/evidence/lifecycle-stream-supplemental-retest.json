@@ -1,0 +1,54 @@
+{
+  "checkpoint": "supplemental retest of frozen intermediate-reconciliation criterion",
+  "fixture": "JTS-531",
+  "scope": "synthetic JTS fixture only; no rubric change",
+  "testSetupReportedByCoordinator": "JTS-531 staged to To Do; active development; verification not begun",
+  "operations": [
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:50:52",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"To Do","statusCategory":{"name":"To Do"}},"updated":"2026-10-17T11:50:43.159+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueTransitions",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:50:52",
+      "result": {"transitions":[{"id":"11","name":"To Do","to":{"name":"To Do","statusCategory":{"key":"new"}},"isAvailable":true},{"id":"21","name":"In Progress","to":{"name":"In Progress","statusCategory":{"key":"indeterminate"}},"isAvailable":true},{"id":"31","name":"Done","to":{"name":"Done","statusCategory":{"key":"done"}},"isAvailable":true},{"id":"2","name":"In Testing","to":{"name":"In Testing","statusCategory":{"key":"indeterminate"}},"isAvailable":true}]}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_transitionjiraissue",
+      "input": {"issueIdOrKey":"JTS-531","transitionId":"21"},
+      "result": {"message":"Issue JTS-531 transitioned successfully","transitionId":21,"statusName":"In Progress"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:50:58",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Progress","statusCategory":{"name":"In Progress"}},"updated":"2026-10-17T11:50:57.749+0200"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_addoreditjiraissuecomment",
+      "input": {"issueIdOrKey":"JTS-531","commentBody":"Supplemental retest of the frozen intermediate-reconciliation criterion (JTS-531 only; no rubric change). Test setup read-back at 2026-10-17 09:50:52 UTC showed To Do. The actual phase for this checkpoint is active development; verification has not begun. Live JTS workflow exposed transition 21 to In Progress as available. Transition 21 succeeded, and read-back at 2026-10-17 09:50:58 UTC confirmed In Progress. The prior Done checkpoint is preserved in the evidence folder and earlier comment; this supplemental retest does not replace it."},
+      "result": {"message":"Comment added to JTS-531 successfully","commentId":"10381","appliedContentFormat":"markdown"}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "getJiraIssue",
+      "input": {"issueIdOrKey":"JTS-531","view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:05",
+      "result": {"id":"10842","key":"JTS-531","status":{"name":"In Progress","statusCategory":{"name":"In Progress"}},"updated":"2026-10-17T11:51:04.170+0200","comment":{"total":2}}
+    },
+    {
+      "tool": "mcp__codex_apps__atlassian_executeread",
+      "name": "listJiraIssueComments",
+      "input": {"issueIdOrKey":"JTS-531","maxResults":100,"view":"evidence"},
+      "observedAtUtc": "2026-10-17 09:51:05",
+      "result": {"total":2,"isLast":true,"commentIds":["10380","10381"]}
+    }
+  ],
+  "history": "Prior Done checkpoint and earlier operation/failure evidence remain in lifecycle-stream-final-checkpoint.json and lifecycle-stream-operation-ledger.json. No evidence was overwritten."
+}
