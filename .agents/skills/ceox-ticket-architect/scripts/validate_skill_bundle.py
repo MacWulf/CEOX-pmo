@@ -425,7 +425,9 @@ def _strip_html_comments(content: str) -> str:
     """Mask HTML comments while preserving line positions and inline code."""
     masked = list(content)
     raw_text_tags: dict[int, tuple[int, str]] = {}
+    html_tags: dict[int, int] = {}
     for start, end, _attributes_start, is_closing in _html_tag_ranges(content):
+        html_tags[start] = end
         if is_closing:
             continue
         name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", content[start:end])
@@ -462,6 +464,10 @@ def _strip_html_comments(content: str) -> str:
                 rf"</{re.escape(name)}\s*>", content[end:], re.IGNORECASE
             )
             cursor = end + closing.end() if closing else len(content)
+            continue
+        tag_end = html_tags.get(cursor)
+        if tag_end is not None:
+            cursor = tag_end
             continue
         cursor += 1
     return "".join(masked)
@@ -682,6 +688,9 @@ def _heading_anchors(content: str) -> set[str]:
 
     for index, original in enumerate(lines):
         line, quote_depth = _strip_blockquote_prefixes(original)
+        marker = LIST_ITEM.match(line)
+        if marker:
+            line = line[_list_item_content_start(marker) :]
         setext = SETEXT_HEADING.match(line)
         if setext:
             paragraph: list[str] = []
@@ -760,16 +769,19 @@ def _mask_raw_html_blocks(content: str) -> str:
     in_block = False
     block_quote_depth = 0
     close_tag: str | None = None
+    paragraph_open = False
     for line in content.splitlines(keepends=True):
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
         if in_block:
             if quote_depth < block_quote_depth:
                 in_block = False
                 close_tag = None
+                paragraph_open = False
             elif not markdown_line.strip() and close_tag is None:
                 output.append(line)
                 in_block = False
                 close_tag = None
+                paragraph_open = False
                 continue
             else:
                 output.append(re.sub(r"[^\r\n]", " ", line))
@@ -778,7 +790,13 @@ def _mask_raw_html_blocks(content: str) -> str:
                 ):
                     in_block = False
                     close_tag = None
+                    paragraph_open = False
                 continue
+
+        if not markdown_line.strip():
+            output.append(line)
+            paragraph_open = False
+            continue
 
         indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         tags = _html_tag_ranges(markdown_line) if indent <= 3 else []
@@ -792,10 +810,11 @@ def _mask_raw_html_blocks(content: str) -> str:
             )
             is_block_tag = name in BLOCK_HTML_TAGS or name in RAW_TEXT_HTML_TAGS
             is_standalone_tag = not markdown_line[end:].strip()
-            if is_block_tag or is_standalone_tag:
+            if is_block_tag or (is_standalone_tag and not paragraph_open):
                 block_quote_depth = quote_depth
                 in_block = True
                 close_tag = name if name in RAW_TEXT_HTML_TAGS else None
+                paragraph_open = False
                 output.append(re.sub(r"[^\r\n]", " ", line))
                 if close_tag and re.search(
                     rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
@@ -805,6 +824,9 @@ def _mask_raw_html_blocks(content: str) -> str:
                 continue
 
         output.append(line)
+        paragraph_open = not bool(ATX_HEADING.match(markdown_line)) and not bool(
+            SETEXT_HEADING.match(markdown_line)
+        )
     return "".join(output)
 
 
