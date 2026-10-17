@@ -196,6 +196,65 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_escaped_link_is_not_a_reference_but_even_escape_parity_is(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "escaped-only.md"
+            orphan.write_text("# Escaped only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n"
+                + r"\[not a link](references/escaped-only.md)"
+                + "\n"
+                + r"\\[actual link](references/local.md)"
+                + "\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 5)
+
+    def test_unquoted_link_after_blockquote_fence_is_still_checked(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n> ```markdown\n"
+                + "> quoted code\n"
+                + "[broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_indented_code_inside_blockquote_does_not_link_reference(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "quoted-code.md"
+            orphan.write_text("# Quoted code\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n>     [example](references/quoted-code.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_duplicate_headings_use_github_suffix(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

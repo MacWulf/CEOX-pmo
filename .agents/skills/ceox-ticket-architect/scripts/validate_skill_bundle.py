@@ -247,13 +247,20 @@ def _strip_fenced_code(content: str) -> str:
     result: list[str] = []
     fence_char: str | None = None
     fence_length = 0
+    fence_quote_depth = 0
     for line in content.splitlines(keepends=True):
-        markdown_line = _strip_blockquote(line)
+        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        if fence_char is not None and quote_depth < fence_quote_depth:
+            fence_char = None
+            fence_length = 0
+            fence_quote_depth = 0
+
         if fence_char is None:
             match = FENCE_START.match(markdown_line)
             if match:
                 fence_char = match.group(1)[0]
                 fence_length = len(match.group(1))
+                fence_quote_depth = quote_depth
                 result.append("\n" if line.endswith("\n") else "")
             else:
                 result.append(line)
@@ -263,9 +270,10 @@ def _strip_fenced_code(content: str) -> str:
             rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
             markdown_line,
         )
-        if closing:
+        if closing and quote_depth == fence_quote_depth:
             fence_char = None
             fence_length = 0
+            fence_quote_depth = 0
         result.append("\n" if line.endswith("\n") else "")
     return "".join(result)
 
@@ -275,8 +283,9 @@ def _strip_indented_code(content: str) -> str:
     in_code = False
     previous_blank = True
     for line in content.splitlines(keepends=True):
-        blank = not line.strip()
-        indented = line.startswith("    ") or line.startswith("\t")
+        markdown_line = _strip_blockquote(line)
+        blank = not markdown_line.strip()
+        indented = markdown_line.startswith("    ") or markdown_line.startswith("\t")
         if indented and (in_code or previous_blank):
             in_code = True
             result.append("\n" if line.endswith("\n") else "")
@@ -320,6 +329,14 @@ def _mask_inline_code(content: str) -> tuple[str, list[str]]:
 def _extract_links(content: str) -> list[MarkdownLink]:
     links: list[MarkdownLink] = []
     for match in LINK_START.finditer(content):
+        backslash_count = 0
+        before = match.start() - 1
+        while before >= 0 and content[before] == "\\":
+            backslash_count += 1
+            before -= 1
+        if backslash_count % 2:
+            continue
+
         parsed = _parse_link_destination(content, match.end())
         if parsed is None:
             continue
@@ -439,11 +456,17 @@ def _heading_anchors(content: str) -> set[str]:
 
 
 def _strip_blockquote(line: str) -> str:
+    return _strip_blockquote_prefixes(line)[0]
+
+
+def _strip_blockquote_prefixes(line: str) -> tuple[str, int]:
+    depth = 0
     while True:
         match = re.match(r"^ {0,3}>[ \t]?", line)
         if not match:
-            return line
+            return line, depth
         line = line[match.end() :]
+        depth += 1
 
 
 def _github_slug(heading: str) -> str:
