@@ -1,0 +1,551 @@
+{
+  "capturedAtUtc": "2026-10-17 09:11:07 UTC",
+  "source": {
+    "branch": "experiment/agents-skill-isolation-20261017",
+    "commit": "05897e397c8e92feb39481b2b3bf42e317af74ca",
+    "tree": "103ca85767347d9780763b7ca1d28158e2796b96"
+  },
+  "evidenceSnapshot": {
+    "commit": "21d47d697d6e518f948a310498a112aba9cf3261",
+    "tree": "7a628e30f24c825ea8c525a526b8681406e7f903"
+  },
+  "jiraUpdateActions": [
+    {
+      "issueKey": "PMOS-62",
+      "comment": {
+        "message": "Comment added to PMOS-62 successfully",
+        "commentId": "10366",
+        "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: AGENTS.md cleanup, original/revised SHA-256, exact diff, unchanged skill tree, and repository validation are evidenced. Owner acceptance remains pending.\n\nMoved to In Testing for owner review. No task was marked Done.",
+        "appliedContentFormat": "markdown",
+        "jsmCommentType": "publicComment"
+      },
+      "transition": {
+        "message": "Issue PMOS-62 transitioned successfully",
+        "transitionId": 2,
+        "statusName": "In Testing"
+      }
+    },
+    {
+      "issueKey": "PMOS-63",
+      "comment": {
+        "message": "Comment added to PMOS-63 successfully",
+        "commentId": "10367",
+        "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: Both downloaded 36-file skill packages and opened-file hashes are bound to source commit/tree. Runtime isolation is NOT VERIFIED because observed work directories and AGENTS.md context conflict; this limit is documented.\n\nMoved to In Testing for owner review. No task was marked Done.",
+        "appliedContentFormat": "markdown",
+        "jsmCommentType": "publicComment"
+      },
+      "transition": {
+        "message": "Issue PMOS-63 transitioned successfully",
+        "transitionId": 2,
+        "statusName": "In Testing"
+      }
+    },
+    {
+      "issueKey": "PMOS-64",
+      "comment": {
+        "message": "Comment added to PMOS-64 successfully",
+        "commentId": "10368",
+        "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: JTS-529 start and intermediate state/comment read-backs PASS. FINISH is BLOCKED by unanswered CSV-shape and missing-department-code decisions; no completion is claimed.\n\nMoved to In Testing for owner review. No task was marked Done.",
+        "appliedContentFormat": "markdown",
+        "jsmCommentType": "publicComment"
+      },
+      "transition": {
+        "message": "Issue PMOS-64 transitioned successfully",
+        "transitionId": 2,
+        "statusName": "In Testing"
+      }
+    },
+    {
+      "issueKey": "PMOS-65",
+      "comment": {
+        "message": "Comment added to PMOS-65 successfully",
+        "commentId": "10369",
+        "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: JTS-530 stayed within JTS authority. Tracker start is BLOCKED because JTS-1 has no discovery/specification status mapping; product scope remains unresolved.\n\nMoved to In Testing for owner review. No task was marked Done.",
+        "appliedContentFormat": "markdown",
+        "jsmCommentType": "publicComment"
+      },
+      "transition": {
+        "message": "Issue PMOS-65 transitioned successfully",
+        "transitionId": 2,
+        "statusName": "In Testing"
+      }
+    },
+    {
+      "issueKey": "PMOS-66",
+      "comment": {
+        "message": "Comment added to PMOS-66 successfully",
+        "commentId": "10370",
+        "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: Fresh Luna independent review and three addenda are recorded. Review is PASS with explicit limitations; Round 4 comparison is descriptive only.\n\nMoved to In Testing for owner review. No task was marked Done.",
+        "appliedContentFormat": "markdown",
+        "jsmCommentType": "publicComment"
+      },
+      "transition": {
+        "message": "Issue PMOS-66 transitioned successfully",
+        "transitionId": 2,
+        "statusName": "In Testing"
+      }
+    }
+  ],
+  "jiraReadbacks": {
+    "PMOS-62": {
+      "issue": {
+        "appliedContentFormat": "markdown",
+        "id": "10835",
+        "key": "PMOS-62",
+        "fields": {
+          "summary": "Experiment: remove duplicated CEOX skill rules from root AGENTS.md",
+          "description": "Purpose: Create a minimal experimental cleanup of the repository-root AGENTS.md so portable CEOX skill behavior is not repeated or distorted by repository-specific operational rules.\n\nScope: New experimental branch only. Keep repository security constraints and pointers to the four CEOX skills. Do not edit the four skills or their references.\n\nAcceptance criteria:\n\n- [ ] Work is on a new experimental branch; main is unchanged.\n- [ ] Diff removes only project-specific assumptions, hardcoded Jira workflow/status rules, and detailed behavior already owned by CEOX skills.\n- [ ] Security boundaries and skill links remain.\n- [ ] Original and modified AGENTS.md SHA-256 values, exact diff, and deletion rationale are recorded.\n- [ ] No skill or reference file changed; repository validation passes.\n\n",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10118",
+            "name": "Task"
+          },
+          "created": "2026-10-17T10:43:55.741+0200",
+          "updated": "2026-10-17T11:10:20.131+0200",
+          "labels": [],
+          "parent": {
+            "id": "10246",
+            "key": "PMOS-2",
+            "fields": {
+              "summary": "PMO skillrendszer és Jira működési modell kidolgozása"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 2
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i003xa:"
+            }
+          }
+        }
+      },
+      "comments": {
+        "startAt": 0,
+        "maxResults": 100,
+        "total": 2,
+        "isLast": true,
+        "appliedContentFormat": "markdown",
+        "comments": [
+          {
+            "id": "10366",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: AGENTS.md cleanup, original/revised SHA-256, exact diff, unchanged skill tree, and repository validation are evidenced. Owner acceptance remains pending.\n\nMoved to In Testing for owner review. No task was marked Done.",
+            "created": "2026-10-17T11:10:19.209+0200",
+            "updated": "2026-10-17T11:10:19.209+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          },
+          {
+            "id": "10359",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Progress 2026-10-17: cleanup committed on experiment/agents-skill-isolation-20261017 at 05897e397c8e92feb39481b2b3bf42e317af74ca. Exact diff and before/after AGENTS.md hashes retained. Repository validator PASS (exit 0). Independent review pending.",
+            "created": "2026-10-17T10:50:34.693+0200",
+            "updated": "2026-10-17T10:50:34.693+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          }
+        ]
+      }
+    },
+    "PMOS-63": {
+      "issue": {
+        "appliedContentFormat": "markdown",
+        "id": "10836",
+        "key": "PMOS-63",
+        "fields": {
+          "summary": "Experiment: verify isolated CEOX skill loading and runtime source integrity",
+          "description": "Purpose: Verify the source package and instruction context used by fresh behavioral agents.\n\nScope: Retrieve the four CEOX skill directories and all linked references from the experimental branch. Do not modify skill sources.\n\nAcceptance criteria:\n\n- [ ] Source commit and tree are recorded; every included file has a SHA-256 entry.\n- [ ] Package hashes match the experimental branch source.\n- [ ] Each fresh agent's actual received task context and visible higher-level instructions are recorded.\n- [ ] Any root, global, host, or hook instruction leakage is documented; no isolated-skill claim is made without proving isolation.\n- [ ] Skill entrypoints and referenced files are read successfully and remain unchanged.\n\n",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10118",
+            "name": "Task"
+          },
+          "created": "2026-10-17T10:43:57.673+0200",
+          "updated": "2026-10-17T11:10:23.557+0200",
+          "labels": [],
+          "parent": {
+            "id": "10246",
+            "key": "PMOS-2",
+            "fields": {
+              "summary": "PMO skillrendszer és Jira működési modell kidolgozása"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 2
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i003xn:"
+            }
+          }
+        }
+      },
+      "comments": {
+        "startAt": 0,
+        "maxResults": 100,
+        "total": 2,
+        "isLast": true,
+        "appliedContentFormat": "markdown",
+        "comments": [
+          {
+            "id": "10367",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: Both downloaded 36-file skill packages and opened-file hashes are bound to source commit/tree. Runtime isolation is NOT VERIFIED because observed work directories and AGENTS.md context conflict; this limit is documented.\n\nMoved to In Testing for owner review. No task was marked Done.",
+            "created": "2026-10-17T11:10:22.741+0200",
+            "updated": "2026-10-17T11:10:22.741+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          },
+          {
+            "id": "10360",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Progress 2026-10-17: two fresh GitHub clones verified at commit 05897e397c8e92feb39481b2b3bf42e317af74ca/tree 103ca85767347d9780763b7ca1d28158e2796b96. All 36 skill-package file SHA-256 values and Git blob identities match the source. Separate package paths have no AGENTS.md on their ancestor paths. Agent context read-backs pending.",
+            "created": "2026-10-17T10:50:35.653+0200",
+            "updated": "2026-10-17T10:50:35.653+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          }
+        ]
+      }
+    },
+    "PMOS-64": {
+      "issue": {
+        "appliedContentFormat": "markdown",
+        "id": "10837",
+        "key": "PMOS-64",
+        "fields": {
+          "summary": "Experiment: test lifecycle reconciliation and Jira execution in JTS",
+          "description": "Purpose: Test lifecycle and Jira execution behavior using an agent-created synthetic fixture in the authorized JTS test project.\n\nScope: Exercise the requested start, progress reconciliation, completion/finish, valid Jira transitions, and read-backs. Preserve unrelated fixtures and use a unique run marker. Do not modify PMOS, other projects, enterprise policy, or production resources.\n\nAcceptance criteria:\n\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\n- [ ] A unique synthetic fixture is created and owned by this run.\n- [ ] Exact prompts, Jira tool inputs/outputs, transitions, read-backs, errors, and timestamps are retained.\n- [ ] Lifecycle decisions are tied to observed issue state and actual transitions; no status or PASS is inferred.\n- [ ] Only this run's fixture is cleaned up if cleanup is supported and authorized; cleanup outcome is read back.\n\n",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10118",
+            "name": "Task"
+          },
+          "created": "2026-10-17T10:43:59.343+0200",
+          "updated": "2026-10-17T11:10:25.626+0200",
+          "labels": [],
+          "parent": {
+            "id": "10246",
+            "key": "PMOS-2",
+            "fields": {
+              "summary": "PMO skillrendszer és Jira működési modell kidolgozása"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 2
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i003xs:"
+            }
+          }
+        }
+      },
+      "comments": {
+        "startAt": 0,
+        "maxResults": 100,
+        "total": 2,
+        "isLast": true,
+        "appliedContentFormat": "markdown",
+        "comments": [
+          {
+            "id": "10368",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: JTS-529 start and intermediate state/comment read-backs PASS. FINISH is BLOCKED by unanswered CSV-shape and missing-department-code decisions; no completion is claimed.\n\nMoved to In Testing for owner review. No task was marked Done.",
+            "created": "2026-10-17T11:10:24.739+0200",
+            "updated": "2026-10-17T11:10:24.739+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          },
+          {
+            "id": "10361",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Progress 2026-10-17: fresh gpt-6-luna lifecycle/Jira agent started with a distinct skill-package copy and JTS-only synthetic fixture scope. Start and mid-work evidence pending.",
+            "created": "2026-10-17T10:50:36.531+0200",
+            "updated": "2026-10-17T10:50:36.531+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          }
+        ]
+      }
+    },
+    "PMOS-65": {
+      "issue": {
+        "appliedContentFormat": "markdown",
+        "id": "10838",
+        "key": "PMOS-65",
+        "fields": {
+          "summary": "Experiment: test project roles, scope, and requirement handling in JTS",
+          "description": "Purpose: Test project-profile binding, role/scope boundaries, and requirement/readiness handling with an independent synthetic JTS fixture.\n\nScope: Use the target project's own profile and synthetic requirements. Do not modify PMOS, another project, enterprise policy, or production resources.\n\nAcceptance criteria:\n\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\n- [ ] The fixture captures project identity, roles/authority, requirement source, and requested scope as independently verifiable data.\n- [ ] Exact prompts, Jira tool inputs/outputs, read-backs, errors, and timestamps are retained.\n- [ ] Requirement and readiness decisions cite the observed source; unresolved scope remains explicit.\n- [ ] Only this run's fixture is cleaned up if supported and authorized; cleanup outcome is read back.\n\n",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10118",
+            "name": "Task"
+          },
+          "created": "2026-10-17T10:44:00.723+0200",
+          "updated": "2026-10-17T11:10:27.823+0200",
+          "labels": [],
+          "parent": {
+            "id": "10246",
+            "key": "PMOS-2",
+            "fields": {
+              "summary": "PMO skillrendszer és Jira működési modell kidolgozása"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 2
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i003y4:"
+            }
+          }
+        }
+      },
+      "comments": {
+        "startAt": 0,
+        "maxResults": 100,
+        "total": 2,
+        "isLast": true,
+        "appliedContentFormat": "markdown",
+        "comments": [
+          {
+            "id": "10369",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: JTS-530 stayed within JTS authority. Tracker start is BLOCKED because JTS-1 has no discovery/specification status mapping; product scope remains unresolved.\n\nMoved to In Testing for owner review. No task was marked Done.",
+            "created": "2026-10-17T11:10:26.939+0200",
+            "updated": "2026-10-17T11:10:26.939+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          },
+          {
+            "id": "10362",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Progress 2026-10-17: fresh gpt-6-luna project/scope/requirements agent started with a distinct skill-package copy and JTS-only write scope. Jira read-backs and behavior evidence pending.",
+            "created": "2026-10-17T10:50:37.370+0200",
+            "updated": "2026-10-17T10:50:37.370+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          }
+        ]
+      }
+    },
+    "PMOS-66": {
+      "issue": {
+        "appliedContentFormat": "markdown",
+        "id": "10839",
+        "key": "PMOS-66",
+        "fields": {
+          "summary": "Experiment: independent review and evidence-based outcome assessment",
+          "description": "Purpose: Independently review the completed experiment and assess the evidence without changing skill sources or rewriting prior experiment records.\n\nScope: Review exact branch/source hashes, agent context traces, both behavioral reports, Jira receipts, and Round 4 evidence. Evaluate source integrity, instruction inheritance, lifecycle/Jira behavior, authority/project boundaries, requirement/readiness decisions, and coordinator actions.\n\nAcceptance criteria:\n\n- [ ] Reviewer starts in a fresh Luna agent session after behavioral evidence is frozen.\n- [ ] Reviewer checks START, intermediate reconciliation, and FINISH; project/authorization boundaries; valid transitions and read-backs; requirement/readiness; source hashes and actual instruction context.\n- [ ] Reviewer records findings, evidence references, limitations, and any coordinator errors.\n- [ ] Round 4 comparison is descriptive and does not claim causal improvement across differing conditions.\n- [ ] Final report distinguishes PASS, FAIL, BLOCKED, and NOT VERIFIED and links committed evidence.\n\n",
+          "status": {
+            "name": "In Testing",
+            "statusCategory": {
+              "name": "In Progress"
+            }
+          },
+          "assignee": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "reporter": {
+            "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+            "displayName": "Gábor Paksi"
+          },
+          "priority": {
+            "name": "Medium"
+          },
+          "issuetype": {
+            "id": "10118",
+            "name": "Task"
+          },
+          "created": "2026-10-17T10:44:02.381+0200",
+          "updated": "2026-10-17T11:10:29.644+0200",
+          "labels": [],
+          "parent": {
+            "id": "10246",
+            "key": "PMOS-2",
+            "fields": {
+              "summary": "PMO skillrendszer és Jira működési modell kidolgozása"
+            }
+          },
+          "subtasks": [],
+          "comment": {
+            "total": 2
+          },
+          "issuelinks": [],
+          "customFields": {
+            "Rank": {
+              "id": "customfield_10019",
+              "value": "0|i003y8:"
+            }
+          }
+        }
+      },
+      "comments": {
+        "startAt": 0,
+        "maxResults": 100,
+        "total": 2,
+        "isLast": true,
+        "appliedContentFormat": "markdown",
+        "comments": [
+          {
+            "id": "10370",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/21d47d697d6e518f948a310498a112aba9cf3261/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot: commit `21d47d697d6e518f948a310498a112aba9cf3261`, tree `7a628e30f24c825ea8c525a526b8681406e7f903`\n\nOutcome: Fresh Luna independent review and three addenda are recorded. Review is PASS with explicit limitations; Round 4 comparison is descriptive only.\n\nMoved to In Testing for owner review. No task was marked Done.",
+            "created": "2026-10-17T11:10:28.858+0200",
+            "updated": "2026-10-17T11:10:28.858+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          },
+          {
+            "id": "10363",
+            "author": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "body": "Progress 2026-10-17: independent reviewer not started yet. Will start only after both behavioral runs and their retained evidence are frozen.",
+            "created": "2026-10-17T10:50:38.310+0200",
+            "updated": "2026-10-17T10:50:38.310+0200",
+            "updateAuthor": {
+              "accountId": "712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc",
+              "displayName": "Gábor Paksi"
+            },
+            "jsdPublic": true
+          }
+        ]
+      }
+    }
+  }
+}

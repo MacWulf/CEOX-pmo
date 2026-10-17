@@ -1,1 +1,1 @@
-PASS: 54 SHA-256 entries match both working files and staged Git blobs
+PASS: 63 SHA-256 entries match working files and Git index bytes

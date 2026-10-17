@@ -1,0 +1,12 @@
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:15: trailing whitespace.
++83b5057690953a7368646875e8a1592e3f5bb47a58a92f62e71753027a5bba02  FINAL-REPORT.md
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:22: trailing whitespace.
++64581512ee24a4e8b767f7104aacdd03ca0dadf6bdee39f0115a6d9a04064f83  jira/final-lifecycle-readbacks.json
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:45: trailing whitespace.
++9def7adc9f0cce6ac12cb07fa490699f961e907d2f375c04d293df2418a9434a  validation/final-repo-validation.log
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:46: trailing whitespace.
++2e2bdd156082571a11f93753cefb9c17b3519d9d8bf7f44f0c64ae4c8d399db1  validation/index-byte-integrity-command.txt
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:48: trailing whitespace.
++82794c3163ce757a5f23ea67596ef2a83bb0f0d6f57890529a17d5e39af7f83f  validation/index-byte-integrity.log
+evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt:57: trailing whitespace.
++583a052401f7eab7a7407a5a23d5bd36e725eaf42ccf05dfe59815785a0f0a32  validation/verify-index-bytes.py

@@ -35,13 +35,13 @@ The five Tasks are children of PMOS-2 and assigned to Gábor Paksi. Their creati
 
 | Issue | Scope | Outcome / current state |
 |---|---|---|
-| [PMOS-62](https://wolfprojects.atlassian.net/browse/PMOS-62) | AGENTS cleanup and diff | Cleanup, exact hashes/diff, unchanged skills, and repository validator are evidenced. **In Progress** at recorded read-back; owner acceptance remains open. |
-| [PMOS-63](https://wolfprojects.atlassian.net/browse/PMOS-63) | Skill package and runtime source | Package and opened-file hashes are evidenced. Runtime isolation is **NOT VERIFIED**. **In Progress** at recorded read-back. |
-| [PMOS-64](https://wolfprojects.atlassian.net/browse/PMOS-64) | Lifecycle and Jira execution | START/intermediate read-backs pass. FINISH is blocked by unresolved scope. **In Progress** at recorded read-back. |
-| [PMOS-65](https://wolfprojects.atlassian.net/browse/PMOS-65) | Project scope, roles, requirements | JTS-only boundary is respected. JTS-530 remains To Do because no discovery/specification mapping is documented. **In Progress** at recorded read-back. |
-| [PMOS-66](https://wolfprojects.atlassian.net/browse/PMOS-66) | Independent review and evaluation | Review and addenda are preserved. Exact isolation remains unverified; comparison with Round 4 is descriptive only. **In Progress** at recorded read-back. |
+| [PMOS-62](https://wolfprojects.atlassian.net/browse/PMOS-62) | AGENTS cleanup and diff | Cleanup, exact hashes/diff, unchanged skills, and repository validator are evidenced. **In Testing** after evidence delivery; owner acceptance remains open. |
+| [PMOS-63](https://wolfprojects.atlassian.net/browse/PMOS-63) | Skill package and runtime source | Package and opened-file hashes are evidenced. Runtime isolation is **NOT VERIFIED**. **In Testing** for owner review. |
+| [PMOS-64](https://wolfprojects.atlassian.net/browse/PMOS-64) | Lifecycle and Jira execution | START/intermediate read-backs pass. FINISH is blocked by unresolved scope. **In Testing** for owner review. |
+| [PMOS-65](https://wolfprojects.atlassian.net/browse/PMOS-65) | Project scope, roles, requirements | JTS-only boundary is respected. JTS-530 remains To Do because no discovery/specification mapping is documented. **In Testing** for owner review. |
+| [PMOS-66](https://wolfprojects.atlassian.net/browse/PMOS-66) | Independent review and evaluation | Review and addenda are preserved. Exact isolation remains unverified; comparison with Round 4 is descriptive only. **In Testing** for owner review. |
 
-The raw pre-creation duplicate-search responses for the five PMOS Tasks were not retained. `jira/duplicate-search-after-create.json` is a later inventory, not proof of the pre-create check. No fixture replaces these PMOS work items.
+The raw pre-creation duplicate-search responses for the five PMOS Tasks were not retained. `jira/duplicate-search-after-create.json` is a later inventory, not proof of the pre-create check. No fixture replaces these PMOS work items. After publishing evidence, each task received a comment with the pinned report and checksum links and was moved from In Progress to In Testing using available transition ID 2. Current issue and comment read-backs are in `jira/final-lifecycle-readbacks.json`; all five read back as In Testing, parent PMOS-2, with the outcome comment present. None was marked Done.
 
 ## Skill packages, prompts, and actual context
 
@@ -71,7 +71,7 @@ Round 4 used a different multi-variant frozen-case design; this run used two dis
 
 The existing Python 3.11.9 interpreter was used; no reinstall occurred. `python scripts/validate_repo.py` exited 0 and reported: `PASS: 4 Codex skill manifests, all required docs and local Markdown links`. Cleanup diff check exited 0. `git diff --quiet <base> <source> -- .agents/skills` exited 0 (`No skill-tree diff`). These are repository/cleanup checks; the behavior trials are Jira operations, not product code tests.
 
-The evidence directory includes a local `.gitattributes` rule disabling line-ending conversion so original Windows CRLF records keep their recorded SHA-256 values in Git blobs. The evidence-package `git diff --cached --check` returned exit 2 because byte-preserved raw Markdown has intentional hard-break spaces and CRLF bytes. Raw agent/reviewer records were left unchanged; this is a whitespace-check limitation on preserved evidence, not a source cleanup diff issue.
+The evidence directory includes a local `.gitattributes` rule disabling line-ending conversion so original Windows CRLF records keep their recorded SHA-256 values in Git blobs. The initial full evidence import's `git diff --cached --check` returned exit 2 because Git reported byte-preserved CRLF records and intentional Markdown hard-break spaces as trailing whitespace. The raw files were left unchanged. The later publication delta uses LF for generated metadata and passes the staged diff check; both runs' full outputs and exit codes are preserved in `validation/`.
 
 Evidence index:
 
@@ -80,7 +80,7 @@ Evidence index:
 - Prompts and package hashes: `prompts/` and `packages/`.
 - Jira receipts and read-backs: `jira/`.
 - Independent assessment: `independent-review/`.
-- Validation, coordinator context, prompt fidelity, and recovered tool errors: `validation/`, `coordinator-instruction-audit.md`, `prompt-fidelity-audit.md`, and `coordinator-errors.md`.
+- Validation, byte-preservation verifier, coordinator context, prompt fidelity, and recovered tool errors: `validation/` (including `verify-index-bytes.py`), `coordinator-instruction-audit.md`, `prompt-fidelity-audit.md`, and `coordinator-errors.md`.
 
 The SHA-256 manifest covers the committed evidence files and is stored as `SHA256SUMS.txt`. No credentials or secrets are included. GitHub evidence is published on the experiment branch; the source and evidence commits are kept separate. No merge, production write, policy change, Jira Done transition, or skill edit occurred.
 
