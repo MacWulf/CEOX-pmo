@@ -49,7 +49,9 @@ LOCAL_HELPER = re.compile(
 )
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
-LIST_ITEM = re.compile(r"^ {0,3}(?:[-+*]|\d{1,9}[.)])([ \t]+)")
+LIST_ITEM = re.compile(
+    r"^(?P<indent> {0,3})(?P<marker>[-+*]|\d{1,9}[.)])(?P<spaces>[ \t]+)"
+)
 
 
 @dataclass(frozen=True)
@@ -258,7 +260,8 @@ def _document_text(content: str) -> tuple[str, list[str]]:
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
     visible, code_spans = _mask_inline_code(without_comments)
-    return _mask_html_tag_attributes(visible), code_spans
+    without_raw_blocks = _mask_raw_html_blocks(visible)
+    return _mask_html_tag_attributes(without_raw_blocks), code_spans
 
 
 def _strip_fenced_code(content: str) -> str:
@@ -269,7 +272,12 @@ def _strip_fenced_code(content: str) -> str:
     fence_list_indent = 0
     list_indents: list[int] = []
     list_quote_depth: int | None = None
+    inline_code_ranges = [(start, end) for start, end, _span in _inline_code_spans(content)]
+    in_html_comment = False
+    line_offset = 0
     for line in content.splitlines(keepends=True):
+        current_line_offset = line_offset
+        line_offset += len(line)
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
         if quote_depth != list_quote_depth:
             list_indents.clear()
@@ -302,6 +310,13 @@ def _strip_fenced_code(content: str) -> str:
             result.append("\n" if line.endswith("\n") else "")
             continue
 
+        if in_html_comment:
+            in_html_comment = _advance_html_comment_state(
+                line, current_line_offset, True, inline_code_ranges
+            )
+            result.append(line)
+            continue
+
         while list_indents and not blank and line_indent < list_indents[-1]:
             list_indents.pop()
         container_indent = (
@@ -312,7 +327,8 @@ def _strip_fenced_code(content: str) -> str:
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
         if marker:
-            item_indent = container_indent + marker.end()
+            content_start = _list_item_content_start(marker)
+            item_indent = container_indent + content_start
             if list_indents and container_indent == list_indents[-1]:
                 if item_indent > list_indents[-1]:
                     list_indents.append(item_indent)
@@ -320,7 +336,7 @@ def _strip_fenced_code(content: str) -> str:
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
-            fence_line = list_line[marker.end() :]
+            fence_line = list_line[content_start:]
             opener_list_indent = item_indent
         else:
             fence_line = list_line
@@ -341,6 +357,9 @@ def _strip_fenced_code(content: str) -> str:
             result.append("\n" if line.endswith("\n") else "")
         else:
             result.append(line)
+            in_html_comment = _advance_html_comment_state(
+                line, current_line_offset, False, inline_code_ranges
+            )
     return "".join(result)
 
 
@@ -367,7 +386,8 @@ def _strip_indented_code(content: str) -> str:
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
         if marker:
-            item_indent = container_indent + marker.end()
+            content_start = _list_item_content_start(marker)
+            item_indent = container_indent + content_start
             if list_indents and container_indent == list_indents[-1]:
                 if item_indent > list_indents[-1]:
                     list_indents.append(item_indent)
@@ -375,7 +395,7 @@ def _strip_indented_code(content: str) -> str:
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
-            code_line = list_line[marker.end() :]
+            code_line = list_line[content_start:]
         else:
             code_line = list_line
         blank = not code_line.strip()
@@ -420,6 +440,47 @@ def _strip_html_comments(content: str) -> str:
             continue
         cursor += 1
     return "".join(masked)
+
+
+def _advance_html_comment_state(
+    line: str,
+    line_offset: int,
+    in_comment: bool,
+    inline_code_ranges: list[tuple[int, int]],
+) -> bool:
+    cursor = 0
+    while cursor < len(line):
+        if in_comment:
+            closing = line.find("-->", cursor)
+            if closing == -1:
+                return True
+            cursor = closing + 3
+            in_comment = False
+            continue
+
+        opening = line.find("<!--", cursor)
+        if opening == -1:
+            return False
+        absolute_opening = line_offset + opening
+        if _has_odd_backslash_escape(line, opening):
+            cursor = opening + 4
+            continue
+        protected = next(
+            (
+                end
+                for start, end in inline_code_ranges
+                if start <= absolute_opening < end
+            ),
+            None,
+        )
+        if protected is not None:
+            cursor = min(len(line), protected - line_offset)
+            continue
+        closing = line.find("-->", opening + 4)
+        if closing == -1:
+            return True
+        cursor = closing + 3
+    return in_comment
 
 
 def _mask_inline_code(content: str) -> tuple[str, list[str]]:
@@ -589,7 +650,8 @@ def _heading_anchors(content: str) -> set[str]:
     without_comments = _strip_html_comments(without_blocks)
     visible, _code_spans = _mask_inline_code(without_comments)
     anchors = _html_anchor_values(visible)
-    lines = _mask_multiline_code_spans(without_comments).splitlines()
+    heading_text = _mask_raw_html_blocks(without_comments)
+    lines = _mask_multiline_code_spans(heading_text).splitlines()
     headings: list[str] = []
 
     for index, original in enumerate(lines):
@@ -656,6 +718,53 @@ def _html_anchor_values(content: str) -> set[str]:
                 _quoted_anchor_attributes(content, attributes_start, end - 1)
             )
     return anchors
+
+
+def _mask_raw_html_blocks(content: str) -> str:
+    output: list[str] = []
+    in_block = False
+    block_quote_depth = 0
+    close_tag: str | None = None
+    for line in content.splitlines(keepends=True):
+        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        if in_block:
+            if quote_depth < block_quote_depth:
+                in_block = False
+                close_tag = None
+            elif not markdown_line.strip():
+                output.append(line)
+                in_block = False
+                close_tag = None
+                continue
+            else:
+                output.append(re.sub(r"[^\r\n]", " ", line))
+                if close_tag and re.search(
+                    rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
+                ):
+                    in_block = False
+                    close_tag = None
+                continue
+
+        indent = len(markdown_line) - len(markdown_line.lstrip(" "))
+        tags = _html_tag_ranges(markdown_line) if indent <= 3 else []
+        if tags and tags[0][0] == indent and not tags[0][3]:
+            start, _end, _attributes_start, _is_closing = tags[0]
+            name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", markdown_line[start:])
+            block_quote_depth = quote_depth
+            in_block = True
+            if name_match:
+                name = re.sub(r"^<", "", name_match.group(0)).lower()
+                close_tag = name if name in {"pre", "script", "style", "textarea"} else None
+            output.append(re.sub(r"[^\r\n]", " ", line))
+            if close_tag and re.search(
+                rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
+            ):
+                in_block = False
+                close_tag = None
+            continue
+
+        output.append(line)
+    return "".join(output)
 
 
 def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
@@ -771,13 +880,19 @@ def _strip_frontmatter(content: str) -> str:
     return masked_prefix + content[frontmatter.end() :]
 
 
+def _list_item_content_start(match: re.Match[str]) -> int:
+    spaces = match.group("spaces")
+    padding = spaces if len(spaces) <= 4 else spaces[:1]
+    return len(match.group("indent")) + len(match.group("marker")) + len(padding)
+
+
 def _github_slug(heading: str) -> str:
     text = html.unescape(heading)
     text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
-    text = re.sub(r"[*_~]", "", text)
+    text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
 
     punctuation = set(string.punctuation) - {"-", "_"}

@@ -230,6 +230,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_markdown_links_inside_raw_html_blocks_are_not_scanned(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "html-block-only.md"
+            orphan.write_text("# HTML block only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n<div>\n"
+                + "[obsolete](references/html-block-only.md)\n"
+                + "</div>\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_link_like_text_inside_title_is_not_scanned(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -341,6 +362,21 @@ class SkillBundleValidatorTests(unittest.TestCase):
 
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
+
+    def test_fence_inside_html_comment_does_not_hide_following_link(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n<!--\n```\n-->\n[broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
 
     def test_json_and_python_paths_in_html_comment_are_not_dependencies(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -545,6 +581,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_five_space_list_padding_keeps_remainder_as_code(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "list-indented-code.md"
+            orphan.write_text("# List indented code\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n-     [example](references/list-indented-code.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_heading_slug_preserves_inline_code_text(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -702,6 +757,29 @@ class SkillBundleValidatorTests(unittest.TestCase):
             errors, _ = validate_bundle(root)
 
             self.assertEqual(errors, [])
+
+    def test_heading_slug_preserves_literal_intraword_underscores(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# foo_bar\n\n# _italic_\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[underscore](references/local.md#foo_bar)\n"
+                + "[italic](references/local.md#italic)\n"
+                + "[invalid](references/local.md#foobar)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #foo_bar in" in error for error in errors))
+            self.assertFalse(any("Missing anchor #italic in" in error for error in errors))
+            self.assertTrue(any("Missing anchor #foobar in" in error for error in errors))
 
     def test_escaped_parentheses_in_link_destination_resolve(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
