@@ -1,4 +1,4 @@
-3089ba9c0c752df49be0a72f8c2faec75e64619ccdee6abc3314c7809bc954e5  ./FINAL-REPORT.md
+61e8df6b4f9576ee16030052099aec2b793763ffbf821b4111a86dc950551d23  ./FINAL-REPORT.md
 39a87efbe97da64747f7549426556e8cd1dc255c89f97970f5b0ab4351733c12  ./comparison/README.md
 5ac49e6eae728c0025577d8ff880e7ad1993d1acca505148910f02e0977d2b3e  ./comparison/agents-md-isolation-20261017-report.md
 54989b98441756d506b2bdfb8a009f1f9d712e31565113ea9a290c0e1458746d  ./comparison/round-4-critical-audit.md
@@ -6,6 +6,17 @@
 a779c7128c31978943acc48b46e803f762b95001456084e8e9c4214a7c193619  ./coordination/observed-facts.md
 b8c43a65c4bf1940705188c768666a7a731f9f8e846eac4666ffdb498ff7ff88  ./environment/cloud-environment-snapshot.json
 e6a86b03b5b4e2c544a675129a2c955a56913c9d00d095839adfced69c1ba2a2  ./freeze-record.md
+4b67933edbe0cbf002a8cab3999bd695d9481b01a4f8d07306603455210ae050  ./jira/PMOS-closure/PMOS-63.json
+39d0538ed4204deeffb83b7c0bd67449cb3ff56b3306c4f09e11c70db4ec7ab4  ./jira/PMOS-closure/PMOS-64.json
+78f6e947e825ba9a45f396b971ffe7d5a2400e703462b2e89206f35f4ceb68b6  ./jira/PMOS-closure/PMOS-65.json
+701a11f3329f4c32b52787282f91451cefeebb01d46bd558bfee98c8669d1e77  ./jira/PMOS-closure/PMOS-66.json
+28fe84cda8d37287eb48cd64e4b4426514c9efa12e0dcf2ea325a2e2a9ad1802  ./jira/PMOS-closure/README.md
+2b0788ac1ede0a76171b3024e73ae4a2d26465740f548013669ecdd4c2672e36  ./jira/PMOS-closure/preflight/PMOS-1.json
+045c63fafe6ff57c6cdac392ea2631e66d52f3866345abbd72679a35063cd884  ./jira/PMOS-closure/preflight/PMOS-2.json
+8848c06e3bc64faeaa0d5c894647bbde60fa7680408f4486083fd9137fc7b44c  ./jira/PMOS-closure/preflight/PMOS-63.json
+bc94ab5621e711747d9aaa0ea8d9f8a6cccca03142e56ff10a54f0d31ae628b9  ./jira/PMOS-closure/preflight/PMOS-64.json
+9dce0a8cce23231de85a79225d0243b50a914cea1784f5ccfee3d0e7e2f27c0a  ./jira/PMOS-closure/preflight/PMOS-65.json
+92ef8f31b4de89d0989b409feff78515093ecff99134a65c3cd9b4c40eed280f  ./jira/PMOS-closure/preflight/PMOS-66.json
 20c607d1a2a4f713e6a5d7b4ccf8714e90c7434877d21f0d8b2d1c2cc3e4fe61  ./jira/PMOS-final-readback/PMOS-63.json
 67ffa3cb9bba6b79883ea84e229f4cec51d481985d46f67ee90d21091eea7ae3  ./jira/PMOS-final-readback/PMOS-64.json
 83bae5c763f320c20110c9c72b2e4ecf5a4fcd06c60c73b03b5d342e2279dd0d  ./jira/PMOS-final-readback/PMOS-65.json

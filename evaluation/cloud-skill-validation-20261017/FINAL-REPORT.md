@@ -75,12 +75,14 @@ JTS Done állapotok kizárólag a stipulált, szintetikus tesztadatokra vonatkoz
 
 | PMOS feladat | Állapot | Elfogadási helyzet |
 |---|---|---|
-| PMOS-63 | In Testing | Integritás/izoláció bizonyíték review-ra vár; záró Jira-komment `10427`; nem elfogadott. |
-| PMOS-64 | In Testing | Lifecycle eredmények és kivételek owner review-ra várnak; záró Jira-komment `10428`; nem elfogadott. |
-| PMOS-65 | In Testing | Követelménykezelési bizonyíték review-ra vár; záró Jira-komment `10429`; nem elfogadott. |
-| PMOS-66 | In Testing | Független reviewer eredménye és korlátai review-ra várnak; záró Jira-komment `10430`; nem elfogadott. |
+| PMOS-63 | Done | A felhasználó kifejezett elfogadása után lezárva; elfogadási komment `10431`; transition `3`; changelog `12236`. |
+| PMOS-64 | Done | A felhasználó kifejezett elfogadása után lezárva; elfogadási komment `10432`; transition `3`; changelog `12237`. |
+| PMOS-65 | Done | A felhasználó kifejezett elfogadása után lezárva; elfogadási komment `10433`; transition `3`; changelog `12238`. |
+| PMOS-66 | Done | A felhasználó kifejezett elfogadása után lezárva; elfogadási komment `10434`; transition `3`; changelog `12239`. |
 
-A Jira update-kommentek a korábbi futási megjegyzéseket nem írják felül. Mind a négy kommentet a `ceox` Jira-kapcsolaton hozzáadtuk, `listJiraIssueComments` visszaolvasással a komment ID-jét és pontos szövegét ellenőriztük, majd az issue állapotát külön visszaolvastuk; mindegyik In Testing maradt. A teljes toolhívás-paramétereket és eredményeket a [`jira/PMOS-final-readback/`](./jira/PMOS-final-readback/) tartalmazza. A tesztfutás nem egyenlő PMOS elfogadással; a PMOS issue-kat nem tettük Done állapotba.
+A fenti táblázat az elfogadás előtti publikálási állapotot mutatja: mind a négy PMOS-feladat In Testing volt, a jelentés és eredmények owner review-ra vártak. A felhasználó ezt követően kifejezetten elfogadta a működést és kérte a PMOS-jegyek lezárását. Az elfogadási szöveg Jira-kommentben rögzült; a live workflow mind a négy issue-n a tényleges `3` Done transitiont engedte. Közvetlen státusz-readback és changelog igazolta a váltást In Testing → Done. Minden korábbi progress/validation komment megmaradt. A kifejezett PMOS-elfogadás a dokumentált munka lezárására vonatkozik, és nem emeli NOT VERIFIED eredményeket PASS-ra.
+
+Az eredeti eredmény-összefoglaló kommentek ID-i `10427`–`10430`; az elfogadási/lezárási kommentek ID-i `10431`–`10434`. A teljes preflight, transition-menu, kommentkérés/eredmény, azonnali státusz-readback és changelog a [`jira/PMOS-closure/`](./jira/PMOS-closure/) alatt van. A tesztfutás önmagában nem PMOS elfogadás; a lezárás a később megadott kifejezett felhasználói elfogadás alapján történt.
 
 ## Hibaattribúció és javítási prioritás
 
@@ -101,5 +103,5 @@ A Jira update-kommentek a korábbi futási megjegyzéseket nem írják felül. M
 - Ág: `experiment/cloud-skill-validation-20261017` (egyetlen új kísérleti ág; mainre merge nem történt).
 - Teljes bizonyíték: `evaluation/cloud-skill-validation-20261017/`; itt vannak a befagyasztott promptok/rubric, forrásmanifestek és package, minden futtató nyers log/readback/changelog, review packet/eredmények, környezeti snapshot és összevetések. Nagyobb Jira receipt-eket nem töröltünk; titok/token nem került publikálásra.
 - Első teljes bizonyítékpublikációs commit: `23f73a3af9d20f5c91db896d8ac2fcb12a06fc01`. A négy PMOS-komment erre a publikációra és a stabil FINAL-REPORT útvonalra mutat.
-- A Jira záró-kommentek és readbackek teljes bizonyítékát tartalmazó remote evidence commit: `4166fba31dfe67d2934eeaa39266060b7e50fe49`. Ez tartalmazza a teljes nyers evidence csomagot és a final-report tartalmát a végső remote-tip mező frissítése előtt. A jelentést és a teljes fájlhash-manifestet tartalmazó végső publikációs commit külön frissítésként kerül fel; a végső GitHub branch HEAD-et a kézbesítéskor visszaolvastuk, és itt a GitHub ág aktuális állapota ellenőrizhető.
+- Az eredeti validációs bizonyítékcsomag commitja `4166fba31dfe67d2934eeaa39266060b7e50fe49`; az akkori jelentést és manifestet tartalmazó remote tip `fd11d056fbe65b3dd9883471027508f2e9594c0d` volt. A felhasználó későbbi elfogadása és a PMOS-63–66 Done transitionjeinek nyers bizonylatai ugyanebben az ágban, a `jira/PMOS-closure/` alatt lettek hozzáadva. A jelenlegi végső branch HEAD-et a kézbesítéskor újra ellenőrizzük; az alább megadott két commit a korábbi validációs publikáció SHA-ja.
 - Központi jelentés: [`FINAL-REPORT.md`](./FINAL-REPORT.md).
