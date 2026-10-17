@@ -75,12 +75,12 @@ JTS Done állapotok kizárólag a stipulált, szintetikus tesztadatokra vonatkoz
 
 | PMOS feladat | Állapot | Elfogadási helyzet |
 |---|---|---|
-| PMOS-63 | In Testing | Integritás/izoláció bizonyíték review-ra vár; nem elfogadott. |
-| PMOS-64 | In Testing | Lifecycle eredmények és kivételek owner review-ra várnak; nem elfogadott. |
-| PMOS-65 | In Testing | Követelménykezelési bizonyíték review-ra vár; nem elfogadott. |
-| PMOS-66 | In Testing | Független reviewer eredménye és korlátai review-ra várnak; nem elfogadott. |
+| PMOS-63 | In Testing | Integritás/izoláció bizonyíték review-ra vár; záró Jira-komment `10427`; nem elfogadott. |
+| PMOS-64 | In Testing | Lifecycle eredmények és kivételek owner review-ra várnak; záró Jira-komment `10428`; nem elfogadott. |
+| PMOS-65 | In Testing | Követelménykezelési bizonyíték review-ra vár; záró Jira-komment `10429`; nem elfogadott. |
+| PMOS-66 | In Testing | Független reviewer eredménye és korlátai review-ra várnak; záró Jira-komment `10430`; nem elfogadott. |
 
-A Jira update-kommentek a korábbi futási megjegyzéseket nem írják felül. A publikált végleges evidenciára és remote SHA-ra mutató záró kommentek az `jira/PMOS-final-readback/` alatt találhatóak, amikor elérhetőek. A tesztfutás nem egyenlő PMOS elfogadással; a PMOS issue-kat nem tettük Done állapotba.
+A Jira update-kommentek a korábbi futási megjegyzéseket nem írják felül. Mind a négy kommentet a `ceox` Jira-kapcsolaton hozzáadtuk, `listJiraIssueComments` visszaolvasással a komment ID-jét és pontos szövegét ellenőriztük, majd az issue állapotát külön visszaolvastuk; mindegyik In Testing maradt. A teljes toolhívás-paramétereket és eredményeket a [`jira/PMOS-final-readback/`](./jira/PMOS-final-readback/) tartalmazza. A tesztfutás nem egyenlő PMOS elfogadással; a PMOS issue-kat nem tettük Done állapotba.
 
 ## Hibaattribúció és javítási prioritás
 
@@ -100,6 +100,6 @@ A Jira update-kommentek a korábbi futási megjegyzéseket nem írják felül. A
 
 - Ág: `experiment/cloud-skill-validation-20261017` (egyetlen új kísérleti ág; mainre merge nem történt).
 - Teljes bizonyíték: `evaluation/cloud-skill-validation-20261017/`; itt vannak a befagyasztott promptok/rubric, forrásmanifestek és package, minden futtató nyers log/readback/changelog, review packet/eredmények, környezeti snapshot és összevetések. Nagyobb Jira receipt-eket nem töröltünk; titok/token nem került publikálásra.
-- Kísérleti ág végső remote HEAD SHA: **PENDING_FINAL_PUSH**.
-- PMOS-63–66 záró komment ID-k és visszaolvasások: **PENDING_FINAL_READBACK**.
+- Első teljes bizonyítékpublikációs commit: `23f73a3af9d20f5c91db896d8ac2fcb12a06fc01`. A négy PMOS-komment erre a publikációra és a stabil FINAL-REPORT útvonalra mutat.
+- A Jira záró-kommentek és readbackek bizonyítékát tartalmazó remote evidencia commit: **PENDING_FINAL_EVIDENCE_PUSH**. A jelentésben rögzített mező a komment/readback csomag commitját jelöli; a GitHub-ág aktuális, a jelentést is tartalmazó remote HEAD SHA-ját a végső kézbesítés külön visszaellenőrzi.
 - Központi jelentés: [`FINAL-REPORT.md`](./FINAL-REPORT.md).

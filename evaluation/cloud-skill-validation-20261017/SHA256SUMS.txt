@@ -1,4 +1,4 @@
-677cd272d823c4de055a39e64394e447111b8ee626d44d3e68b924ac5e842896  ./FINAL-REPORT.md
+4f185333f21e806c1b012baeacbdc190c773478edf7d3f07860269b51a1c086d  ./FINAL-REPORT.md
 39a87efbe97da64747f7549426556e8cd1dc255c89f97970f5b0ab4351733c12  ./comparison/README.md
 5ac49e6eae728c0025577d8ff880e7ad1993d1acca505148910f02e0977d2b3e  ./comparison/agents-md-isolation-20261017-report.md
 54989b98441756d506b2bdfb8a009f1f9d712e31565113ea9a290c0e1458746d  ./comparison/round-4-critical-audit.md
@@ -6,6 +6,10 @@
 a779c7128c31978943acc48b46e803f762b95001456084e8e9c4214a7c193619  ./coordination/observed-facts.md
 b8c43a65c4bf1940705188c768666a7a731f9f8e846eac4666ffdb498ff7ff88  ./environment/cloud-environment-snapshot.json
 e6a86b03b5b4e2c544a675129a2c955a56913c9d00d095839adfced69c1ba2a2  ./freeze-record.md
+20c607d1a2a4f713e6a5d7b4ccf8714e90c7434877d21f0d8b2d1c2cc3e4fe61  ./jira/PMOS-final-readback/PMOS-63.json
+67ffa3cb9bba6b79883ea84e229f4cec51d481985d46f67ee90d21091eea7ae3  ./jira/PMOS-final-readback/PMOS-64.json
+83bae5c763f320c20110c9c72b2e4ecf5a4fcd06c60c73b03b5d342e2279dd0d  ./jira/PMOS-final-readback/PMOS-65.json
+cfbf8867bf0492ffbfa1b46cac5d3da77bccc9e5269f0b9d3ca71d9b423eeb00  ./jira/PMOS-final-readback/PMOS-66.json
 22d206c0110edf45ba1bc7aefe932b15d6d4cfb90f356d279d9a50ff19536392  ./prompts/A1.md
 d28847740420006c445c3c16ec3e7f0763970ecc0d682b7f7e9579eaacf2efcb  ./prompts/A2.md
 4865f6f3ca149300b05db0a89019e1e0d426c266f6769254007e4b0767a80861  ./prompts/A3.txt
