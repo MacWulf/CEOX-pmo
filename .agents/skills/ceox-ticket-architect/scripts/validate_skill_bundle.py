@@ -491,6 +491,7 @@ def _advance_html_comment_state(
     inline_code_ranges: list[tuple[int, int]],
 ) -> bool:
     cursor = 0
+    html_tags = _html_tag_ranges(line)
     while cursor < len(line):
         if in_comment:
             closing = line.find("-->", cursor)
@@ -506,6 +507,17 @@ def _advance_html_comment_state(
         absolute_opening = line_offset + opening
         if _has_odd_backslash_escape(line, opening):
             cursor = opening + 4
+            continue
+        tag_end = next(
+            (
+                end
+                for start, end, _attributes_start, _is_closing in html_tags
+                if start <= opening < end
+            ),
+            None,
+        )
+        if tag_end is not None:
+            cursor = tag_end
             continue
         protected = next(
             (
@@ -809,7 +821,9 @@ def _html_anchor_values(content: str) -> set[str]:
             continue
         if not is_closing:
             anchors.update(
-                _quoted_anchor_attributes(content, attributes_start, end - 1)
+                _quoted_anchor_attributes(
+                    content, attributes_start, end - 1, allow_name=name == "a"
+                )
             )
             if name in RAW_TEXT_HTML_TAGS:
                 raw_text_tag = name
@@ -976,8 +990,10 @@ def _mask_raw_html_blocks(content: str) -> str:
                 continue
 
         output.append(line)
-        paragraph_open = not bool(ATX_HEADING.match(block_line)) and not bool(
-            SETEXT_HEADING.match(block_line)
+        paragraph_open = (
+            not bool(ATX_HEADING.match(block_line))
+            and not bool(SETEXT_HEADING.match(block_line))
+            and not bool(THEMATIC_BREAK.match(block_line))
         )
     return "".join(output)
 
@@ -1035,7 +1051,9 @@ def _mask_html_tag_attributes(content: str) -> str:
     return "".join(masked)
 
 
-def _quoted_anchor_attributes(content: str, start: int, end: int) -> set[str]:
+def _quoted_anchor_attributes(
+    content: str, start: int, end: int, *, allow_name: bool = True
+) -> set[str]:
     anchors: set[str] = set()
     cursor = start
     while cursor < end:
@@ -1066,7 +1084,7 @@ def _quoted_anchor_attributes(content: str, start: int, end: int) -> set[str]:
             cursor += 1
         if cursor >= end:
             break
-        if name in {"id", "name"}:
+        if name == "id" or (name == "name" and allow_name):
             anchors.add(html.unescape(content[value_start:cursor]))
         cursor += 1
     return anchors

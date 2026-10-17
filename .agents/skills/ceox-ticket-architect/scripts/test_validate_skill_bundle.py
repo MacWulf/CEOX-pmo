@@ -265,6 +265,28 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Broken local link references/missing.md" in error for error in errors)
             )
 
+    def test_tag_comment_opener_does_not_hide_tilde_fence(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "attribute-fence-only.md"
+            orphan.write_text("# Attribute fence only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '\nText <span title="<!--">x</span>\n'
+                + "~~~markdown\n"
+                + "[obsolete](references/attribute-fence-only.md)\n"
+                + "~~~\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_markdown_links_inside_raw_html_blocks_are_not_scanned(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -319,6 +341,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 + "\n<script\n"
                 + "[obsolete](references/incomplete-script-only.md)\n"
                 + "</script>\n\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_raw_html_after_thematic_break_is_a_block(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "thematic-html-only.md"
+            orphan.write_text("# Thematic HTML only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n***\n<x-foo>\n"
+                + "[obsolete](references/thematic-html-only.md)\n\n",
                 encoding="utf-8",
             )
 
@@ -1085,6 +1127,28 @@ class SkillBundleValidatorTests(unittest.TestCase):
             )
             errors, _ = validate_bundle(root)
             self.assertEqual(errors, [])
+
+    def test_name_anchor_is_only_collected_from_anchor_elements(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '<div name="fake"></div>\n<a name="real"></a>\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[real](references/local.md#real)\n"
+                + "[fake](references/local.md#fake)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #real" in error for error in errors))
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
 
     def test_github_heading_slug_preserves_boundary_hyphens(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
