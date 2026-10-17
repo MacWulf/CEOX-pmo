@@ -286,6 +286,43 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_markdown_links_inside_raw_html_declaration_blocks_are_not_scanned(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            names = ("cdata-only", "processing-only", "declaration-only")
+            for name in names:
+                (skill / "references" / f"{name}.md").write_text(
+                    f"# {name}\n", encoding="utf-8"
+                )
+            container = skill / "references" / "raw-markup.md"
+            container.write_text(
+                "<![CDATA[\n"
+                "[obsolete](cdata-only.md)\n"
+                "]]>\n"
+                "<?target\n"
+                "[obsolete](processing-only.md)\n"
+                "?>\n"
+                "<!DOCTYPE html\n"
+                "[obsolete](declaration-only.md)\n"
+                ">\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[raw markup](references/raw-markup.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertEqual(
+                sum("Unreachable reference" in error for error in audit.errors), 3
+            )
+            self.assertEqual(audit.link_count, 5)
+
     def test_raw_html_block_inside_wide_ordered_list_item_is_ignored(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -718,6 +755,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
             manifest.write_text(
                 manifest.read_text(encoding="utf-8")
                 + "\n-     [example](references/list-indented-code.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_indented_code_directly_after_heading_does_not_link_reference(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "heading-code.md"
+            orphan.write_text("# Heading code\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n# Example\n"
+                + "    [example](references/heading-code.md)\n",
                 encoding="utf-8",
             )
 

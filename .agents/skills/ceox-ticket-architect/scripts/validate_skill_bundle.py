@@ -375,6 +375,7 @@ def _strip_indented_code(content: str) -> str:
     result: list[str] = []
     in_code = False
     previous_blank = True
+    previous_paragraph = False
     list_indents: list[int] = []
     list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
@@ -408,7 +409,7 @@ def _strip_indented_code(content: str) -> str:
             code_line = list_line
         blank = not code_line.strip()
         indented = code_line.startswith("    ") or code_line.startswith("\t")
-        if indented and (in_code or previous_blank):
+        if indented and (in_code or previous_blank or not previous_paragraph):
             in_code = True
             result.append("\n" if line.endswith("\n") else "")
         else:
@@ -416,8 +417,14 @@ def _strip_indented_code(content: str) -> str:
             result.append(line)
         if blank:
             previous_blank = True
+            previous_paragraph = False
         elif not indented or not in_code:
             previous_blank = False
+            previous_paragraph = not bool(ATX_HEADING.match(code_line)) and not bool(
+                SETEXT_HEADING.match(code_line)
+            )
+        else:
+            previous_paragraph = False
     return "".join(result)
 
 
@@ -799,6 +806,7 @@ def _mask_raw_html_blocks(content: str) -> str:
     block_quote_depth = 0
     block_list_indent = 0
     close_tag: str | None = None
+    close_marker: str | None = None
     paragraph_open = False
     list_indents: list[int] = []
     list_quote_depth: int | None = None
@@ -815,12 +823,14 @@ def _mask_raw_html_blocks(content: str) -> str:
             ):
                 in_block = False
                 close_tag = None
+                close_marker = None
                 paragraph_open = False
                 block_list_indent = 0
-            elif blank and close_tag is None:
+            elif blank and close_tag is None and close_marker is None:
                 output.append(line)
                 in_block = False
                 close_tag = None
+                close_marker = None
                 block_list_indent = 0
                 paragraph_open = False
                 continue
@@ -836,6 +846,11 @@ def _mask_raw_html_blocks(content: str) -> str:
                 ):
                     in_block = False
                     close_tag = None
+                    block_list_indent = 0
+                    paragraph_open = False
+                elif close_marker and close_marker in block_line:
+                    in_block = False
+                    close_marker = None
                     block_list_indent = 0
                     paragraph_open = False
                 continue
@@ -869,6 +884,28 @@ def _mask_raw_html_blocks(content: str) -> str:
             opener_list_indent = container_indent
 
         indent = len(block_line) - len(block_line.lstrip(" "))
+        marker_text = block_line[indent:]
+        close_marker = None
+        if indent <= 3:
+            if marker_text.startswith("<?"):
+                close_marker = "?>"
+            elif marker_text.startswith("<![CDATA["):
+                close_marker = "]]>"
+            elif re.match(r"<![A-Z]", marker_text):
+                close_marker = ">"
+        if close_marker:
+            block_quote_depth = quote_depth
+            block_list_indent = opener_list_indent
+            in_block = True
+            close_tag = None
+            paragraph_open = False
+            output.append(re.sub(r"[^\r\n]", " ", line))
+            if close_marker in marker_text:
+                in_block = False
+                close_marker = None
+                block_list_indent = 0
+            continue
+
         tags = _html_tag_ranges(block_line) if indent <= 3 else []
         if tags and tags[0][0] == indent:
             start, end, _attributes_start, is_closing = tags[0]
@@ -885,6 +922,7 @@ def _mask_raw_html_blocks(content: str) -> str:
                 block_list_indent = opener_list_indent
                 in_block = True
                 close_tag = name if name in RAW_TEXT_HTML_TAGS else None
+                close_marker = None
                 paragraph_open = False
                 output.append(re.sub(r"[^\r\n]", " ", line))
                 if close_tag and re.search(
