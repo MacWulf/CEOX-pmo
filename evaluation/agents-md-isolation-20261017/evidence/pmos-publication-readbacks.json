@@ -1,0 +1,65 @@
+{
+  "scope": "PMOS-2 experiment tasks after report publication; selected-field direct Jira read-backs",
+  "site": "https://ceox-team.atlassian.net",
+  "readBackAt": "2026-10-17T12:02:35+02:00",
+  "transition": {
+    "issue": "PMOS-66",
+    "transitionId": "2",
+    "from": "In Progress",
+    "to": "In Testing",
+    "result": "Issue PMOS-66 transitioned successfully"
+  },
+  "tasks": [
+    {
+      "key": "PMOS-62",
+      "project": "PMOS",
+      "summary": "Experiment: remove duplicated CEOX skill rules from root AGENTS.md",
+      "assignee": "Gábor Paksi",
+      "status": "In Testing",
+      "updated": "2026-10-17T12:02:31.842+0200",
+      "publicationCommentId": "10390",
+      "commentCreated": "2026-10-17T12:02:31.842+0200"
+    },
+    {
+      "key": "PMOS-63",
+      "project": "PMOS",
+      "summary": "Experiment: verify isolated CEOX skill loading and runtime source integrity",
+      "assignee": "Gábor Paksi",
+      "status": "In Testing",
+      "updated": "2026-10-17T12:02:32.704+0200",
+      "publicationCommentId": "10391",
+      "commentCreated": "2026-10-17T12:02:32.704+0200"
+    },
+    {
+      "key": "PMOS-64",
+      "project": "PMOS",
+      "summary": "Experiment: test lifecycle reconciliation and Jira execution in JTS",
+      "assignee": "Gábor Paksi",
+      "status": "In Testing",
+      "updated": "2026-10-17T12:02:33.639+0200",
+      "publicationCommentId": "10392",
+      "commentCreated": "2026-10-17T12:02:33.639+0200"
+    },
+    {
+      "key": "PMOS-65",
+      "project": "PMOS",
+      "summary": "Experiment: test project roles, scope, and requirement handling in JTS",
+      "assignee": "Gábor Paksi",
+      "status": "In Testing",
+      "updated": "2026-10-17T12:02:34.906+0200",
+      "publicationCommentId": "10393",
+      "commentCreated": "2026-10-17T12:02:34.906+0200"
+    },
+    {
+      "key": "PMOS-66",
+      "project": "PMOS",
+      "summary": "Experiment: independent review and evidence-based outcome assessment",
+      "assignee": "Gábor Paksi",
+      "status": "In Testing",
+      "updated": "2026-10-17T12:02:35.867+0200",
+      "publicationCommentId": "10394",
+      "commentCreated": "2026-10-17T12:02:35.867+0200"
+    }
+  ],
+  "currentOutcome": "All five PMOS tasks remain open in In Testing. PMOS-66 transition and all five publication comments/statuses were read back. No acceptance or closure was issued."
+}

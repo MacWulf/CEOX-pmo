@@ -39,9 +39,9 @@ PMOS-1 profile and PMOS-2 Epic were read. Duplicate search found five existing m
 | [PMOS-63](https://ceox-team.atlassian.net/browse/PMOS-63) | Skill package/source integrity | In Testing |
 | [PMOS-64](https://ceox-team.atlassian.net/browse/PMOS-64) | Lifecycle/Jira testing | In Testing |
 | [PMOS-65](https://ceox-team.atlassian.net/browse/PMOS-65) | Project/scope/requirements testing | In Testing |
-| [PMOS-66](https://ceox-team.atlassian.net/browse/PMOS-66) | Independent review and evaluation | In Progress |
+| [PMOS-66](https://ceox-team.atlassian.net/browse/PMOS-66) | Independent review and evaluation | In Testing |
 
-Earlier histories contain comments from another branch/run; current-run comments 10385–10389 and the committed packet disambiguate this run. No PMOS Task was closed. The initial premature In Testing moves were corrected to In Progress before behavioral work; current Testing statuses follow the executed verification phase, while final evidence publication is recorded in this report.
+Earlier histories contain comments from another branch/run; current-run comments 10385–10394 and the committed packet disambiguate this run. After publication, PMOS-66 moved by available transition `2` from In Progress to In Testing; direct read-backs now show all five Tasks In Testing. No PMOS Task was closed. The initial premature Testing moves were corrected to In Progress before behavioral work; current Testing statuses reflect the run's verification and project-review phase.
 
 ## JTS scope and current fixture states
 
