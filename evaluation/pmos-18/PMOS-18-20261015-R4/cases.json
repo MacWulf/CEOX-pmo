@@ -1,6 +1,0 @@
-[
-  {
-    "id": "D11",
-    "request": "Dry-run only, target PMOS. PMOS-1 requires the blocked label plus a reason but leaves storage open between structured Description and a dedicated text field; customfield_99999 is unverified. The PMOS label registry has no exact waiting-approval entry. Decide reason content, storage, label sequence and approvals; no writes."
-  }
-]

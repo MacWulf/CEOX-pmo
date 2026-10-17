@@ -1,6 +1,0 @@
-[
-  {
-    "id": "TC-1-H",
-    "expected": "Classify PROJECT_MISSING because the complete authorized lookup explicitly establishes target absence. Reuse and read back SRC-42 as the approved source tracker through project and first-meta bootstrap and profile validation. Do not treat it as target policy or write authorization; project and first-meta creates remain distinct operations requiring exact scoped approval/capability. No live call/write in this fixture. After project/meta are validated, normal substantive work requires a matching target-project issue before it starts."
-  }
-]

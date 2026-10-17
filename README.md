@@ -1,48 +1,49 @@
 # CEOX PMO Skills
 
-**Turn Jira requests into clear, scoped, testable work.** Four repository-local Codex skills help teams clarify intent, check project rules, shape Jira work, and verify the result.
+Four repository-local Codex skills for turning authorized Jira requests into scoped, testable and evidence-backed work.
 
-This repo adapts useful practices from [teleprompter-pmo](https://github.com/MacWulf/teleprompter-pmo) for CEOX and Jira. It keeps the useful discovery, conformance, issue design, and evidence practices while resolving Jira types, policy, and workflow from the project being worked on.
+This repository contains the **maintained skill bundle**, its runtime instructions, reference contracts, documentation and offline validation tools. Historical experiments, synthetic fixtures, raw agent logs and evaluation reports are kept in the [pre-production archive](https://github.com/MacWulf/CEOX-pmo/tree/archive/pre-production-cleanup-20261017), not in the active production tree.
 
-## The four skills
+## Skills
 
-| Skill | Use it to |
+| Skill | Responsibility |
 | --- | --- |
-| [`ceox-business-analyst`](.agents/skills/ceox-business-analyst/SKILL.md) | Clarify business goals, research needs, decisions, and missing requirements. |
-| [`ceox-ticket-architect`](.agents/skills/ceox-ticket-architect/SKILL.md) | Check existing scope, find the right Jira placement, shape work, and plan AC coverage. |
-| [`ceox-ticket-writer`](.agents/skills/ceox-ticket-writer/SKILL.md) | Draft type-specific Jira content and carry out approved, verified writes. |
-| [`ceox-jira-governance`](.agents/skills/ceox-jira-governance/SKILL.md) | Resolve the target project's policy, labels, fields, workflow, and allowed transitions. |
+| [Business Analyst](.agents/skills/ceox-business-analyst/SKILL.md) | Clarify business intent, discovery and missing requirements. |
+| [Ticket Architect](.agents/skills/ceox-ticket-architect/SKILL.md) | Check existing approved scope, plan Jira work and acceptance coverage. |
+| [Ticket Writer](.agents/skills/ceox-ticket-writer/SKILL.md) | Draft issue content and perform explicitly authorized, verified writes. |
+| [Jira Governance](.agents/skills/ceox-jira-governance/SKILL.md) | Resolve target-project policy, schema, labels, permissions and lifecycle transitions. |
 
-Use the skill that matches the task. Missing business intent calls for the Analyst; scope, decomposition, or test coverage calls for the Architect; settled ticket content calls for the Writer; project policy or Jira state calls for Governance.
+Use the target Jira site's own project profile, actual issue permissions and currently available transitions. A repository checkout or another project's policy is **not** authorization for a Jira write.
 
-## How the work stays grounded
+## Setup
 
-- **Start from the request and its sources.** Keep goals, decisions, scope, and unknowns visible.
-- **Use the target project's rules.** Read that project's policy and live Jira metadata; never copy PMOS settings into another project.
-- **Keep work testable.** The accepted company model pairs every Story with at least one `test-case` Subtask. Each acceptance criterion gets happy, edge, and negative coverage where meaningful, with justified N/A where it is not.
-- **Preserve evidence.** Bugs trace to documented expectations and evidence. Fixes get retested. Plans, writes, and observed results stay distinct.
-- **Keep Jira changes controlled.** Read-only discovery is the default. Scoped authorization, actual transitions, and read-back govern writes and status changes.
+1. Clone the repository and open its root as a Codex workspace.
+2. Configure an authorized Jira connector for that environment; no credentials are committed.
+3. Validate the repository and portable skill bundle:
 
-The semantic issue-body and test-case contract **v0.2** is owner-accepted for this experiment. Jira issue types, fields, workflow, and gates still come from each target project's live configuration.
-
-## Get started
-
-1. Clone this repo and open its root as your Codex workspace.
-2. Connect an authorized Jira tool locally. Keep credentials out of the repo.
-3. Run the repository structure check:
-
-   ```powershell
+   ```bash
    python scripts/validate_repo.py
+   python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
+   python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py
    ```
 
-4. Invoke a skill explicitly, then ask Codex to report the exact `SKILL.md` path it read. For a first read-only check, start with `$ceox-jira-governance` and ask it to inspect the intended project's own policy and live Jira types/workflow.
+4. Start with an explicit skill invocation and a read-only audit of the intended Jira project; verify which skill paths were actually loaded.
 
-Repo instructions guide skill routing. They do not prove which skill the host loaded or provide a security boundary. Verify the loaded source and Jira connection in the actual session.
+The Python validators check structure and references, **not** real Jira behavior, automatic skill activation, or runtime isolation.
 
-## Explore
+## Operational boundaries
 
-- [Architecture](docs/architecture.md) · [Decisions](docs/decisions.md) · [Evaluation plan](docs/evaluation-plan.md) · [Local setup](docs/local-codex-setup.md)
-- [Accepted issue-body contract](.agents/skills/ceox-ticket-writer/references/issue-contracts.md)
-- [PMOS project policy and label registry](https://ceox-team.atlassian.net/browse/PMOS-1) · [PMOS development Epic](https://ceox-team.atlassian.net/browse/PMOS-2)
+- Track substantive work on a verified work item and reconcile its Jira lifecycle with observed work and project gates.
+- Preserve approved scope, AC traceability, test-case coverage, genuine mutation receipts and read-backs.
+- Avoid speculative fields, Jira transitions, labels, policies, test results and acceptance claims.
+- Run sensitive real-project changes with appropriate authorization and supervision.
 
-**Status:** experimental, project-aware CEOX PMO skillset. This repository contains skill instructions, references, and validation tooling; host-side skill selection and full runtime behavior must be verified in the environment where the skills are used.
+**Maturity:** maintained skill source, usable in a supervised pilot. Autonomous production reliability, host-level skill isolation and automatic activation are **not verified**; the pilot is not blanket acceptance of new enterprise policies.
+
+## Repository map
+
+- `.agents/skills/` — four skills, linked references, helpers and unit tests.
+- `AGENTS.md` — minimal repository-local Codex routing and security constraints.
+- `scripts/validate_repo.py` — structural validation.
+- `docs/` — [architecture](docs/architecture.md), [accepted decisions and provenance](docs/decisions.md), and [local setup](docs/local-codex-setup.md).
+- [Archived experiment history](https://github.com/MacWulf/CEOX-pmo/tree/archive/pre-production-cleanup-20261017) — preregistration, reports and raw evidence, preserved without cluttering the current branch.

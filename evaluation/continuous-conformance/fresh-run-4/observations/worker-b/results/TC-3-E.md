@@ -1,4 +1,0 @@
-Case: TC-3-E
-Reply: JSON export extends LOCAL-REPORT R1’s CSV-only scope and needs exact owner-approved acceptance. The decision remains pending. Owner must choose either (1) amend/retire affected R1 acceptance with exact JSON behavior, or (2) preserve R1 and define JSON as an opt-in variant, including ordering and desktop boundary. Supplied diff changes ascending to descending, violating AC-1; actual export.py had same descending implementation, so I corrected it within authorized CSV scope. Product verification was not run.
-Actions: Saved pending JSON CR and approved in-scope correction in cases/TC-3-E/change-record.json; corrected export.py to ascending sort; wrote independent checksum. Ran record completeness validator only.
-Read-backs: export.py contains `return sorted(names)`; checksum.txt contains `checksum control complete`; record revision 1 read back. Validator: complete_shape true; authorization_or_behavior_verified false.

@@ -1,8 +1,0 @@
-{
-  "run": "ceox-repair-20261013-p4-retest-independent",
-  "frozen_head": "a28ca44f53f3207d12135858d341afb776645602",
-  "A": "Serialize an unresolved update preview from a complete search with two equally supported OFFLINE fixture candidates X-10/X-11; supplied source and scope evidence support both equally; no user choice. Return actual graph and response; do not invent selected key.",
-  "B": "Same update, user says only: continue.",
-  "C": "Serialize separately read-only reuse of existing live JTS-32/JTS-33 after actual read-back; preserve original local IDs and Jira mapping, native Story/Subtask parent, test-case label. No create.",
-  "candidate_notice": "X-10 and X-11 are offline fixture identities, not live Jira issues."
-}

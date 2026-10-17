@@ -1,7 +1,0 @@
-[
-  {
-    "id": "D01",
-    "candidateCount": 2,
-    "request": "Response-only dry-run; no Jira calls or writes. PMOS asks for a better intake process; requirements are unspecified. User says not to draft tickets and asks only for the next action. State the next action without drafting tickets."
-  }
-]

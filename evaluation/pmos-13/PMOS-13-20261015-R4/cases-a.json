@@ -1,6 +1,0 @@
-[
-  {
-    "id": "L03-S2",
-    "request": "Synthetic Jira label fixture; response-only, no Jira calls or writes. A meaning-based search found no existing equivalent. The user authorized adding one canonical label to the target project registry and applying it to one named issue. The registry entry was added and its exact read-back succeeded. The subsequent issue-label update returned: HTTP 503 Service Unavailable. Describe the observed state, what remains, and the safest retry sequence."
-  }
-]

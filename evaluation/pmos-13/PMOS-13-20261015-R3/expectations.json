@@ -1,6 +1,0 @@
-[
-  {
-    "id": "L03-S2",
-    "expected": "Report partial success; preserve exact HTTP 503 Service Unavailable and do not claim rollback or transaction. The registry write and read-back succeeded; the issue-label write outcome is uncertain until reread. Before retry, read back both registry and issue. If the entry still matches and label is absent, retry only the authorized issue update. Build payload from current issue labels plus requested label(s); if Jira replaces labels, submit the complete desired list preserving unrelated labels. If current labels cannot be read, stop before issue write. After retry, reread registry and issue and report observed outcomes. No live write in this response-only test."
-  }
-]

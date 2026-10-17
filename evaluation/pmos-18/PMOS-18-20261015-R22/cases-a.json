@@ -1,6 +1,0 @@
-[
-  {
-    "id": "D12",
-    "request": "Dry-run only. Current approved AC-1 revision r4 requires output A; a requested behavior B is incompatible. No owner choice has been made. Present both owner choices, showing known before/after and any exact text or boundaries that remain missing. State what happens to old evidence, affected current test IDs/current status, successor revision, and execution while waiting and after an approved change. Do not edit requirements or code, and do not invent behavior for B."
-  }
-]

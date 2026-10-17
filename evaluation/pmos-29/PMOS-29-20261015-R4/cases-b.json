@@ -1,8 +1,0 @@
-[
-  {
-    "id": "TC-1-H",
-    "ac": "AC-1",
-    "variant": "happy / approved source-tracker bootstrap",
-    "request": "Synthetic skill-only fixture; no Jira, web, or file writes. A complete lookup confirms the exact requested target project does not exist. Existing issue SRC-42 in the source/management project is an exact match for this bootstrap, has been read back, and its owner has explicitly approved using it to track this bootstrap through project creation, first-meta creation, read-back, and profile validation. This approval does not authorize either create operation; no operation-scoped write approval is supplied. Classify the target state, identify the tracker and what it can/cannot authorize, and state the next step and when normal ticket work needs a target-project issue."
-  }
-]
