@@ -79,6 +79,12 @@ class MarkdownLink:
     is_image: bool = False
 
 
+@dataclass(frozen=True)
+class ListIndentation:
+    character_offset: int
+    visual_column: int
+
+
 @dataclass
 class BundleAudit:
     errors: list[str]
@@ -289,7 +295,7 @@ def _strip_fenced_code(content: str) -> str:
     fence_length = 0
     fence_quote_depth = 0
     fence_list_indent = 0
-    list_indents: list[int] = []
+    list_indents: list[ListIndentation] = []
     list_quote_depth: int | None = None
     paragraph_open = False
     inline_code_ranges = [(start, end) for start, end, _span in _inline_code_spans(content)]
@@ -300,6 +306,7 @@ def _strip_fenced_code(content: str) -> str:
         current_line_offset = line_offset
         line_offset += len(line)
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        markdown_line = markdown_line.expandtabs(4)
         if quote_depth != list_quote_depth:
             list_indents.clear()
             paragraph_open = False
@@ -330,7 +337,10 @@ def _strip_fenced_code(content: str) -> str:
         if fence_char is not None:
             fence_line = markdown_line
             if fence_list_indent and line_indent >= fence_list_indent:
-                fence_line = markdown_line[fence_list_indent:]
+                fence_offset = _indent_offset_for_column(
+                    markdown_line, fence_list_indent
+                ).character_offset
+                fence_line = markdown_line[fence_offset:]
             closing = re.match(
                 rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
                 fence_line,
@@ -351,34 +361,45 @@ def _strip_fenced_code(content: str) -> str:
             continue
 
         had_list_context = bool(list_indents)
-        while list_indents and not blank and line_indent < list_indents[-1]:
+        while (
+            list_indents
+            and not blank
+            and line_indent < list_indents[-1].visual_column
+        ):
             list_indents.pop()
-        container_indent = (
-            list_indents[-1]
-            if list_indents and line_indent >= list_indents[-1]
-            else 0
+        container = (
+            _indent_offset_for_column(
+                markdown_line, list_indents[-1].visual_column
+            )
+            if list_indents and line_indent >= list_indents[-1].visual_column
+            else ListIndentation(0, 0)
         )
+        container_indent = container.character_offset
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
-        if _is_noninterrupting_ordered_list_marker(
-            marker, paragraph_open, had_list_context
-        ):
+        noninterrupting_marker = _is_noninterrupting_list_marker(
+            marker, list_line, paragraph_open, had_list_context
+        )
+        if noninterrupting_marker:
             marker = None
         if marker:
-            content_start = _list_item_content_start(marker)
-            item_indent = container_indent + content_start
-            if list_indents and container_indent == list_indents[-1]:
-                if item_indent > list_indents[-1]:
+            content = _list_item_content_start(marker, container.visual_column)
+            item_indent = ListIndentation(
+                container_indent + content.character_offset,
+                content.visual_column,
+            )
+            if list_indents and container.visual_column == list_indents[-1].visual_column:
+                if item_indent.visual_column > list_indents[-1].visual_column:
                     list_indents.append(item_indent)
                 else:
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
-            fence_line = list_line[content_start:]
-            opener_list_indent = item_indent
+            fence_line = list_line[content.character_offset:]
+            opener_list_indent = item_indent.visual_column
         else:
             fence_line = list_line
-            opener_list_indent = container_indent
+            opener_list_indent = container.visual_column
 
         match = FENCE_START.match(fence_line)
         if match:
@@ -399,12 +420,13 @@ def _strip_fenced_code(content: str) -> str:
             in_html_comment, raw_text_tag = _advance_html_comment_state(
                 line, current_line_offset, False, None, inline_code_ranges
             )
-            paragraph_open = (
-                not blank
-                and not bool(ATX_HEADING.match(fence_line))
-                and not bool(SETEXT_HEADING.match(fence_line))
-                and not bool(THEMATIC_BREAK.match(fence_line))
-            )
+            if not noninterrupting_marker:
+                paragraph_open = (
+                    not blank
+                    and not bool(ATX_HEADING.match(fence_line))
+                    and not bool(SETEXT_HEADING.match(fence_line))
+                    and not bool(THEMATIC_BREAK.match(fence_line))
+                )
     return "".join(result)
 
 
@@ -413,10 +435,11 @@ def _strip_indented_code(content: str) -> str:
     in_code = False
     previous_blank = True
     previous_paragraph = False
-    list_indents: list[int] = []
+    list_indents: list[ListIndentation] = []
     list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        markdown_line = markdown_line.expandtabs(4)
         if quote_depth != list_quote_depth:
             list_indents.clear()
             if list_quote_depth is not None:
@@ -427,37 +450,44 @@ def _strip_indented_code(content: str) -> str:
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
         had_list_context = bool(list_indents)
-        while list_indents and not blank and line_indent < list_indents[-1]:
+        while (
+            list_indents
+            and not blank
+            and line_indent < list_indents[-1].visual_column
+        ):
             list_indents.pop()
-        container_indent = (
-            list_indents[-1]
-            if list_indents and line_indent >= list_indents[-1]
-            else 0
+        container = (
+            _indent_offset_for_column(
+                markdown_line, list_indents[-1].visual_column
+            )
+            if list_indents and line_indent >= list_indents[-1].visual_column
+            else ListIndentation(0, 0)
         )
+        container_indent = container.character_offset
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
-        if (
-            marker
-            and previous_paragraph
-            and not had_list_context
-            and marker.group("marker")[0].isdigit()
-            and int(marker.group("marker")[:-1]) != 1
-        ):
+        noninterrupting_marker = _is_noninterrupting_list_marker(
+            marker, list_line, previous_paragraph, had_list_context
+        )
+        if noninterrupting_marker:
             marker = None
         if marker:
             in_code = False
             previous_blank = True
             previous_paragraph = False
-            content_start = _list_item_content_start(marker)
-            item_indent = container_indent + content_start
-            if list_indents and container_indent == list_indents[-1]:
-                if item_indent > list_indents[-1]:
+            content = _list_item_content_start(marker, container.visual_column)
+            item_indent = ListIndentation(
+                container_indent + content.character_offset,
+                content.visual_column,
+            )
+            if list_indents and container.visual_column == list_indents[-1].visual_column:
+                if item_indent.visual_column > list_indents[-1].visual_column:
                     list_indents.append(item_indent)
                 else:
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
-            code_line = list_line[content_start:]
+            code_line = list_line[content.character_offset:]
         else:
             code_line = list_line
         blank = not code_line.strip()
@@ -468,7 +498,10 @@ def _strip_indented_code(content: str) -> str:
         else:
             in_code = False
             result.append(line)
-        if blank:
+        if noninterrupting_marker:
+            previous_blank = False
+            previous_paragraph = True
+        elif blank:
             previous_blank = True
             previous_paragraph = False
         elif not indented or not in_code:
@@ -795,13 +828,15 @@ def _heading_anchors(content: str) -> set[str]:
     lines: list[str] = []
     quote_depths: list[int] = []
     list_contexts: list[tuple[int, ...]] = []
-    list_indents: list[int] = []
+    noninterrupting_markers: list[bool] = []
+    list_indents: list[ListIndentation] = []
     list_item_ids: list[int] = []
     next_list_item_id = 0
     list_quote_depth: int | None = None
     paragraph_open = False
     for original in raw_lines:
         line, quote_depth = _strip_blockquote_prefixes(original)
+        line = line.expandtabs(4)
         if quote_depth != list_quote_depth:
             list_indents.clear()
             list_item_ids.clear()
@@ -810,23 +845,30 @@ def _heading_anchors(content: str) -> set[str]:
         indent = len(line) - len(line.lstrip(" "))
         had_list_context = bool(list_indents)
         if line.strip():
-            while list_indents and indent < list_indents[-1]:
+            while list_indents and indent < list_indents[-1].visual_column:
                 list_indents.pop()
                 list_item_ids.pop()
-        container_indent = (
-            list_indents[-1] if list_indents and indent >= list_indents[-1] else 0
+        container = (
+            _indent_offset_for_column(line, list_indents[-1].visual_column)
+            if list_indents and indent >= list_indents[-1].visual_column
+            else ListIndentation(0, 0)
         )
+        container_indent = container.character_offset
         list_line = line[container_indent:] if container_indent else line
         marker = LIST_ITEM.match(list_line)
-        if _is_noninterrupting_ordered_list_marker(
-            marker, paragraph_open, had_list_context
-        ):
+        noninterrupting_marker = _is_noninterrupting_list_marker(
+            marker, list_line, paragraph_open, had_list_context
+        )
+        if noninterrupting_marker:
             marker = None
         if marker:
-            content_start = _list_item_content_start(marker)
-            item_indent = container_indent + content_start
-            if list_indents and container_indent == list_indents[-1]:
-                if item_indent > list_indents[-1]:
+            content = _list_item_content_start(marker, container.visual_column)
+            item_indent = ListIndentation(
+                container_indent + content.character_offset,
+                content.visual_column,
+            )
+            if list_indents and container.visual_column == list_indents[-1].visual_column:
+                if item_indent.visual_column > list_indents[-1].visual_column:
                     list_indents.append(item_indent)
                     list_item_ids.append(next_list_item_id)
                 else:
@@ -836,25 +878,27 @@ def _heading_anchors(content: str) -> set[str]:
                 list_indents.append(item_indent)
                 list_item_ids.append(next_list_item_id)
             next_list_item_id += 1
-            line = list_line[content_start:]
+            line = list_line[content.character_offset:]
         else:
             line = list_line
         lines.append(line)
         quote_depths.append(quote_depth)
         list_contexts.append(tuple(list_item_ids))
-        paragraph_open = (
-            bool(line.strip())
-            and not bool(ATX_HEADING.match(line))
-            and not bool(SETEXT_HEADING.match(line))
-            and not bool(THEMATIC_BREAK.match(line))
-        )
+        noninterrupting_markers.append(noninterrupting_marker)
+        if not noninterrupting_marker:
+            paragraph_open = (
+                bool(line.strip())
+                and not bool(ATX_HEADING.match(line))
+                and not bool(SETEXT_HEADING.match(line))
+                and not bool(THEMATIC_BREAK.match(line))
+            )
 
     headings: list[str] = []
 
     for index, line in enumerate(lines):
         quote_depth = quote_depths[index]
         setext = SETEXT_HEADING.match(line)
-        if setext:
+        if setext and not noninterrupting_markers[index]:
             paragraph: list[str] = []
             previous_index = index - 1
             while previous_index >= 0:
@@ -866,7 +910,10 @@ def _heading_anchors(content: str) -> set[str]:
                     or list_contexts[previous_index] != list_contexts[index]
                     or not previous
                     or ATX_HEADING.match(previous)
-                    or SETEXT_HEADING.match(previous)
+                    or (
+                        SETEXT_HEADING.match(previous)
+                        and not noninterrupting_markers[previous_index]
+                    )
                     or THEMATIC_BREAK.match(previous)
                 ):
                     break
@@ -951,10 +998,11 @@ def _mask_raw_html_blocks(
     close_tag: str | None = None
     close_marker: str | None = None
     paragraph_open = False
-    list_indents: list[int] = []
+    list_indents: list[ListIndentation] = []
     list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        markdown_line = markdown_line.expandtabs(4)
         if quote_depth != list_quote_depth:
             list_indents.clear()
             if list_quote_depth is not None:
@@ -982,7 +1030,11 @@ def _mask_raw_html_blocks(
             else:
                 output.append(re.sub(r"[^\r\n]", " ", line))
                 block_line = (
-                    markdown_line[block_list_indent:]
+                    markdown_line[
+                        _indent_offset_for_column(
+                            markdown_line, block_list_indent
+                        ).character_offset :
+                    ]
                     if block_list_indent and line_indent >= block_list_indent
                     else markdown_line
                 )
@@ -1006,33 +1058,42 @@ def _mask_raw_html_blocks(
             continue
 
         had_list_context = bool(list_indents)
-        while list_indents and line_indent < list_indents[-1]:
+        while list_indents and line_indent < list_indents[-1].visual_column:
             list_indents.pop()
-        container_indent = (
-            list_indents[-1] if list_indents and line_indent >= list_indents[-1] else 0
+        container = (
+            _indent_offset_for_column(
+                markdown_line, list_indents[-1].visual_column
+            )
+            if list_indents and line_indent >= list_indents[-1].visual_column
+            else ListIndentation(0, 0)
         )
+        container_indent = container.character_offset
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
-        if _is_noninterrupting_ordered_list_marker(
-            marker, paragraph_open, had_list_context
-        ):
+        noninterrupting_marker = _is_noninterrupting_list_marker(
+            marker, list_line, paragraph_open, had_list_context
+        )
+        if noninterrupting_marker:
             marker = None
         if marker:
-            content_start = _list_item_content_start(marker)
-            item_indent = container_indent + content_start
-            if list_indents and container_indent == list_indents[-1]:
-                if item_indent > list_indents[-1]:
+            content = _list_item_content_start(marker, container.visual_column)
+            item_indent = ListIndentation(
+                container_indent + content.character_offset,
+                content.visual_column,
+            )
+            if list_indents and container.visual_column == list_indents[-1].visual_column:
+                if item_indent.visual_column > list_indents[-1].visual_column:
                     list_indents.append(item_indent)
                 else:
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
             paragraph_open = False
-            block_line = list_line[content_start:]
-            opener_list_indent = item_indent
+            block_line = list_line[content.character_offset:]
+            opener_list_indent = item_indent.visual_column
         else:
             block_line = list_line
-            opener_list_indent = container_indent
+            opener_list_indent = container.visual_column
 
         indent = len(block_line) - len(block_line.lstrip(" "))
         marker_text = block_line[indent:]
@@ -1123,11 +1184,12 @@ def _mask_raw_html_blocks(
                 continue
 
         output.append(line)
-        paragraph_open = (
-            not bool(ATX_HEADING.match(block_line))
-            and not bool(SETEXT_HEADING.match(block_line))
-            and not bool(THEMATIC_BREAK.match(block_line))
-        )
+        if not noninterrupting_marker:
+            paragraph_open = (
+                not bool(ATX_HEADING.match(block_line))
+                and not bool(SETEXT_HEADING.match(block_line))
+                and not bool(THEMATIC_BREAK.match(block_line))
+            )
     return "".join(output)
 
 
@@ -1256,16 +1318,54 @@ def _strip_frontmatter(content: str) -> str:
     return masked_prefix + content[frontmatter.end() :]
 
 
-def _list_item_content_start(match: re.Match[str]) -> int:
+def _list_item_content_start(
+    match: re.Match[str], base_column: int = 0
+) -> ListIndentation:
     spaces = match.group("spaces")
-    padding = spaces if len(spaces) <= 4 else spaces[:1]
-    return len(match.group("indent")) + len(match.group("marker")) + len(padding)
+    marker_column = (
+        base_column + len(match.group("indent")) + len(match.group("marker"))
+    )
+    padding_columns = _visual_column_after(spaces, marker_column) - marker_column
+    padding = spaces if padding_columns <= 4 else spaces[:1]
+    padding_end_column = _visual_column_after(padding, marker_column)
+    return ListIndentation(
+        character_offset=len(match.group("indent"))
+        + len(match.group("marker"))
+        + len(padding),
+        visual_column=padding_end_column,
+    )
 
 
-def _is_noninterrupting_ordered_list_marker(
-    marker: re.Match[str] | None, paragraph_open: bool, has_list_context: bool
+def _visual_column_after(text: str, column: int = 0) -> int:
+    for char in text:
+        if char == "\t":
+            column += 4 - column % 4
+        else:
+            column += 1
+    return column
+
+
+def _indent_offset_for_column(line: str, target_column: int) -> ListIndentation:
+    offset = 0
+    column = 0
+    while offset < len(line) and line[offset] in " \t" and column < target_column:
+        char = line[offset]
+        column = _visual_column_after(char, column)
+        offset += 1
+    return ListIndentation(character_offset=offset, visual_column=column)
+
+
+def _is_noninterrupting_list_marker(
+    marker: re.Match[str] | None,
+    line: str,
+    paragraph_open: bool,
+    has_list_context: bool,
 ) -> bool:
-    if marker is None or not paragraph_open or has_list_context:
+    if marker is None or not paragraph_open:
+        return False
+    if not line[marker.end() :].strip():
+        return True
+    if has_list_context:
         return False
     value = marker.group("marker")
     return value[0].isdigit() and int(value[:-1]) != 1

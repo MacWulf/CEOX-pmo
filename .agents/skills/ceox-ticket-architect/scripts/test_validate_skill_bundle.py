@@ -1088,6 +1088,98 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Broken local link references/missing.md" in error for error in errors)
             )
 
+    def test_tab_after_list_marker_uses_visual_column_for_fence_continuation(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n-\t~~~\n"
+                + "  [broken](references/missing-tab.md)\n"
+                + "~~~\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any(
+                    "Broken local link references/missing-tab.md" in error
+                    for error in errors
+                )
+            )
+
+    def test_list_item_indentation_separates_offset_from_visual_column(self) -> None:
+        marker = validator.LIST_ITEM.match("-\t~~~")
+
+        self.assertIsNotNone(marker)
+        indentation = validator._list_item_content_start(marker)
+
+        self.assertEqual(indentation.character_offset, 2)
+        self.assertEqual(indentation.visual_column, 4)
+
+    def test_empty_list_marker_does_not_interrupt_open_paragraph(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n- \n"
+                + "      [broken](references/missing-empty.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any(
+                    "Broken local link references/missing-empty.md" in error
+                    for error in errors
+                )
+            )
+
+    def test_tabbed_list_html_block_uses_visual_column_for_continuation(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n-\t<x-foo>\n"
+                + "  [broken](references/missing-html-tab.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any(
+                    "Broken local link references/missing-html-tab.md" in error
+                    for error in errors
+                )
+            )
+
+    def test_heading_anchor_list_context_uses_visual_column(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "-\tText\n  ---\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[invalid](references/local.md#text)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #text" in error for error in errors))
+
     def test_indented_code_directly_after_heading_does_not_link_reference(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
