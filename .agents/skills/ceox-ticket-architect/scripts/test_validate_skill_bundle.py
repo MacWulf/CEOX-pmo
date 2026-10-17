@@ -161,6 +161,28 @@ class SkillBundleValidatorTests(unittest.TestCase):
 
             self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
 
+    def test_escaped_raw_text_opener_does_not_hide_following_comment(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n\\<script <!--\n"
+                + "[broken](references/missing-script-comment.md)\n"
+                + "-->\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(
+                any(
+                    "Broken local link references/missing-script-comment.md" in error
+                    for error in errors
+                )
+            )
+
     def test_escaped_or_unterminated_html_anchor_is_not_a_target(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1593,6 +1615,26 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 manifest.read_text(encoding="utf-8")
                 + "[uri](references/local.md#httpsexamplecom)\n"
                 + "[email](references/local.md#userexamplecom)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertEqual(errors, [])
+
+    def test_heading_slug_distinguishes_entity_text_from_invalid_tag_markup(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# &lt;span&gt;\n\n# <span!>\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[entity text](references/local.md#span)\n"
+                + "[invalid tag text](references/local.md#span-1)\n",
                 encoding="utf-8",
             )
 

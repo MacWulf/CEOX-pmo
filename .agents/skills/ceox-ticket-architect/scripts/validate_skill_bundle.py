@@ -536,7 +536,9 @@ def _strip_html_comments(content: str) -> str:
         r"<(script|style|textarea)(?=\s|/?>|$)", content, re.IGNORECASE
     ):
         start = match.start()
-        if start not in raw_text_tags:
+        if start not in raw_text_tags and not _has_odd_backslash_escape(
+            content, start
+        ):
             raw_text_tags[start] = (match.end(), match.group(1).lower())
     cursor = 0
     while cursor < len(content):
@@ -645,7 +647,7 @@ def _advance_html_comment_state(
         raw_opener = re.match(
             r"<(script|style|textarea)(?=\s|/?>|$)", line[cursor:], re.IGNORECASE
         )
-        if raw_opener:
+        if raw_opener and not _has_odd_backslash_escape(line, cursor):
             raw_text_tag = raw_opener.group(1).lower()
             cursor += raw_opener.end()
             continue
@@ -1217,6 +1219,11 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
             continue
 
         is_closing = content[start + 1] == "/"
+        name_end = start + tag_name.end()
+        allowed_boundary = " \t\r\n>" if is_closing else " \t\r\n/>"
+        if name_end < len(content) and content[name_end] not in allowed_boundary:
+            cursor = start + 1
+            continue
         attributes_start = start + tag_name.end()
         end = attributes_start
         quote: str | None = None
@@ -1392,7 +1399,7 @@ def _is_noninterrupting_list_marker(
 
 
 def _github_slug(heading: str) -> str:
-    text = html.unescape(heading)
+    text = heading
     code_spans = {}
     protected: list[str] = []
     cursor = 0
@@ -1409,6 +1416,7 @@ def _github_slug(heading: str) -> str:
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = _remove_html_tags(text)
+    text = html.unescape(text)
     text = re.sub(r"(?<![\w])__([^\n]+?)__(?![\w])", r"\1", text)
     text = re.sub(r"(?<![\w])_([^\n]+?)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
