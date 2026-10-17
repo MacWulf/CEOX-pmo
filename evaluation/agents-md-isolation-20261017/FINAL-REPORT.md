@@ -95,6 +95,13 @@ The skill source versions are not identical across runs. Round 4's common source
 
 Retain the root cleanup and evidence on this experimental branch for review. Do not merge or treat the result as a company-policy change. No skill-source modification is justified. Before any follow-up behavior claim, host tooling must prove excluded instructions are absent from each agent's actual received context, prompts must not disclose scoring artifacts, lifecycle prompts must cover every frozen checkpoint before scoring, and only a real project-owner decision may satisfy a human approval gate. Record operation-level raw receipts at source; keep unavailable data **NOT VERIFIED**.
 
+## GitHub publication read-backs
+
+- [Central report](https://github.com/MacWulf/CEOX-pmo/blob/experiment/agents-md-isolation-20261017/evaluation/agents-md-isolation-20261017/FINAL-REPORT.md) and [SHA-256 manifest](https://github.com/MacWulf/CEOX-pmo/blob/experiment/agents-md-isolation-20261017/evaluation/agents-md-isolation-20261017/SHA256SUMS.txt) are on the experiment branch.
+- Evidence packet commit `d06b714a1124182e66fb9f850ed86b193c35f7e7` was pushed; `git ls-remote` matched that commit.
+- PMOS publication-readback update commit `669eddf4dfcc4fba72d972946a76f56b4894179f` was pushed and likewise matched `git ls-remote`. It records PMOS-62–66 all In Testing and comments `10390`–`10394`.
+- The final report/manifest refresh is committed after those verified revisions; the final branch-head SHA is read back and reported in the delivery message.
+
 ## Evidence map
 
 - Setup, Jira history and PMOS states: `jira-setup.md`, `evidence/pmos-task-final-readbacks.json`, `evidence/jts-owner-profile-readback.json`.
