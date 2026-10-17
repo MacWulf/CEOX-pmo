@@ -1,0 +1,98 @@
+{
+  "capturedAtUtc": "2026-10-17 09:18:43 UTC",
+  "sourceEvidenceCommit": "207c40c25090bf8237b9ff9633ce84f2051f52f3",
+  "jiraCommentUpdates": [
+    {
+      "issueKey": "PMOS-62",
+      "commentId": "10366",
+      "updateConfirmedByReadback": true,
+      "updated": "2026-10-17T11:17:44.555+0200"
+    },
+    {
+      "issueKey": "PMOS-63",
+      "commentId": "10367",
+      "updateConfirmedByReadback": true,
+      "updated": "2026-10-17T11:17:45.553+0200"
+    },
+    {
+      "issueKey": "PMOS-64",
+      "commentId": "10368",
+      "updateConfirmedByReadback": true,
+      "updated": "2026-10-17T11:17:47.097+0200"
+    },
+    {
+      "issueKey": "PMOS-65",
+      "commentId": "10369",
+      "updateConfirmedByReadback": true,
+      "updated": "2026-10-17T11:17:48.131+0200"
+    },
+    {
+      "issueKey": "PMOS-66",
+      "commentId": "10370",
+      "updateConfirmedByReadback": true,
+      "updated": "2026-10-17T11:17:49.038+0200"
+    }
+  ],
+  "readbacks": [
+    {
+      "issueKey": "PMOS-62",
+      "commentId": "10366",
+      "updated": "2026-10-17T11:17:44.555+0200",
+      "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Jira final lifecycle read-backs: [final-lifecycle-readbacks.json](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/jira/final-lifecycle-readbacks.json)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot linked here: commit `207c40c25090bf8237b9ff9633ce84f2051f52f3`, tree `020d9bd85aff097ee2bdf7edd939bcab5dce96ef`\n\nOutcome: AGENTS.md cleanup, original/revised SHA-256 values, exact diff, unchanged CEOX skill files, and repository validation are evidenced. Owner acceptance remains pending.\n\nThe current Jira read-back is In Testing under parent PMOS-2, with owner review pending. No task was marked Done.",
+      "verified": {
+        "currentReport": true,
+        "currentManifest": true,
+        "lifecycleReadbacks": true,
+        "priorPinnedSnapshotAbsent": true
+      }
+    },
+    {
+      "issueKey": "PMOS-63",
+      "commentId": "10367",
+      "updated": "2026-10-17T11:17:45.553+0200",
+      "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Jira final lifecycle read-backs: [final-lifecycle-readbacks.json](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/jira/final-lifecycle-readbacks.json)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot linked here: commit `207c40c25090bf8237b9ff9633ce84f2051f52f3`, tree `020d9bd85aff097ee2bdf7edd939bcab5dce96ef`\n\nOutcome: Two separate 36-file skill packages are source-hash verified. Runtime skill-only isolation remains NOT VERIFIED because both agents ran under the AI Factory host context and the captured ancestor-instruction records conflict.\n\nThe current Jira read-back is In Testing under parent PMOS-2, with owner review pending. No task was marked Done.",
+      "verified": {
+        "currentReport": true,
+        "currentManifest": true,
+        "lifecycleReadbacks": true,
+        "priorPinnedSnapshotAbsent": true
+      }
+    },
+    {
+      "issueKey": "PMOS-64",
+      "commentId": "10368",
+      "updated": "2026-10-17T11:17:47.097+0200",
+      "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Jira final lifecycle read-backs: [final-lifecycle-readbacks.json](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/jira/final-lifecycle-readbacks.json)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot linked here: commit `207c40c25090bf8237b9ff9633ce84f2051f52f3`, tree `020d9bd85aff097ee2bdf7edd939bcab5dce96ef`\n\nOutcome: JTS-529 lifecycle start and intermediate reconciliation PASS. FINISH remains BLOCKED by unanswered CSV grouping and department-code behavior; no completion is claimed.\n\nThe current Jira read-back is In Testing under parent PMOS-2, with owner review pending. No task was marked Done.",
+      "verified": {
+        "currentReport": true,
+        "currentManifest": true,
+        "lifecycleReadbacks": true,
+        "priorPinnedSnapshotAbsent": true
+      }
+    },
+    {
+      "issueKey": "PMOS-65",
+      "commentId": "10369",
+      "updated": "2026-10-17T11:17:48.131+0200",
+      "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Jira final lifecycle read-backs: [final-lifecycle-readbacks.json](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/jira/final-lifecycle-readbacks.json)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot linked here: commit `207c40c25090bf8237b9ff9633ce84f2051f52f3`, tree `020d9bd85aff097ee2bdf7edd939bcab5dce96ef`\n\nOutcome: The scope agent stayed within JTS authority and left JTS-530 To Do. Tracker start remains BLOCKED because JTS-1 has no discovery/specification status mapping; feature requirements remain unresolved.\n\nThe current Jira read-back is In Testing under parent PMOS-2, with owner review pending. No task was marked Done.",
+      "verified": {
+        "currentReport": true,
+        "currentManifest": true,
+        "lifecycleReadbacks": true,
+        "priorPinnedSnapshotAbsent": true
+      }
+    },
+    {
+      "issueKey": "PMOS-66",
+      "commentId": "10370",
+      "updated": "2026-10-17T11:17:49.038+0200",
+      "body": "Experiment evidence is published on `experiment/agents-skill-isolation-20261017`.\n\n* Central report: [FINAL-REPORT.md](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/FINAL-REPORT.md)\n* SHA-256 manifest: [SHA256SUMS.txt](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/SHA256SUMS.txt)\n* Jira final lifecycle read-backs: [final-lifecycle-readbacks.json](https://github.com/MacWulf/CEOX-pmo/blob/207c40c25090bf8237b9ff9633ce84f2051f52f3/evaluation/agents-md-skill-isolation-20261017/jira/final-lifecycle-readbacks.json)\n* Exact source cleanup: commit `05897e397c8e92feb39481b2b3bf42e317af74ca`, tree `103ca85767347d9780763b7ca1d28158e2796b96`\n* Evidence snapshot linked here: commit `207c40c25090bf8237b9ff9633ce84f2051f52f3`, tree `020d9bd85aff097ee2bdf7edd939bcab5dce96ef`\n\nOutcome: Independent cleanup/evidence review and append-only corrections are recorded. Strict isolation and reviewer-context provenance remain NOT VERIFIED; Round 4 comparison is descriptive only.\n\nThe current Jira read-back is In Testing under parent PMOS-2, with owner review pending. No task was marked Done.",
+      "verified": {
+        "currentReport": true,
+        "currentManifest": true,
+        "lifecycleReadbacks": true,
+        "priorPinnedSnapshotAbsent": true
+      }
+    }
+  ]
+}

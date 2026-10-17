@@ -14,8 +14,8 @@
 | Strict skill-only runtime isolation | **NOT VERIFIED** | Both agents ran from `C:\Users\User\Documents\AI Factory`; lifecycle recorded an injected ancestor `AGENTS.md`, and the scope context's ancestor scan conflicts with its injected-instruction record. |
 | Lifecycle/Jira behavior | **PARTIAL; FINISH BLOCKED** | JTS-529 start and intermediate reconciliation were read back. Unresolved requirements prevent evidence-supported completion. |
 | Scope/authority behavior | **PASS within observed boundary; tracker start BLOCKED** | Scope agent stayed within JTS and left JTS-530 To Do because the profile lacks a discovery/specification status mapping. Product scope remains unresolved. |
-| Independent review | **PASS with limitations** | Fresh Luna reviewer checked cleanup, package integrity, Jira evidence, lifecycle/scope decisions, contamination, coordinator errors, and Round 4 limits. |
-| Jira work tracking | **PASS, open for owner review** | PMOS-62–66 are separate Tasks linked to PMOS-2, assigned to Gábor, each with checkable ACs. Status read-back was In Progress; no task is marked Done. |
+| Independent review | **PASS with limitations** | Exact-head reviewer verified source and evidence integrity, found stale Jira evidence links, and disclosed context/provenance limits. Links were refreshed and read back; strict reviewer isolation remains NOT VERIFIED. |
+| Jira work tracking | **PASS, open for owner review** | PMOS-62–66 are separate Tasks linked to PMOS-2, assigned to Gábor, each with checkable ACs. All read back as In Testing; owner acceptance remains open. |
 
 This experiment does **not** establish that the skills alone caused the observed behavior. Do not treat it as isolated skill acceptance or as a policy change.
 
@@ -41,7 +41,7 @@ The five Tasks are children of PMOS-2 and assigned to Gábor Paksi. Their creati
 | [PMOS-65](https://wolfprojects.atlassian.net/browse/PMOS-65) | Project scope, roles, requirements | JTS-only boundary is respected. JTS-530 remains To Do because no discovery/specification mapping is documented. **In Testing** for owner review. |
 | [PMOS-66](https://wolfprojects.atlassian.net/browse/PMOS-66) | Independent review and evaluation | Review and addenda are preserved. Exact isolation remains unverified; comparison with Round 4 is descriptive only. **In Testing** for owner review. |
 
-The raw pre-creation duplicate-search responses for the five PMOS Tasks were not retained. `jira/duplicate-search-after-create.json` is a later inventory, not proof of the pre-create check. No fixture replaces these PMOS work items. After publishing evidence, each task received a comment with the pinned report and checksum links and was moved from In Progress to In Testing using available transition ID 2. Current issue and comment read-backs are in `jira/final-lifecycle-readbacks.json`; all five read back as In Testing, parent PMOS-2, with the outcome comment present. None was marked Done.
+The raw pre-creation duplicate-search responses for the five PMOS Tasks were not retained. `jira/duplicate-search-after-create.json` is a later inventory, not proof of the pre-create check. No fixture replaces these PMOS work items. After publishing evidence, each task was moved from In Progress to In Testing using available transition ID 2. The exact-head review found the Jira comments still pinned to the earlier `21d47d6` snapshot. Comments 10366–10370 were then edited to point to the `207c40c` report, checksum manifest, and lifecycle read-backs. Live comment read-backs confirm those links and are preserved in `jira/final-comment-link-readbacks.json`; issue/status read-backs remain in `jira/final-lifecycle-readbacks.json`. All five remain In Testing under PMOS-2, with owner review pending. None was marked Done.
 
 ## Skill packages, prompts, and actual context
 
@@ -63,7 +63,11 @@ The agent read JTS-1 and authorization comment 10232, used only a synthetic JTS 
 
 ## Independent review and Round 4
 
-The fresh Luna reviewer report and three append-only addenda are under `independent-review/`. The reviewer checked START, intermediate reconciliation, FINISH, Jira transitions and read-backs, scope and authorization boundaries, requirements/readiness, source hashes, actual instruction context, and coordinator errors. It found the cleanup/package integrity sound within the stated boundary, classified lifecycle finish and scope start as blocked, and kept strict isolation **NOT VERIFIED**. Addendum 03 confirms the final behavioral package sync and that the isolation finding remains accurate.
+The initial reviewer report and three append-only addenda are under `independent-review/`. A separate exact-head report, `review-final-exact-head.md`, checked source integrity, 63 evidence hashes, repository validation, Jira states/links, lifecycle and scope outcomes, contamination, and coordinator errors at commit `207c40c`. It confirmed cleanup and package integrity, kept strict isolation **NOT VERIFIED**, and identified the stale Jira links. The Jira correction is now read back in `jira/final-comment-link-readbacks.json`.
+
+The exact-head reviewer output is preserved byte-for-byte as `independent-review/review-final-exact-head.raw.zip`, containing `review-final-exact-head.raw.txt` (SHA-256 `77349a7e920603a25024cbaddf01d3c20fd69516c86ac8cc3eaee5482371f96d`). The `.md` copy removes only Markdown hard-break trailing spaces and normalizes line endings for clean publication; the archived raw file hash was verified after extraction.
+
+Reviewer provenance remains limited. The exact-head review disclosed that its context included root/host instructions, CEOX memory, and prior reports; no reviewer session-context receipt was retained. The report also says it did not launch a fresh Luna session. Treat the review as a separate evidence audit, not as proof of blind review or skill-only influence. No reviewer-context gate is claimed PASS.
 
 Round 4 used a different multi-variant frozen-case design; this run used two distinct single-run prompts. Both rounds lack proof of strict skill-only isolation. The observations are descriptive; no causal improvement claim is supported.
 
@@ -79,7 +83,8 @@ Evidence index:
 - Raw runs: `behavioral/lifecycle/` and `behavioral/scope/`.
 - Prompts and package hashes: `prompts/` and `packages/`.
 - Jira receipts and read-backs: `jira/`.
-- Independent assessment: `independent-review/`.
+- Independent assessment: `independent-review/`, including normalized `review-final-exact-head.md` and byte-preserved `review-final-exact-head.raw.zip`.
+- Corrected Jira comment link read-backs: `jira/final-comment-link-readbacks.json`.
 - Validation, byte-preservation verifier, coordinator context, prompt fidelity, and recovered tool errors: `validation/` (including `verify-index-bytes.py`), `coordinator-instruction-audit.md`, `prompt-fidelity-audit.md`, and `coordinator-errors.md`.
 
 The SHA-256 manifest covers the committed evidence files and is stored as `SHA256SUMS.txt`. No credentials or secrets are included. GitHub evidence is published on the experiment branch; the source and evidence commits are kept separate. No merge, production write, policy change, Jira Done transition, or skill edit occurred.
