@@ -257,7 +257,8 @@ def _document_text(content: str) -> tuple[str, list[str]]:
     content = _strip_frontmatter(content)
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
-    return _mask_inline_code(without_comments)
+    visible, code_spans = _mask_inline_code(without_comments)
+    return _mask_html_tag_attributes(visible), code_spans
 
 
 def _strip_fenced_code(content: str) -> str:
@@ -563,18 +564,24 @@ def _heading_anchors(content: str) -> set[str]:
         line, quote_depth = _strip_blockquote_prefixes(original)
         setext = SETEXT_HEADING.match(line)
         if setext:
+            paragraph: list[str] = []
             previous_index = index - 1
-            if previous_index >= 0:
+            while previous_index >= 0:
                 previous, previous_quote_depth = _strip_blockquote_prefixes(
                     lines[previous_index]
                 )
                 previous = previous.strip()
                 if (
-                    previous_quote_depth == quote_depth
-                    and previous
-                    and not ATX_HEADING.match(previous)
+                    previous_quote_depth != quote_depth
+                    or not previous
+                    or ATX_HEADING.match(previous)
+                    or SETEXT_HEADING.match(previous)
                 ):
-                    headings.append(previous)
+                    break
+                paragraph.insert(0, previous)
+                previous_index -= 1
+            if paragraph:
+                headings.append(" ".join(paragraph))
             continue
 
         atx = ATX_HEADING.match(line)
@@ -611,6 +618,16 @@ def _mask_multiline_code_spans(content: str) -> str:
 
 def _html_anchor_values(content: str) -> set[str]:
     anchors: set[str] = set()
+    for start, end, attributes_start, is_closing in _html_tag_ranges(content):
+        if not is_closing:
+            anchors.update(
+                _quoted_anchor_attributes(content, attributes_start, end - 1)
+            )
+    return anchors
+
+
+def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
+    ranges: list[tuple[int, int, int, bool]] = []
     cursor = 0
     while cursor < len(content):
         start = content.find("<", cursor)
@@ -619,11 +636,12 @@ def _html_anchor_values(content: str) -> set[str]:
         if _has_odd_backslash_escape(content, start):
             cursor = start + 1
             continue
-        tag_name = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", content[start:])
+        tag_name = re.match(r"</?[A-Za-z][A-Za-z0-9:-]*", content[start:])
         if not tag_name:
             cursor = start + 1
             continue
 
+        is_closing = content[start + 1] == "/"
         attributes_start = start + tag_name.end()
         end = attributes_start
         quote: str | None = None
@@ -641,9 +659,24 @@ def _html_anchor_values(content: str) -> set[str]:
             cursor = start + 1
             continue
 
-        anchors.update(_quoted_anchor_attributes(content, attributes_start, end))
+        ranges.append((start, end + 1, attributes_start, is_closing))
         cursor = end + 1
-    return anchors
+    return ranges
+
+
+def _mask_html_tag_attributes(content: str) -> str:
+    masked = list(content)
+    for start, end, attributes_start, _is_closing in _html_tag_ranges(content):
+        if (
+            attributes_start >= end - 1
+            or not content[attributes_start].isspace()
+            or "=" not in content[attributes_start : end - 1]
+        ):
+            continue
+        for index in range(start, end):
+            if masked[index] not in "\r\n":
+                masked[index] = " "
+    return "".join(masked)
 
 
 def _quoted_anchor_attributes(content: str, start: int, end: int) -> set[str]:
@@ -678,7 +711,7 @@ def _quoted_anchor_attributes(content: str, start: int, end: int) -> set[str]:
         if cursor >= end:
             break
         if name in {"id", "name"}:
-            anchors.add(content[value_start:cursor])
+            anchors.add(html.unescape(content[value_start:cursor]))
         cursor += 1
     return anchors
 

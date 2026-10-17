@@ -211,6 +211,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Missing anchor #suffix-fake" in error for error in errors))
             self.assertTrue(any("Missing anchor #value-fake" in error for error in errors))
 
+    def test_markdown_links_inside_html_attributes_are_not_scanned(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "html-attribute-only.md"
+            orphan.write_text("# HTML attribute only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '<span title="[obsolete](references/html-attribute-only.md)">text</span>\n',
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_frontmatter_links_do_not_make_references_reachable(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -490,6 +509,50 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 sum("Missing anchor #use-now" in error for error in errors), 1
             )
             self.assertFalse(any("Missing anchor #use-foo-now" in error for error in errors))
+
+    def test_multiline_setext_heading_uses_all_paragraph_lines(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "First line\nsecond line\n---\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[correct](references/local.md#first-line-second-line)\n"
+                + "[incorrect](references/local.md#second-line)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(
+                any("Missing anchor #first-line-second-line" in error for error in errors)
+            )
+            self.assertTrue(any("Missing anchor #second-line" in error for error in errors))
+
+    def test_html_character_reference_in_anchor_is_decoded(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '<div id="a&amp;b"></div>\n', encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[correct](references/local.md#a%26b)\n"
+                + "[incorrect](references/local.md#a%26amp%3Bb)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #a&b" in error for error in errors))
+            self.assertTrue(any("Missing anchor #a&amp;b" in error for error in errors))
 
     def test_invalid_url_authority_is_reported_without_aborting(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
