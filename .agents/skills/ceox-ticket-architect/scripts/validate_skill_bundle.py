@@ -422,6 +422,9 @@ def _strip_indented_code(content: str) -> str:
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
         if marker:
+            in_code = False
+            previous_blank = True
+            previous_paragraph = False
             content_start = _list_item_content_start(marker)
             item_indent = container_indent + content_start
             if list_indents and container_indent == list_indents[-1]:
@@ -983,6 +986,7 @@ def _mask_raw_html_blocks(
                     list_indents[-1] = item_indent
             else:
                 list_indents.append(item_indent)
+            paragraph_open = False
             block_line = list_line[content_start:]
             opener_list_indent = item_indent
         else:
