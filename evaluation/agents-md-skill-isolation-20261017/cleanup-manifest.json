@@ -1,0 +1,22 @@
+{
+  "experiment": "CEOX PMO root AGENTS.md cleanup and isolated skill test",
+  "baseCommit": "1700d2a6299d4d3ffbbd8f836c361bff5529f629",
+  "baseTree": "f0b44bb240e61493993ab21f60ec532e4a882304",
+  "originalAgentsSha256": "F90736DF52847A66C275004958EE5724D95D641C00671B0F2D9BDE37C1010503",
+  "modifiedAgentsSha256": "89B3963D97AA4D2A4F8213F10BA8C86207D38528512B3F1B213C04E1ED2BAD6E",
+  "branch": "experiment/agents-skill-isolation-20261017",
+  "skillFilesUnchanged": true,
+  "removed": [
+    "PMOS/JTS/other project defaults and permission assumptions",
+    "Detailed analyst/architect/writer/governance skill routing and conformance workflow duplication",
+    "Hardcoded Jira types, labels, statuses, transitions and project-specific workflow facts",
+    "Operational ticket semantics and status/reopen/QA/bug rules already owned by the four skills"
+  ],
+  "retained": [
+    "Four repository-local CEOX skill entrypoint links",
+    "Target-scoped authorization and no cross-project permission transfer",
+    "Use observed metadata/transitions; no invented requirements or Jira facts",
+    "Preserve evidence, avoid secrets and local absolute paths",
+    "No production writes, cross-repo writes, push/merge, or Jira acceptance/closure without explicit scoped authorization"
+  ]
+}
