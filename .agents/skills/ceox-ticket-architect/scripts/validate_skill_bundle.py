@@ -348,10 +348,38 @@ def _strip_indented_code(content: str) -> str:
     result: list[str] = []
     in_code = False
     previous_blank = True
+    list_indents: list[int] = []
+    list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
-        markdown_line = _strip_blockquote(line)
+        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        if quote_depth != list_quote_depth:
+            list_indents.clear()
+            list_quote_depth = quote_depth
+        line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
-        indented = markdown_line.startswith("    ") or markdown_line.startswith("\t")
+        while list_indents and not blank and line_indent < list_indents[-1]:
+            list_indents.pop()
+        container_indent = (
+            list_indents[-1]
+            if list_indents and line_indent >= list_indents[-1]
+            else 0
+        )
+        list_line = markdown_line[container_indent:] if container_indent else markdown_line
+        marker = LIST_ITEM.match(list_line)
+        if marker:
+            item_indent = container_indent + marker.end()
+            if list_indents and container_indent == list_indents[-1]:
+                if item_indent > list_indents[-1]:
+                    list_indents.append(item_indent)
+                else:
+                    list_indents[-1] = item_indent
+            else:
+                list_indents.append(item_indent)
+            code_line = list_line[marker.end() :]
+        else:
+            code_line = list_line
+        blank = not code_line.strip()
+        indented = code_line.startswith("    ") or code_line.startswith("\t")
         if indented and (in_code or previous_blank):
             in_code = True
             result.append("\n" if line.endswith("\n") else "")
@@ -443,7 +471,8 @@ def _inline_code_spans(content: str) -> list[tuple[int, int, str]]:
 
 def _extract_links(content: str) -> list[MarkdownLink]:
     links: list[MarkdownLink] = []
-    for match in LINK_START.finditer(content):
+    cursor = 0
+    while match := LINK_START.search(content, cursor):
         link_start = match.start()
         is_image = content[link_start] == "!"
         if _has_odd_backslash_escape(content, link_start):
@@ -451,15 +480,18 @@ def _extract_links(content: str) -> list[MarkdownLink]:
                 link_start += 1
                 is_image = False
             else:
+                cursor = match.start() + 1
                 continue
 
         parsed = _parse_link_destination(content, match.end())
         if parsed is None:
+            cursor = match.end()
             continue
-        target, _end = parsed
+        target, end = parsed
         target = _unescape_markdown_destination(target)
         line = content.count("\n", 0, link_start) + 1
         links.append(MarkdownLink(target=target, line=line, is_image=is_image))
+        cursor = end
     return links
 
 
@@ -741,9 +773,8 @@ def _strip_frontmatter(content: str) -> str:
 
 def _github_slug(heading: str) -> str:
     text = html.unescape(heading)
-    text = re.sub(r"!\[([^\]]*)\]\([^)]*\)", r"\1", text)
-    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
+    text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
     text = re.sub(r"[*_~]", "", text)
@@ -758,6 +789,29 @@ def _github_slug(heading: str) -> str:
             continue
         cleaned.append(char)
     return re.sub(r"\s+", "-", "".join(cleaned).strip())
+
+
+def _markdown_labels_for_slug(text: str) -> str:
+    output: list[str] = []
+    cursor = 0
+    search_from = 0
+    while match := LINK_START.search(text, search_from):
+        if _has_odd_backslash_escape(text, match.start()) and text[match.start()] != "!":
+            search_from = match.start() + 1
+            continue
+        parsed = _parse_link_destination(text, match.end())
+        if parsed is None:
+            search_from = match.end()
+            continue
+        _target, end = parsed
+        token = match.group(0)
+        label_start = 2 if token.startswith("!") else 1
+        output.append(text[cursor : match.start()])
+        output.append(token[label_start:-2])
+        cursor = end
+        search_from = end
+    output.append(text[cursor:])
+    return "".join(output)
 
 
 def _resolve_helper(

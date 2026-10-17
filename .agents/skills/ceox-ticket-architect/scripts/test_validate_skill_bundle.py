@@ -230,6 +230,64 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_link_like_text_inside_title_is_not_scanned(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "a(b).md").write_text(
+                "# Balanced path\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + '[outer](references/local.md "[nested](references/missing.md)")\n'
+                + "[balanced](references/a(b).md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertEqual(audit.errors, [])
+            self.assertEqual(audit.link_count, 6)
+
+    def test_indented_list_continuation_keeps_links_visible(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n- item\n\n"
+                + "    [broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_heading_link_with_balanced_destination_uses_its_label(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# [Docs](a(b).md)\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[valid](references/local.md#docs)\n"
+                + "[invalid](references/local.md#docsmd)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #docs in" in error for error in errors))
+            self.assertTrue(any("Missing anchor #docsmd" in error for error in errors))
+
     def test_frontmatter_links_do_not_make_references_reachable(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
