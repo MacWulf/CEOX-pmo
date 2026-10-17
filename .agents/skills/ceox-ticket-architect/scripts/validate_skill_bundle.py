@@ -55,7 +55,8 @@ THEMATIC_BREAK = re.compile(
     r"^ {0,3}(?:(?:\*[ \t]*){3,}|(?:-[ \t]*){3,}|(?:_[ \t]*){3,})$"
 )
 LIST_ITEM = re.compile(
-    r"^(?P<indent> {0,3})(?P<marker>[-+*]|\d{1,9}[.)])(?P<spaces>[ \t]+)"
+    r"^(?P<indent> {0,3})(?P<marker>[-+*]|\d{1,9}[.)])"
+    r"(?=[ \t]|\r?\n|\Z)(?P<spaces>[ \t]*)"
 )
 BLOCK_HTML_TAGS = frozenset(
     "address article aside base basefont blockquote body caption center col colgroup "
@@ -66,12 +67,7 @@ BLOCK_HTML_TAGS = frozenset(
 )
 RAW_TEXT_HTML_TAGS = frozenset({"script", "style", "textarea"})
 RAW_TEXT_HTML_BLOCK_TAGS = RAW_TEXT_HTML_TAGS | {"pre"}
-BLOCK_HTML_TAG_PATTERN = re.compile(
-    r"</?(?:"
-    + "|".join(re.escape(tag) for tag in sorted(BLOCK_HTML_TAGS, key=len, reverse=True))
-    + r")(?=\s|/?>|$)",
-    re.IGNORECASE,
-)
+HTML_ATTRIBUTE_NAME = re.compile(r"[A-Za-z_:][A-Za-z0-9_.:-]*")
 
 
 @dataclass(frozen=True)
@@ -1148,8 +1144,24 @@ def _mask_raw_html_blocks(
                 block_list_indent = 0
             continue
 
-        if mask_element_blocks and indent <= 3 and BLOCK_HTML_TAG_PATTERN.match(
-            marker_text
+        block_tag_scanning = mask_element_blocks and indent <= 3
+        block_tags = _html_tag_ranges(marker_text) if block_tag_scanning else []
+        block_tag_name = (
+            re.match(r"</?([A-Za-z][A-Za-z0-9:-]*)", marker_text)
+            if block_tag_scanning
+            else None
+        )
+        complete_block_tag = bool(block_tags and block_tags[0][0] == 0)
+        incomplete_bare_block_tag = bool(
+            block_tag_name
+            and block_tag_scanning
+            and not block_tags
+            and not marker_text[block_tag_name.end() :].strip()
+        )
+        if (
+            block_tag_name
+            and block_tag_name.group(1).lower() in BLOCK_HTML_TAGS
+            and (complete_block_tag or incomplete_bare_block_tag)
         ):
             block_quote_depth = quote_depth
             block_list_indent = opener_list_indent
@@ -1241,9 +1253,76 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
             cursor = start + 1
             continue
 
+        if not _valid_html_tag_attributes(
+            content, attributes_start, end, is_closing=is_closing
+        ):
+            cursor = end + 1
+            continue
         ranges.append((start, end + 1, attributes_start, is_closing))
         cursor = end + 1
     return ranges
+
+
+def _valid_html_tag_attributes(
+    content: str, start: int, end: int, *, is_closing: bool
+) -> bool:
+    """Check the CommonMark HTML tag attribute syntax within a parsed tag."""
+    cursor = start
+    if is_closing:
+        return not content[cursor:end].strip()
+
+    while cursor < end:
+        whitespace_start = cursor
+        while cursor < end and content[cursor].isspace():
+            cursor += 1
+        if cursor == end:
+            return True
+        if cursor == whitespace_start:
+            return False
+        if content[cursor] == "/":
+            cursor += 1
+            while cursor < end and content[cursor].isspace():
+                cursor += 1
+            return cursor == end
+
+        attribute = HTML_ATTRIBUTE_NAME.match(content, cursor, end)
+        if attribute is None:
+            return False
+        cursor = attribute.end()
+        attribute_end = cursor
+        while cursor < end and content[cursor].isspace():
+            cursor += 1
+        if cursor == end:
+            return True
+        if content[cursor] != "=":
+            cursor = attribute_end
+            continue
+
+        cursor += 1
+        while cursor < end and content[cursor].isspace():
+            cursor += 1
+        if cursor == end:
+            return False
+        if content[cursor] in "\"'":
+            quote = content[cursor]
+            cursor += 1
+            while cursor < end and content[cursor] != quote:
+                cursor += 1
+            if cursor == end:
+                return False
+            cursor += 1
+            continue
+
+        value_start = cursor
+        while (
+            cursor < end
+            and not content[cursor].isspace()
+            and content[cursor] not in "\"'=<>`"
+        ):
+            cursor += 1
+        if cursor == value_start:
+            return False
+    return True
 
 
 def _markdown_autolink_end(content: str, start: int) -> int | None:

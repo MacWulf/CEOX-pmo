@@ -1162,6 +1162,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 )
             )
 
+    def test_eol_empty_ordered_item_keeps_following_indented_code(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "orphan.md"
+            orphan.write_text("# Orphan\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n1. Text\n1.\n"
+                + "       [obsolete](references/orphan.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any("Unreachable reference" in error and "orphan.md" in error for error in errors)
+            )
+
     def test_empty_sibling_list_item_keeps_following_indented_code(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1641,6 +1662,31 @@ class SkillBundleValidatorTests(unittest.TestCase):
             errors, _ = validate_bundle(root)
 
             self.assertEqual(errors, [])
+
+    def test_invalid_html_attribute_is_not_anchor_or_removed_from_heading_slug(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '<div foo! id="fake"></div>\n'
+                '# <span foo! id="visible">\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[invalid anchor](references/local.md#fake)\n"
+                + "[visible heading text](references/local.md#span-foo-idvisible)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #fake" in error for error in errors))
+            self.assertFalse(
+                any("Missing anchor #span-foo-idvisible" in error for error in errors)
+            )
 
     def test_escaped_raw_text_opener_does_not_hide_html_anchor(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
