@@ -248,8 +248,9 @@ def _strip_fenced_code(content: str) -> str:
     fence_char: str | None = None
     fence_length = 0
     for line in content.splitlines(keepends=True):
+        markdown_line = _strip_blockquote(line)
         if fence_char is None:
-            match = FENCE_START.match(line)
+            match = FENCE_START.match(markdown_line)
             if match:
                 fence_char = match.group(1)[0]
                 fence_length = len(match.group(1))
@@ -260,7 +261,7 @@ def _strip_fenced_code(content: str) -> str:
 
         closing = re.match(
             rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
-            line,
+            markdown_line,
         )
         if closing:
             fence_char = None
@@ -463,7 +464,7 @@ def _github_slug(heading: str) -> str:
         if unicodedata.category(char).startswith("P") and char not in {"-", "_"}:
             continue
         cleaned.append(char)
-    return re.sub(r"\s+", "-", "".join(cleaned)).strip("-")
+    return re.sub(r"\s+", "-", "".join(cleaned).strip())
 
 
 def _resolve_helper(

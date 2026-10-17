@@ -175,6 +175,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertEqual(audit.link_count, 5)
             self.assertEqual(audit.helper_dependency_count, 0)
 
+    def test_links_inside_blockquoted_fences_are_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "quoted-example.md"
+            orphan.write_text("# Quoted example\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n> ~~~markdown\n"
+                + "> [example](references/quoted-example.md)\n"
+                + "> ~~~\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
     def test_duplicate_headings_use_github_suffix(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -209,6 +230,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 encoding="utf-8",
             )
             errors, _ = validate_bundle(root)
+            self.assertEqual(errors, [])
+
+    def test_github_heading_slug_preserves_boundary_hyphens(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# --help\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[slug](references/local.md#--help)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
             self.assertEqual(errors, [])
 
     def test_percent_encoded_path_and_fragment_resolve(self) -> None:
