@@ -52,6 +52,14 @@ SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 LIST_ITEM = re.compile(
     r"^(?P<indent> {0,3})(?P<marker>[-+*]|\d{1,9}[.)])(?P<spaces>[ \t]+)"
 )
+BLOCK_HTML_TAGS = frozenset(
+    "address article aside base basefont blockquote body caption center col colgroup "
+    "dd details dialog dir div dl dt fieldset figcaption figure footer form frame "
+    "frameset h1 h2 h3 h4 h5 h6 head header hr html iframe legend li link main menu "
+    "menuitem meta noframes ol optgroup option p param search section source summary "
+    "table tbody td tfoot th thead title tr track ul".split()
+)
+RAW_TEXT_HTML_TAGS = frozenset({"pre", "script", "style", "textarea"})
 
 
 @dataclass(frozen=True)
@@ -259,9 +267,9 @@ def _document_text(content: str) -> tuple[str, list[str]]:
     content = _strip_frontmatter(content)
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
-    visible, code_spans = _mask_inline_code(without_comments)
-    without_raw_blocks = _mask_raw_html_blocks(visible)
-    return _mask_html_tag_attributes(without_raw_blocks), code_spans
+    without_raw_blocks = _mask_raw_html_blocks(without_comments)
+    visible, code_spans = _mask_inline_code(without_raw_blocks)
+    return _mask_html_tag_attributes(visible), code_spans
 
 
 def _strip_fenced_code(content: str) -> str:
@@ -416,6 +424,15 @@ def _strip_indented_code(content: str) -> str:
 def _strip_html_comments(content: str) -> str:
     """Mask HTML comments while preserving line positions and inline code."""
     masked = list(content)
+    raw_text_tags: dict[int, tuple[int, str]] = {}
+    for start, end, _attributes_start, is_closing in _html_tag_ranges(content):
+        if is_closing:
+            continue
+        name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", content[start:end])
+        if name_match:
+            name = name_match.group(0)[1:].lower()
+            if name in RAW_TEXT_HTML_TAGS:
+                raw_text_tags[start] = (end, name)
     cursor = 0
     while cursor < len(content):
         if content.startswith("<!--", cursor) and not _has_odd_backslash_escape(
@@ -437,6 +454,14 @@ def _strip_html_comments(content: str) -> str:
                     cursor = closing.end()
                     continue
             cursor = opening.end()
+            continue
+        raw_tag = raw_text_tags.get(cursor)
+        if raw_tag:
+            end, name = raw_tag
+            closing = re.search(
+                rf"</{re.escape(name)}\s*>", content[end:], re.IGNORECASE
+            )
+            cursor = end + closing.end() if closing else len(content)
             continue
         cursor += 1
     return "".join(masked)
@@ -570,7 +595,7 @@ def _unescape_markdown_destination(destination: str) -> str:
         else:
             output.append(destination[cursor])
             cursor += 1
-    return "".join(output)
+    return html.unescape("".join(output))
 
 
 def _parse_link_destination(content: str, position: int) -> tuple[str, int] | None:
@@ -648,9 +673,10 @@ def _heading_anchors(content: str) -> set[str]:
     content = _strip_frontmatter(content)
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
+    without_raw_blocks = _mask_raw_html_blocks(without_comments)
     visible, _code_spans = _mask_inline_code(without_comments)
     anchors = _html_anchor_values(visible)
-    heading_text = _mask_raw_html_blocks(without_comments)
+    heading_text = without_raw_blocks
     lines = _mask_multiline_code_spans(heading_text).splitlines()
     headings: list[str] = []
 
@@ -756,21 +782,27 @@ def _mask_raw_html_blocks(content: str) -> str:
 
         indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         tags = _html_tag_ranges(markdown_line) if indent <= 3 else []
-        if tags and tags[0][0] == indent and not tags[0][3]:
-            start, _end, _attributes_start, _is_closing = tags[0]
+        if tags and tags[0][0] == indent:
+            start, end, _attributes_start, is_closing = tags[0]
             name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", markdown_line[start:])
-            block_quote_depth = quote_depth
-            in_block = True
-            if name_match:
-                name = re.sub(r"^<", "", name_match.group(0)).lower()
-                close_tag = name if name in {"pre", "script", "style", "textarea"} else None
-            output.append(re.sub(r"[^\r\n]", " ", line))
-            if close_tag and re.search(
-                rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
-            ):
-                in_block = False
-                close_tag = None
-            continue
+            name = (
+                re.sub(r"^<", "", name_match.group(0)).lower()
+                if name_match and not is_closing
+                else ""
+            )
+            is_block_tag = name in BLOCK_HTML_TAGS or name in RAW_TEXT_HTML_TAGS
+            is_standalone_tag = not markdown_line[end:].strip()
+            if is_block_tag or is_standalone_tag:
+                block_quote_depth = quote_depth
+                in_block = True
+                close_tag = name if name in RAW_TEXT_HTML_TAGS else None
+                output.append(re.sub(r"[^\r\n]", " ", line))
+                if close_tag and re.search(
+                    rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
+                ):
+                    in_block = False
+                    close_tag = None
+                continue
 
         output.append(line)
     return "".join(output)
