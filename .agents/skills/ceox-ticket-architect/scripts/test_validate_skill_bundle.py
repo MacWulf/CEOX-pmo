@@ -251,6 +251,34 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_script_blocks_stay_open_across_blanks_and_hide_tag_shaped_text(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            script = skill / "references" / "script.md"
+            script.write_text(
+                "<script>\n\n"
+                + "[obsolete](script-only.md)\n"
+                + "const s = '<div id=\"fake\">';\n"
+                + "</script>\n",
+                encoding="utf-8",
+            )
+            orphan = skill / "references" / "script-only.md"
+            orphan.write_text("# Script only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[script](references/script.md)\n"
+                + "[fake](references/script.md#fake)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertTrue(any("Missing anchor #fake" in error for error in audit.errors))
+
     def test_link_like_text_inside_title_is_not_scanned(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

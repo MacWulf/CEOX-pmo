@@ -712,11 +712,20 @@ def _mask_multiline_code_spans(content: str) -> str:
 
 def _html_anchor_values(content: str) -> set[str]:
     anchors: set[str] = set()
+    raw_text_tag: str | None = None
     for start, end, attributes_start, is_closing in _html_tag_ranges(content):
+        name_match = re.match(r"</?([A-Za-z][A-Za-z0-9:-]*)", content[start:end])
+        name = name_match.group(1).lower() if name_match else ""
+        if raw_text_tag:
+            if is_closing and name == raw_text_tag:
+                raw_text_tag = None
+            continue
         if not is_closing:
             anchors.update(
                 _quoted_anchor_attributes(content, attributes_start, end - 1)
             )
+            if name in {"pre", "script", "style", "textarea"}:
+                raw_text_tag = name
     return anchors
 
 
@@ -731,7 +740,7 @@ def _mask_raw_html_blocks(content: str) -> str:
             if quote_depth < block_quote_depth:
                 in_block = False
                 close_tag = None
-            elif not markdown_line.strip():
+            elif not markdown_line.strip() and close_tag is None:
                 output.append(line)
                 in_block = False
                 close_tag = None
