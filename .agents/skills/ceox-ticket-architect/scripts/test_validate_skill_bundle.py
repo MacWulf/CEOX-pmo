@@ -1140,6 +1140,22 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 )
             )
 
+    def test_empty_sibling_list_item_keeps_following_indented_code(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n- Text\n- \n"
+                + "      [example](references/local.md#missing)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #missing" in error for error in errors))
+
     def test_tabbed_list_html_block_uses_visual_column_for_continuation(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1469,6 +1485,44 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_tab_after_blockquote_marker_preserves_indented_code_columns(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + ">\t  [broken](references/missing-quote-tab.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(
+                any("Broken local link references/missing-quote-tab.md" in error for error in errors)
+            )
+
+    def test_tab_after_blockquote_marker_does_not_start_false_fence(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + ">\t  ~~~\n"
+                + ">  [broken](references/missing-quote-fence.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any(
+                    "Broken local link references/missing-quote-fence.md" in error
+                    for error in errors
+                )
+            )
+
     def test_blockquote_boundary_allows_indented_code_after_paragraph(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1523,6 +1577,27 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 encoding="utf-8",
             )
             errors, _ = validate_bundle(root)
+            self.assertEqual(errors, [])
+
+    def test_github_heading_slugs_keep_uri_and_email_autolink_text(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# <https://example.com>\n\n# <user@example.com>\n",
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[uri](references/local.md#httpsexamplecom)\n"
+                + "[email](references/local.md#userexamplecom)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
             self.assertEqual(errors, [])
 
     def test_escaped_raw_text_opener_does_not_hide_html_anchor(self) -> None:

@@ -47,6 +47,8 @@ LOCAL_HELPER = re.compile(
     r"(?:#[A-Za-z0-9_.-]+)?",
     re.IGNORECASE,
 )
+AUTOLINK_URI = re.compile(r"[A-Za-z][A-Za-z0-9.+-]{1,31}:[^<>\s]*\Z")
+AUTOLINK_EMAIL = re.compile(r"[^<>\s@]+@[^<>\s@]+\.[^<>\s@]+\Z")
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
 THEMATIC_BREAK = re.compile(
@@ -305,8 +307,9 @@ def _strip_fenced_code(content: str) -> str:
     for line in content.splitlines(keepends=True):
         current_line_offset = line_offset
         line_offset += len(line)
-        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
-        markdown_line = markdown_line.expandtabs(4)
+        markdown_line, quote_depth = _strip_blockquote_prefixes(
+            line.expandtabs(4)
+        )
         if quote_depth != list_quote_depth:
             list_indents.clear()
             paragraph_open = False
@@ -438,8 +441,9 @@ def _strip_indented_code(content: str) -> str:
     list_indents: list[ListIndentation] = []
     list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
-        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
-        markdown_line = markdown_line.expandtabs(4)
+        markdown_line, quote_depth = _strip_blockquote_prefixes(
+            line.expandtabs(4)
+        )
         if quote_depth != list_quote_depth:
             list_indents.clear()
             if list_quote_depth is not None:
@@ -835,8 +839,7 @@ def _heading_anchors(content: str) -> set[str]:
     list_quote_depth: int | None = None
     paragraph_open = False
     for original in raw_lines:
-        line, quote_depth = _strip_blockquote_prefixes(original)
-        line = line.expandtabs(4)
+        line, quote_depth = _strip_blockquote_prefixes(original.expandtabs(4))
         if quote_depth != list_quote_depth:
             list_indents.clear()
             list_item_ids.clear()
@@ -1001,8 +1004,9 @@ def _mask_raw_html_blocks(
     list_indents: list[ListIndentation] = []
     list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
-        markdown_line, quote_depth = _strip_blockquote_prefixes(line)
-        markdown_line = markdown_line.expandtabs(4)
+        markdown_line, quote_depth = _strip_blockquote_prefixes(
+            line.expandtabs(4)
+        )
         if quote_depth != list_quote_depth:
             list_indents.clear()
             if list_quote_depth is not None:
@@ -1203,6 +1207,10 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
         if _has_odd_backslash_escape(content, start):
             cursor = start + 1
             continue
+        autolink_end = _markdown_autolink_end(content, start)
+        if autolink_end is not None:
+            cursor = autolink_end
+            continue
         tag_name = re.match(r"</?[A-Za-z][A-Za-z0-9:-]*", content[start:])
         if not tag_name:
             cursor = start + 1
@@ -1229,6 +1237,18 @@ def _html_tag_ranges(content: str) -> list[tuple[int, int, int, bool]]:
         ranges.append((start, end + 1, attributes_start, is_closing))
         cursor = end + 1
     return ranges
+
+
+def _markdown_autolink_end(content: str, start: int) -> int | None:
+    if start >= len(content) or content[start] != "<":
+        return None
+    end = content.find(">", start + 1)
+    if end == -1:
+        return None
+    destination = content[start + 1 : end]
+    if AUTOLINK_URI.fullmatch(destination) or AUTOLINK_EMAIL.fullmatch(destination):
+        return end + 1
+    return None
 
 
 def _remove_html_tags(content: str) -> str:
@@ -1363,10 +1383,10 @@ def _is_noninterrupting_list_marker(
 ) -> bool:
     if marker is None or not paragraph_open:
         return False
-    if not line[marker.end() :].strip():
-        return True
     if has_list_context:
         return False
+    if not line[marker.end() :].strip():
+        return True
     value = marker.group("marker")
     return value[0].isdigit() and int(value[:-1]) != 1
 
