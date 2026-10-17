@@ -291,6 +291,7 @@ def _strip_fenced_code(content: str) -> str:
     fence_list_indent = 0
     list_indents: list[int] = []
     list_quote_depth: int | None = None
+    paragraph_open = False
     inline_code_ranges = [(start, end) for start, end, _span in _inline_code_spans(content)]
     in_html_comment = False
     raw_text_tag: str | None = None
@@ -301,6 +302,7 @@ def _strip_fenced_code(content: str) -> str:
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
         if quote_depth != list_quote_depth:
             list_indents.clear()
+            paragraph_open = False
             list_quote_depth = quote_depth
         line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
         blank = not markdown_line.strip()
@@ -348,6 +350,7 @@ def _strip_fenced_code(content: str) -> str:
             result.append(line)
             continue
 
+        had_list_context = bool(list_indents)
         while list_indents and not blank and line_indent < list_indents[-1]:
             list_indents.pop()
         container_indent = (
@@ -357,6 +360,10 @@ def _strip_fenced_code(content: str) -> str:
         )
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
+        if _is_noninterrupting_ordered_list_marker(
+            marker, paragraph_open, had_list_context
+        ):
+            marker = None
         if marker:
             content_start = _list_item_content_start(marker)
             item_indent = container_indent + content_start
@@ -386,10 +393,17 @@ def _strip_fenced_code(content: str) -> str:
             fence_quote_depth = quote_depth
             fence_list_indent = opener_list_indent
             result.append("\n" if line.endswith("\n") else "")
+            paragraph_open = False
         else:
             result.append(line)
             in_html_comment, raw_text_tag = _advance_html_comment_state(
                 line, current_line_offset, False, None, inline_code_ranges
+            )
+            paragraph_open = (
+                not blank
+                and not bool(ATX_HEADING.match(fence_line))
+                and not bool(SETEXT_HEADING.match(fence_line))
+                and not bool(THEMATIC_BREAK.match(fence_line))
             )
     return "".join(result)
 
@@ -785,13 +799,16 @@ def _heading_anchors(content: str) -> set[str]:
     list_item_ids: list[int] = []
     next_list_item_id = 0
     list_quote_depth: int | None = None
+    paragraph_open = False
     for original in raw_lines:
         line, quote_depth = _strip_blockquote_prefixes(original)
         if quote_depth != list_quote_depth:
             list_indents.clear()
             list_item_ids.clear()
+            paragraph_open = False
             list_quote_depth = quote_depth
         indent = len(line) - len(line.lstrip(" "))
+        had_list_context = bool(list_indents)
         if line.strip():
             while list_indents and indent < list_indents[-1]:
                 list_indents.pop()
@@ -801,6 +818,10 @@ def _heading_anchors(content: str) -> set[str]:
         )
         list_line = line[container_indent:] if container_indent else line
         marker = LIST_ITEM.match(list_line)
+        if _is_noninterrupting_ordered_list_marker(
+            marker, paragraph_open, had_list_context
+        ):
+            marker = None
         if marker:
             content_start = _list_item_content_start(marker)
             item_indent = container_indent + content_start
@@ -821,6 +842,12 @@ def _heading_anchors(content: str) -> set[str]:
         lines.append(line)
         quote_depths.append(quote_depth)
         list_contexts.append(tuple(list_item_ids))
+        paragraph_open = (
+            bool(line.strip())
+            and not bool(ATX_HEADING.match(line))
+            and not bool(SETEXT_HEADING.match(line))
+            and not bool(THEMATIC_BREAK.match(line))
+        )
 
     headings: list[str] = []
 
@@ -891,7 +918,7 @@ def _html_anchor_values(content: str) -> set[str]:
     for match in re.finditer(
         r"<(script|style|textarea)(?=\s|/?>|$)", content, re.IGNORECASE
     ):
-        if not any(
+        if not _has_odd_backslash_escape(content, match.start()) and not any(
             start <= match.start() < end for start, end in complete_ranges
         ):
             tags.append((match.start(), match.end(), match.end(), False))
@@ -978,6 +1005,7 @@ def _mask_raw_html_blocks(
             paragraph_open = False
             continue
 
+        had_list_context = bool(list_indents)
         while list_indents and line_indent < list_indents[-1]:
             list_indents.pop()
         container_indent = (
@@ -985,6 +1013,10 @@ def _mask_raw_html_blocks(
         )
         list_line = markdown_line[container_indent:] if container_indent else markdown_line
         marker = LIST_ITEM.match(list_line)
+        if _is_noninterrupting_ordered_list_marker(
+            marker, paragraph_open, had_list_context
+        ):
+            marker = None
         if marker:
             content_start = _list_item_content_start(marker)
             item_indent = container_indent + content_start
@@ -1228,6 +1260,15 @@ def _list_item_content_start(match: re.Match[str]) -> int:
     spaces = match.group("spaces")
     padding = spaces if len(spaces) <= 4 else spaces[:1]
     return len(match.group("indent")) + len(match.group("marker")) + len(padding)
+
+
+def _is_noninterrupting_ordered_list_marker(
+    marker: re.Match[str] | None, paragraph_open: bool, has_list_context: bool
+) -> bool:
+    if marker is None or not paragraph_open or has_list_context:
+        return False
+    value = marker.group("marker")
+    return value[0].isdigit() and int(value[:-1]) != 1
 
 
 def _github_slug(heading: str) -> str:

@@ -619,6 +619,24 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Broken local link references/missing.md" in error for error in errors)
             )
 
+    def test_non_one_ordered_marker_does_not_start_raw_html_in_paragraph(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n2. <x-foo>\n"
+                + "[broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any("Broken local link references/missing.md" in error for error in errors)
+            )
+
     def test_script_blocks_stay_open_across_blanks_and_hide_tag_shaped_text(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1051,6 +1069,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Broken local link references/missing.md" in error for error in errors)
             )
 
+    def test_non_one_ordered_marker_does_not_open_fence_in_paragraph(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\nText\n2. ```\n"
+                + "   [broken](references/missing.md)\n"
+                + "   ```\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any("Broken local link references/missing.md" in error for error in errors)
+            )
+
     def test_indented_code_directly_after_heading_does_not_link_reference(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -1156,6 +1193,29 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Missing anchor #first-line-second-line" in error for error in errors)
             )
             self.assertTrue(any("Missing anchor #second-line" in error for error in errors))
+
+    def test_non_one_ordered_marker_remains_in_setext_heading_text(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "Text\n2. Heading\n   ---\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[correct](references/local.md#text-2-heading)\n"
+                + "[incorrect](references/local.md#heading)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(
+                any("Missing anchor #text-2-heading" in error for error in errors)
+            )
+            self.assertTrue(any("Missing anchor #heading" in error for error in errors))
 
     def test_setext_heading_stops_at_previous_list_item(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -1372,6 +1432,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
             )
             errors, _ = validate_bundle(root)
             self.assertEqual(errors, [])
+
+    def test_escaped_raw_text_opener_does_not_hide_html_anchor(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                '\\<script\n<a id="real"></a>\n</script>\n', encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[real](references/local.md#real)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertFalse(any("Missing anchor #real" in error for error in errors))
 
     def test_name_anchor_is_only_collected_from_anchor_elements(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
