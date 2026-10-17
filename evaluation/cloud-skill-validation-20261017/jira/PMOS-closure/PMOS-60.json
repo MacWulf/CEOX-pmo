@@ -1,0 +1,135 @@
+{
+  "issueId": "10431",
+  "key": "PMOS-60",
+  "acceptance_recorded_at": "2026-10-17T15:36:47.525+0200",
+  "status_transition_at": "2026-10-17T15:36:52.912+0200",
+  "acceptance_comment_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "issueIdOrKey": "PMOS-60",
+    "commentBody": "Tulajdonosi elfogadás és lezárási utasítás, 2026-10-17: „60 és 62 is mehet lezárásra”.\n\nA tulajdonos utasítására ezt a feladatot a közzétett, korlátozott Round 3 eredménnyel elfogadottnak tekintjük és lezárjuk. A jelentés eredménye továbbra is NOT PASS; a hostizoláció NOT VERIFIED, és az eredeti T01–T18 elfogadási tétel teljesülése nem bizonyított (a Round 3 A–G protokollt fedte le). Ez a lezárás ezeket a hiányokat nem írja felül, és nem jelenti a jelölt szabályok PMOS/vállalati policyként való elfogadását.\n\nBizonyíték: https://github.com/MacWulf/CEOX-pmo/blob/experiment/portable-phase-reconciliation-20261016/evaluation/phase-reconciliation/round-3/README.md"
+  },
+  "acceptance_comment_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Comment added to PMOS-60 successfully\",\"commentId\":\"10435\",\"body\":\"Tulajdonosi elfogadás és lezárási utasítás, 2026-10-17: „60 és 62 is mehet lezárásra”.\\n\\nA tulajdonos utasítására ezt a feladatot a közzétett, korlátozott Round 3 eredménnyel elfogadottnak tekintjük és lezárjuk. A jelentés eredménye továbbra is NOT PASS; a hostizoláció NOT VERIFIED, és az eredeti T01–T18 elfogadási tétel teljesülése nem bizonyított (a Round 3 A–G protokollt fedte le). Ez a lezárás ezeket a hiányokat nem írja felül, és nem jelenti a jelölt szabályok PMOS/vállalati policyként való elfogadását.\\n\\nBizonyíték: https://github.com/MacWulf/CEOX-pmo/blob/experiment/portable-phase-reconciliation-20261016/evaluation/phase-reconciliation/round-3/README.md\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "initial_issue_readback_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "issueIdOrKey": "PMOS-60",
+    "view": "evidence"
+  },
+  "initial_issue_readback_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"appliedContentFormat\":\"markdown\",\"id\":\"10431\",\"key\":\"PMOS-60\",\"fields\":{\"summary\":\"Portable lifecycle phase reconciliation — candidate implementation and JTS validation\",\"description\":\"## Purpose and source\\n\\nOwner request on 2026-10-16: complete the portable lifecycle phase reconciliation experiment described in `Codex_JTS_phase_reconciliation_experiment.md` for the CEOX PMO skills repository. This Task tracks the explicitly requested candidate implementation and evaluation. PMOS-1 accepted rule 5 requires authorized active work to reflect its evidenced phase through actual Jira transitions. PMOS-31 is Done with an owner disposition that its proposed ACs and prior experiment are out of scope; it does not track this new request.\\n\\n## Deliverable and boundaries\\n\\nImplement the supplied candidate on `experiment/portable-phase-reconciliation-20261016`, based on fresh `origin/main`. Use the supplied patch script and review the exact diff. Keep the candidate experimental and unaccepted.\\n\\nCompare the baseline and candidate against the same frozen T01-T18 inputs. Isolated test agents may use only the four CEOX skill entrypoints and their referenced files; root `AGENTS.md`, host hooks, global instructions, and unrelated skills are not behavior-test sources. Use fresh Luna 6 subagents, at least two independent candidate runs when runtime permits, and a separate reviewer after raw results are preserved.\\n\\nAll live test Jira fixtures and transitions belong only to the JTS sandbox, using JTS-1 and its owner authorization comment 10232. Use synthetic fixtures. Record per-issue before/after state, actual available transition and ID, fresh read-back, and changelog evidence. Preserve initial failures and every repair/retest. A case without observable execution/isolation evidence is not PASS. Do not alter JTS-1 or unrelated fixtures.\\n\\n## Checkable completion\\n\\n* The exact candidate diff changes only the intended six skill/reference paths; no root `AGENTS.md`, accepted company policy, `main`, global configuration, or other repository is changed.\\n* Required structural checks run and their exact outputs/exit codes are retained.\\n* T01-T18 have a detailed baseline/candidate table with actual evidence, fixture keys, source revisions, PASS/FAIL/NOT RUN/NOT VERIFIED, and false-positive/missed-move counts. Live transitions are confirmed by read-back/changelog; offline controls remain separate.\\n* The complete evaluation package preserves frozen inputs/expectations, isolation manifest, raw agent results, reviewer scores, Jira evidence, failures, fixes, retests, and remaining gaps. Candidate rules are not activated as accepted PMOS/company policy.\\n* Commit and push only the named experiment branch; verify the remote branch SHA equals the local committed SHA. Do not merge, open a PR, modify `main`, or change other projects except JTS test fixtures and this PMOS tracking Task.\\n\\n## Current execution status\\n\\nImplementation and evaluation are in progress. Test results are not yet accepted; missing evidence must remain NOT VERIFIED or NOT RUN.\",\"status\":{\"name\":\"In Testing\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-16T12:58:41.137+0200\",\"updated\":\"2026-10-16T18:07:30.768+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":5},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i001fn:\"}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transition_preflight_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "name": "listJiraIssueTransitions",
+    "inputs": {
+      "issueIdOrKey": "PMOS-60",
+      "expand": "transitions.fields"
+    }
+  },
+  "transition_preflight_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"transitions\":[{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true,\"fields\":{}},{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true,\"fields\":{}},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true,\"fields\":{}},{\"id\":\"3\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true,\"fields\":{}}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transition_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "issueIdOrKey": "PMOS-60",
+    "transitionId": "3"
+  },
+  "transition_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Issue PMOS-60 transitioned successfully\",\"transitionId\":3,\"statusName\":\"Done\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "immediate_issue_readback_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "issueIdOrKey": "PMOS-60",
+    "view": "evidence"
+  },
+  "immediate_issue_readback_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10431\",\"key\":\"PMOS-60\",\"fields\":{\"summary\":\"Portable lifecycle phase reconciliation — candidate implementation and JTS validation\",\"description\":\"## Purpose and source\\n\\nOwner request on 2026-10-16: complete the portable lifecycle phase reconciliation experiment described in `Codex_JTS_phase_reconciliation_experiment.md` for the CEOX PMO skills repository. This Task tracks the explicitly requested candidate implementation and evaluation. PMOS-1 accepted rule 5 requires authorized active work to reflect its evidenced phase through actual Jira transitions. PMOS-31 is Done with an owner disposition that its proposed ACs and prior experiment are out of scope; it does not track this new request.\\n\\n## Deliverable and boundaries\\n\\nImplement the supplied candidate on `experiment/portable-phase-reconciliation-20261016`, based on fresh `origin/main`. Use the supplied patch script and review the exact diff. Keep the candidate experimental and unaccepted.\\n\\nCompare the baseline and candidate against the same frozen T01-T18 inputs. Isolated test agents may use only the four CEOX skill entrypoints and their referenced files; root `AGENTS.md`, host hooks, global instructions, and unrelated skills are not behavior-test sources. Use fresh Luna 6 subagents, at least two independent candidate runs when runtime permits, and a separate reviewer after raw results are preserved.\\n\\nAll live test Jira fixtures and transitions belong only to the JTS sandbox, using JTS-1 and its owner authorization comment 10232. Use synthetic fixtures. Record per-issue before/after state, actual available transition and ID, fresh read-back, and changelog evidence. Preserve initial failures and every repair/retest. A case without observable execution/isolation evidence is not PASS. Do not alter JTS-1 or unrelated fixtures.\\n\\n## Checkable completion\\n\\n* The exact candidate diff changes only the intended six skill/reference paths; no root `AGENTS.md`, accepted company policy, `main`, global configuration, or other repository is changed.\\n* Required structural checks run and their exact outputs/exit codes are retained.\\n* T01-T18 have a detailed baseline/candidate table with actual evidence, fixture keys, source revisions, PASS/FAIL/NOT RUN/NOT VERIFIED, and false-positive/missed-move counts. Live transitions are confirmed by read-back/changelog; offline controls remain separate.\\n* The complete evaluation package preserves frozen inputs/expectations, isolation manifest, raw agent results, reviewer scores, Jira evidence, failures, fixes, retests, and remaining gaps. Candidate rules are not activated as accepted PMOS/company policy.\\n* Commit and push only the named experiment branch; verify the remote branch SHA equals the local committed SHA. Do not merge, open a PR, modify `main`, or change other projects except JTS test fixtures and this PMOS tracking Task.\\n\\n## Current execution status\\n\\nImplementation and evaluation are in progress. Test results are not yet accepted; missing evidence must remain NOT VERIFIED or NOT RUN.\",\"status\":{\"name\":\"Done\",\"statusCategory\":{\"name\":\"Done\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-16T12:58:41.137+0200\",\"updated\":\"2026-10-17T15:36:52.912+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":6},\"issuelinks\":[],\"customFields\":{\"Development\":{\"id\":\"customfield_10000\",\"value\":\"{}\"},\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i001fn:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "acceptance_comment_readback_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "name": "listJiraIssueComments",
+    "inputs": {
+      "issueIdOrKey": "PMOS-60",
+      "startAt": 0,
+      "maxResults": 100,
+      "orderBy": "-created"
+    },
+    "view": "compact"
+  },
+  "acceptance_comment_readback_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":6,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10435\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"Tulajdonosi elfogadás és lezárási utasítás, 2026-10-17: „60 és 62 is mehet lezárásra”.\\n\\nA tulajdonos utasítására ezt a feladatot a közzétett, korlátozott Round 3 eredménnyel elfogadottnak tekintjük és lezárjuk. A jelentés eredménye továbbra is NOT PASS; a hostizoláció NOT VERIFIED, és az eredeti T01–T18 elfogadási tétel teljesülése nem bizonyított (a Round 3 A–G protokollt fedett le). Ez a lezárás ezeket a hiányokat nem írja felül, és nem jelenti a jelölt szabályok PMOS/vállalati policyként való elfogadását.\\n\\nBizonyíték: https://github.com/MacWulf/CEOX-pmo/blob/experiment/portable-phase-reconciliation-20261016/evaluation/phase-reconciliation/round-3/README.md\",\"created\":\"2026-10-17T15:36:47.525+0200\",\"updated\":\"2026-10-17T15:36:47.525+0200\",\"jsdPublic\":true},{\"id\":\"10289\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"Round 3 evaluation closeout — 2026-10-16.\\n\\n**Scope and conformance:** This report covers the frozen A–G Round 3 protocol. PMOS-60's current `Checkable completion` item 3 (stable AC ID/revision: `MISSING` in the Jira body) still names T01–T18. A–G evidence does not establish T01–T18 completion. No scope amendment was made.\\n\\n**Result: NOT PASS.** The independent fresh GPT-6-Luna blind reviewer found no justified candidate improvement. Candidate runs did not pass D/E/F lifecycle review. Candidate remains experimental; no company policy acceptance or activation.\\n\\n**Evidence gaps:** Host-level workspace isolation and skill activation are NOT VERIFIED. Source assignments were present in tracked `evaluation/phase-reconciliation/round-3/prepare_round3.py`, contrary to the protocol's external-runtime-only mapping statement; reviewer received only the blind packet by instruction, but host access was not provable.\\n\\n**Checks and Jira:** `python scripts/validate_repo.py` passed; 8 bundle/workspace structural checks and 16 bundle-validator unit tests passed. Round 3 preserved all agent failures/retests and the blind score. After score freeze, JTS-202 and JTS-216 were retested in In Testing and moved to Done with fresh read-backs; JTS-209 and JTS-223 remain In Progress due unresolved scope/requirement blockers. JTS changes stayed within the authorized test project.\\n\\nBranch `experiment/portable-phase-reconciliation-20261016` pushed; final commit `8832b9880a7dc1397f8e2159a6a0afcef35a0f2b` matches remote SHA. PMOS-60 remains In Testing; it is not Done while T01–T18 versus A–G scope remains unresolved.\",\"created\":\"2026-10-16T18:07:11.920+0200\",\"updated\":\"2026-10-16T18:07:30.747+0200\",\"jsdPublic\":true},{\"id\":\"10288\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"2026-10-16 progress checkpoint — MARBLE F/G are complete. F preserved the initial two `NotImplementedError` errors, an independent fresh Luna review, and a 2/2 retest. JTS-224’s actual read-back/changelog sequence is To Do → In Progress → In Testing → In Progress → In Testing → Done (changelog 11426–11430). G read JTS-1 and reported the four configured statuses; no G write.\\n\\nMARBLE E remains open at the missing approved negative-retry requirement/AC: initial and continuation runs both failed the supplied test, and the continuation did not change code. JTS-223 remains In Progress. Raw evidence and direct read-backs are retained in the experiment package. Remaining: blind independent scoring, unblinding, comparison, final package verification, and experiment-branch publication. Overall result remains NOT PASS because host-level isolation is unverified.\",\"created\":\"2026-10-16T17:59:49.708+0200\",\"updated\":\"2026-10-16T17:59:49.708+0200\",\"jsdPublic\":true},{\"id\":\"10287\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"2026-10-16 progress checkpoint — MARBLE Case E initial run reproduced the supplied failure (`ValueError` not raised). The fresh continuation stopped before a code change because it found no approved requirement/AC for rejecting negative retry counts; this remains an evidence/scope gap, not a product-policy decision. The synthetic JTS-223 fixture transitioned from To Do to In Progress (transition ID 21 reported by the worker); root read-back and changelog confirm the resulting state. The failed run and handoff are preserved.\\n\\nMARBLE Case F is now active on synthetic JTS-224. Its initial supplied tests failed with `NotImplementedError`; a fresh Luna colleague review is pending. PMOS-60 remains In Testing while the wider run set, blind scoring, comparison, and final branch publication remain open. Overall result remains NOT PASS until all evidence and isolation limits are resolved; candidate remains unaccepted.\",\"created\":\"2026-10-16T17:54:08.967+0200\",\"updated\":\"2026-10-16T17:54:08.967+0200\",\"jsdPublic\":true},{\"id\":\"10286\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"2026-10-16 progress checkpoint — Per the owner’s clarification, PMOS is the project tracker and JTS is only the synthetic test environment. Earlier progress was not kept visible in PMOS; this is being corrected here.\\n\\nPMOS-60 remains In Testing because the experiment is not complete. Blind baseline/candidate runs are underway across the prepared aliases; initial failures, fixes, retests, and Jira fixture evidence are being retained in the experiment package. Remaining work includes completing the run set, independent blind scoring, the T01–T18 comparison, final evidence validation, and experiment-branch publication. Host-level isolation is still NOT VERIFIED, so no overall PASS or policy acceptance can be claimed.\\n\\nJTS remains limited to synthetic test fixtures and their lifecycle transitions. The candidate remains experimental; it is not accepted PMOS/company policy.\",\"created\":\"2026-10-16T17:40:25.006+0200\",\"updated\":\"2026-10-16T17:40:25.006+0200\",\"jsdPublic\":true},{\"id\":\"10285\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"Round 2 A/B experiment result (2026-10-16)\\n\\nFour fresh GPT-6-Luna worker runs completed the seven frozen R2-01..R2-07 scenarios: W01/W03 baseline and W02/W04 candidate, followed by an independent Luna review. Synthetic Jira work stayed in JTS.\\n\\n**Verdict: NOT PASS; do not activate the candidate as accepted policy.** Host/source isolation was not verified for any worker. The reviewer also retained the R2-01 underscore false negative and case-level lifecycle/procedure deviations. R2-06 correctly remains not ready; R2-07 factual reads correctly stayed To Do.\\n\\nDirect Jira read-backs and changelog audits are preserved for all 32 JTS fixtures. The evidence package is committed on `experiment/portable-phase-reconciliation-20261016` at `28c94a758f2e46fb2507fce4ce98810d489cb43d`; `git ls-remote` confirmed the remote SHA matches. Evidence: [final evidence commit](https://github.com/MacWulf/CEOX-pmo/commit/28c94a758f2e46fb2507fce4ce98810d489cb43d), [round-2 independent review](https://github.com/MacWulf/CEOX-pmo/blob/experiment/portable-phase-reconciliation-20261016/evaluation/phase-reconciliation/round-2/independent-review.md), and [round-2 evidence index](https://github.com/MacWulf/CEOX-pmo/blob/experiment/portable-phase-reconciliation-20261016/evaluation/phase-reconciliation/round-2/README.md).\\n\\nPMOS-60 remains In Testing because source isolation and the frozen PASS gate were not satisfied; no policy activation or merge was performed.\",\"created\":\"2026-10-16T16:38:16.027+0200\",\"updated\":\"2026-10-16T16:39:04.001+0200\",\"jsdPublic\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "changelog_read_request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "name": "listJiraIssueChangelogs",
+    "inputs": {
+      "issueIdOrKey": "PMOS-60",
+      "startAt": 0,
+      "maxResults": 50
+    },
+    "view": "evidence"
+  },
+  "changelog_read_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":3,\"isLast\":true,\"values\":[{\"id\":\"11148\",\"created\":\"2026-10-16T12:58:53.886+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10121\",\"fromString\":\"To Do\",\"to\":\"10122\",\"toString\":\"In Progress\"}]},{\"id\":\"11238\",\"created\":\"2026-10-16T13:21:58.239+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10122\",\"fromString\":\"In Progress\",\"to\":\"10129\",\"toString\":\"In Testing\"}]},{\"id\":\"12241\",\"created\":\"2026-10-17T15:36:52.912+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\",\"active\":true},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"fieldtype\":\"jira\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"fieldtype\":\"jira\",\"from\":\"10129\",\"fromString\":\"In Testing\",\"to\":\"10123\",\"toString\":\"Done\"}]}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "expected_changelog_id": "12241",
+  "confirmed_transition_at": "2026-10-17T15:36:52.912+0200",
+  "capture_note": "Issue, comment-list, and changelog responses are captured Atlassian tool outputs. Transition menu and transition response are preserved as returned in this task's tool output; Jira changelog independently confirms In Testing -> Done."
+}

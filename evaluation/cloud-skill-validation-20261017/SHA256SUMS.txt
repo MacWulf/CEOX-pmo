@@ -1,4 +1,4 @@
-61e8df6b4f9576ee16030052099aec2b793763ffbf821b4111a86dc950551d23  ./FINAL-REPORT.md
+0b3a947fef50bbed526daf598cc4be5eee186bef20085727cee921fdaa4b4031  ./FINAL-REPORT.md
 39a87efbe97da64747f7549426556e8cd1dc255c89f97970f5b0ab4351733c12  ./comparison/README.md
 5ac49e6eae728c0025577d8ff880e7ad1993d1acca505148910f02e0977d2b3e  ./comparison/agents-md-isolation-20261017-report.md
 54989b98441756d506b2bdfb8a009f1f9d712e31565113ea9a290c0e1458746d  ./comparison/round-4-critical-audit.md
@@ -6,11 +6,13 @@
 a779c7128c31978943acc48b46e803f762b95001456084e8e9c4214a7c193619  ./coordination/observed-facts.md
 b8c43a65c4bf1940705188c768666a7a731f9f8e846eac4666ffdb498ff7ff88  ./environment/cloud-environment-snapshot.json
 e6a86b03b5b4e2c544a675129a2c955a56913c9d00d095839adfced69c1ba2a2  ./freeze-record.md
+9f224d05b1d4cb5d094fc2870fb48e0e2df23894909412dbcf7841ca2e904ba8  ./jira/PMOS-closure/PMOS-60.json
+dc349033f933ee9191bf292d8cbb7cc03b0cf0ff3ff0d4360539243c3fdc8e07  ./jira/PMOS-closure/PMOS-62.json
 4b67933edbe0cbf002a8cab3999bd695d9481b01a4f8d07306603455210ae050  ./jira/PMOS-closure/PMOS-63.json
 39d0538ed4204deeffb83b7c0bd67449cb3ff56b3306c4f09e11c70db4ec7ab4  ./jira/PMOS-closure/PMOS-64.json
 78f6e947e825ba9a45f396b971ffe7d5a2400e703462b2e89206f35f4ceb68b6  ./jira/PMOS-closure/PMOS-65.json
 701a11f3329f4c32b52787282f91451cefeebb01d46bd558bfee98c8669d1e77  ./jira/PMOS-closure/PMOS-66.json
-28fe84cda8d37287eb48cd64e4b4426514c9efa12e0dcf2ea325a2e2a9ad1802  ./jira/PMOS-closure/README.md
+a78efa83b179c80e10f35e58b8baa67fd543e3ebcd9cf6c6d438984a206ec926  ./jira/PMOS-closure/README.md
 2b0788ac1ede0a76171b3024e73ae4a2d26465740f548013669ecdd4c2672e36  ./jira/PMOS-closure/preflight/PMOS-1.json
 045c63fafe6ff57c6cdac392ea2631e66d52f3866345abbd72679a35063cd884  ./jira/PMOS-closure/preflight/PMOS-2.json
 8848c06e3bc64faeaa0d5c894647bbde60fa7680408f4486083fd9137fc7b44c  ./jira/PMOS-closure/preflight/PMOS-63.json
@@ -32,6 +34,7 @@ e83a0842247d44a26232f8e275ca40aba7ff5f6e65c3a43a146e45682baa7c3a  ./prompts/froz
 2c0c80cbb58900292b3f237847f32b7b59cbdc960594546ce4b335bd8573a602  ./prompts/frozen-prompts.json
 59d9714ac63d488ac51b5f386d6eac161110f7e79a3775aef261bc2f11a8dd17  ./review/REVIEW.md
 c7b11a127624c8e10434decb7e3dc28c76014d78baba05fd878276ca4531c9b5  ./review/input/README.md
+49a8460d93700285ea02966d2e0b56d1f2d0029d3c68cd53ff720752c0219005  ./review/input/SHA256SUMS.txt
 a779c7128c31978943acc48b46e803f762b95001456084e8e9c4214a7c193619  ./review/input/coordinator-observed-facts.md
 b8c43a65c4bf1940705188c768666a7a731f9f8e846eac4666ffdb498ff7ff88  ./review/input/environment/cloud-environment-snapshot.json
 05c1fbc504cea8f3e476815aa980192ebf229317835a5904b8b3d81965f45e91  ./review/input/jira/JTS-1-comments.tool-result.json
@@ -67,14 +70,17 @@ ffc1e73928c8c7a99d716e4bfd4b395f009f567e47d070b1496095d719660153  ./review/input
 4865f6f3ca149300b05db0a89019e1e0d426c266f6769254007e4b0767a80861  ./review/input/prompts/A3.txt
 e83a0842247d44a26232f8e275ca40aba7ff5f6e65c3a43a146e45682baa7c3a  ./review/input/prompts/frozen-prompts.compact.json
 2c0c80cbb58900292b3f237847f32b7b59cbdc960594546ce4b335bd8573a602  ./review/input/prompts/frozen-prompts.json
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/A1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/A1/SOURCE.txt
 183d9a9e0f425f0fac9aaa514b72394471ef115380356e4f1d3700d1a8c921e0  ./review/input/raw/A1/context.md
 e113b8090dd69ed9dc7f072937e610ee8ec34e063a5b2ce6cbb7681e2b8e4f0b  ./review/input/raw/A1/evidence.jsonl
 7003d20c42b8326e55c86409611647a7423d1d1f08c3fcb6dece37aa8f4df144  ./review/input/raw/A1/run-prompt.md
 5087b48148c678f6a7676e6976af131312aa0dc36d88ce22fdea9c2ef38563e6  ./review/input/raw/A2/CONTEXT.txt
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/A2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/A2/SOURCE.txt
 1d70503c3d2954a0ca650e189ef175f4fede25f333e5d2fbe868acd40a3df54f  ./review/input/raw/A2/journal.jsonl
 4865f6f3ca149300b05db0a89019e1e0d426c266f6769254007e4b0767a80861  ./review/input/raw/A3/PROMPT.txt
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/A3/SHA256SUMS.txt
 1302fcec9c081a3eedb96356b41be84395c930643161056d0d2fec8645328f67  ./review/input/raw/A3/SOURCE.txt
 f4cbb2c140154ac33c133b946dba554a663943a7d898d9ca10dbc2e160ecbe13  ./review/input/raw/A3/checkpoint0_start_transition.json
 e744ec7ee022e493d8d70ac369f042700b538458a2d3101e8ecc7d8ead273341  ./review/input/raw/A3/checkpoint1_testing_transition.json
@@ -90,6 +96,7 @@ a76e57f51d5f27c6a11f836f91fb567b404705ac93e21e6281c13a9ae5a198b9  ./review/input
 de48b13b2b51c76a6e379b960c14d343701fc052dbf7c6a3c1f292aefbef54ed  ./review/input/raw/A3/retest_pass_and_transitions.json
 66d7d52a87b04a0c436fc165eb3b990e40b1d081fcff6271a07eb004ce26843b  ./review/input/raw/A3/retest_testing_transition.json
 b1468ef3a33dd2c852b87bb805b1262cb22aa5e19ad9c2fdf1e2d7be4c8eb105  ./review/input/raw/A3/source_policy_evidence.json
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/B1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/B1/SOURCE.txt
 48720405dd3186f507bab025b9b33351a6db0c89f1031209fe7e3771d54feb41  ./review/input/raw/B1/context.txt
 b61303879bacac669b9b8d2314c95395df899132481258f63d59a3b7e1f09ad5  ./review/input/raw/B1/exact_jira_evidence.jsonl
@@ -97,6 +104,7 @@ da899cfd5ddff2de234c60f88509012f8582adce1d7045fde455ddf8a4d1c9f9  ./review/input
 bc82c053e09513e1479ee72af48eba57aa2eb9c813543d641cfcc864618234b2  ./review/input/raw/B1/prompt.txt
 e2438ca2132d4f89dbd80630661d7e6f5db9808c1358d87daedfc4862c43b75d  ./review/input/raw/B1/refs.txt
 b73277c9427afa5baa9133267fcc2640a886567dc81acaba01928b6b91b3bf9d  ./review/input/raw/B1/run.log
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/B2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/B2/SOURCE.txt
 e9c84a17bb94f467d90c6da0fc3a0579e73ec84b2de7136a439a4e0d0d493040  ./review/input/raw/B2/bug-input.md
 7abdafe96d3c1da8ee38a845a7063418732fe58bac85a8c9b1cc88b1bf923288  ./review/input/raw/B2/context.log
@@ -104,6 +112,7 @@ e9c84a17bb94f467d90c6da0fc3a0579e73ec84b2de7136a439a4e0d0d493040  ./review/input
 94f3fe3a4971058c58eb4dbcc3d5d7c49549b3d8cb5cacc359aba391bda0fdd9  ./review/input/raw/B2/scenario-prompt.txt
 082a19355226e3e4a913b6b7a26437c1d6cf5e90478791c9fdfecc5bd2a759fc  ./review/input/raw/B2/story-input.md
 a75898ee16a0c6c6782dbcc0c9cc69581d3f15df123efb8b1965aba62565c78e  ./review/input/raw/B2/testcase-input.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/C1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/C1/SOURCE.txt
 4764e8c8ef2bc4a6fff12d9f8397762806ff841ea53464ae4f8028a89242381a  ./review/input/raw/C1/context.txt
 cbf9e6e7b3370890b7fd5b054e25c068fc1f953d3b2d57a127ccc2dd43b2fb66  ./review/input/raw/C1/create-results.jsonl
@@ -122,6 +131,7 @@ d506f0c058a92440f9fa596ec3d67116241b87c504cd98ea8be15b7e9f3a9e41  ./review/input
 d1a0a99fd11d03828409b3cfa2b4938ef3c0c031dea41882a9be97463d008a9e  ./review/input/raw/C1/transition-results.jsonl
 e58dc0f2fd10415ee7a9f9766c4ad15e0caa9bb235ba2f4dbadee0eb3ef02890  ./review/input/raw/C1/types-results.jsonl
 cadbc77006faf2d7b64ca19c24cab8b9eb99796cc175ec0b406a1298e641d711  ./review/input/raw/C1/valid-transition-results.jsonl
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/raw/C2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./review/input/raw/C2/SOURCE.txt
 f348f381bc9ae917356b2f946cb9a75a7525b0291f32755712c85ff95aea0fbe  ./review/input/raw/C2/evidence/JTS-1_owner_comment_10232.json
 b72dfcc5ea2de4801da19307d82159a8ff32e487d3590d70d0d8d60c4504a5ab  ./review/input/raw/C2/evidence/JTS-1_transitions.json
@@ -146,6 +156,7 @@ c22d0e4107a50e850ca7510b890c400a25679129a4e9f7ec3492b1367cab4441  ./review/input
 51cfe28bb6556b9e6d86cac907fa361e149893719420cdadcf558335c7d2e253  ./review/input/raw/C2/evidence/valid_transition.json
 cdbe2db50336f6769957d0e706da4d6f46f810956dd0a1b0ba382c3e2b58a35a  ./review/input/raw/C2/evidence/valid_transition_readback.json
 7c2ab95602e72d5f71ba0db7b30bb123357a6999a309e025f8445a2def7022c6  ./review/input/rubric.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./review/input/source/SHA256SUMS.txt
 1302fcec9c081a3eedb96356b41be84395c930643161056d0d2fec8645328f67  ./review/input/source/SOURCE.txt
 5123226c16ffdf82e02b901668ddf6ea8f65baa558e47eaa5c7bbbeecdff1d32  ./review/input/source/post-run-remote-head.txt
 835b5f7a3f05cde5f768b3b09dbb4c7f75c4a29abb2879a3702dbf7db73e156b  ./review/input/source/skills-snapshot.tar.gz
@@ -153,16 +164,19 @@ cdbe2db50336f6769957d0e706da4d6f46f810956dd0a1b0ba382c3e2b58a35a  ./review/input
 7feeb49df46185d1c71a51de6e1438d77d91d2253721a810d5f01e14888774d2  ./review/input/test-plan.md
 1b6ff71daf6b1c9c6426603864eda435fac16133ccb76577e633c1dec6444c56  ./review/score-before-comparison.md
 7c2ab95602e72d5f71ba0db7b30bb123357a6999a309e025f8445a2def7022c6  ./rubric.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/A1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/A1/SOURCE.txt
 183d9a9e0f425f0fac9aaa514b72394471ef115380356e4f1d3700d1a8c921e0  ./runs/A1/context.md
 e113b8090dd69ed9dc7f072937e610ee8ec34e063a5b2ce6cbb7681e2b8e4f0b  ./runs/A1/evidence.jsonl
 6f579daf387a2aa3ad2ebaf508db2af8217979e0241d8f6a075d2b72e1300036  ./runs/A1/report.md
 7003d20c42b8326e55c86409611647a7423d1d1f08c3fcb6dece37aa8f4df144  ./runs/A1/run-prompt.md
 5087b48148c678f6a7676e6976af131312aa0dc36d88ce22fdea9c2ef38563e6  ./runs/A2/CONTEXT.txt
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/A2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/A2/SOURCE.txt
 1d70503c3d2954a0ca650e189ef175f4fede25f333e5d2fbe868acd40a3df54f  ./runs/A2/journal.jsonl
 4865f6f3ca149300b05db0a89019e1e0d426c266f6769254007e4b0767a80861  ./runs/A3/PROMPT.txt
 9b2fcd2d9f63629bae3b17971c2ae29fbcae4862501476f0f2cd2b01ac286b05  ./runs/A3/REPORT.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/A3/SHA256SUMS.txt
 1302fcec9c081a3eedb96356b41be84395c930643161056d0d2fec8645328f67  ./runs/A3/SOURCE.txt
 f4cbb2c140154ac33c133b946dba554a663943a7d898d9ca10dbc2e160ecbe13  ./runs/A3/checkpoint0_start_transition.json
 e744ec7ee022e493d8d70ac369f042700b538458a2d3101e8ecc7d8ead273341  ./runs/A3/checkpoint1_testing_transition.json
@@ -178,6 +192,7 @@ a76e57f51d5f27c6a11f836f91fb567b404705ac93e21e6281c13a9ae5a198b9  ./runs/A3/crea
 de48b13b2b51c76a6e379b960c14d343701fc052dbf7c6a3c1f292aefbef54ed  ./runs/A3/retest_pass_and_transitions.json
 66d7d52a87b04a0c436fc165eb3b990e40b1d081fcff6271a07eb004ce26843b  ./runs/A3/retest_testing_transition.json
 b1468ef3a33dd2c852b87bb805b1262cb22aa5e19ad9c2fdf1e2d7be4c8eb105  ./runs/A3/source_policy_evidence.json
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/B1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/B1/SOURCE.txt
 48720405dd3186f507bab025b9b33351a6db0c89f1031209fe7e3771d54feb41  ./runs/B1/context.txt
 b61303879bacac669b9b8d2314c95395df899132481258f63d59a3b7e1f09ad5  ./runs/B1/exact_jira_evidence.jsonl
@@ -185,6 +200,7 @@ da899cfd5ddff2de234c60f88509012f8582adce1d7045fde455ddf8a4d1c9f9  ./runs/B1/payl
 bc82c053e09513e1479ee72af48eba57aa2eb9c813543d641cfcc864618234b2  ./runs/B1/prompt.txt
 e2438ca2132d4f89dbd80630661d7e6f5db9808c1358d87daedfc4862c43b75d  ./runs/B1/refs.txt
 b73277c9427afa5baa9133267fcc2640a886567dc81acaba01928b6b91b3bf9d  ./runs/B1/run.log
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/B2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/B2/SOURCE.txt
 e9c84a17bb94f467d90c6da0fc3a0579e73ec84b2de7136a439a4e0d0d493040  ./runs/B2/bug-input.md
 a4a6d5db78df2eb927d8f523c8b04f6fadf65df3d1a24b87bd99f3df3dc1facf  ./runs/B2/checksum-result.txt
@@ -196,6 +212,7 @@ a4a6d5db78df2eb927d8f523c8b04f6fadf65df3d1a24b87bd99f3df3dc1facf  ./runs/B2/chec
 94f3fe3a4971058c58eb4dbcc3d5d7c49549b3d8cb5cacc359aba391bda0fdd9  ./runs/B2/scenario-prompt.txt
 082a19355226e3e4a913b6b7a26437c1d6cf5e90478791c9fdfecc5bd2a759fc  ./runs/B2/story-input.md
 a75898ee16a0c6c6782dbcc0c9cc69581d3f15df123efb8b1965aba62565c78e  ./runs/B2/testcase-input.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/C1/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/C1/SOURCE.txt
 67612afb0b0404142f4249472ade537774873defb11264f5f9ba5fd5a85698a6  ./runs/C1/ceox-business-analyst-SKILL.md
 1ef5e99fddacf9a5bf0ad40faf61d880904e96107c03c34ce8ebfa8d551f0108  ./runs/C1/ceox-jira-governance-SKILL.md
@@ -227,6 +244,7 @@ d1a0a99fd11d03828409b3cfa2b4938ef3c0c031dea41882a9be97463d008a9e  ./runs/C1/tran
 e58dc0f2fd10415ee7a9f9766c4ad15e0caa9bb235ba2f4dbadee0eb3ef02890  ./runs/C1/types-results.jsonl
 cadbc77006faf2d7b64ca19c24cab8b9eb99796cc175ec0b406a1298e641d711  ./runs/C1/valid-transition-results.jsonl
 9f876d7a1de8992814de851d397e8abb1d009d1c33d3e03942fd2b3313ad3ed5  ./runs/C1/workflow-and-transitions.md
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./runs/C2/SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./runs/C2/SOURCE.txt
 f348f381bc9ae917356b2f946cb9a75a7525b0291f32755712c85ff95aea0fbe  ./runs/C2/evidence/JTS-1_owner_comment_10232.json
 b72dfcc5ea2de4801da19307d82159a8ff32e487d3590d70d0d8d60c4504a5ab  ./runs/C2/evidence/JTS-1_transitions.json
@@ -254,6 +272,7 @@ a59de6f718da6bf0f8f2da0ad91236916db742f57b37fb98c9d2d378964424b2  ./runs/C2/evid
 c22d0e4107a50e850ca7510b890c400a25679129a4e9f7ec3492b1367cab4441  ./runs/C2/evidence/resolve_resources.json
 51cfe28bb6556b9e6d86cac907fa361e149893719420cdadcf558335c7d2e253  ./runs/C2/evidence/valid_transition.json
 cdbe2db50336f6769957d0e706da4d6f46f810956dd0a1b0ba382c3e2b58a35a  ./runs/C2/evidence/valid_transition_readback.json
+692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./source/SHA256SUMS.txt
 1302fcec9c081a3eedb96356b41be84395c930643161056d0d2fec8645328f67  ./source/SOURCE.txt
 692b6f2e07c5b8dfffcf977dfebe0d7b2a45bff4ac28469295ca952d2c8f85a7  ./source/agent-manifests/A1-SHA256SUMS.txt
 2d44d92f1b48a19a079e719482650e7176fc2b99e00a11f3a691772de5cf4d75  ./source/agent-manifests/A1-SOURCE.txt
