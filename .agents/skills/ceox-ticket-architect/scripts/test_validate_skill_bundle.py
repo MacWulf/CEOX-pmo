@@ -286,6 +286,34 @@ class SkillBundleValidatorTests(unittest.TestCase):
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
             self.assertEqual(audit.link_count, 4)
 
+    def test_raw_html_block_inside_wide_ordered_list_item_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            container = skill / "references" / "list-html.md"
+            container.write_text(
+                "100. item\n\n"
+                + "     <div>\n"
+                + "     [obsolete](list-html-only.md)\n"
+                + "     </div>\n\n",
+                encoding="utf-8",
+            )
+            orphan = skill / "references" / "list-html-only.md"
+            orphan.write_text("# List HTML only\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[container](references/list-html.md)\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(
+                any("Unreachable reference" in error for error in audit.errors)
+            )
+
     def test_standalone_type_seven_html_tag_does_not_interrupt_paragraph(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -944,6 +972,25 @@ class SkillBundleValidatorTests(unittest.TestCase):
             skill = root / ".agents" / "skills" / EXPECTED[0]
             (skill / "references" / "local.md").write_text(
                 "- # Actual heading\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[go](references/local.md#actual-heading)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertEqual(errors, [])
+
+    def test_atx_heading_on_list_item_continuation_creates_anchor(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "- item\n    # Actual heading\n", encoding="utf-8"
             )
             manifest = skill / "SKILL.md"
             manifest.write_text(

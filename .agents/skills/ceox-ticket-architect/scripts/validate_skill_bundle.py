@@ -682,23 +682,52 @@ def _heading_anchors(content: str) -> set[str]:
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
     visible, _code_spans = _mask_inline_code(without_comments)
     anchors = _html_anchor_values(visible)
-    heading_text = without_raw_blocks
-    lines = _mask_multiline_code_spans(heading_text).splitlines()
+    raw_lines = _mask_multiline_code_spans(without_raw_blocks).splitlines()
+    lines: list[str] = []
+    quote_depths: list[int] = []
+    list_indents: list[int] = []
+    list_quote_depth: int | None = None
+    for original in raw_lines:
+        line, quote_depth = _strip_blockquote_prefixes(original)
+        if quote_depth != list_quote_depth:
+            list_indents.clear()
+            list_quote_depth = quote_depth
+        indent = len(line) - len(line.lstrip(" "))
+        if line.strip():
+            while list_indents and indent < list_indents[-1]:
+                list_indents.pop()
+        container_indent = (
+            list_indents[-1] if list_indents and indent >= list_indents[-1] else 0
+        )
+        list_line = line[container_indent:] if container_indent else line
+        marker = LIST_ITEM.match(list_line)
+        if marker:
+            content_start = _list_item_content_start(marker)
+            item_indent = container_indent + content_start
+            if list_indents and container_indent == list_indents[-1]:
+                if item_indent > list_indents[-1]:
+                    list_indents.append(item_indent)
+                else:
+                    list_indents[-1] = item_indent
+            else:
+                list_indents.append(item_indent)
+            line = list_line[content_start:]
+        else:
+            line = list_line
+        lines.append(line)
+        quote_depths.append(quote_depth)
+
     headings: list[str] = []
 
-    for index, original in enumerate(lines):
-        line, quote_depth = _strip_blockquote_prefixes(original)
-        marker = LIST_ITEM.match(line)
-        if marker:
-            line = line[_list_item_content_start(marker) :]
+    for index, line in enumerate(lines):
+        quote_depth = quote_depths[index]
         setext = SETEXT_HEADING.match(line)
         if setext:
             paragraph: list[str] = []
             previous_index = index - 1
             while previous_index >= 0:
-                previous, previous_quote_depth = _strip_blockquote_prefixes(
-                    lines[previous_index]
-                )
+                previous = lines[previous_index]
+                previous_quote_depth = quote_depths[previous_index]
                 previous = previous.strip()
                 if (
                     previous_quote_depth != quote_depth
@@ -768,64 +797,107 @@ def _mask_raw_html_blocks(content: str) -> str:
     output: list[str] = []
     in_block = False
     block_quote_depth = 0
+    block_list_indent = 0
     close_tag: str | None = None
     paragraph_open = False
+    list_indents: list[int] = []
+    list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
+        if quote_depth != list_quote_depth:
+            list_indents.clear()
+            list_quote_depth = quote_depth
+        line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
+        blank = not markdown_line.strip()
         if in_block:
-            if quote_depth < block_quote_depth:
+            if quote_depth < block_quote_depth or (
+                block_list_indent and not blank and line_indent < block_list_indent
+            ):
                 in_block = False
                 close_tag = None
                 paragraph_open = False
-            elif not markdown_line.strip() and close_tag is None:
+                block_list_indent = 0
+            elif blank and close_tag is None:
                 output.append(line)
                 in_block = False
                 close_tag = None
+                block_list_indent = 0
                 paragraph_open = False
                 continue
             else:
                 output.append(re.sub(r"[^\r\n]", " ", line))
+                block_line = (
+                    markdown_line[block_list_indent:]
+                    if block_list_indent and line_indent >= block_list_indent
+                    else markdown_line
+                )
                 if close_tag and re.search(
-                    rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
+                    rf"</{re.escape(close_tag)}\s*>", block_line, re.IGNORECASE
                 ):
                     in_block = False
                     close_tag = None
+                    block_list_indent = 0
                     paragraph_open = False
                 continue
 
-        if not markdown_line.strip():
+        if blank:
             output.append(line)
             paragraph_open = False
             continue
 
-        indent = len(markdown_line) - len(markdown_line.lstrip(" "))
-        tags = _html_tag_ranges(markdown_line) if indent <= 3 else []
+        while list_indents and line_indent < list_indents[-1]:
+            list_indents.pop()
+        container_indent = (
+            list_indents[-1] if list_indents and line_indent >= list_indents[-1] else 0
+        )
+        list_line = markdown_line[container_indent:] if container_indent else markdown_line
+        marker = LIST_ITEM.match(list_line)
+        if marker:
+            content_start = _list_item_content_start(marker)
+            item_indent = container_indent + content_start
+            if list_indents and container_indent == list_indents[-1]:
+                if item_indent > list_indents[-1]:
+                    list_indents.append(item_indent)
+                else:
+                    list_indents[-1] = item_indent
+            else:
+                list_indents.append(item_indent)
+            block_line = list_line[content_start:]
+            opener_list_indent = item_indent
+        else:
+            block_line = list_line
+            opener_list_indent = container_indent
+
+        indent = len(block_line) - len(block_line.lstrip(" "))
+        tags = _html_tag_ranges(block_line) if indent <= 3 else []
         if tags and tags[0][0] == indent:
             start, end, _attributes_start, is_closing = tags[0]
-            name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", markdown_line[start:])
+            name_match = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", block_line[start:])
             name = (
                 re.sub(r"^<", "", name_match.group(0)).lower()
                 if name_match and not is_closing
                 else ""
             )
             is_block_tag = name in BLOCK_HTML_TAGS or name in RAW_TEXT_HTML_TAGS
-            is_standalone_tag = not markdown_line[end:].strip()
+            is_standalone_tag = not block_line[end:].strip()
             if is_block_tag or (is_standalone_tag and not paragraph_open):
                 block_quote_depth = quote_depth
+                block_list_indent = opener_list_indent
                 in_block = True
                 close_tag = name if name in RAW_TEXT_HTML_TAGS else None
                 paragraph_open = False
                 output.append(re.sub(r"[^\r\n]", " ", line))
                 if close_tag and re.search(
-                    rf"</{re.escape(close_tag)}\s*>", markdown_line, re.IGNORECASE
+                    rf"</{re.escape(close_tag)}\s*>", block_line, re.IGNORECASE
                 ):
                     in_block = False
                     close_tag = None
+                    block_list_indent = 0
                 continue
 
         output.append(line)
-        paragraph_open = not bool(ATX_HEADING.match(markdown_line)) and not bool(
-            SETEXT_HEADING.match(markdown_line)
+        paragraph_open = not bool(ATX_HEADING.match(block_line)) and not bool(
+            SETEXT_HEADING.match(block_line)
         )
     return "".join(output)
 
