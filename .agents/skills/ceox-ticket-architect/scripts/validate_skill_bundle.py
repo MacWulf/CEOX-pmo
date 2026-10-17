@@ -269,10 +269,11 @@ def validate_bundle(root: Path) -> tuple[list[str], int]:
 
 def _document_text(content: str) -> tuple[str, list[str]]:
     content = _strip_frontmatter(content)
-    without_blocks = _strip_indented_code(_strip_fenced_code(content))
-    without_comments = _strip_html_comments(without_blocks)
+    without_fences = _strip_fenced_code(content)
+    without_comments = _strip_html_comments(without_fences)
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
-    visible, code_spans = _mask_inline_code(without_raw_blocks)
+    without_blocks = _strip_indented_code(without_raw_blocks)
+    visible, code_spans = _mask_inline_code(without_blocks)
     return _mask_html_tag_attributes(visible), code_spans
 
 
@@ -446,6 +447,12 @@ def _strip_html_comments(content: str) -> str:
             name = name_match.group(0)[1:].lower()
             if name in RAW_TEXT_HTML_TAGS:
                 raw_text_tags[start] = (end, name)
+    for match in re.finditer(
+        r"<(script|style|textarea)(?=\s|/?>|$)", content, re.IGNORECASE
+    ):
+        start = match.start()
+        if start not in raw_text_tags:
+            raw_text_tags[start] = (match.end(), match.group(1).lower())
     cursor = 0
     while cursor < len(content):
         if content.startswith("<!--", cursor) and not _has_odd_backslash_escape(
@@ -700,12 +707,13 @@ def _finish_link_title(
 
 def _heading_anchors(content: str) -> set[str]:
     content = _strip_frontmatter(content)
-    without_blocks = _strip_indented_code(_strip_fenced_code(content))
-    without_comments = _strip_html_comments(without_blocks)
+    without_fences = _strip_fenced_code(content)
+    without_comments = _strip_html_comments(without_fences)
     without_raw_blocks = _mask_raw_html_blocks(without_comments)
+    without_blocks = _strip_indented_code(without_raw_blocks)
     visible, _code_spans = _mask_inline_code(without_comments)
     anchors = _html_anchor_values(visible)
-    raw_lines = _mask_multiline_code_spans(without_raw_blocks).splitlines()
+    raw_lines = _mask_multiline_code_spans(without_blocks).splitlines()
     lines: list[str] = []
     quote_depths: list[int] = []
     list_contexts: list[tuple[int, ...]] = []
@@ -1137,7 +1145,7 @@ def _github_slug(heading: str) -> str:
     text = _markdown_labels_for_slug(text)
     text = re.sub(r"`+(.+?)`+", r"\1", text)
     text = re.sub(r"<[^>]+>", "", text)
-    text = re.sub(r"(?<![\w])__([^_\n]+)__(?![\w])", r"\1", text)
+    text = re.sub(r"(?<![\w])__([^\n]+?)__(?![\w])", r"\1", text)
     text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"\1", text)
     text = re.sub(r"\\(.)", r"\1", text)
     for token, span in code_spans.items():
