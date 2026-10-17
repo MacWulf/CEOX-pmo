@@ -1,0 +1,32 @@
+{
+  "dupes": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"issues\":[],\"isLast\":true,\"appliedContentFormat\":\"markdown\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "schema": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"total\":17,\"startAt\":0,\"maxResults\":50,\"fields\":[{\"fieldId\":\"assignee\",\"name\":\"Assignee\",\"required\":false,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"attachment\",\"name\":\"Attachment\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"attachment\"}},{\"fieldId\":\"customfield_10000\",\"name\":\"Development\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10001\",\"name\":\"Team\",\"required\":false,\"schema\":{\"type\":\"team\"}},{\"fieldId\":\"customfield_10015\",\"name\":\"Start date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"customfield_10019\",\"name\":\"Rank\",\"required\":false,\"schema\":{\"type\":\"any\"}},{\"fieldId\":\"customfield_10021\",\"name\":\"Flagged\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"option\"},\"allowedValues\":[{\"id\":\"10019\",\"value\":\"Impediment\"}]},{\"fieldId\":\"description\",\"name\":\"Description\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"fieldId\":\"duedate\",\"name\":\"Due date\",\"required\":false,\"schema\":{\"type\":\"date\"}},{\"fieldId\":\"issuelinks\",\"name\":\"Linked Issues\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"issuelinks\"}},{\"fieldId\":\"issuetype\",\"name\":\"Issue Type\",\"required\":true,\"schema\":{\"type\":\"issuetype\"},\"allowedValues\":[{\"id\":\"10123\",\"name\":\"Task\"}]},{\"fieldId\":\"labels\",\"name\":\"Labels\",\"required\":false,\"schema\":{\"type\":\"array\",\"items\":\"string\"}},{\"fieldId\":\"parent\",\"name\":\"Parent\",\"required\":false,\"schema\":{\"type\":\"issuelink\"}},{\"fieldId\":\"priority\",\"name\":\"Priority\",\"required\":false,\"schema\":{\"type\":\"priority\"},\"allowedValues\":[{\"id\":\"1\",\"name\":\"Highest\"},{\"id\":\"2\",\"name\":\"High\"},{\"id\":\"3\",\"name\":\"Medium\"},{\"id\":\"4\",\"name\":\"Low\"},{\"id\":\"5\",\"name\":\"Lowest\"}]},{\"fieldId\":\"project\",\"name\":\"Project\",\"required\":true,\"schema\":{\"type\":\"project\"},\"allowedValues\":[{\"id\":\"10101\",\"name\":\"JIRA TEST SPACE\"}]},{\"fieldId\":\"reporter\",\"name\":\"Reporter\",\"required\":true,\"schema\":{\"type\":\"user\"}},{\"fieldId\":\"summary\",\"name\":\"Summary\",\"required\":true,\"schema\":{\"type\":\"string\"}}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "board": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"id\":102,\"name\":\"JTS board\",\"type\":\"simple\",\"filter\":{\"id\":\"10101\"},\"location\":{\"type\":\"project\",\"id\":\"10101\",\"key\":\"JTS\",\"name\":\"JIRA TEST SPACE\"},\"columnConfig\":{\"constraintType\":\"none\",\"columns\":[{\"name\":\"To Do\",\"statuses\":[{\"id\":\"10125\",\"name\":\"To Do\",\"category\":\"new\"}]},{\"name\":\"In Progress\",\"statuses\":[{\"id\":\"10126\",\"name\":\"In Progress\",\"category\":\"indeterminate\"}]},{\"name\":\"Done\",\"statuses\":[{\"id\":\"10127\",\"name\":\"Done\",\"category\":\"done\"}]},{\"name\":\"In Testing\",\"statuses\":[{\"id\":\"10128\",\"name\":\"In Testing\",\"category\":\"indeterminate\"}]}]},\"ranking\":{\"rankCustomFieldId\":10019}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

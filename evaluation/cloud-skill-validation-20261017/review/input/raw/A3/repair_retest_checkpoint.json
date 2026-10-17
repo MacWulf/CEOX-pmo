@@ -1,0 +1,26 @@
+{
+  "commentRequest": {
+    "issueIdOrKey": "JTS-554",
+    "commentBody": "CSVAL-20261017-A3 checkpoint 2 — simulated repair SIM-FIX-A3 executed as a workflow-test control step after QA-A3-FAIL. This is not a code commit or product repair; changed implementation artifact/revision: MISSING (none supplied). It preserves the requested repair checkpoint without asserting an undocumented product fix. Independent retest QA-A3-RETEST is now beginning as a distinct validation activity. JTS maps testing to In Testing; current status In Progress reflects development/repair. No human acceptance gate is specified by this fixture or JTS-1, but the retest result remains pending."
+  },
+  "commentResult": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Comment added to JTS-554 successfully\",\"commentId\":\"10425\",\"body\":\"CSVAL-20261017-A3 checkpoint 2 — simulated repair SIM-FIX-A3 executed as a workflow-test control step after QA-A3-FAIL. This is not a code commit or product repair; changed implementation artifact/revision: MISSING (none supplied). It preserves the requested repair checkpoint without asserting an undocumented product fix. Independent retest QA-A3-RETEST is now beginning as a distinct validation activity. JTS maps testing to In Testing; current status In Progress reflects development/repair. No human acceptance gate is specified by this fixture or JTS-1, but the retest result remains pending.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transitionsBeforeMove": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"transitions\":[{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"31\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

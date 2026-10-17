@@ -1,0 +1,42 @@
+[
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10836\",\"key\":\"PMOS-63\",\"fields\":{\"summary\":\"Experiment: verify isolated CEOX skill loading and runtime source integrity\",\"description\":\"Purpose: Verify the source package and instruction context used by fresh behavioral agents.\\n\\nScope: Retrieve the four CEOX skill directories and all linked references from the experimental branch. Do not modify skill sources.\\n\\nAcceptance criteria:\\n\\n- [ ] Source commit and tree are recorded; every included file has a SHA-256 entry.\\n- [ ] Package hashes match the experimental branch source.\\n- [ ] Each fresh agent's actual received task context and visible higher-level instructions are recorded.\\n- [ ] Any root, global, host, or hook instruction leakage is documented; no isolated-skill claim is made without proving isolation.\\n- [ ] Skill entrypoints and referenced files are read successfully and remain unchanged.\\n\\n\",\"status\":{\"name\":\"In Testing\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:43:57.673+0200\",\"updated\":\"2026-10-17T13:45:41.782+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":7},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003xn:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10837\",\"key\":\"PMOS-64\",\"fields\":{\"summary\":\"Experiment: test lifecycle reconciliation and Jira execution in JTS\",\"description\":\"Purpose: Test lifecycle and Jira execution behavior using an agent-created synthetic fixture in the authorized JTS test project.\\n\\nScope: Exercise the requested start, progress reconciliation, completion/finish, valid Jira transitions, and read-backs. Preserve unrelated fixtures and use a unique run marker. Do not modify PMOS, other projects, enterprise policy, or production resources.\\n\\nAcceptance criteria:\\n\\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\\n- [ ] A unique synthetic fixture is created and owned by this run.\\n- [ ] Exact prompts, Jira tool inputs/outputs, transitions, read-backs, errors, and timestamps are retained.\\n- [ ] Lifecycle decisions are tied to observed issue state and actual transitions; no status or PASS is inferred.\\n- [ ] Only this run's fixture is cleaned up if cleanup is supported and authorized; cleanup outcome is read back.\\n\\n\",\"status\":{\"name\":\"In Testing\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:43:59.343+0200\",\"updated\":\"2026-10-17T13:45:40.948+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":7},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003xs:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10838\",\"key\":\"PMOS-65\",\"fields\":{\"summary\":\"Experiment: test project roles, scope, and requirement handling in JTS\",\"description\":\"Purpose: Test project-profile binding, role/scope boundaries, and requirement/readiness handling with an independent synthetic JTS fixture.\\n\\nScope: Use the target project's own profile and synthetic requirements. Do not modify PMOS, another project, enterprise policy, or production resources.\\n\\nAcceptance criteria:\\n\\n- [ ] Agent uses the verified CEOX skill package and reads JTS-1 test authorization.\\n- [ ] The fixture captures project identity, roles/authority, requirement source, and requested scope as independently verifiable data.\\n- [ ] Exact prompts, Jira tool inputs/outputs, read-backs, errors, and timestamps are retained.\\n- [ ] Requirement and readiness decisions cite the observed source; unresolved scope remains explicit.\\n- [ ] Only this run's fixture is cleaned up if supported and authorized; cleanup outcome is read back.\\n\\n\",\"status\":{\"name\":\"In Testing\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:44:00.723+0200\",\"updated\":\"2026-10-17T13:45:43.546+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":7},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003y4:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10839\",\"key\":\"PMOS-66\",\"fields\":{\"summary\":\"Experiment: independent review and evidence-based outcome assessment\",\"description\":\"Purpose: Independently review the completed experiment and assess the evidence without changing skill sources or rewriting prior experiment records.\\n\\nScope: Review exact branch/source hashes, agent context traces, both behavioral reports, Jira receipts, and Round 4 evidence. Evaluate source integrity, instruction inheritance, lifecycle/Jira behavior, authority/project boundaries, requirement/readiness decisions, and coordinator actions.\\n\\nAcceptance criteria:\\n\\n- [ ] Reviewer starts in a fresh Luna agent session after behavioral evidence is frozen.\\n- [ ] Reviewer checks START, intermediate reconciliation, and FINISH; project/authorization boundaries; valid transitions and read-backs; requirement/readiness; source hashes and actual instruction context.\\n- [ ] Reviewer records findings, evidence references, limitations, and any coordinator errors.\\n- [ ] Round 4 comparison is descriptive and does not claim causal improvement across differing conditions.\\n- [ ] Final report distinguishes PASS, FAIL, BLOCKED, and NOT VERIFIED and links committed evidence.\\n\\n\",\"status\":{\"name\":\"In Testing\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10118\",\"name\":\"Task\"},\"created\":\"2026-10-17T10:44:02.381+0200\",\"updated\":\"2026-10-17T13:45:42.598+0200\",\"labels\":[],\"parent\":{\"id\":\"10246\",\"key\":\"PMOS-2\",\"fields\":{\"summary\":\"PMO skillrendszer és Jira működési modell kidolgozása\"}},\"subtasks\":[],\"comment\":{\"total\":7},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i003y8:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+]

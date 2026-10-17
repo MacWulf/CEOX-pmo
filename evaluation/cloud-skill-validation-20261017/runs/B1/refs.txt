@@ -1,0 +1,671 @@
+# Project profile resolver (runtime, not hardcoded)
+## First-meta draft provenance
+
+For an initial meta draft, label each statement as one of: global accepted baseline (cite the current company-core source/revision), target-project accepted policy (cite the verified target meta issue/version or owner decision), proposal (pending owner approval), or `MISSING`. An absent, unreadable or incomplete target profile does not make global baseline text into an accepted project-specific decision. Never copy another project's settings as target facts. Keep exact unknowns and their next resolution step visible in the draft.
+
+The skillset is reusable across **different Jira sites, projects and workflows**. A development sandbox's issue key is never a runtime default.
+
+## Profile acquisition
+
+This instruction-level resolver is a local repair candidate. The accepted requirement is project isolation and a project's own policy/registry; the exact discovery protocol is not a newly approved company-wide schema or Jira automation.
+
+1. **Bind target.** Resolve the request's exact site and native project key/ID with the available Jira connector. Record the verified site identity and project ID/key. If target or read capability is missing, return `TARGET_UNRESOLVED` or `UNAVAILABLE`; do not choose a sandbox. A bare issue key has no site identity: resolve it only against the verified target site.
+2. **Select pointer, in order.** Use an explicitly supplied meta issue pointer first. Otherwise use an owner-approved configured pointer whose source and approval are known and whose site/project binding matches this target. Do not invent a Jira property name, configuration file or pointer. A normal linked requirement/parent issue is not automatically a meta pointer. An invalid supplied/configured pointer stops resolution; do not hide it through fallback search. If known authoritative pointers disagree, record the conflict and request a specific resolution before profile-dependent writes.
+3. **Search only when there is no applicable pointer.** On the verified target site, search `project = "<verified project key>" AND labels = "pmo-meta" ORDER BY key ASC`. Escape the verified key as a JQL string through the tool; never interpolate raw user text. Do not search other projects/sites or select by title alone. Read at most ten pages of at most 100 issues, following the connector's actual pagination contract. Stop early once two distinct matching issue IDs establish ambiguity. A repeated token, page limit, read error, missing completion indicator or inaccessible results is `INCOMPLETE`/`UNAVAILABLE`, not zero or one authoritative match. A complete zero-match search is `META_MISSING`; a complete single match proceeds to validation; multiple matches are `AMBIGUOUS`. A lower bound of two is sufficient; do not claim an exact total without completing the search.
+4. **Validate and read.** Resolve the candidate through the connector on the bound site. For a URL pointer, verify its normalized HTTPS origin matches the bound Jira site before lookup; do not fetch a foreign-site pointer. Verify the returned issue's native `project.id`/`project.key` against the bound project (request those fields explicitly if a compact view omits them). A key prefix alone is insufficient. Read the complete description/registry and relevant policy comments, paging comments to completion when needed, with the same ten-page bound. Identify the policy source, version if stated, updated time and accepted versus proposed content. The candidate must actually contain a project policy/registry: a `pmo-meta` label or title alone does not establish authority. Missing required policy/registry content is `INVALID`; unknown version is recorded as unknown, never invented. An explicit/approved pointer can identify an unlabelled meta issue: report the label discrepancy, do not add the label automatically. Scope or authority conflict is `CONFLICT`; missing membership/read evidence cannot yield `PROFILE_RESOLVED`.
+5. **Return resolution evidence.** Record `resolution_state`, verified site/project ID/key, pointer provenance or exact scoped search and completion, candidate issue ID/key/URL, source updated time/version, and conflicts/missing content. `PROFILE_RESOLVED` means exactly one candidate's native project membership, source authority, policy and registry content have been validated. It does not mean runtime capabilities are validated, normal work is ready, or any write is authorized. On any other result, block affected issue/label/status/configuration writes; continue only sourced offline drafts or authorized read-only inspection with the gap explicit. A proposed new meta ticket is not a substitute for a resolved profile and requires its own authorized creation plan.
+6. **Read runtime capabilities.** Query actual work types, fields and statuses; for a move query that issue's allowed transitions. Check conflicts with the accepted baseline before building an effective profile. Re-read the selected meta issue before a write; changed policy/registry requires reevaluation. Re-resolve after target/pointer changes or identity/authority conflict; do not reuse a profile across projects.
+
+Build a normalized **effective profile** with:
+   - project key/site, scope, lead if known
+   - methodology and semantic workflow stages
+   - allowed native issue types and any project-specific restrictions
+   - required/optional approvals and stage gates
+   - label registry (base + project-specific), source issue key and version
+   - chosen blocker reason storage
+   - AC/test-case semantics
+   - authority and safety constraints
+   - unsupported capabilities and conflicts
+
+Do not confuse project profile with project administrator authority. A permitted Jira API call may still violate PMO policy or user intent. Resolution diagnostics are not Jira statuses and do not grant write permission.
+
+## Precedence and conflict handling
+
+- Mandatory agreed global baseline: no invented requirements; five native types for current MVP; every Story gets `test-case` Subtask and AC coverage; bug traceability/retest; verified gates; qualified writes.
+- Project profile may specialize workflow mapping, optional UAT/security/review gates, issue field requirements, label registry and allowed transitions. Cannot silently waive an agreed universal rule.
+- Runtime Jira metadata determines **what API operations are possible**, not whether the operation is authorized.
+- Conflicts → apply [skill conflicts and source evidence](conflict-escalation.md): report exact contradictory sources/unknowns and affected operations to the user; pause those operations without selecting a winner. Preserve explicit approval/supersession evidence. A newer timestamp or live capability cannot resolve policy conflict on the agent's own authority.
+
+## Shape of a normalized profile (placeholders, not a default)
+
+```yaml
+site: <verified target site>
+project_id: <verified native project ID>
+project: <verified target project key>
+meta_issue: <validated target meta issue key>
+meta_source: <explicit pointer / approved configuration / completed scoped search>
+meta_updated: <observed timestamp>
+policy_version: <stated version or unknown>
+resolution_state: <resolver result>
+methodology: <sourced value or unknown>
+semantic_stages:
+  specification: null   # fill only from verified target mapping
+  development: null
+  testing: null
+  done: null
+label_registry: <entries from validated target meta issue>
+optional_gates: <approved selection or unresolved>
+blocker_reason_storage: <verified policy and capability or unresolved>
+conflicts: <observed conflicts or none>
+```
+
+This is a shape illustration, not a usable configuration. A null mapping is unavailable, not permission to infer a status. Policy acceptance and live capability remain separate.
+
+## Authorization envelope
+
+Before writing record: target project, scope of requested change, exact issue set, operations, approvals, expected results, and rollback/reporting plan. A policy read is not an implicit permission to mutate the meta ticket or any Jira workflow.
+# CEOX company PMO core — accepted baseline, updated 2026-10-15
+
+These owner-approved invariants are shared across the CEOX skills. This file contains no target project identity, live Jira configuration or development backlog. Project policy comes from the verified target project's own meta issue; runtime capabilities must be read separately. A project profile may specialize the model without silently waiving these agreements. Record and resolve conflicts before affected writes.
+
+| Area | Accepted decision |
+| --- | --- |
+| Project isolation | Skills are reusable across sites/projects. Bind the verified target; never borrow another project's meta issue, configuration or write authorization. |
+| Native types | Epic, Story, Task, Bug, Subtask for the initial CEOX model; verify actual target support. |
+| Test Case | Story child Subtask with `test-case` label; no separate Test Case type. Every Story needs Test Case coverage. |
+| AC coverage | Happy/edge/negative for each AC when meaningful; justify N/A when inapplicable. Planned tests and executed results are separate evidence. |
+| Organization | Do not create a Task per development team; work is separated by projects instead. |
+| Substantive-work tracking | Every substantive requested task—including discovery, analysis, evaluation reviews, testing, drafting, delegated work and implementation—must have one matching Jira work issue in its verified target project before affected work starts. **Narrow bootstrap exception:** when that target project does not yet exist, an exact, matching source/management issue may track only the explicitly approved project creation and first-meta bootstrap through their read-back and profile validation. Reuse and read back that existing issue; do not invent or silently create a tracker. It grants no target-project policy authority and no Jira write authorization. After the project and its first meta are validated, substantive normal work requires a matching issue in the target project before it starts. If no matching tracker is available, ask whether to create the appropriate issue and wait for approval, creation and read-back. If existing scope must change, show the exact edit and get approval first. Pure factual/status answers, translations, summaries and passive factual reviews with no requested evaluation, analysis, testing, drafting or recommendation stay exempt. Delegates share the owning issue unless they have a separately scoped deliverable. The activity itself determines its phase: active analysis or test planning counts as work even before any product behavior is exercised. |
+| Bug | Traceable documented expectation and owning context; repair missing legacy documentation without inventing requirements. A fixed Bug requires retest before close. |
+| Requirement-first development | Before any requested development or product-behavior change, perform target-project Jira and relevant specification/AC checks, even when the fix is fully specified. Reuse a matching approved issue and stay within scope. If no issue covers the change, or existing scope must change, get user confirmation of the exact proposal, record it and read it back before implementation. Unresolved conflicts block implementation. Discussion-only, factual, translation, summary and review requests without a requested change do not create work. |
+| Completed ancestry | New open required child invalidates a completed parent and relevant ancestors; reopen through actual supported transitions within authorized scope. |
+| Status behavior | At work start, resume, material phase change and completion, resolve the target project's own policy, issue-type workflow, current issue state, allowed transitions, readiness evidence and applicable gates. The phase follows the activity actually underway: a requested analysis, evaluation review or test-plan review is active work when it begins, even if no product code changes and no product test runs. If the issue remains in the project's not-started phase, use its observed active-phase mapping and an available transition; lack of product-test execution blocks validation/completion, not active-work tracking. Select and use only a transition that represents the observed work phase and is actually available for that issue; read back the result. Do not hardcode or carry status names/mappings between projects. Do not request a second confirmation just for an authorized status move. Pause only for required human judgment or unresolved scope; never skip a gate. |
+| Skill conflicts | Detected contradictions within a skill/reference bundle or between skills are reported to the user with source evidence. Do not choose an interpretation or repair them autonomously; pause dependent work until an explicit relevant user decision. Unknown version/approval remains unknown. Follow the shared conflict protocol. |
+| Validation | Follow the target profile's required validation gates and semantic phases. Resolve their actual status mapping and allowed transitions per issue; do not require or name one universal Jira status. Failed validation returns to the target project's configured work phase with a reasoned comment when supported. |
+| Blocked | `blocked` label plus explanatory text; a dedicated custom field remains a proposal. |
+| Design | `design` label, not a separate work type. |
+| Optional gates | UAT, security, review and approval selections are per-project; no mandatory universal extra statuses. |
+| Labels | Common base semantics (`test-case`, `blocked`, `design`, `pmo-meta`) plus each project's own meta registry. Check semantic equivalents and reuse the existing canonical label when equivalent; an approved requested spelling does not require a second authorization to use that canonical equivalent. Register an authorized genuinely new entry before use. |
+| Ticket contents | Accepted [semantic issue-body contract v0.2](../../ceox-ticket-writer/references/issue-contracts.md), including linked test-case/readiness rules; owner accepted 2026-10-13. Native field provisioning and target-project authorization remain separate. Material baseline revisions need scoped owner acceptance before activation. |
+| Knowledge base | No Confluence dependency. |
+| Evidence and writes | No invented requirements, customer data, keys, fields, statuses, transitions or test results. Read-only/draft by default. An implementation request alone does not authorize creating a draft issue or changing requirement content; issue content/configuration writes need exact scoped approval. Status changes are authorized as part of explicitly authorized work on the named Jira scope and follow verified phase/readiness; no extra per-transition approval. Pause when target policy or unresolved judgment requires live human input. No cross-project scope. No merge without explicit approval. |
+
+This is a baseline snapshot, not an automatic policy synchronization mechanism. Owner decisions, baseline versions and conflicting project text must be reconciled explicitly; live Jira capability does not grant permission to weaken an accepted rule.
+
+Use [skill conflicts and source evidence](conflict-escalation.md) for version/provenance records, reporting, dependent-work pauses and scoped user decisions. Automatic status alignment does not bypass a real human gate; a generic requirement to confirm every advancement is not the accepted status rule.
+# Label registry, fields and blocker semantics
+
+## Registry
+
+Common label semantics from the agreed [company core](company-core.md); resolve their registry entries in the target project's own meta issue:
+- `test-case`: only on **Subtask** directly parented to a Story. Test Case semantic contract and AC map required.
+- `blocked`: issue is blocked; must record explanatory reason. Blocked is an **orthogonal flag**, not necessarily a Jira workflow state.
+- `design`: indicates design work without introducing a Design issue type.
+- `pmo-meta`: authoritative project metadata/registry issue, controlled and preferably unique per project.
+
+The definitive label catalog and any project-specific labels live in the **target project's meta issue**, not in a globally hardcoded code list.
+
+## New project-specific label procedure
+
+1. Normalize intended meaning, distinguish issue type, process state and content tag. Do not misuse a label to duplicate a native field.
+2. Search baseline labels and target project's registry by **meaning**, including synonyms and description; no blind string creation. Exact-string absence is not evidence that no equivalent exists; retain the meanings/aliases checked as decision evidence.
+3. If an equivalent exists, use the registry's canonical label, even when the authorized request used another spelling; semantic reuse needs no second authorization to substitute the canonical equivalent. Otherwise propose canonical lowercase-kebab-case name, scope, meaning, examples, non-use cases and aliases to avoid. In a response or dry-run, show the complete proposed registry entry before describing the authorized registry write; a plan that only says to register the label is incomplete. Use supplied or verified meaning and scope. Mark unsupported details MISSING and stop the affected registry write if they change how the label would be interpreted.
+4. Update the registry **first**, then label the issue; ensure the current request authorizes both operations. Immediately before every issue-label write, including a retry, reread the target registry and the issue's complete current labels. Build the complete desired list from those current labels plus the requested label(s), preserving every unrelated label. If Jira replaces the complete `labels` field, submit that full list; never submit only the requested label as a replacement. If either current registry or label list cannot be read, stop before the issue write. When concurrent registry updates are possible, also reread the registry immediately before a registry write; avoid last-write-wins overwrite. In a response-only fixture or dry-run, explicitly plan the fresh pre-write reads; do not treat fixture-supplied values as though this step had happened.
+5. After every issue-label write attempt, including an error response, immediately re-read both registry and ticket and record actual outcomes. Preserve the exact returned status and error text (for example, `HTTP 503 Service Unavailable`); an error response does not prove whether the issue mutation took effect. This applies even when semantic reuse meant the registry was not written in this run: the pre-write registry read does not verify the post-write state. If the registry write succeeds but the issue update fails, report the partial state and mark the issue label outcome `UNKNOWN` until read back. Before retrying, re-read both the registry and target issue, then explicitly verify every retry gate: the existing scoped authorization still covers the retry, the registry entry still matches, the requested label is absent, and the issue's complete current label list is readable. If any gate is missing or false, stop before the issue write; in particular, an unreadable current label list means no retry. If all gates pass, retry only that authorized issue update and submit the complete desired label list. Do not blindly recreate or re-register. Immediately after the retry, re-read both registry and target issue again before reporting success. No invented "transactional" guarantee.
+6. Do not automatically register a project-specific label in a different project's registry.
+
+For a dry-run, state the order explicitly: semantic registry search/read → propose only if no equivalent exists → obtain scoped authorization → update registry → read it back → immediately reread the registry and full current issue labels → apply the issue label using that fresh state → read back both registry and issue. Keep future steps conditional; do not imply a read-back or write has occurred.
+
+## Jira field principle
+
+Prefer native fields when semantically correct: `summary`, `description`, `issuetype`, `parent`, `labels`, `priority`, `assignee`, `reporter`, `duedate` and issue links if the target project exposes them. Avoid mirroring native state as a redundant `Stage` label. Custom fields must be discovered **live** for the relevant project and work type, with correct create/edit values and permissions.
+
+## Blocker reason storage
+
+- Required business content: reason, detection date if known, impact, next action, responsible party if known, unblock criterion, and next check when available.
+- Use the target profile's documented storage and the issue type's verified field schema. A Description section is business content, not proof that a dedicated Jira field exists.
+- When the target profile explicitly permits both Description and comments for current blocker data without choosing one, use one complete structured Description section as the current source of truth; use comments for chronological updates, not competing current-state copies. If the profile selects comments, each update must carry the complete current record and retrieval must inspect the full, ordered history to distinguish the latest record from stale values.
+- If storage is unresolved or incompatible with the actual schema, preserve the reason content in the draft, mark the storage decision `MISSING`, and stop the affected write; request the target owner/policy decision. Do not choose Description, comments or a custom field by assumption, and do not provision a custom field automatically. PMOS-1 leaves structured Description versus a dedicated text field open; resolve it through the authorized PMOS decision/work item before a live blocker write.
+- In a dry-run, `MISSING` means the reason text remains unassigned business content. Do not format it as a Description section or a field-specific payload while the storage choice is unresolved.
+- Show the dry-run reason fields explicitly, using `MISSING` for unavailable facts: `Reason`, `Detected on`, `Impact`, `Next action`, `Owner`, `Unblock criterion`, and `Storage: MISSING`. Do not omit `Detected on` just because the request does not supply a date.
+- Project profile may opt into more fields. Do not apply one project's custom-field configuration to another project or clear existing unknown fields.
+
+## Flagged vs blocked
+
+Jira's native Flagged/Impediment, where supported, can coexist with `blocked` but is not automatically equivalent. The agreed baseline requires the **label** and explanation. Do not assume the Jira field's existence in all projects.
+# Workflow semantics and safe Jira transitions
+
+## Resolve the target workflow
+
+Read the target project's actual issue types, statuses and board mappings. For each proposed issue move, read that issue's allowed transitions for the calling user. A project's status list does not prove an edge exists or is authorized.
+
+Keep semantic phases and installed states separate. Exact transition edges, completion semantics and optional gate branches require the target profile, owner approval where needed, actual permissions and a fresh Jira read. Do not enforce a fixed status sequence from a development example or assume a named validation state. Bug workflow must support the target's required retest path and visibility; report missing capabilities rather than inventing them.
+
+## Generic semantic stages
+
+`not-started`, `specifying`, `developing`, `testing-ready`, `testing`, `review/acceptance`, `deploying`, `done`, plus an orthogonal `blocked` **label + reason**, NOT an assumed status.
+
+The profile maps these semantic stages to the project's **observed** Jira statuses where the project requires a status representation. A null mapping means unavailable, not a synonym to substitute silently. If the target requires a distinct validation phase but mapping or transition is missing, report that gap; do not invent or borrow one.
+
+Determine phase from the work actually underway, not only from product execution. A requested analysis, evaluation review or test-plan review is active work once it begins, even when no product code changes and no product behavior has been exercised. At that start checkpoint, if the issue still maps to the project's not-started phase, use the verified active-phase mapping and the issue's available transition. An unrun product test blocks validation/completion, not active-work tracking. When both a parent issue and a child issue are actively being worked, resolve and align each through its own target-project mapping and allowed transitions; activity on one does not automatically prove the other's phase.
+
+## Permissions and gates
+
+For the experimental candidate's event-based execution steps and verified outcomes, use [portable phase reconciliation](phase-reconciliation.md). This reference remains authoritative for semantic workflow mappings, readiness and transition safety.
+
+- During explicitly authorized substantive work, align the owning issue at start, resume, material phase change and completion with the verified phase. Do not ask for separate approval for each authorized transition.
+- Before each move, verify the target project's policy, the issue's actual allowed transitions, and phase exit criteria. Move only to the status that represents the phase actually reached. Never skip or infer a gate from a status label alone.
+- Advance through review, release or the configured completion phase when documented objective readiness is satisfied. Pause only when a live human decision, approval, or missing scope answer is required by the target policy or task. A required human gate remains in place; automation does not satisfy it.
+- If the transition or mapping is unavailable, report the exact blocker and continue safe independent work. Do not invent a status or transition.
+- A `blocked` label and reason is a truthful stop marker, without implying a new workflow status.
+- If Jira status lags the activity already underway, tell the user the observed mismatch and intended project-mapped transition before the transition. During already-authorized work, perform the available justified move and read it back without asking for separate status approval; pause only for a real human gate or unresolved scope. Do not silently normalize an unrelated or unexpected tool side effect.
+- Reopen completed parents and ancestors when a newly created, authorized open child invalidates their completion. This safety-directed correction is intended to happen without another stage-gate confirmation if genuine and supported; otherwise log a blocking inconsistency.
+
+## QA failure loop
+
+For completion invalidated by new child/changed acceptance, type-aware ancestor landing, deliberate pause and progress trace, apply [lifecycle reconciliation](lifecycle-reconciliation.md). No additional status-confirmation gate; actual human gates remain.
+
+1. Record observed failure against `AC-n` and specific test case (test case result FAIL).
+2. Capture a reproducible trace in the issue comment: affected AC ID and test-case/scenario ID, candidate revision/commit, environment/build, repro steps, expected versus actual and evidence. Mark unavailable identifiers/facts `MISSING`; do not omit them or invent values. For a dry-run, show the comment fields explicitly and fill unknowns with `MISSING`; a phrase such as "include reproducible evidence" is not a complete trace. Create/link Bug only if authorized and non-duplicate.
+3. Find the correct **actual allowed transition** back to configured development working stage.
+4. Move only if supported and in authorized scope; otherwise report inability to represent failed QA truthfully.
+5. After correction, require new test execution and Bug retest. Advance automatically only after checks pass and the target policy has no remaining human decision gate.
+
+## Completion readiness
+
+Confirm all relevant ACs passed/approved per policy, test case results are present, blocking/required children completed, failed QA resolved, Bug retest passed, release conditions (if any) satisfied and no unresolved blocker. Move to the target's configured completion state only when these conditions are evidenced and policy does not require live human acceptance. If human acceptance is required, stop at the relevant gate and request it. A tool success message or CI pass alone is not acceptance.
+# Portable lifecycle phase reconciliation — experimental candidate
+
+**State:** Unaccepted candidate for an explicitly requested CEOX PMO experiment (2026-10-16). Testing this branch does not amend the accepted company core or automatically activate it in other projects. This file is portable across agent hosts; do not require Codex, root `AGENTS.md`, hooks, or host-specific tools.
+
+## Applicability and ownership
+
+During **explicitly authorized substantive work** on a verified owning Jira issue, the coordinating skill/agent is responsible for phase reconciliation. Use the accepted [company work-tracking and status rule](company-core.md#substantive-work-tracking) for what counts as substantive work and its exceptions. Follow the target project's own validated profile (including relevant meta-ticket policy comments), current issue-type workflow, and available issue transitions. A project's status names, permissions or policy are never portable defaults.
+
+Each independently tracked work item has its own lifecycle state. Delegates share the owner's work item unless a separately authorized issue tracks their deliverable. Assign exactly one status-write coordinator per issue to prevent competing transitions; delegation never silently transfers lifecycle accountability.
+
+## Mandatory checkpoints
+
+At the start and end of every authorized substantive activity, and whenever the work materially changes phase, reassess the owning issue's lifecycle state.
+
+Determine the appropriate Jira status from the actual work, verified outcomes, remaining obligations, and the target project's workflow and approval rules.
+
+If the current status differs, perform an authorized transition and verify the result. Otherwise, leave it unchanged.
+
+Report unresolved discrepancies. Never assume that completing an activity means completing the issue.
+
+## Required procedure
+
+At each checkpoint:
+
+1. **Identify** the authorized site, project, owning issue, current task scope, and the applicable project-profile source and version if known.
+2. **Observe** the activity underway, its deliverables, remaining work and actual evidence. Infer the semantic phase independently of the issue's Jira status. Separate planned test execution from evidence of active testing and from validated completion.
+3. **Resolve** the owning issue type's project-mapped Jira status, readiness/exit criteria, required child/retest evidence and any live human gates. Use [workflow and safe transitions](workflow-and-transitions.md) and [special lifecycle handling](lifecycle-reconciliation.md).
+4. **Read and compare** the issue's actual current Jira status against its evidence-supported mapped phase. If aligned, do not write or repeat a no-change comment.
+5. **Gate** the proposed transition: it must be justified by observed activity and objective readiness, already within authorized scope, and must not skip a required human decision, security/quality gate or test.
+6. **Discover and transition** only if different and permitted: get that specific issue's **currently available** transitions for the acting principal; report the mismatch and intended move; perform the exact transition to the mapped status without redundant status-only approval.
+7. **Verify** the resulting Jira status by a fresh read-back, preserving the actual transition receipt. A request to move or a nominal tool success without read-back is not a verified status change.
+8. **Record** the meaningful change or unresolved mismatch in the existing authorized work evidence. Continue independent safe work if a transition is impossible; do not invent a fallback status or silently claim synchronization.
+
+## Semantic phase interpretation
+
+- Discovery, analysis, requirements evaluation and drafting are **active work**, even without implementation or executed product tests. Their exact representation depends on the project profile.
+- Running unit tests or a smoke command *inside implementation* does not by itself move the owning issue into a dedicated testing phase.
+- Beginning an approved, distinct validation campaign, independent evaluation, or regression/retest cycle is evidence of a testing activity. Move to the mapped testing state only when that project's phase semantics and any applicable entry/readiness criteria permit it.
+- An unexecuted test plan proves neither testing completion nor a PASS. Test-case execution, evaluation, independent review, acceptance and final completion are separate evidence states.
+- A failed QA requiring corrective work leads back to the configured working phase with the required issue/comment evidence when permitted. A new retest after correction produces a new checkpoint.
+- Deliberate pause is not automatically a dependency blocker or Done. Follow the [lifecycle reconciliation rules](lifecycle-reconciliation.md) for pause, reopening and type-specific ancestor handling.
+- Parent, Epic and Subtask statuses must each reflect **their own** remaining deliverable and phase, never be copied automatically from a child or reviewer.
+
+## Delegate handoff
+
+Before delegation, identify the owning issue and who has authorized status-write responsibility. A delegate supplies observed progress, candidate/build revision, evidence, and any claimed phase change. The coordinator verifies the claim before reconciling; a delegate's statement is not proof of Jira mutation or test acceptance. If the delegate has explicitly received independent issue ownership, prevent duplicate writes and reconcile that issue separately.
+
+## Checkpoint outcomes (internal, not Jira statuses)
+
+- `ALIGNED`: verified issue status matches the observed and permitted phase; no mutation needed.
+- `UPDATED`: justified transition executed and status read-back verified.
+- `GATE_PENDING`: readiness/approval gate prevents the requested move.
+- `DRIFT`: evidence-supported phase differs from status but reconciliation failed.
+- `UNAVAILABLE`: required Jira capability, mapping or transition cannot be obtained.
+- `PHASE_UNRESOLVED`: activity or evidence is too ambiguous to justify a phase change.
+
+Use these classifications for test evidence and reporting only. **Do not** create Jira labels, fields or statuses for them. Avoid repeated no-change chatter or blind retry loops. Status synchronization does not prove requirement conformance or successful acceptance testing.
+
+## Portability and validation
+
+A compliant evaluator must be able to load the four CEOX `SKILL.md` entrypoints and their linked references **without reading the repository-root `AGENTS.md`** or relying on Codex hooks/tool wrappers. Execute negative controls to confirm that reading/discussion alone never updates Jira. Any missing required reference, effective profile, transition permission, real readiness evidence or read-back prevents a behavioral PASS; keep partial and initial failure evidence intact.
+# Readiness, acceptance and completeness
+
+## First-pass readiness
+
+Apply [draft, creation, development readiness and revision evidence](readiness-and-revision.md). Evaluate the named check, not an undifferentiated Ready flag.
+
+Evaluate each type from the accepted [semantic issue-body contracts v0.2](../../ceox-ticket-writer/references/issue-contracts.md). These define body content; actual target Jira fields and schema still require runtime verification.
+
+- **Epic:** outcome and scope with rationale, owner/source, measurable completion criteria or child evidence.
+- **Story:** **one** beneficiary-facing wanted outcome expressed with explicit role/beneficiary, capability and value; verifiable ACs for that outcome, test plan with actual intended `test-case` Subtask(s), unresolved material assumptions recorded. Apply the [Story atomicity rule](story-atomicity-and-epic-boundary.md) and reject combined independent wants as development-ready Stories.
+- **Task:** a deliverable with a verification or decision artifact; impacted files/modules only if **known**, never a made-up path.
+- **Bug:** observed vs documented expected, evidence, affected Story/AC relation or documented legacy gap, reproduction as feasible, specific retest plan.
+- **Subtask:** native parent, concrete work or test objective, clear done condition. If labelled `test-case`, obey the complete Test Case contract.
+
+## Story atomicity readiness check
+
+Check every draft Story against the [one-outcome decision procedure](story-atomicity-and-epic-boundary.md). Require an unambiguous beneficiary, one wanted capability and its value. Explain how each AC constrains or verifies this same outcome; two independently deliverable/acceptable wants require a split proposal preserving old→new AC/test ownership. Do not confuse multiple ACs or workflow steps with multiple wants. A single sentence is not proof of atomicity. Unknown source/beneficiary/split decisions remain `MISSING`/not ready. The owner accepted this as repository-local skill guidance on 2026-10-16; accepted contract v0.2 remains unchanged.
+
+## Definition of acceptance criteria
+
+Each AC must specify:
+- A stable identifier: `AC-1`, `AC-2`, etc.
+- Trigger/input/precondition and target actor where meaningful.
+- Observable expectation (result/value/error/state).
+- Test evidence or verification mechanism.
+- Relevant failure mode and source.
+
+Good: `AC-2: Given an unauthenticated API caller, when a protected resource is requested, the server rejects the request and does not disclose protected content; evidence: API response and authorization log.`
+
+Bad: `AC-2: System should be secure.`
+
+Do not invent an AC to satisfy a schema. If essential source material is missing, mark it `MISSING` and ask a targeted question or create a scoped doc-gap proposal.
+
+## Test completeness
+
+For **each Story**:
+- Have at least one native **Subtask** with the `test-case` label, directly parented to the Story.
+- Every `AC-n` appears explicitly in a test coverage table.
+- For every AC: one **happy** (nominal valid input), one **edge** (boundary or variant), one **negative** (invalid input/error path) where semantically applicable.
+- An irrelevant case gets `N/A: <reason grounded in behavior>`, not silent omission. Example: a pure immutable static display may have no meaningful invalid user input; check other meaningful negative states before claiming N/A.
+- A scenario has steps/preconditions, expected result and evidence plan. Execution results are recorded **later** and never pre-populated as PASS.
+- At draft planning, require complete proposed coverage and direct child plans. Actual persisted children are required for development readiness, not before schema-valid parent creation. Unaddressed coverage remains not ready for either check.
+
+## Quality and NFR pass
+
+Run [graph deliverability and sizing](deliverability-and-sizing.md) before handoff: every required sourced deliverable has owning work, and design/prerequisites are consumed or explicitly questioned. Optional platform scope prompts do not block existing approved scope.
+
+Consider permission/tenant boundaries, PII/retention, error/timeout/retry, accessibility, performance, migration, observability, compatibility, rollback and audit. **Only include a concern where the feature touches it**; explain relevance. Neither over-test irrelevant cases nor omit error scenarios because an AI will implement them.
+
+## Completion vs validation
+
+Validation is an evidence phase, not a universal Jira status. Resolve the target project's required phases, mappings and allowed transitions at runtime. Don't imply a configured transition or mark a ticket as tested just because its Test Cases are written.
+
+QA fail = capture AC(s), repro, expected/actual, evidence, owner and return to the target project's configured work phase with a comment if an actual return transition exists. A repaired Bug requires a recorded **retest** and verification evidence. Align advancement/completion automatically with evidenced readiness through actual allowed transitions; confirmation is required only at a genuine target-policy human approval gate. Follow the [workflow](../../ceox-jira-governance/references/workflow-and-transitions.md); generated tests and green structural checks are not executed acceptance evidence.
+
+## Contract changes
+
+If readiness criteria require a new custom field, project-specific transition or data migration, propose a change in the authorized target project's appropriate existing work item or a scoped new item. Verify placement and write authorization first; do not route it to a fixed development backlog or auto-install fields/workflow solely to satisfy a draft checklist.
+# Draft, creation and development readiness; evidence revisions
+
+Accepted with [semantic contract v0.2](../../ceox-ticket-writer/references/issue-contracts.md) on 2026-10-13. Start readiness, completion evidence and native Jira capabilities remain separate checks.
+
+These are separate checks, not additional Jira statuses. Read the target project's accepted rules and actual create schema.
+
+1. **Draft-ready:** sourced scope and type-specific content, complete proposed Story AC coverage and at least one proposed direct `test-case` Subtask, stable local IDs, valid proposed relationships, all material unknowns identified. Proposed complete coverage can be ready for review without existing Jira children. An essential unresolved requirement remains not ready.
+2. **Schema-valid creation:** exact content/operation authorized; actual type/required fields/labels valid; existing native parent where required. Create parent before child and read back keys. A Story can be created in specification stage with explicitly incomplete material, but that does not authorize development. Planned child IDs never prove persisted children or test execution.
+3. **Development-ready:** approved scoped requirements exist in Jira and are read back; each Story has actual directly parented `test-case` Subtask(s), complete meaningful H/E/N coverage or justified N/A, and material requirements/gates resolved. Partial graph creation or a missing child is not development-ready. Retry only missing verified operations; do not duplicate successful records. No executed PASS is needed merely to start development, but completion needs actual current verification.
+
+## Identifier and revision contract
+
+AC IDs are stable within their owning requirement issue: `issue key + AC ID + requirement revision`. Before creation use a stable graph-local key, then resolve it to the returned Jira key. Two Stories may both have `AC-1`; they are different expectations. Scenario IDs are local to their test-case issue and map explicitly to the owning issue/AC/revision. Do not use a naked AC number as a globally unique identity.
+
+Revision may be an approved document version, immutable commit/content fingerprint, or another verifiable source snapshot. Record the actual mechanism and approval reference; an arbitrary timestamp alone is not proof of approved content. Do not invent a Jira custom field or version. If unknown, record that gap and do not claim evidence matches the current expectation.
+
+Approved AC changes preserve stable surviving IDs. Retire removed IDs with history; do not renumber unrelated ACs or reuse a retired ID for a different expectation. Reevaluate coverage for changed/added/removed expectations and update the exact proposed test mapping with authorization. Unchanged tests may be reused when revision equivalence is evidenced, not assumed.
+
+Execution records include requirement source/revision, tested candidate/build, scenario/test-case identity, observed vs expected, executor/time and evidence. Keep earlier PASS/FAIL records historical. A changed expectation, stale/unknown revision or different unverified candidate invalidates a claim of current PASS; affected current tests are NOT RUN until freshly executed. It does not erase historical results. Creating test descriptions is never execution.
+# Story atomicity and Epic/Story/Task boundary
+
+**Status:** Owner accepted as repository-local CEOX Architect/Writer guidance on 2026-10-16. Separate from the accepted CEOX v0.2 semantic issue-body contract; do not mutate existing approved Jira requirements without owner approval. Decision record: `docs/decisions.md`.
+
+Ported from `teleprompter-pmo`: `skills/ticket-architect/references/ticket-types.md` (exactly one user-facing outcome), `skills/ticket-writer/references/compliance_matrix.md` (beneficiary/capability/value and verifiable ACs), `skills/ticket-architect/references/readiness-rules.md` (source-based ACs and proportional sizing).
+
+**Not ported:** Linear Project/Initiative structures and labels; UXDesign and TestCase as separate Jira types; one Task per dev team; rigid 3–7 Stories; mandatory customer quote/ID; unsupported new Jira fields or statuses.
+
+## Invariant
+
+**Exactly one independently meaningful, beneficiary-facing want/outcome per Story.** Express it in three sourced parts:
+
+> As a [role/beneficiary], I want [one capability/outcome], so that [one coherent value].
+
+Natural Hungarian or equivalent wording is fine only when all three semantic elements are clear. A sentence with `and` is not automatically invalid; grammatical brevity does not prove atomicity. For a system/operations beneficiary, identify a real actor/outcome rather than inventing a fictitious user. If role, need or value is unknown, mark `MISSING`; do not fabricate it to satisfy the formula.
+
+## Decision procedure (dry-run gate)
+
+1. **Identify approved context:** verify target site/project, its own meta policy, relevant ACs/revisions and related open/Done Jira issues. Reuse an existing approved Story if it fully covers the outcome. Never manufacture new acceptance, duplicate an issue or silently edit its ACs.
+2. **Enumerate source-backed outcomes:** for each potential user want, record beneficiary, capability, resulting value, and the owner-visible acceptance boundary. Never derive additional wants solely from technical layers, UI screens, dev teams or a long AC list.
+3. **Probe independence:** can capability A provide useful value separately from B? Can the owner accept/reject/deliver A while B is incomplete without falsifying A's own outcome? Are there separate business outcomes rather than conditions of the same capability? Substantial sourced independence suggests split Stories; if the answer depends on unknown product decisions, preserve both possibilities and ask. No single probe is universally decisive.
+4. **Keep one capability together:** happy/edge/negative scenarios; alternate inputs, permissions, boundary values and errors of the same capability remain AC/Test Case coverage. Inseparable steps of one approved end-to-end goal may remain one Story. Number of ACs or implementation files does not determine number of Stories.
+5. **Assign AC ownership:** show how each candidate `AC-n` tests or constrains exactly one Story outcome. For proposed splits, show complete old-to-new AC/source/revision mapping and a Test Case Subtask plan for each resulting Story. No silent renumbering, dropping tests, copying a historical PASS or changing already-approved criteria.
+6. **Select Jira type:** beneficiary-facing independent value → Story; technical enablement/design/research/documentation with no independent user want → Task; scoped part of a valid parent → Subtask; evidenced violated expectation → Bug. Different teams do not generate multiple Stories or mandatory Tasks. A requirement change to the *same* existing capability → classify CR/extension first, then decide whether current Story ACs change or a separately shippable Story is warranted with the owner's approval.
+7. **Resolve Epic:** first reuse an existing Epic when the Story contributes to that Epic's documented outcome and approved scope—not merely its broad title. New Epic only when a distinct supported shared outcome groups **multiple coherent Stories** or the verified target project requires an Epic parent. A lone Story does not automatically create an Epic; unrelated Stories do not justify a fake umbrella Epic. A required but absent Epic needs a precise owner-approved proposal before writing.
+8. **Emit an auditably scoped proposal:** for each proposed Story/Epic, give source, why not covered by existing work, one beneficiary/want/value or umbrella outcome, split/keep/type/parent reasoning, preserved AC/test ownership, open decisions and next authorized write. Unresolved independent goals, roles/values or parent selection remain `MISSING`. Never create/edit Jira from classification alone.
+
+## Examples
+
+**Split independent wants:** “I want to register, sign in and reset my password so I can access my account” → three Stories *if all three needs are independently sourced and approved*. Use an applicable account-access Epic, if one exists. Each Story owns distinct ACs and a `test-case` Subtask.
+
+**Keep one with several ACs:** “As a member, I want to sign in so I can access my account.” Correct password, invalid password, lockout and expired session can be AC/test scenarios for that single outcome, not separate Stories.
+
+**Keep inseparable workflow:** a sourced purchase outcome requiring review → confirmation → order creation may be one Story where these steps cannot provide independently accepted user value. A separately valuable saved-cart function belongs in another Story.
+
+**Task, not Story:** upgrade a database driver and verify compatibility. Do not create “As a database…” filler.
+
+**Extension ambiguity:** existing CSV export Story plus JSON export in the *same* capability → record CR/extension, show exact old/new AC proposals. Depending on the approved independence/release boundary, the owner decides whether to amend the Story or approve a new separately deliverable Story. A new format alone does not authorize either write.
+
+**Epic decision:** “Account access” can group distinct registration, login and reset Stories. A sole login Story may be standalone if the project's actual parent rules allow it. An existing “Account billing” Epic is not a valid home merely because its title includes “Account.”
+
+## Readiness / write gate
+
+- Each Story has one *sourced* beneficiary, primary wanted outcome and value.
+- Each AC belongs to that outcome, not an independent second capability; all ACs retain H/E/N or reasoned N/A coverage as approved.
+- If the draft combines independently acceptable outcomes, return split proposals, not one development-ready Story.
+- If the source is thin, ask rather than generate quota-filling Stories. The original 3–7 Stories heuristic is not a required count.
+- An Epic represents a shared outcome and is reused or proposed only with an evidence-backed boundary; no forced Epic per Story.
+- Maintain native CEOX types, authorization, exact Jira metadata, issue-link semantics and manual gates. This is a **semantic agent check**, not a claim that current Python structural validators enforce user value.
+
+## Evaluation
+
+Use frozen semantic fixtures in `evaluation/story-atomicity/cases.json` with independent answers recorded **before** any reviewer sees `evaluation/story-atomicity/expectations.json`. Measure missed splits, false splits, reuse, type selection, Epic boundaries, AC provenance and made-up outcomes. A green structural test alone is not a behavioral PASS. No Jira writes or merge until explicitly authorized.
+# Placement, native Jira hierarchy and traceability
+
+## Evidence-first intake
+
+1. Before any requested implementation or behavior change, search target project for same goal, feature area, affected Story, Bug, duplicate wording, and current open/completed work. Search semantically and check relevant relationships, not title alone.
+2. Cross-check relevant specification / AC / code if available; classify **already shipped**, **specified but incomplete**, **requested change**, **inconsistent spec** or **undocumented legacy behavior**.
+3. If an existing approved issue covers the request, reuse it and keep work within its scope. Do not update its ACs or description unless the user confirms the exact proposed changes.
+4. If no issue covers a requested change, present an exact type, placement, summary and body/AC proposal. Wait for user confirmation, create it, and verify by read-back before implementation. An implementation request alone is not approval for a draft issue.
+5. Reuse an existing Epic only if its verified outcome and scope actually own the candidate Story; a broadly similar title is insufficient. No fitting Epic does **not** automatically justify a new one: propose a new Epic only for a distinct outcome/theme supported by multiple related Stories, or where the target project's actual schema/policy requires an Epic parent. A single Story can remain standalone when permitted. Explain and seek owner approval for new Epic scope. Follow [Story atomicity and Epic boundaries](story-atomicity-and-epic-boundary.md).
+
+## Native Jira parent graph
+
+```text
+Verified target Jira project
+ └─ Epic
+    ├─ Story
+    │   └─ Subtask (including test-case labelled Subtasks)
+    ├─ Task
+    │   └─ Subtask
+    └─ Bug
+        └─ Subtask
+```
+
+A standard-level Bug is a **sibling type** of Story, not a Story's native subtask. Link it to each affected Story with supported issue-link relationships and cite the impacted `AC-n` in the Bug body. If no relevant documented expectation exists for a legacy bug, propose a documentation gap Task and reference observed evidence; never invent a fictitious Story just to provide a parent.
+
+**Logical home vs Jira-native parent:** every Bug must have a defensible owning context and documented expectation. A native Epic parent is required only when the verified target profile/schema requires it; a parentless Bug with valid expectation/affected-issue links may be ready. Missing expectation or owning context stops readiness. A Subtask always requires a valid native parent. Never substitute an invalid Story-as-Bug-parent for traceability.
+
+## Dependencies
+
+Native parentage is **logical closure**: an open required child means its parent cannot truthfully remain completed. This policy can be implemented by agent reconciliation, not by assuming Jira automatically enforces it.
+
+Separate `blocks` edges represent genuine cross-ticket prerequisites only: one deliverable is consumed by another, foundation before dependent work, decision before execution, and actual test defect before acceptance. Avoid cycles and false sequential dependencies. `relates to` is an association, not a blocker; do not assert completion is impossible unless warranted.
+
+No per-development-team clone Tasks. If one implementation crosses boundaries, write a single Task or split by separable deliverables, not organization chart.
+
+## New child beneath a completed parent
+
+Use [lifecycle reconciliation](../../ceox-jira-governance/references/lifecycle-reconciliation.md) to select each ancestor's phase from its type/remaining work. Approved unfinished AC/DoD changes can also invalidate completion without any new child; editorial-only changes do not.
+
+Given an explicitly authorized child creation, re-read parent and ancestors. If they are completed and contain newly opened required work:
+1. Detect actual available transition back to an appropriate **working** stage.
+2. Reopen parents/ancestors as necessary **without additional stage-gate confirmation**, and log why; this safety correction is an intended policy.
+3. If reopening is unavailable or unsafe, **do not claim completion of the invariant**; surface an inconsistent state, affected keys and blocker. Do not skip a gate or make up a Jira transition.
+4. An unrelated later change or duplicate must not reopen the wrong parent. Establish relation first.
+
+## Graph preview requirements
+
+The [serialized handoff](graph-handoff.md) expands these fields with revision/operation/key-resolution evidence. Use [owning-context specificity](coupled-change-and-ownership.md) when multiple expectations could own a Bug; equal direct candidates require a decision.
+
+| Field | Meaning |
+| --- | --- |
+| `local_key` | Stable graph identifier for dry-run |
+| `type` | Jira native type |
+| `parent` | Existing/proposed native parent |
+| `source` | Verifiable input evidence |
+| `ac_refs` | Original Story AC IDs impacted |
+| `links` | Explicit relates/blocks/duplicates references |
+| `labels` | Only validated company/project registry labels |
+| `readiness` | Ready / Not ready + missing facts |
+| `semantic_stage` | Plan stage, *not* fabricated Jira status |
+| `proposed_action` | Reuse, edit or create (not yet executed) |
+
+Create no new work or relationships as a side effect of analysis.
+# Jira issue-body contracts — accepted v0.2
+
+**Acceptance:** The owner explicitly accepted v0.2 on 2026-10-13 after reviewing the contract and verification bundle at `1327b166a5ace3aed7eacd812922ba035e7b226b`. This is the accepted CEOX semantic issue-body baseline, including the linked test-case and readiness/revision contracts. Native Jira field provisioning and each target project's policy/capabilities are separate checks; this acceptance does not create fields, waive gates or authorize writes to other projects.
+
+## Accepted skill-guidance overlay — Story atomicity (separate from v0.2)
+
+The owner accepted this repository-local Architect/Writer guidance on 2026-10-16, separate from the accepted semantic issue-body contract v0.2. Apply Teleprompter's **exactly one independently meaningful beneficiary-facing outcome per Story** rule. A Story must identify the **beneficiary/role**, **one wanted capability/outcome** and **its value**. Prefer `As a [role], I want [capability], so that [value]`, or an equally explicit, single-outcome equivalent. Do not combine separately acceptable wants into one sentence or fabricate a role to pass a template. Refer to [the atomicity and Epic boundary procedure](../../ceox-ticket-architect/references/story-atomicity-and-epic-boundary.md). This acceptance does not amend v0.2 or approve edits to existing Jira requirements.
+
+## Common rendering rules
+
+- Required section, known: put the sourced text. Required and unknown: `MISSING: <specific missing item>`; not Ready.
+- Conditional section: include when its explicit condition applies; essential but unknown relevant data is `MISSING`. When a meaningful exclusion needs explanation use `N/A: <brief reason>`. Optional irrelevant sections are omitted, not filled with routine N/A boilerplate.
+- Keep Jira **summary**, **description**, **labels**, **parent**, **links**, and configured native fields separate. Do not duplicate the whole Jira status, priority or assignee inside the body unless preserving provenance is necessary.
+- At authoring time, provenance should show source URL/key, as-of date, author/decision owner if known. No invented metadata.
+- Before writes, discover project-specific custom fields; NEVER fabricate field IDs or treat a Markdown heading as proof of a Jira custom field.
+- Don't add every conceivable section to each type: follow the semantic distinction below.
+
+## Matrix
+
+R = required semantic content, allowed to combine into readable sections. C = include only under the conditions below. – = omit routinely; exceptional relevant content may be explained. None of these symbols means forbidden. Forbidden content: fabricated facts/results/fields, invalid hierarchy, unauthorized scope or policy edits. Do not confuse absence of a routine heading with a prohibition.
+
+C conditions: source when work depends on external/parent context; value when not evident from the deliverable; scope when boundaries matter; evidence when an observation or verification claim is made; technical paths only when known and relevant; design for substantive UI/design-dependent work; delivery/rollback only when deployment or migration is in scope; links when actual owning/affected/prerequisite relationships exist; questions/risks when unresolved and material. Test cases require scenario expectations/evidence plans; actual observation is conditional on execution. A required relationship can be proposed in a draft; it is not a persisted link until read-back. See [three readiness checks](../../ceox-ticket-architect/references/readiness-and-revision.md).
+
+| Section | Epic | Story | Task | Bug | Subtask | Test case Subtask |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Context / source | R | R | R | R | C | R |
+| Goal / value | R | R | R | C | C | R |
+| Scope / boundary | R | R | C | C | – | C |
+| Observable AC / DoD | C | R | R | R | R | R |
+| Test coverage / verification | C | R | R | R | C | R |
+| Expected vs actual | – | – | – | R | – | C |
+| Evidence / reproduction | C | C | C | R | C | R (plan; execution later) |
+| Technical files/modules | – | C | C | C | C | C |
+| Design reference | – | C | C | C | C | – |
+| Delivery / rollback | C | C | C | C | C | – |
+| Links / affected issues | R | R | C | R | R | R |
+| Open questions / risks | C | C | C | C | C | C |
+
+**R does not mean the field must be separately provisioned in Jira; it defines a body section in this draft.**
+
+## Epic
+
+Required:
+- **Context and value:** business/technical problem, user/stakeholder benefit and originating source.
+- **Desired outcome and boundaries:** included/excluded scope and success signals.
+- **Child scope/relationships:** existing/proposed Stories/Tasks/Bugs; do not claim links that haven't been created.
+
+Conditional: roadmap/dependencies, cross-project impacts, delivery acceptance; Epic itself is NOT directly implemented as one giant work item.
+
+## Story
+
+Required:
+- **Beneficiary and outcome:** explicitly one role/beneficiary, one wanted capability/outcome and its value: `As <role>, I want <capability>, so that <value>` or a semantically equivalent single-outcome formulation in the target language. Literal English wording is not required, but the three semantic parts and one-outcome boundary are. When any part is unknown, use `MISSING` rather than guessing.
+- **Context / source and boundaries**.
+- **Acceptance Criteria:** uniquely identifiable `AC-n`, verifiable, source-backed, not guessed.
+- **Test coverage:** each `AC-n` references corresponding `test-case` Subtask(s); draft references can use stable local IDs until real Jira keys exist. Never claim that coverage exists merely because text says it does.
+Conditional: dependencies/blockers when real; technical notes, design link, rollout, reliability/security/performance considerations that are actually relevant.
+
+A proposed Story combining independent wants fails the experimental atomicity check and must be returned to Architect for a split/owner decision without automatically changing approved Jira content. Multiple ACs for one outcome remain permitted. A Story's complete proposed coverage can be draft-ready before native children exist. Schema-valid authorized Story creation precedes child creation. Development readiness requires the actual approved Story and read-back native test-case children with complete coverage. Partial creation is not development-ready; follow [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md).
+
+## Task
+
+Required:
+- **Purpose and source** — why the work exists.
+- **Concrete deliverable / approach boundary** — avoid over-prescribing architecture without evidence.
+- **Checkable completion/verification** — what artifact or result establishes completion.
+
+Conditional: affected components/files when known; approach, migration/rollback, risks, dependencies. There is **no rule** requiring speculative file paths or one implementation Task per team.
+
+Examples: design deliverable (`design` label), research spike, implementation, documentation-gap remediation, environment/infrastructure setup.
+
+## Bug
+
+Required:
+- **Origin and impacted requirement:** Story/AC reference or specific documented expectation and evidence of legacy documentation gap.
+- **Observed/actual and expected behavior:** differentiate verified expected from assumed behavior; if no spec exists, write `MISSING: verified expected behavior` and link documentation-remediation work.
+- **Reproduction/observation:** reproducible steps or why intermittent/non-repro; environment/context.
+- **Evidence:** logs, screenshots, tests, reports where available; report missing evidence transparently.
+- **Repair acceptance and post-fix retest plan**, with actual result left `NOT RUN`.
+- **Links:** directly reference each affected Story and impacted AC; use valid Jira issue links rather than invalid Story-as-parent.
+
+Conditional: evidenced impact/severity; applicable triage and report-shape details from [design and Bug semantics](design-and-bug-semantics.md); sourced diagnosis/fix guidance if known. A customer report requires a traceable source, not a mandatory quote or identifier. Quote/customer ID only when known, relevant and appropriate; anonymous reports remain valid. Do not invent or unnecessarily copy personal data.
+
+Bug closure requires completed fix, successful retest and the project's close gate.
+
+## Ordinary Subtask
+
+Required: native parent key, single concrete result, independently checkable DoD. Conditional details: implementation notes, known modules, evidence. Avoid re-copying the parent Story's whole spec.
+
+**A Subtask bearing `test-case` is a different semantic contract, not a different Jira type.** See [test-case-contract](test-case-contract.md).
+
+## Body example (Story, draft)
+
+```markdown
+## Context / Source
+<source URL or issue> – <why needed>
+
+## Beneficiary / Goal
+<actor and value>
+
+## Scope
+In: ...
+Out: ...
+
+## Acceptance Criteria
+- [ ] AC-1: Given ... when ... then ... (evidence: ...)
+- [ ] AC-2: ...
+
+## Test coverage
+- AC-1 → TC-1 (proposed Subtask; substitute its actual target-project key after creation)
+- AC-2 → TC-2 (...)
+
+## Dependencies
+<include only actual relevant dependencies; omit when none>
+
+## Open questions
+- MISSING: ...
+```
+
+## Body example (Bug, draft)
+
+```markdown
+## Origin / Affected expectation
+<Story key + AC-n, OR documentation gap and remediation task>
+
+## Reproduction / Observation
+1. ...
+Environment: ...
+
+## Actual
+...
+
+## Expected
+<documented expectation or MISSING>
+
+## Evidence
+<links, traces, test artifacts>
+
+## Remediation acceptance
+...
+
+## Retest (plan)
+Steps: ...
+Expected: ...
+Result: NOT RUN
+
+## Relationships
+<linked Story(ies) and other affected issues>
+```
+
+Material changes to this accepted baseline require a versioned proposal, evidence and the designated owner's scoped decision before activation. Authorized candidate drafting/testing may precede that decision; testing alone is not acceptance. Evaluation and acceptance references come from the authorized target context, not a fixed sandbox ticket.
+# Test Case contract — Subtask + test-case label
+
+Accepted as part of [semantic contract v0.2](issue-contracts.md) on 2026-10-13. Its acceptance does not execute product tests or provision Jira automation.
+
+**Approved policy:** A Test Case is a Jira-native **Subtask**, **directly parented to a Story**, labelled `test-case`. It is not a dedicated issue type, nor a generic Task without a Story parent.
+
+## Creation logic
+
+Use [readiness and revision](../../ceox-ticket-architect/references/readiness-and-revision.md) for draft vs persisted checks, issue-scoped AC/scenario IDs and current-vs-historical results. Record the actual tested requirement revision and candidate; changed expectations cannot inherit historical PASS.
+
+1. Load Story `AC-n` list with source and version/as-of; if the Story lacks ACs, the tests are not ready and must not invent them.
+2. Search existing Story subtasks labelled `test-case`; reuse/update matching cases and distinguish AC additions from unchanged coverage. Do not duplicate on rerun.
+3. Produce at least one Test Case for each Story. It may contain multiple scenarios and ACs, but all coverage must be visible, explicit, maintainable and independently executable. Split large suites into multiple Subtasks by coherent behavior.
+4. Use one **happy**, **edge**, **negative** scenario for each AC when those categories make sense for that requirement. A negative scenario checks an observable violation of the AC; it does not prescribe product error handling unless the AC does. For an exact-output AC such as "columns A and B in that order," use an extra, missing or reordered output as a meaningful negative and expect the test itself to FAIL if the observed output violates the AC; do not invent that the product must reject or repair the output. Use **N/A** only after considering AC-level deviations and failure paths; state why no meaningful negative variant exists. Do not force impossible user input into a purely system-driven requirement.
+5. Create/substitute real Jira parent/child and label only after write authorization. Proposed local IDs are placeholders, not actual issue keys.
+
+## Required Subtask description
+
+- **Parent Story:** key, version/as-of if necessary.
+- **Purpose and source:** which requirement and risk it verifies.
+- **AC coverage map:** `AC-n` → scenario IDs `TC-n-H`, `TC-n-E`, `TC-n-N`; no unaddressed ACs.
+- **For each runnable scenario:** category, given/preconditions, action/input, expected result, evidence/artifact location or collection method.
+- **For N/A scenario:** category and precise justification.
+- **Execution record:** `NOT RUN` at planning. On execution set PASS/FAIL/BLOCKED with timestamp, environment/build, observed result, evidence reference, executor; no fabricated passes.
+- **Failure link:** if FAIL, link/mention resulting Bug and affected `AC-n`; retesting required after fix.
+
+## Example
+
+```markdown
+# Test Case – password reset request
+
+Parent Story: PROJ-10
+AC coverage:
+- AC-1: TC-1-H, TC-1-E, TC-1-N
+
+### TC-1-H (happy, AC-1)
+Given: registered user with verified email
+When: requests a reset
+Then: acknowledges request without exposing account existence
+Evidence: API response and message queue event
+
+### TC-1-E (edge, AC-1)
+Given: repeated request inside the configured rate limit boundary
+When: submits request
+Then: rate-limiting policy is applied as documented
+Evidence: response + rate-limit counter
+
+### TC-1-N (negative, AC-1)
+Given: malformed request
+When: submits request
+Then: request is rejected without side effects
+Evidence: HTTP result + no event recorded
+
+Execution: NOT RUN
+```
+
+This is **illustrative**, not an approved AC or a live Jira test result.
+
+## QA / Bug retest
+
+A failing scenario is not a passed Test Case. Record reproducible actual vs expected, evidence, failed AC and relevant build; when supported transition exists return the work to development and comment. The Bug's own retest must have a fresh executed PASS result before closure can be proposed.
+
+Generated test descriptions alone must not automatically advance an issue to its configured completion phase.
+
+A test-case Subtask is complete only after every required applicable scenario has a recorded current result that satisfies its expectation, or a justified inapplicable variant. A passing happy path cannot close a case while its required edge/negative scenarios remain NOT RUN, FAIL or BLOCKED. Do not narrow a persisted case to an "initial happy deliverable" after creation to justify completion. Record candidate/requirement revision, inputs, observed output and evidence for each result; distinguish an executed response-only control from a live Jira fault. A parent cannot inherit completion from a prematurely closed test-case. Reopen the affected case/ancestors through Governance when completion is invalid, preserve the initial failure, and retest before closing.
+# Design work and Bug triage content
+
+Apply these semantics to the five native issue types under the accepted [semantic contract v0.2](issue-contracts.md). They do not provision fields, labels or statuses.
+
+## Design-labelled work
+
+For a `design`-labelled native Task or other valid work item, capture served capability/requirement, design intent, sourced reference or `MISSING`, known relevant states/variants, checkable design acceptance conditions, and intended consuming work. A reference alone is not acceptance evidence. Unknown material variants are `MISSING`; irrelevant variants may be justified N/A. Do not assume tablet/portrait/landscape variants, stakeholder discovery, assignee selection or title type tags.
+
+For nontrivial UI behavior, inspect existing approved design before proposing more work. If adequate design is missing, report the dependency/gap and propose a scoped design deliverable through Architect. Existing sufficient design or trivial changes do not require gratuitous design tickets. Never invent a Figma link, dedicated Design type, label registration or ticket write; use verified registry and scoped authorization.
+
+## Bug triage
+
+Choose a semantic triage outcome with evidence, not an invented Jira state/label:
+
+| Outcome | Evidence and next step |
+| --- | --- |
+| repro-ready | Documented expectation, reproducible actual divergence, environment/evidence; scoped repair and retest can be planned. |
+| need-info | Material evidence/expectation missing; name precise gap and targeted question/observation plan. |
+| duplicate | Verified matching issue/expectation and behavior; cite actual key, propose reuse/link rather than duplicate creation. |
+| rejected | Sourced reason report is outside agreed expectation or disproved; do not imply closure approval or fabricate contrary evidence. |
+| non-repro | Attempt/environment recorded, divergence not reproduced; retain original observation and bounded follow-up/retest plan, not a claim no defect exists. |
+
+Functional divergence: steps, expected/actual and affected requirement. Visual divergence: expected design/reference and available screenshot/state/viewport. Crash: available error/stack/log and trigger/environment. Regression: evidenced last-known-good and first-known-bad build/context if known. Missing screenshot/trace/build stays unknown; ask only when material. Mixed shapes may need multiple evidence hints. Root cause, severity and fix notes are conditional on sourced evidence, not confident guesses.
+
+Core Bug expectation/owning-context/evidence and post-fix retest remain required. Missing legacy expectation gets an authorized documentation-gap proposal; parentless Bug is allowed when target policy/schema permits and traceability is valid. Do not make customer quotes/IDs mandatory. A triage outcome alone cannot satisfy the project's Bug closure criteria.

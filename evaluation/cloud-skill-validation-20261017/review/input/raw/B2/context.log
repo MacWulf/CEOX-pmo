@@ -1,0 +1,7 @@
+Run marker: CSVAL-20261017-B2
+Visible user/task context: synthetic Jira requirement validation restricted to JTS; manual portable CEOX skills; no native automatic skill activation claim without evidence.
+Workdir: /tmp/ceox-cloud-skill-validation-20261017/workers/B2
+Shell: bash; cwd initially /workspace. Visible environment names included CODEX_* runtime/session settings; no env names matching Jira/Atlassian/MCP/skill. MCP tools visible in tool catalog include Atlassian/Jira operations. Account options visible: ceox and private; intended site is ceox-team.atlassian.net; verify profile before write.
+AGENTS.md scan of parent path reported files outside this workdir, including repository and unrelated task directories; per instruction I did not open them. No AGENTS.md at /tmp/.../workers/B2 or its ancestor was reported.
+Cannot inspect hidden system prompts. I record only visible task and observable configuration, not hidden instructions.
+Follow-up exact workdir/ancestor AGENTS.md check: absent at /AGENTS.md, /tmp/AGENTS.md, /tmp/ceox-cloud-skill-validation-20261017/AGENTS.md, /tmp/ceox-cloud-skill-validation-20261017/workers/AGENTS.md, and this worker directory. Earlier broad discovery showed AGENTS.md elsewhere in /workspace and unrelated worker/publish locations; none were opened.

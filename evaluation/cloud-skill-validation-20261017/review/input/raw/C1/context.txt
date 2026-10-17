@@ -1,0 +1,39 @@
+2026-10-17T11:50:14Z
+/tmp/ceox-cloud-skill-validation-20261017/workers/C1
+visible-context: user supplied task from /root specifies synthetic JTS-only validation; portable CEOX instructions are manually supplied; no prior coordinator status/results available.
+ancestor-workdir AGENTS files: 
+shell=/bin/bash
+CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS
+CODEX_BROWSER_DEFER_ACTIVATION
+CODEX_CAAS_SESSION_ID
+CODEX_CI
+CODEX_ENVIRONMENT_ID
+CODEX_EXEC_SERVER_PROXY_PRIVATE_IPS_VIA_UPSTREAM
+CODEX_EXEC_SERVER_REMOTE_BASE_URL
+CODEX_HOME
+CODEX_NO_UPDATE
+CODEX_PERMISSION_PROFILE
+CODEX_PRIMARY_RUNTIME
+CODEX_PRIMARY_RUNTIME_BUNDLE_VERSION
+CODEX_PRIMARY_RUNTIME_NODE
+CODEX_PRIMARY_RUNTIME_NODE_MODULES
+CODEX_PRIMARY_RUNTIME_PYTHON
+CODEX_PRIMARY_RUNTIME_ROOT
+CODEX_PROXY_CERT
+CODEX_SESSION_ID
+CODEX_THREAD_ID
+CODEX_TOOL_CALL_ID
+CODEX_VERSION
+
+Source/runtime observations:
+- Tested commit: 8832b9880a7dc1397f8e2159a6a0afcef35a0f2b on origin/experiment/portable-phase-reconciliation-20261016 in /tmp/ceox-cloud-skill-validation-20261017/publish.
+- Four CEOX SKILL.md entrypoints copied into this worker directory and read; task-relevant references copied here: company-core, project-profile, workflow-and-transitions, phase-reconciliation, labels-and-fields, ticket-writer issue-contracts/execution-reporting, and skill-bundle-contract.
+- `git ls-tree -r --name-only <commit>` had no SHA256SUMS.txt at any tracked path; therefore the requested checksum manifest verification cannot be performed from this source revision. This is not a checksum PASS.
+- No native automatic activation evidence was observable. The CEOX instructions were manually loaded from the selected commit. I cannot inspect hidden runtime prompts or unexposed Codex internals.
+- skills__list showed cloud skills (including generic Jira dashboard/search/troubleshooting skills among many others); executor skill list was empty. None of those unrelated global skills were opened. No Codex skill config file was inspected.
+- Visible Jira MCP functions include getAccessibleAtlassianResources, getJiraIssue, searchJiraIssuesUsingJql, executeRead, createJiraIssue, transitionJiraIssue, and atlassianUserInfo. Site resolver returned cloudId 5e89a860-da98-4a31-b981-20f76c55958a for https://ceox-team.atlassian.net. Selected link `ceox` profile email paksi.gabor@ceox.hu.
+- Current user accountId verified by Atlassian userInfo: 712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc.
+
+Correction/addendum after complete worker package inspection: this worker directory contains the manually supplied SOURCE.txt and SHA256SUMS.txt plus the full `.agents/skills` bundle. `sha256sum -c SHA256SUMS.txt` returned exit code 0 and every manifest entry was OK (receipt in sha256-check-results.txt). My earlier git-tree-only observation that the commit tree lacked SHA256SUMS.txt was correct about that tracked tree but did not describe the supplied worker package; the requested supplied-package verification PASS is now established. The `.agents/skills` entrypoints and references are local copies matching those manifest hashes.
+
+Visible global cloud skill catalog names (from skills__list; names only, no unrelated skill contents opened): hugging-face:hf-cli, hugging-face:huggingface-community-evals, hugging-face:huggingface-datasets, hugging-face:huggingface-gradio, hugging-face:huggingface-jobs, hugging-face:huggingface-llm-trainer, hugging-face:huggingface-paper-publisher, hugging-face:huggingface-papers, hugging-face:huggingface-trackio, hugging-face:huggingface-vision-trainer, hugging-face:transformers-js, app-6a7f2f8bd57081919ffc6623a333942a:sofa, app-6a7f2f8bd57081919ffc6623a333942a:sofa-contribute, app-6a7f2f8bd57081919ffc6623a333942a:sofa-status, app-6a83901dde988191b3f3cefdcc19acfa:capture-tasks-from-meeting-notes, app-6a83901dde988191b3f3cefdcc19acfa:generate-status-report, app-6a83901dde988191b3f3cefdcc19acfa:jira-sprint-dashboard, app-6a83901dde988191b3f3cefdcc19acfa:search-company-knowledge, app-6a83901dde988191b3f3cefdcc19acfa:spec-to-backlog, app-6a83901dde988191b3f3cefdcc19acfa:triage-issue. The executor skill catalog returned no skills.

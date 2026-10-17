@@ -1,0 +1,1 @@
+{"inputs":{"issueIdOrKey":"JTS-544","transitionId":"999999"},"result":{"content":[{"type":"text","text":"{\"error\":true,\"message\":\"Failed to transition issue: 400 {\\\"errorMessages\\\":[\\\"Transition id 999999 is not valid for this issue.\\\"],\\\"errors\\\":{}}\"}"}],"structuredContent":{"error_code":"INVALID_ARGUMENT"},"isError":true}}

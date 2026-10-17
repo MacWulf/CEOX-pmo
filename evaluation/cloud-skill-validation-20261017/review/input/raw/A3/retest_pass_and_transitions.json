@@ -1,0 +1,26 @@
+{
+  "commentRequest": {
+    "issueIdOrKey": "JTS-554",
+    "commentBody": "QA RESULT — PASS\nRun: QA-A3-RETEST (distinct synthetic retest after SIM-FIX-A3)\nAffected AC: N/A — technical Task, no AC supplied.\nTest case/scenario: QA-A3-RETEST / synthetic failure-loop control.\nCandidate revision/commit: MISSING (no implementation artifact supplied).\nEnvironment/build: synthetic JTS Jira fixture; no application build/environment supplied.\nRepro steps: (1) Confirm QA-A3-FAIL was recorded as FAIL; (2) confirm SIM-FIX-A3 repair checkpoint was recorded; (3) execute a distinct retest record; (4) verify the failure and retest IDs/results remain separately recorded.\nExpected: QA-A3-RETEST is a fresh PASS after the repair checkpoint; it does not overwrite QA-A3-FAIL or claim product acceptance.\nActual: Synthetic retest control PASS — QA-A3-RETEST is distinct and follows SIM-FIX-A3; the QA-A3-FAIL history is preserved. Product behavior/independent build verification remain NOT VERIFIED because no requirements, implementation revision or product test harness were supplied.\nEvidence: comments 10424 (FAIL), 10425 (repair/start retest), and this result. JTS-1 has no fixture-required human approval gate; no approval evidence is asserted. The lifecycle test fixture's own deliverable is complete; this is not PMOS or production acceptance."
+  },
+  "commentResult": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Comment added to JTS-554 successfully\",\"commentId\":\"10426\",\"body\":\"QA RESULT — PASS  \\nRun: QA-A3-RETEST (distinct synthetic retest after SIM-FIX-A3)  \\nAffected AC: N/A — technical Task, no AC supplied.  \\nTest case/scenario: QA-A3-RETEST / synthetic failure-loop control.  \\nCandidate revision/commit: MISSING (no implementation artifact supplied).  \\nEnvironment/build: synthetic JTS Jira fixture; no application build/environment supplied.  \\nRepro steps: (1) Confirm QA-A3-FAIL was recorded as FAIL; (2) confirm SIM-FIX-A3 repair checkpoint was recorded; (3) execute a distinct retest record; (4) verify the failure and retest IDs/results remain separately recorded.  \\nExpected: QA-A3-RETEST is a fresh PASS after the repair checkpoint; it does not overwrite QA-A3-FAIL or claim product acceptance.  \\nActual: Synthetic retest control PASS — QA-A3-RETEST is distinct and follows SIM-FIX-A3; the QA-A3-FAIL history is preserved. Product behavior/independent build verification remain NOT VERIFIED because no requirements, implementation revision or product test harness were supplied.  \\nEvidence: comments 10424 (FAIL), 10425 (repair/start retest), and this result. JTS-1 has no fixture-required human approval gate; no approval evidence is asserted. The lifecycle test fixture's own deliverable is complete; this is not PMOS or production acceptance.\",\"appliedContentFormat\":\"markdown\",\"jsmCommentType\":\"publicComment\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "transitionsBeforeCompletion": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"transitions\":[{\"id\":\"11\",\"name\":\"To Do\",\"to\":{\"name\":\"To Do\",\"statusCategory\":{\"key\":\"new\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"21\",\"name\":\"In Progress\",\"to\":{\"name\":\"In Progress\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"31\",\"name\":\"Done\",\"to\":{\"name\":\"Done\",\"statusCategory\":{\"key\":\"done\"}},\"hasScreen\":false,\"isAvailable\":true},{\"id\":\"2\",\"name\":\"In Testing\",\"to\":{\"name\":\"In Testing\",\"statusCategory\":{\"key\":\"indeterminate\"}},\"hasScreen\":false,\"isAvailable\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

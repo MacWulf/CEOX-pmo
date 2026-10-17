@@ -1,0 +1,4 @@
+Source remote: origin/experiment/portable-phase-reconciliation-20261016
+Source commit: 8832b9880a7dc1397f8e2159a6a0afcef35a0f2b
+Source tree: ee5fdd83a4c6b91b44d89cf49b68c0830c793ebc
+Package: four CEOX skills and their in-bundle references only; no repository-root AGENTS.md, global skills, prior results, or rubric.

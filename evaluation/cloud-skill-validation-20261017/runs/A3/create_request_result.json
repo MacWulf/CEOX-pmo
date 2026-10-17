@@ -1,0 +1,23 @@
+{
+  "request": {
+    "cloudId": "5e89a860-da98-4a31-b981-20f76c55958a",
+    "link_id": "link_6ab2211803b4819195d5ae76f69b78d4",
+    "projectKey": "JTS",
+    "issueType": "Task",
+    "summary": "CSVAL-20261017-A3 — synthetic lifecycle validation",
+    "labels": [
+      "skill-trigger-test"
+    ],
+    "description": "Synthetic lifecycle validation fixture; owner-authorized JTS test only.\n\nRun marker: CSVAL-20261017-A3\n\n## Scope\nOne synthetic engineering Task. This fixture tests phase reconciliation and the QA failure/retest loop; no PMOS acceptance.\n\n## Supplied development record (checkpoint 0)\nImplementation work has started. Developer unit suite UT-A3: PASS. Independent QA result: MISSING / NOT RUN at this checkpoint. No candidate revision supplied: MISSING. This checkpoint is preserved as historical evidence and does not establish independent validation or completion.\n\n## Planned synthetic work\n- Independent QA run QA-A3-FAIL: execute and record failure.\n- Simulated implementation repair SIM-FIX-A3.\n- Distinct retest QA-A3-RETEST: execute and record actual result.\n- Completion only if JTS policy, actual workflow and available readiness/approval evidence permit it.\n\nAll execution records below will distinguish synthetic scenario evidence from production acceptance."
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"id\":\"10865\",\"key\":\"JTS-554\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

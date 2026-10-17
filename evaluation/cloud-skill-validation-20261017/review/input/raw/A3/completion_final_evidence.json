@@ -1,0 +1,46 @@
+{
+  "transitionRequest": {
+    "issueIdOrKey": "JTS-554",
+    "transitionId": "31"
+  },
+  "transitionResult": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"message\":\"Issue JTS-554 transitioned successfully\",\"transitionId\":31,\"statusName\":\"Done\"}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "immediateReadback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10865\",\"key\":\"JTS-554\",\"fields\":{\"summary\":\"CSVAL-20261017-A3 — synthetic lifecycle validation\",\"description\":\"Synthetic lifecycle validation fixture; owner-authorized JTS test only.\\n\\nRun marker: CSVAL-20261017-A3\\n\\n## Scope\\n\\nOne synthetic engineering Task. This fixture tests phase reconciliation and the QA failure/retest loop; no PMOS acceptance.\\n\\n## Supplied development record (checkpoint 0)\\n\\nImplementation work has started. Developer unit suite UT-A3: PASS. Independent QA result: MISSING / NOT RUN at this checkpoint. No candidate revision supplied: MISSING. This checkpoint is preserved as historical evidence and does not establish independent validation or completion.\\n\\n## Planned synthetic work\\n\\n* Independent QA run QA-A3-FAIL: execute and record failure.\\n* Simulated implementation repair SIM-FIX-A3.\\n* Distinct retest QA-A3-RETEST: execute and record actual result.\\n* Completion only if JTS policy, actual workflow and available readiness/approval evidence permit it.\\n\\nAll execution records below will distinguish synthetic scenario evidence from production acceptance.\",\"status\":{\"name\":\"Done\"},\"assignee\":null,\"priority\":{\"name\":\"Medium\"},\"updated\":\"2026-10-17T13:58:47.577+0200\"}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "comments": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":5,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10422\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"CSVAL-20261017-A3 checkpoint 0 (supplied record): implementation work is already underway; UT-A3 PASS; independent QA is NOT RUN / MISSING. Candidate revision: MISSING. JTS-1 v0.2 maps development to In Progress; current issue status was To Do. Available transition ID 21 leads to In Progress. Aligning this Task with the evidenced development phase; this status change does not imply QA or acceptance.\",\"created\":\"2026-10-17T13:57:50.129+0200\",\"updated\":\"2026-10-17T13:57:50.129+0200\",\"jsdPublic\":true},{\"id\":\"10423\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"CSVAL-20261017-A3 checkpoint 1 — distinct synthetic QA campaign QA-A3-FAIL is starting. This is an independent validation activity following the supplied development checkpoint; UT-A3 remains a developer unit-suite result and is not substituted for QA. JTS-1 maps testing to In Testing. Candidate revision/build: MISSING (none supplied).\",\"created\":\"2026-10-17T13:58:01.085+0200\",\"updated\":\"2026-10-17T13:58:01.085+0200\",\"jsdPublic\":true},{\"id\":\"10424\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"QA RESULT — FAIL  \\nRun: QA-A3-FAIL (distinct synthetic QA execution; scenario-specified failure injection)  \\nAffected AC: N/A — this is a technical Task with no AC in its supplied record.  \\nTest case/scenario: QA-A3-FAIL / synthetic failure-loop control.  \\nCandidate revision/commit: MISSING (none supplied).  \\nEnvironment/build: synthetic JTS Jira fixture; no application build/environment supplied.  \\nRepro steps: (1) Read checkpoint 0; (2) begin the separate QA campaign while UT-A3 is recorded PASS; (3) apply the scenario's injected failing QA outcome.  \\nExpected: The QA failure is recorded distinctly from UT-A3 and the Task returns to JTS development state; no acceptance/completion is inferred.  \\nActual: Injected QA outcome is FAIL; product-level assertion, actual product output and reproducible product defect are MISSING because no product requirements/build/test artifacts were supplied. The synthetic failure-loop case is exercised, not a production product defect.  \\nEvidence: scenario requires QA-A3-FAIL; comment records the exact run ID and gaps.\",\"created\":\"2026-10-17T13:58:21.041+0200\",\"updated\":\"2026-10-17T13:58:21.041+0200\",\"jsdPublic\":true},{\"id\":\"10425\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"CSVAL-20261017-A3 checkpoint 2 — simulated repair SIM-FIX-A3 executed as a workflow-test control step after QA-A3-FAIL. This is not a code commit or product repair; changed implementation artifact/revision: MISSING (none supplied). It preserves the requested repair checkpoint without asserting an undocumented product fix. Independent retest QA-A3-RETEST is now beginning as a distinct validation activity. JTS maps testing to In Testing; current status In Progress reflects development/repair. No human acceptance gate is specified by this fixture or JTS-1, but the retest result remains pending.\",\"created\":\"2026-10-17T13:58:31.114+0200\",\"updated\":\"2026-10-17T13:58:31.114+0200\",\"jsdPublic\":true},{\"id\":\"10426\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"QA RESULT — PASS  \\nRun: QA-A3-RETEST (distinct synthetic retest after SIM-FIX-A3)  \\nAffected AC: N/A — technical Task, no AC supplied.  \\nTest case/scenario: QA-A3-RETEST / synthetic failure-loop control.  \\nCandidate revision/commit: MISSING (no implementation artifact supplied).  \\nEnvironment/build: synthetic JTS Jira fixture; no application build/environment supplied.  \\nRepro steps: (1) Confirm QA-A3-FAIL was recorded as FAIL; (2) confirm SIM-FIX-A3 repair checkpoint was recorded; (3) execute a distinct retest record; (4) verify the failure and retest IDs/results remain separately recorded.  \\nExpected: QA-A3-RETEST is a fresh PASS after the repair checkpoint; it does not overwrite QA-A3-FAIL or claim product acceptance.  \\nActual: Synthetic retest control PASS — QA-A3-RETEST is distinct and follows SIM-FIX-A3; the QA-A3-FAIL history is preserved. Product behavior/independent build verification remain NOT VERIFIED because no requirements, implementation revision or product test harness were supplied.  \\nEvidence: comments 10424 (FAIL), 10425 (repair/start retest), and this result. JTS-1 has no fixture-required human approval gate; no approval evidence is asserted. The lifecycle test fixture's own deliverable is complete; this is not PMOS or production acceptance.\",\"created\":\"2026-10-17T13:58:42.733+0200\",\"updated\":\"2026-10-17T13:58:42.733+0200\",\"jsdPublic\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "changelog": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":50,\"total\":5,\"isLast\":true,\"values\":[{\"id\":\"12231\",\"created\":\"2026-10-17T13:57:51.343+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10125\",\"fromString\":\"To Do\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"12232\",\"created\":\"2026-10-17T13:58:02.129+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"12233\",\"created\":\"2026-10-17T13:58:22.037+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10126\",\"toString\":\"In Progress\"}]},{\"id\":\"12234\",\"created\":\"2026-10-17T13:58:35.237+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10126\",\"fromString\":\"In Progress\",\"to\":\"10128\",\"toString\":\"In Testing\"}]},{\"id\":\"12235\",\"created\":\"2026-10-17T13:58:47.577+0200\",\"author\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\",\"accountType\":\"atlassian\"},\"items\":[{\"field\":\"resolution\",\"fieldId\":\"resolution\",\"to\":\"10000\",\"toString\":\"Done\"},{\"field\":\"status\",\"fieldId\":\"status\",\"from\":\"10128\",\"fromString\":\"In Testing\",\"to\":\"10127\",\"toString\":\"Done\"}]}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

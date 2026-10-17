@@ -1,0 +1,6 @@
+Observed at 2026-10-17 12:13:41 UTC
+Command: git ls-remote https://github.com/MacWulf/CEOX-pmo.git refs/heads/experiment/portable-phase-reconciliation-20261016 refs/heads/experiment/cloud-skill-validation-20261017
+Exit code: 0
+Raw stdout:
+8832b9880a7dc1397f8e2159a6a0afcef35a0f2b	refs/heads/experiment/portable-phase-reconciliation-20261016
+
