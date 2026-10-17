@@ -257,6 +257,12 @@ def _strip_fenced_code(content: str) -> str:
 
         if fence_char is None:
             match = FENCE_START.match(markdown_line)
+            if (
+                match
+                and match.group(1)[0] == "`"
+                and "`" in markdown_line[match.end() :]
+            ):
+                match = None
             if match:
                 fence_char = match.group(1)[0]
                 fence_length = len(match.group(1))
@@ -329,19 +335,23 @@ def _mask_inline_code(content: str) -> tuple[str, list[str]]:
 def _extract_links(content: str) -> list[MarkdownLink]:
     links: list[MarkdownLink] = []
     for match in LINK_START.finditer(content):
+        link_start = match.start()
         backslash_count = 0
-        before = match.start() - 1
+        before = link_start - 1
         while before >= 0 and content[before] == "\\":
             backslash_count += 1
             before -= 1
         if backslash_count % 2:
-            continue
+            if content[link_start] == "!":
+                link_start += 1
+            else:
+                continue
 
         parsed = _parse_link_destination(content, match.end())
         if parsed is None:
             continue
         target, _end = parsed
-        line = content.count("\n", 0, match.start()) + 1
+        line = content.count("\n", 0, link_start) + 1
         links.append(MarkdownLink(target=target, line=line))
     return links
 
@@ -418,6 +428,10 @@ def _finish_link_title(
 
 
 def _heading_anchors(content: str) -> set[str]:
+    frontmatter = FRONTMATTER.match(content)
+    if frontmatter:
+        content = content[frontmatter.end() :]
+
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
     visible, _code_spans = _mask_inline_code(without_comments)

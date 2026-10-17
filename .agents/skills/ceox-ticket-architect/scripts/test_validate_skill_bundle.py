@@ -210,6 +210,8 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 + r"\[not a link](references/escaped-only.md)"
                 + "\n"
                 + r"\\[actual link](references/local.md)"
+                + "\n"
+                + r"\![escaped marker link](references/missing.md)"
                 + "\n",
                 encoding="utf-8",
             )
@@ -217,7 +219,43 @@ class SkillBundleValidatorTests(unittest.TestCase):
             audit = audit_bundle(root)
 
             self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
-            self.assertEqual(audit.link_count, 5)
+            self.assertTrue(
+                any("Broken local link references/missing.md" in error for error in audit.errors)
+            )
+            self.assertEqual(audit.link_count, 6)
+
+    def test_backtick_in_fence_info_does_not_hide_following_link(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n```bad`info\n"
+                + "[broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_skill_frontmatter_is_not_a_setext_heading(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[metadata](SKILL.md#description-test-skill)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(
+                any("Missing anchor #description-test-skill" in error for error in errors)
+            )
 
     def test_unquoted_link_after_blockquote_fence_is_still_checked(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
