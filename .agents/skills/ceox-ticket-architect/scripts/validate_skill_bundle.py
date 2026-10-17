@@ -47,12 +47,9 @@ LOCAL_HELPER = re.compile(
     r"(?:#[A-Za-z0-9_.-]+)?",
     re.IGNORECASE,
 )
-HTML_ANCHOR = re.compile(
-    r"<[A-Za-z][^<>]*?\b(?:id|name)\s*=\s*(['\"])(.*?)\1[^<>]*>",
-    re.IGNORECASE,
-)
 ATX_HEADING = re.compile(r"^ {0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 SETEXT_HEADING = re.compile(r"^ {0,3}(=+|-+)[ \t]*$")
+LIST_ITEM = re.compile(r"^ {0,3}(?:[-+*]|\d{1,9}[.)])([ \t]+)")
 
 
 @dataclass(frozen=True)
@@ -162,7 +159,15 @@ def audit_bundle(root: Path) -> BundleAudit:
             continue
         clean, code_spans = _document_text(body)
         for link in _extract_links(clean):
-            parsed = urlsplit(link.target.strip())
+            try:
+                parsed = urlsplit(link.target.strip())
+            except ValueError:
+                link_count += 1
+                errors.append(
+                    f"Malformed Markdown link target {link.target}: "
+                    f"{source.relative_to(root)}:{link.line}"
+                )
+                continue
             if parsed.scheme or parsed.netloc or not link.target.strip() or link.target.strip().startswith("$"):
                 continue
 
@@ -260,39 +265,81 @@ def _strip_fenced_code(content: str) -> str:
     fence_char: str | None = None
     fence_length = 0
     fence_quote_depth = 0
+    fence_list_indent = 0
+    list_indents: list[int] = []
+    list_quote_depth: int | None = None
     for line in content.splitlines(keepends=True):
         markdown_line, quote_depth = _strip_blockquote_prefixes(line)
-        if fence_char is not None and quote_depth < fence_quote_depth:
+        if quote_depth != list_quote_depth:
+            list_indents.clear()
+            list_quote_depth = quote_depth
+        line_indent = len(markdown_line) - len(markdown_line.lstrip(" "))
+        blank = not markdown_line.strip()
+
+        if fence_char is not None and (
+            quote_depth < fence_quote_depth
+            or (fence_list_indent and not blank and line_indent < fence_list_indent)
+        ):
             fence_char = None
             fence_length = 0
             fence_quote_depth = 0
+            fence_list_indent = 0
 
-        if fence_char is None:
-            match = FENCE_START.match(markdown_line)
-            if (
-                match
-                and match.group(1)[0] == "`"
-                and "`" in markdown_line[match.end() :]
-            ):
-                match = None
-            if match:
-                fence_char = match.group(1)[0]
-                fence_length = len(match.group(1))
-                fence_quote_depth = quote_depth
-                result.append("\n" if line.endswith("\n") else "")
-            else:
-                result.append(line)
+        if fence_char is not None:
+            fence_line = markdown_line
+            if fence_list_indent and line_indent >= fence_list_indent:
+                fence_line = markdown_line[fence_list_indent:]
+            closing = re.match(
+                rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
+                fence_line,
+            )
+            if closing and quote_depth == fence_quote_depth:
+                fence_char = None
+                fence_length = 0
+                fence_quote_depth = 0
+                fence_list_indent = 0
+            result.append("\n" if line.endswith("\n") else "")
             continue
 
-        closing = re.match(
-            rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_length},}}[ \t]*(?:\r?\n)?$",
-            markdown_line,
+        while list_indents and not blank and line_indent < list_indents[-1]:
+            list_indents.pop()
+        container_indent = (
+            list_indents[-1]
+            if list_indents and line_indent >= list_indents[-1]
+            else 0
         )
-        if closing and quote_depth == fence_quote_depth:
-            fence_char = None
-            fence_length = 0
-            fence_quote_depth = 0
-        result.append("\n" if line.endswith("\n") else "")
+        list_line = markdown_line[container_indent:] if container_indent else markdown_line
+        marker = LIST_ITEM.match(list_line)
+        if marker:
+            item_indent = container_indent + marker.end()
+            if list_indents and container_indent == list_indents[-1]:
+                if item_indent > list_indents[-1]:
+                    list_indents.append(item_indent)
+                else:
+                    list_indents[-1] = item_indent
+            else:
+                list_indents.append(item_indent)
+            fence_line = list_line[marker.end() :]
+            opener_list_indent = item_indent
+        else:
+            fence_line = list_line
+            opener_list_indent = container_indent
+
+        match = FENCE_START.match(fence_line)
+        if match:
+            if (
+                match.group(1)[0] == "`"
+                and "`" in fence_line[match.end() :]
+            ):
+                match = None
+        if match:
+            fence_char = match.group(1)[0]
+            fence_length = len(match.group(1))
+            fence_quote_depth = quote_depth
+            fence_list_indent = opener_list_indent
+            result.append("\n" if line.endswith("\n") else "")
+        else:
+            result.append(line)
     return "".join(result)
 
 
@@ -508,12 +555,8 @@ def _heading_anchors(content: str) -> set[str]:
     without_blocks = _strip_indented_code(_strip_fenced_code(content))
     without_comments = _strip_html_comments(without_blocks)
     visible, _code_spans = _mask_inline_code(without_comments)
-    anchors = {
-        match.group(2)
-        for match in HTML_ANCHOR.finditer(visible)
-        if not _has_odd_backslash_escape(visible, match.start())
-    }
-    lines = visible.splitlines()
+    anchors = _html_anchor_values(visible)
+    lines = _mask_multiline_code_spans(without_comments).splitlines()
     headings: list[str] = []
 
     for index, original in enumerate(lines):
@@ -553,6 +596,93 @@ def _heading_anchors(content: str) -> set[str]:
     return anchors
 
 
+def _mask_multiline_code_spans(content: str) -> str:
+    output: list[str] = []
+    cursor = 0
+    for start, end, span in _inline_code_spans(content):
+        if "\n" not in span:
+            continue
+        output.append(content[cursor:start])
+        output.append(re.sub(r"[^\n]", " ", content[start:end]))
+        cursor = end
+    output.append(content[cursor:])
+    return "".join(output)
+
+
+def _html_anchor_values(content: str) -> set[str]:
+    anchors: set[str] = set()
+    cursor = 0
+    while cursor < len(content):
+        start = content.find("<", cursor)
+        if start == -1:
+            break
+        if _has_odd_backslash_escape(content, start):
+            cursor = start + 1
+            continue
+        tag_name = re.match(r"<[A-Za-z][A-Za-z0-9:-]*", content[start:])
+        if not tag_name:
+            cursor = start + 1
+            continue
+
+        attributes_start = start + tag_name.end()
+        end = attributes_start
+        quote: str | None = None
+        while end < len(content):
+            char = content[end]
+            if quote:
+                if char == quote:
+                    quote = None
+            elif char in "'\"":
+                quote = char
+            elif char == ">" or char == "<":
+                break
+            end += 1
+        if end >= len(content) or content[end] != ">" or quote:
+            cursor = start + 1
+            continue
+
+        anchors.update(_quoted_anchor_attributes(content, attributes_start, end))
+        cursor = end + 1
+    return anchors
+
+
+def _quoted_anchor_attributes(content: str, start: int, end: int) -> set[str]:
+    anchors: set[str] = set()
+    cursor = start
+    while cursor < end:
+        while cursor < end and (content[cursor].isspace() or content[cursor] == "/"):
+            cursor += 1
+        name_start = cursor
+        while cursor < end and content[cursor] not in "\t\r\n =/>\"'":
+            cursor += 1
+        if cursor == name_start:
+            cursor += 1
+            continue
+        name = content[name_start:cursor].lower()
+        while cursor < end and content[cursor].isspace():
+            cursor += 1
+        if cursor >= end or content[cursor] != "=":
+            continue
+        cursor += 1
+        while cursor < end and content[cursor].isspace():
+            cursor += 1
+        if cursor >= end or content[cursor] not in "'\"":
+            while cursor < end and not content[cursor].isspace():
+                cursor += 1
+            continue
+        delimiter = content[cursor]
+        cursor += 1
+        value_start = cursor
+        while cursor < end and content[cursor] != delimiter:
+            cursor += 1
+        if cursor >= end:
+            break
+        if name in {"id", "name"}:
+            anchors.add(content[value_start:cursor])
+        cursor += 1
+    return anchors
+
+
 def _strip_blockquote(line: str) -> str:
     return _strip_blockquote_prefixes(line)[0]
 
@@ -569,7 +699,11 @@ def _strip_blockquote_prefixes(line: str) -> tuple[str, int]:
 
 def _strip_frontmatter(content: str) -> str:
     frontmatter = FRONTMATTER.match(content)
-    return content[frontmatter.end() :] if frontmatter else content
+    if not frontmatter:
+        return content
+    prefix = content[: frontmatter.end()]
+    masked_prefix = "".join(char if char in "\r\n" else " " for char in prefix)
+    return masked_prefix + content[frontmatter.end() :]
 
 
 def _github_slug(heading: str) -> str:

@@ -187,6 +187,30 @@ class SkillBundleValidatorTests(unittest.TestCase):
                 any("Missing anchor #unterminated-anchor" in error for error in errors)
             )
 
+    def test_anchor_attributes_must_be_exact_attribute_names(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            reference = skill / "references" / "local.md"
+            reference.write_text(
+                '<div data-id="suffix-fake"></div>\n'
+                + '<div title=" id=\'value-fake\'"></div>\n',
+                encoding="utf-8",
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[suffix](references/local.md#suffix-fake)\n"
+                + "[value](references/local.md#value-fake)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Missing anchor #suffix-fake" in error for error in errors))
+            self.assertTrue(any("Missing anchor #value-fake" in error for error in errors))
+
     def test_frontmatter_links_do_not_make_references_reachable(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -420,6 +444,68 @@ class SkillBundleValidatorTests(unittest.TestCase):
 
             errors, _ = validate_bundle(root)
 
+            self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
+
+    def test_fenced_code_inside_list_does_not_link_reference(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            orphan = skill / "references" / "list-code.md"
+            orphan.write_text("# List code\n", encoding="utf-8")
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "\n- example\n\n"
+                + "    ~~~markdown\n"
+                + "    [example](references/list-code.md)\n"
+                + "    ~~~\n",
+                encoding="utf-8",
+            )
+
+            audit = audit_bundle(root)
+
+            self.assertTrue(any("Unreachable reference" in error for error in audit.errors))
+            self.assertEqual(audit.link_count, 4)
+
+    def test_heading_slug_preserves_inline_code_text(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            skill = root / ".agents" / "skills" / EXPECTED[0]
+            (skill / "references" / "local.md").write_text(
+                "# Use `foo` now\n", encoding="utf-8"
+            )
+            manifest = skill / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[valid](references/local.md#use-foo-now)\n"
+                + "[invalid](references/local.md#use-now)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertEqual(
+                sum("Missing anchor #use-now" in error for error in errors), 1
+            )
+            self.assertFalse(any("Missing anchor #use-foo-now" in error for error in errors))
+
+    def test_invalid_url_authority_is_reported_without_aborting(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_bundle(root)
+            manifest = root / ".agents" / "skills" / EXPECTED[0] / "SKILL.md"
+            manifest.write_text(
+                manifest.read_text(encoding="utf-8")
+                + "[external](http://[bad)\n"
+                + "[broken](references/missing.md)\n",
+                encoding="utf-8",
+            )
+
+            errors, _ = validate_bundle(root)
+
+            self.assertTrue(any("Malformed Markdown link target" in error for error in errors))
             self.assertTrue(any("Broken local link references/missing.md" in error for error in errors))
 
     def test_indented_code_inside_blockquote_does_not_link_reference(self) -> None:
