@@ -19,7 +19,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Repository structure and links
+      - name: Repository structure and required docs
         run: python scripts/validate_repo.py
       - name: Portable four-skill bundle
         run: python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
