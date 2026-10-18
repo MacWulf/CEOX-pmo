@@ -1,6 +1,6 @@
-# Portable lifecycle phase reconciliation — experimental candidate
+# Portable lifecycle phase reconciliation — supervised pilot
 
-**State:** Unaccepted candidate for an explicitly requested CEOX PMO experiment (2026-10-16). Testing this branch does not amend the accepted company core or automatically activate it in other projects. This file is portable across agent hosts; do not require Codex, root `AGENTS.md`, hooks, or host-specific tools.
+**State (2026-10-17):** The version merged into `main` through PR #10 is now used in a supervised pilot during actual work. This is not general company policy. Fully autonomous operation, automatic skill activation, host-level instruction isolation and elimination of Jira-write risks are not established by this decision. The procedure below remains portable across agent hosts; do not require Codex, root `AGENTS.md`, hooks, or host-specific tools. Its normative operating steps are unchanged by the pilot-status update.
 
 ## Applicability and ownership
 

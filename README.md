@@ -29,7 +29,7 @@ Use the target Jira site's own project profile, actual issue permissions and cur
 
 4. Start with an explicit skill invocation and a read-only audit of the intended Jira project; verify which skill paths were actually loaded.
 
-The Python validators check structure and references, **not** real Jira behavior, automatic skill activation, or runtime isolation.
+The Python validators check skill packaging, required files and metadata. They deliberately do **not** parse Markdown links/anchors or prove real Jira behavior, automatic skill activation, or runtime isolation.
 
 ## Operational boundaries
 

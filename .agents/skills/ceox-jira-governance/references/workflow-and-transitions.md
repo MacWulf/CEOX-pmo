@@ -16,7 +16,7 @@ Determine phase from the work actually underway, not only from product execution
 
 ## Permissions and gates
 
-For the experimental candidate's event-based execution steps and verified outcomes, use [portable phase reconciliation](phase-reconciliation.md). This reference remains authoritative for semantic workflow mappings, readiness and transition safety.
+For the supervised pilot's event-based execution steps and verified outcomes, use [portable phase reconciliation](phase-reconciliation.md). This reference remains authoritative for semantic workflow mappings, readiness and transition safety.
 
 - During explicitly authorized substantive work, align the owning issue at start, resume, material phase change and completion with the verified phase. Do not ask for separate approval for each authorized transition.
 - Before each move, verify the target project's policy, the issue's actual allowed transitions, and phase exit criteria. Move only to the status that represents the phase actually reached. Never skip or infer a gate from a status label alone.

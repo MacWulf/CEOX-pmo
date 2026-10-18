@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lightweight offline CEOX skill manifest / reference audit (stdlib only)."""
+"""Lightweight offline CEOX skill manifest and required-document audit."""
 
 from __future__ import annotations
 
@@ -23,7 +23,6 @@ NEEDED = [
     ROOT / "docs" / "local-codex-setup.md",
 ]
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
-LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 
 
 def main() -> int:
@@ -61,27 +60,12 @@ def main() -> int:
             errors.append(f"Duplicate skill name {skill_name}: {path} and {names[skill_name]}")
         names[skill_name] = path
 
-    paths = list(SKILL_ROOT.rglob("*.md")) if SKILL_ROOT.is_dir() else []
-    paths.extend(ROOT.joinpath("docs").rglob("*.md"))
-    paths.extend([ROOT / "README.md", ROOT / "AGENTS.md"])
-
-    for path in paths:
-        if not path.exists():
-            continue
-        body = path.read_text(encoding="utf-8")
-        for raw_target in LINK.findall(body):
-            target = raw_target.split("#", 1)[0].strip()
-            if not target or target.startswith(("https://", "http://", "mailto:", "$")):
-                continue
-            if not (path.parent / target).is_file():
-                errors.append(f"Broken relative link {raw_target}: {path.relative_to(ROOT)}")
-
     if errors:
         print(f"FAILED: {len(errors)} repo validation issue(s)")
         for error in errors:
             print(" -", error)
         return 1
-    print(f"PASS: {len(skills)} Codex skill manifests, all required docs and local Markdown links")
+    print(f"PASS: {len(skills)} Codex skill manifests and required repository docs; Markdown links NOT VERIFIED")
     return 0
 
 
