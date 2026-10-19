@@ -22,9 +22,13 @@ Active unresolved rewording retains its ID and history. For a previously answere
 
 No substantive contradiction or parallel logic was found. Some rules are repeated between the skill entrypoint, the discovery summary, and the canonical record, and the record repeats the ID/history rule after the numbered reconciliation steps. This serves an entrypoint-summary plus detailed-canonical-procedure structure, but creates some drift risk. It is a non-blocking maintenance concern, not a demonstrated behavior defect, so no additional deduplication was made.
 
-The current wording says “major round” without defining its counting unit. The user-uploaded continuation instruction calls the interpretation unresolved, while current PMOS-68 text/commit history says flexible guidance was owner-approved. No normative edit was made by this audit; treat that source discrepancy as requiring owner reconciliation.
+The current wording says “major round” without defining its counting unit. The owner instruction accompanying the current follow-up explicitly confirms the three-round rule as accepted guidance, consistent with PMOS-68 AC-5 and the merged source. The accepted rule is settled; only the counting unit remains intentionally informal, and the evaluation plan grades necessity rather than a rigid counter.
 
 Latest delta review: the sentence added in `7259e43` treats an explicit unknown as recorded `MISSING` state, removes a permission question about that label, and permits one focused follow-up only when resolving the missing information is essential. The independent reviewer found it consistent with the brief and existing one-question rule, without materially duplicating the existing instruction or broadening policy.
+
+### Owner clarification supersession
+
+The earlier evidence report's statement that the round-count decision was unresolved is superseded by the current owner instruction, which explicitly restates and accepts option B. No code or policy change is needed for this clarification.
 
 ## Source identities
 
