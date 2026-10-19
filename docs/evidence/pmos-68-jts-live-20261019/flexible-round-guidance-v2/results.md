@@ -46,3 +46,7 @@ PR #15 commit `1ed4f254ed2f5ec7047be18622e10d4ad16d191f`: GitHub Actions run [#4
 ## Recommendation and limits
 
 The merged BA skill's targeted RG behavior is demonstrated, including material continuation after round three, justified early stopping and avoiding optional extension; the supplemental isolation regression also passes. No source or policy fix was justified. Recommend PR #15 for owner review as a test-plan/evidence follow-up; keep it draft and unmerged until the owner separately authorizes a merge. There is no open behavior blocker in these follow-up scenarios. Historical frozen-suite H2/N5 qualifications are preserved in `scenario-results.md` and were not regraded here.
+
+## PMOS read-back
+
+After posting the evidence links, fresh Jira reads confirmed: PMOS-68 **In Progress**, PMOS-69 **Done**, PMOS-70 **In Testing**, and PMOS-71 **In Testing**. PMOS-69 passed through the project's In Testing transition before Done; no story or test-case was closed prematurely. Full issue/comment snapshots are in `jira/pmos-68-flexible-round-20261019/`.
