@@ -1,0 +1,110 @@
+# Validation and external-evidence log
+
+Date: 2026-10-19
+Target HEAD: 007907980e49d13ff1e6bc71d51b577efc6756d5
+All four prescribed repository commands ran in the existing environment; no reinstall was done.
+
+## Repository validator
+
+Command:
+python scripts/validate_repo.py
+
+Exit code: 0
+Stdout:
+PASS: 4 Codex skill manifests and required repository docs; Markdown links NOT VERIFIED
+
+## Skill-bundle validator
+
+Command:
+python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
+
+Exit code: 0
+Stdout:
+STRUCTURAL PASS: 4 manifests, 34 required files, 30 readable Markdown files. Markdown links/anchors and runtime behavior NOT VERIFIED.
+
+## Skill-bundle validator tests
+
+Command:
+python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py
+
+Exit code: 0
+Stdout:
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.084s
+
+OK
+
+## Existing repository unit tests
+
+Command:
+python -m unittest discover -s tests -p 'test_*.py'
+
+Exit code: 0
+Stdout:
+.......................
+----------------------------------------------------------------------
+Ran 23 tests in 0.011s
+
+OK
+
+## GitHub Actions/checks lookup
+
+GitHub connector operation:
+fetch_commit_workflow_runs(repository=MacWulf/CEOX-pmo, commit=007907980e49d13ff1e6bc71d51b577efc6756d5)
+
+Result:
+workflow_runs: []
+
+The connector operation is limited to PR-triggered runs. No Actions PASS is claimed.
+
+Command:
+gh api repos/MacWulf/CEOX-pmo/commits/007907980e49d13ff1e6bc71d51b577efc6756d5/check-runs
+
+Exit code: 1
+Stderr:
+Get "https://api.github.com/repos/MacWulf/CEOX-pmo/commits/007907980e49d13ff1e6bc71d51b577efc6756d5/check-runs": Forbidden
+
+## Teleprompter source reference
+
+Command:
+git ls-remote https://github.com/MacWulf/teleprompter-pmo.git HEAD refs/heads/main refs/heads/master
+
+Exit code: 0
+Stdout:
+e91b59c10fdbec050fd79c0746303c3d082be800    HEAD
+e91b59c10fdbec050fd79c0746303c3d082be800    refs/heads/master
+
+Read-only clone resolved original source commit e91b59c10fdbec050fd79c0746303c3d082be800.
+
+## Conditional wrong-branch cleanup
+
+Before deletion:
+
+Command:
+git ls-remote https://github.com/MacWulf/jira-delivery-mcp.git refs/heads/feature/kan-ba-living-discovery-reconciliation-20261019 refs/heads/main
+
+Exit code: 0
+Stdout:
+2013ac343d92d0750b714d0abb663d3bd3f6ed1a    refs/heads/feature/kan-ba-living-discovery-reconciliation-20261019
+2013ac343d92d0750b714d0abb663d3bd3f6ed1a    refs/heads/main
+
+GitHub PR search for head:MacWulf:feature/kan-ba-living-discovery-reconciliation-20261019 returned an empty issues list. Branch search returned the exact branch. Identical SHA means zero branch-only commits.
+
+Deletion command, issued from the CEOX target worktree after the conditions were verified:
+git push https://github.com/MacWulf/jira-delivery-mcp.git --delete feature/kan-ba-living-discovery-reconciliation-20261019
+
+Exit code: 0
+Stdout:
+To https://github.com/MacWulf/jira-delivery-mcp.git
+ - [deleted]         feature/kan-ba-living-discovery-reconciliation-20261019
+
+After deletion, the same ls-remote command returned only:
+2013ac343d92d0750b714d0abb663d3bd3f6ed1a    refs/heads/main
+
+The named feature branch was absent. main remained unchanged.
+
+## Evidence-branch publication
+
+The evidence-only branch was created from target HEAD 007907980e49d13ff1e6bc71d51b577efc6756d5. It adds only the four files in this directory: audit.md, semantic-tests.md, validation.log and sha256-manifest.txt. The evidence commit SHA and final file hashes are reported with the published links.
+

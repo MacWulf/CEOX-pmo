@@ -1,0 +1,3 @@
+e523d52aec0493db8b0633e7506b8c9076877be23190092cae329f11fc030b3b  evidence/pmos-68/2026-10-19/audit.md
+012d9b7ca9aaa647acb1398fdfe852dd899d54ed2f4ab40dbac725b641743f97  evidence/pmos-68/2026-10-19/semantic-tests.md
+36be4b27c9ae8abfe3f1f637ff10e9b23e191b4089c03dfad1fcb547633cddf6  evidence/pmos-68/2026-10-19/validation.log
