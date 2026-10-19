@@ -1,0 +1,32 @@
+# PMOS-68 independent BA skill evidence
+
+Evidence package for the CEOX Business Analyst adaptive question reconciliation work.
+
+## Tested source
+
+- Repository: `MacWulf/CEOX-pmo`
+- Development branch: `feature/pmos-68-ba-adaptive-question-reconciliation`
+- Exact tested HEAD: `7259e432f2eddf15323a4ddc9a163b74efaa9656`
+- Exact tree: `417e8b6aafc6020bbad455b8813752e4a3f2511c`
+- The source working tree was clean. GitHub's remote branch pointed to the same HEAD when checked.
+- The frozen 13-case input file was not changed. Its SHA-256 is in `scenario-results.md` and `SHA256SUMS`.
+
+## Contents
+
+- [Scenario results](scenario-results.md): frozen benchmark, follow-up regressions, retest provenance, defects, and limitations.
+- [Independent review](static-review.md): current skill/reference inspection and comparison with Teleprompter originals.
+- `tested-sources/`: exact snapshots of the tested skill entrypoint, its three references, and frozen/follow-up scenario files.
+- `attempts/`: a contaminated blind attempt stopped and marked BLOCKED before response generation or Jira writes.
+- `validation-output/`: complete local validation command output and exit codes.
+- `jira/`: full Jira issue and comment API read-backs for PMOS-68–71 and JTS-555–565. These include fixture records, raw responses, tester notes, and operation summaries as stored in Jira.
+- `SHA256SUMS`: integrity manifest for this evidence package, excluding the manifest itself.
+
+## Model and test isolation
+
+Independent semantic runs were explicitly assigned the `gpt-6-luna` subagent runtime with no fallback. The platform exposed no separate backend model/version telemetry, so this records the runtime assignment, not independently verified serving metadata. Raw responses were saved before expected-result comparison where the run record says blind. One earlier A3 run (JTS-560) received expected-result excerpts before capture and is corroborative only; it is excluded from blind PASS counts.
+
+The test agents read JTS-1 as policy and wrote only their own synthetic JTS fixtures, except for the documented N5 harness isolation failure on JTS-558. No JTS-1 policy write or other agent fixture edit was observed. The coordinator records the completed work in PMOS comments; PMOS status transitions were not made.
+
+## GitHub Actions
+
+Draft PR [#14](https://github.com/MacWulf/CEOX-pmo/pull/14) was opened against `main` to trigger the repository workflow, which runs on pushes to `main` and pull requests targeting `main`. The Actions run is recorded in `ci-results.md`; the complete local equivalents passed (see `validation-output/`). The PR remains draft and unmerged.

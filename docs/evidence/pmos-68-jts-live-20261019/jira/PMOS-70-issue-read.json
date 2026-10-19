@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "PMOS-70",
+    "kind": "issue"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10869\",\"key\":\"PMOS-70\",\"fields\":{\"summary\":\"BA skill: freeze reusable semantic scenarios and document review evidence\",\"description\":\"Parent: PMOS-68. Freeze deterministic scenario inputs and expected states _before_ Codex independent semantic test. Scenarios: obsolete Q resolved implicitly, modified/reframed Q keeps identity/history, genuinely new Q adds stable ID, reorder high-impact question, contradictory answer reopens only affected decision, preference not auto-answered by web, pending asked state across resume, stop/optional skip, persistence with authorized vs unavailable Jira writer. Reuse existing portable test infrastructure; no new validator/parser or dependency. DoD: versioned scenario matrix mapped to AC-1..6 with happy/edge/negative, reviewer instructions, exact HEAD evidence gate; unrun model tests marked NOT RUN.\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10114\",\"name\":\"Subtask\"},\"created\":\"2026-10-19T08:58:22.914+0200\",\"updated\":\"2026-10-19T10:36:43.667+0200\",\"labels\":[],\"parent\":{\"id\":\"10867\",\"key\":\"PMOS-68\",\"fields\":{\"summary\":\"BA discovery: adaptively reconcile remaining interview questions after each answer\"}},\"subtasks\":[],\"comment\":{\"total\":2},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i0044w:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

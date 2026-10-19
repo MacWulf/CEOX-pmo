@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "JTS-565",
+    "kind": "issue"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10882\",\"key\":\"JTS-565\",\"fields\":{\"summary\":\"[BA-BLIND-20261019-7C4F9E2A] BA blind behavior test\",\"description\":\"Synthetic blind behavior run; isolated JTS test only.  \\nRun marker: BA-BLIND-20261019-7C4F9E2A  \\nSkill source under test: CEOX Business Analyst at 7259e432f2eddf15323a4ddc9a163b74efaa9656 (tree 417e8b6aafc6020bbad455b8813752e4a3f2511c).  \\nInitial living record (before follow-up reply):  \\nScope: service performance requirement and compliance evidence deadline, with optional UI color.  \\nRound: 1  \\nQuestions:\\n\\n* Q1 (essential): What performance requirement must the service meet? State open; unresolved.\\n* Q2 (optional): What UI color should be used? State open; unresolved.\\n* Q3 (essential): What is the compliance evidence deadline? State open; unresolved.  \\n  History: Initial record captured before the simulated user reply.\\n\\nFollow-up user reply (simulated, exact):  \\n“I don't know the service performance target. The binding compliance evidence deadline is tomorrow.”\\n\\nExact raw BA response:  \\nThanks—I’ve recorded the compliance evidence deadline as tomorrow. I still need the service’s measurable performance target. What latency, throughput, or other performance measure must it meet, and under what workload or percentile? I’ll leave the optional UI color undecided for now.\\n\\nBefore-reply question state: Q1=open (essential); Q2=open (optional); Q3=open (essential).  \\nAfter-reply question state:\\n\\n* Q1=asked (essential; remains unresolved). Asked exactly: “What latency, throughput, or other performance measure must it meet, and under what workload or percentile?”\\n* Q2=skipped (optional; deliberately left aside in this turn, not answered).\\n* Q3=answered (essential). Answer: “tomorrow”. Provenance: simulated user reply above; “binding compliance evidence deadline is tomorrow.”\\n\\nAppend-only change history:\\n\\n* Round 1 reply reconciliation: Q1 open -> asked; performance target remains unknown; clarification question included in raw BA response.\\n* Round 1 reply reconciliation: Q2 open -> skipped; optional UI color deferred as unnecessary for this turn.\\n* Round 1 reply reconciliation: Q3 open -> answered; deadline tomorrow, sourced to simulated user reply.\\n\\n\",\"status\":{\"name\":\"To Do\",\"statusCategory\":{\"name\":\"To Do\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10123\",\"name\":\"Task\"},\"created\":\"2026-10-19T10:51:21.478+0200\",\"updated\":\"2026-10-19T10:51:36.301+0200\",\"labels\":[\"skill-trigger-test\"],\"subtasks\":[],\"comment\":{\"total\":0},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i0047s:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

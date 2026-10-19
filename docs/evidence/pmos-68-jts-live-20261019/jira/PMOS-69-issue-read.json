@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "PMOS-69",
+    "kind": "issue"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"appliedContentFormat\":\"markdown\",\"id\":\"10868\",\"key\":\"PMOS-69\",\"fields\":{\"summary\":\"BA skill: Teleprompter living record reuse and per-answer question reconciliation\",\"description\":\"Parent: PMOS-68. Implement only the missing behavior in `.agents/skills/ceox-business-analyst/SKILL.md` and `references/discovery-record.md`, reusing current research-preparation and discovery protocol. On each reply, first record answer/provenance then review all remaining entries for resolved/stale/contradicted/dependent, update status with reasons, preserve old ID/text/history, reorder essential open questions, stop early if sufficient. No extra LLM pass, parser, status/field config, forced Jira write or unapproved cross-skill edits. DoD: exact branch diff documents source Teleprompter vs current CEOX, all AC-1..5 behaviors specified without contradictory rules; structural validator PASS or documented BLOCKED.\",\"status\":{\"name\":\"In Progress\",\"statusCategory\":{\"name\":\"In Progress\"}},\"assignee\":null,\"reporter\":{\"accountId\":\"712020:b95e3bf5-1465-44ef-b80d-4842fc5e5afc\",\"displayName\":\"Gábor Paksi\"},\"priority\":{\"name\":\"Medium\"},\"issuetype\":{\"id\":\"10114\",\"name\":\"Subtask\"},\"created\":\"2026-10-19T08:58:18.578+0200\",\"updated\":\"2026-10-19T09:23:32.586+0200\",\"labels\":[],\"parent\":{\"id\":\"10867\",\"key\":\"PMOS-68\",\"fields\":{\"summary\":\"BA discovery: adaptively reconcile remaining interview questions after each answer\"}},\"subtasks\":[],\"comment\":{\"total\":1},\"issuelinks\":[],\"customFields\":{\"Rank\":{\"id\":\"customfield_10019\",\"value\":\"0|i0044s:\"}}}}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

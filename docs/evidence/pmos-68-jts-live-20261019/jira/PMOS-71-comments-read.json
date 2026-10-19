@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "PMOS-71",
+    "kind": "comments"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10447\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"PMOS-71 test execution evidence\\n\\nThe six independent test contexts were explicitly configured for gpt-6-luna with no fallback requested. PMOS-71 was moved from To Do to In Testing after test execution began. Current result is 9 PASS, 1 FAIL against inconsistent H2 expectation, 3 BLOCKED.\\n\\nIndependent review and test evidence for target HEAD 007907980e49d13ff1e6bc71d51b577efc6756d5 (tree be3a60c296a2d5b552aa64873db261d98a3a5faa). Evidence commit: 75086bebc06921c2f61927110b3986084b160839, on an evidence-only branch based on the exact target HEAD.\\n\\n* [Full review](https://github.com/MacWulf/CEOX-pmo/blob/evidence/pmos-68-independent-review-20261019/evidence/pmos-68/2026-10-19/audit.md)\\n* [13 frozen Luna scenario results](https://github.com/MacWulf/CEOX-pmo/blob/evidence/pmos-68-independent-review-20261019/evidence/pmos-68/2026-10-19/semantic-tests.md)\\n* [Commands, outputs, exit codes and CI lookup](https://github.com/MacWulf/CEOX-pmo/blob/evidence/pmos-68-independent-review-20261019/evidence/pmos-68/2026-10-19/validation.log)\\n* [SHA-256 manifest](https://github.com/MacWulf/CEOX-pmo/blob/evidence/pmos-68-independent-review-20261019/evidence/pmos-68/2026-10-19/sha256-manifest.txt)\\n\\nResult: 9 PASS, 1 FAIL against an inconsistent frozen H2 expected result, 3 BLOCKED due incomplete frozen fixtures. Repository validator, skill-bundle validator, 14 validator tests and 23 repository unit tests passed (all exit 0). Exact-commit GitHub Actions evidence was unavailable; no CI PASS is claimed.\",\"created\":\"2026-10-19T09:23:33.475+0200\",\"updated\":\"2026-10-19T09:23:33.475+0200\",\"jsdPublic\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

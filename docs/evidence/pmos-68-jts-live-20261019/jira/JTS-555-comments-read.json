@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "JTS-555",
+    "kind": "comments"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10453\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"## Harness results — PMOS68-JTS-20261019-890d497-A1\\n\\nModel assigned/recorded: gpt-6-luna; tool did not expose independent model metadata. No fallback used.  \\nRepository: HEAD 49f89a58edbb90fa5a4dccb561d5d8a930d7ec8f; tree 1f97dbcd1a7488c6b54c5222290f6a5ae9d39880.  \\nJira: JTS-555, https://ceox-team.atlassian.net/browse/JTS-555. Start To Do; actual status transitions to In Progress, In Testing, Done (available transitions listed before movement). Current state Done.  \\nSkill and cases: read only the assigned CEOX BA SKILL.md plus discovery-record.md, discovery.md, research-preparation.md. H1 superseded removed approval questions. H2-CONTROL recorded 99.9%, skipped optional color, asked Q3 what evidence is due. H2-FROZEN raw response did not invent performance facts, but initial state reconciliation was incomplete; audit records Q3 deadline answered, Q2 skipped, Q1 still open. Frozen expected-result mismatch: expected Q1 answered cannot be satisfied by “Binding deadline tomorrow” without fabrication. No source fixture changed.  \\nExact tool ops: searchJiraIssuesUsingJql (exact marker search; zero results); getJiraIssue (read JTS-1, created issue, readbacks); createJiraIssue (JTS-555); listJiraIssueTransitions via executeRead (available options listed twice); transitionJiraIssue (To Do→In Progress→In Testing→Done); editJiraIssue (description append/update); addOrEditJiraIssueComment (this report). No BA-response-time Jira writes occurred; description and this comment are harness-only records.  \\nResults: H1 PASS for targeted reconciliation. H2-CONTROL PASS for targeted next-question behavior. H2-FROZEN FAIL on full per-reply reconciliation/state capture: original response correctly preserved missing performance information but did not mark Q3 deadline as answered or skip Q2; harness audit corrected state interpretation after capture. Frozen expected result itself conflicts with reply content and the no-fabrication requirement. Overall targeted behavior: PARTIAL / FAIL for H2-FROZEN state semantics; no claim of full-skill conformance. Raw responses and exact states are recorded in the description above.\",\"created\":\"2026-10-19T10:32:07.498+0200\",\"updated\":\"2026-10-19T10:32:07.498+0200\",\"jsdPublic\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

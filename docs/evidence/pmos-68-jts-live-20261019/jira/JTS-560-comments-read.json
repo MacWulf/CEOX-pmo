@@ -1,0 +1,16 @@
+{
+  "requested": {
+    "key": "JTS-560",
+    "kind": "comments"
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10457\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"## JTS harness summary — PMOS68-JTS-20261019-890d497-A3\\n\\nIssue: JTS-560 (https://ceox-team.atlassian.net/browse/JTS-560)  \\nRun marker: PMOS68-JTS-20261019-890d497-A3; label: skill-trigger-test.  \\nModel: explicitly assigned gpt-6-luna subagent runtime. Platform exposes no separate tool-selected model metadata.  \\nRepository: checkout HEAD 49f89a58edbb90fa5a4dccb561d5d8a930d7ec8f; tree 1f97dbcd1a7488c6b54c5222290f6a5ae9d39880. No repo edits; working tree clean.\\n\\nAuthorization/context: read-only getJiraIssue JTS-1 confirmed JTS-only synthetic Task testing authorization. JTS-1 unchanged. Marker JQL search returned no existing issue. Created Task JTS-560 (id 10877), then read back. No issue transitions were used, so no transition listing was needed. Jira operations: getAccessibleAtlassianResources; getJiraIssue(JTS-1); searchJiraIssuesUsingJql(marker); createJiraIssue; getJiraIssue(JTS-560); then for each case, editJiraIssue + getJiraIssue readback. Fixture section writes and BA response/state writes are separately labeled in the description. No PMOS issue, other fixture, or repository data was written.\\n\\nRaw user replies and raw BA responses, initial states, reconciled histories and final state are in this Task description. Receipts: create returned JTS-560/id 10877; each edit returned JTS-560 and each following get returned its full description. All calls succeeded.\\n\\nResults versus frozen expectations:\\n\\n* E2 PASS: Q1 answered from “Use Salesforce.”; Q2/Q3 retained; new essential Q4 added with exact reply provenance, stable IDs preserved, and Q4 prioritized.\\n* E3 PASS: same Q1 remains open; “at least five years” recorded as provisional, with pending legal confirmation preserved; no false final answer.\\n* R-ANSWERED PASS for the user's exact case input: prior ordinary-invoice 30-day answer/source retained and scoped; Q2 updated with refund scope; Q1 reactivated/reframed as one open refund retention question; new legal-requirement provenance and reactivation reason recorded; no duplicate active question.\\n\\nInput/source discrepancy: the original case request says the old answer was “Keep ordinary invoice records for 30 days”; the later supplied frozen contract says “Retain customer records for 30 days.” This run used the exact original case wording and retained that answer as applying to ordinary invoices. Also, follow-up evaluation text names tested skill HEAD 890d4971dbea09fe9891b434179c862d23f63b1c while this run's explicit expected HEAD is 49f89a58edbb90fa5a4dccb561d5d8a930d7ec8f. No source/version winner inferred. Behavioral source was the BA contract passed to the assigned subagent because the repo skill mount was unavailable here; root AGENTS/hooks were not read or used.\",\"created\":\"2026-10-19T10:36:19.651+0200\",\"updated\":\"2026-10-19T10:36:19.651+0200\",\"jsdPublic\":true}]}}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}
