@@ -14,7 +14,7 @@ Each question contains: `id`, topic/text, essential or optional, `state` (`open`
 - `superseded`: this question is now inapplicable, duplicate, outdated or replaced by a different decision/scope. Record **why**, which answer/source caused it and any replacement ID. Retain its previous wording, evidence and answer in history; do not ask it.
 - `skipped`: an optional, nonessential question is consciously omitted because the interview is already sufficient or the marginal benefit is too small. Record why it was skipped; a skipped question is **not answered**.
 
-Ask the next essential open question only after checking answered and pending asked entries; one focused question at a time, at most three major rounds. On resumption summarize any outstanding asked question and await its answer; do not create a fresh duplicate ID or repeat closed questions. Independent research may continue. With sufficient answers, produce the brief without another interview.
+Ask the next essential open question only after checking answered and pending asked entries; one focused question at a time. Aim for about three major rounds for efficiency, but do not stop mechanically at round three when important new requirements, contradictions or essential unanswered decisions need clarification. Preserve the actual round count and why further essential clarification was needed; stop when the brief is ready instead of pursuing optional details. On resumption summarize any outstanding asked question and await its answer; do not create a fresh duplicate ID or repeat closed questions. Independent research may continue. With sufficient answers, produce the brief without another interview.
 
 ## Reconcile the entire question plan after every reply (not just checkpoints)
 
