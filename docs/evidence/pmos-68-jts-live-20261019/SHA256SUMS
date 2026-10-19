@@ -1,6 +1,7 @@
-c45d3617897e4b0ae1af4dbbb90f2dec38efef3204619aa90f3a6f5342745193  docs/evidence/pmos-68-jts-live-20261019/README.md
+5aa5b69c36c05383b62e34b8e8032546ddc452359e84c6e0992b4cd8dcab4c20  docs/evidence/pmos-68-jts-live-20261019/README.md
 ad20d68b4590c568c41f7007f3a5e6a554b3199057662bc0831c3552960b1f6e  docs/evidence/pmos-68-jts-live-20261019/attempts/h2-missing-retest-blocked.md
 f687970a7b5de5b9947fe8a97e580d1a04c8cfd08e2d95b98e509b9864663927  docs/evidence/pmos-68-jts-live-20261019/ci-results.md
+2abcdf8218ed33076ac3cfd95b13b5336f2fda209a6505b75dee9df1ac0831f8  docs/evidence/pmos-68-jts-live-20261019/flexible-round-guidance-v2/results.md
 c75a886559b883a0ee43eceff7a9b53f80fc41dea017ee7e45d59c8a5a6d42c5  docs/evidence/pmos-68-jts-live-20261019/jira/JTS-555-comments-read.json
 e58f1700db5b5921f7aa15d673372b3dc1df031d8bab139c155ad31134a23b1f  docs/evidence/pmos-68-jts-live-20261019/jira/JTS-555-issue-read.json
 1be45fc56a348d7faa4aa976d65026d3471500c92fe2eea3cafd686ee82336d8  docs/evidence/pmos-68-jts-live-20261019/jira/JTS-556-comments-read.json
@@ -38,8 +39,10 @@ dc7803f0a3e8d51b8899c48fce43ca8b4922230ec47ff3dceb278d39fa4863e4  docs/evidence/
 2c2c402c17fd3406af7eeaf0113e376d7ebe62a6001e07c9e543000bed2787c7  docs/evidence/pmos-68-jts-live-20261019/tested-sources/ceox-business-analyst/references/discovery.md
 f7410db6f1826d3127d61026a99c09a2af80874ca3dbcce412b16fdcf308a640  docs/evidence/pmos-68-jts-live-20261019/tested-sources/ceox-business-analyst/references/research-preparation.md
 5b460f0419aab41f8fdc3f69e04d40c648a2bbf6a00e1851c3e8b76d27040572  docs/evidence/pmos-68-jts-live-20261019/tested-sources/evaluation/pmos-68-adaptive-discovery-cases.md
+b8bff92e09cb96589fda0b1066682dbd21bcec9a62513b09a7e45f83cf4af60a  docs/evidence/pmos-68-jts-live-20261019/tested-sources/evaluation/pmos-68-flexible-round-guidance-v2.md
 02cbabfbb8d5f87a11c7fc27c402ef082f02cd5283f7a0795395124edb127ba1  docs/evidence/pmos-68-jts-live-20261019/tested-sources/evaluation/pmos-68-jts-followup-cases.md
 fe404c651af2b35cdce246b93abe4fec1edb3feb35b0d259a98a263d78f14473  docs/evidence/pmos-68-jts-live-20261019/validation-output/diff_check.txt
+6dd3989acfd8a129e5e8769b56c923953db2da4422476be9ebb98aafe5be6e8c  docs/evidence/pmos-68-jts-live-20261019/validation-output/flexible-round-20261019.txt
 d4d93b3b45731c9e20eaa0f9a034b1a2c81abb6c8e654759028a97d9e1fcde8b  docs/evidence/pmos-68-jts-live-20261019/validation-output/repo_unit_tests.txt
 2cdab500ed244b7778221a9f99b9cf55d1235b17d70c8893bb4f7cc8548729b3  docs/evidence/pmos-68-jts-live-20261019/validation-output/validate_repo.txt
 2585dac26b01fc5e0b0a80c9cb98a8862425187dce4d9abc2bc9efa6a341943c  docs/evidence/pmos-68-jts-live-20261019/validation-output/validate_skill_bundle.txt

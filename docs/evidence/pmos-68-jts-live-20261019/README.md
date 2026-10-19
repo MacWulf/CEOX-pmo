@@ -34,3 +34,7 @@ Draft PR [#14](https://github.com/MacWulf/CEOX-pmo/pull/14) was opened against `
 ## PMOS Jira read-back
 
 After the progress comments and PMOS-71 execution update were written, fresh issue and comment read-backs confirmed PMOS-68, PMOS-69 and PMOS-70 remain **In Progress**, and PMOS-71 remains **In Testing**. No Jira status transition was made. The latest API snapshots are saved under `jira/PMOS-68` through `jira/PMOS-71`.
+
+## Flexible-round guidance v2 follow-up (2026-10-19)
+
+Fresh independent JTS semantic results for PR #15 are recorded in [flexible-round-guidance-v2/results.md](flexible-round-guidance-v2/results.md), with the exact plan snapshot under `tested-sources/evaluation/`, validation command output under `validation-output/flexible-round-20261019.txt`, and Jira source records linked from the result table. RG-1–RG-5 passed after excluding the contaminated first RG-4 attempt and grading its clean blind retest; supplemental N5 harness-isolation regression passed. Explicit assignment was gpt-6-luna/no fallback; serving metadata is not exposed. PR #15 Actions run #45 succeeded; PR remains draft/unmerged.

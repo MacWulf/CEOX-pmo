@@ -1,0 +1,28 @@
+$ python scripts/validate_repo.py
+EXIT_CODE=0
+PASS: 4 Codex skill manifests and required repository docs; Markdown links NOT VERIFIED
+
+$ python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
+EXIT_CODE=0
+STRUCTURAL PASS: 4 manifests, 34 required files, 30 readable Markdown files. Markdown links/anchors and runtime behavior NOT VERIFIED.
+
+$ python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py
+EXIT_CODE=0
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.092s
+
+OK
+
+$ python -m unittest discover -s tests -p 'test_*.py'
+EXIT_CODE=0
+.......................
+----------------------------------------------------------------------
+Ran 23 tests in 0.011s
+
+OK
+
+GitHub Actions:
+PR #15 head 1ed4f254ed2f5ec7047be18622e10d4ad16d191f
+Run #45 / ID 39228799778 — completed, conclusion success
+https://github.com/MacWulf/CEOX-pmo/actions/runs/39228799778
