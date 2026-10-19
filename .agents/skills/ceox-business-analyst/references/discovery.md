@@ -24,7 +24,7 @@ Do not treat a Jira description as up-to-date proof of shipped implementation; a
 | Conflicts | Disputed or missing authoritative fact |
 | Project | Target Jira project, or unresolved selection |
 
-Use [research preparation](research-preparation.md) before interviews and [discovery record](discovery-record.md) for stable open/asked/answered questions. One clear question per turn, no already-answered questions. Up to 3 major discovery rounds; checkpoint after a meaningful segment. If information remains unknown but drafting is safe, proceed with `MISSING:` and state what blocks execution. Supplied beneficiary context is useful; stakeholder discovery is excluded.
+Use [research preparation](research-preparation.md) before interviews and the **single authorized** [living discovery record](discovery-record.md) for question state, answers, provenance and resumption. Follow its **per-answer full question-plan reconciliation** before selecting the next question; do not mechanically advance an initial ordered checklist or repeat questions rendered obsolete by a later reply. One clear question per turn, no already-answered/superseded/skipped questions. Up to 3 major discovery rounds; checkpoint after a meaningful segment, but do **not** postpone reconciliation until checkpoint time. If information remains unknown but drafting is safe, proceed with `MISSING:` and state what blocks execution. Supplied beneficiary context is useful; stakeholder discovery is excluded.
 
 ## Deriving candidate ACs
 
