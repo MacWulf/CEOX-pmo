@@ -1,4 +1,3 @@
-COMMAND: python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root . 
+$ python .agents/skills/ceox-ticket-architect/scripts/validate_skill_bundle.py --root .
+EXIT_CODE=0
 STRUCTURAL PASS: 4 manifests, 34 required files, 30 readable Markdown files. Markdown links/anchors and runtime behavior NOT VERIFIED.
-
-EXIT CODE: 0

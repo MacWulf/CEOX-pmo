@@ -30,3 +30,7 @@ The test agents read JTS-1 as policy and wrote only their own synthetic JTS fixt
 ## GitHub Actions
 
 Draft PR [#14](https://github.com/MacWulf/CEOX-pmo/pull/14) was opened against `main` to trigger the repository workflow, which runs on pushes to `main` and pull requests targeting `main`. The Actions run is recorded in `ci-results.md`; the complete local equivalents passed (see `validation-output/`). The PR remains draft and unmerged.
+
+## PMOS Jira read-back
+
+After the progress comments and PMOS-71 execution update were written, fresh issue and comment read-backs confirmed PMOS-68, PMOS-69 and PMOS-70 remain **In Progress**, and PMOS-71 remains **In Testing**. No Jira status transition was made. The latest API snapshots are saved under `jira/PMOS-68` through `jira/PMOS-71`.

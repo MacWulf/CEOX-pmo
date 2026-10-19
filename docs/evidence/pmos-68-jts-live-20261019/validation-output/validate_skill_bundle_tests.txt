@@ -1,8 +1,7 @@
-COMMAND: python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py 
+$ python .agents/skills/ceox-ticket-architect/scripts/test_validate_skill_bundle.py
+EXIT_CODE=0
 ..............
 ----------------------------------------------------------------------
-Ran 14 tests in 0.085s
+Ran 14 tests in 0.072s
 
 OK
-
-EXIT CODE: 0

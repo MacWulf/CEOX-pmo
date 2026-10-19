@@ -1,4 +1,3 @@
-COMMAND: python scripts/validate_repo.py 
+$ python scripts/validate_repo.py
+EXIT_CODE=0
 PASS: 4 Codex skill manifests and required repository docs; Markdown links NOT VERIFIED
-
-EXIT CODE: 0
