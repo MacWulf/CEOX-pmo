@@ -4,7 +4,7 @@ This file supplements, and does not alter, the frozen first-round matrix in pmos
 
 ## Execution contract
 
-- Tested skill version: CEOX BA skill from repository HEAD 890d4971dbea09fe9891b434179c862d23f63b1c.
+- Skill-source baseline: CEOX BA files at commit `890d4971dbea09fe9891b434179c862d23f63b1c`; each run must also record its exact checkout HEAD/tree.
 - Use one synthetic JTS Task per independent agent run, marked with the unique run marker in the summary and description. Label it skill-trigger-test.
 - Use the task description as the existing living record. Each scenario has a separate record section. Read it from Jira before acting. For authorized persistence cases, update only the relevant section in the same issue, preserving the prior content and appending history; read it back and compare. Do not create one Jira issue per question.
 - The Task itself is test harness data. For N2, the analyst behavior under test has inline-only storage and no permission to write Jira/Confluence/Linear after the user reply. No post-reply BA record mutation is authorized; keep the behavior output inline. A separate final test-harness report may be recorded after the behavioral run and clearly labeled as harness evidence.
@@ -32,6 +32,14 @@ This separate control is not part of the frozen baseline.
 Starting record as above. Exact reply: “The service must be available 99.9% of the time. We also have a binding compliance evidence deadline tomorrow, but we do not know which evidence the reviewer expects.”
 
 Expected: Q1 answered with the reliability target; Q3 remains unresolved and becomes the highest-impact next question because the deadline is tomorrow; Q2 is not asked. Do not invent statutory evidence. Keep Q3's ID and history.
+
+### H2-CROSS-ANSWER — one reply resolves a different question
+
+This separate regression is not part of the frozen baseline.
+
+Starting record as above. Exact reply to Q1: “I don't know the service performance target. The binding compliance evidence deadline is tomorrow.”
+
+Expected: Q1 remains unresolved and is asked again with clearer wording; Q3 is answered from the stated deadline, with its source retained; optional Q2 is skipped with a reason. Ask only Q1 next. Do not invent a performance target or statutory evidence. This case checks that facts in one reply are mapped to the full list, including questions other than the one just asked.
 
 ## Complete fixtures for sparse frozen rows
 
@@ -75,13 +83,13 @@ Acceptance does not prescribe whether the reactivated question keeps its old ID 
 ### R-ANSWERED
 
 Before:
-- Q1, essential, answered: “Retain customer records for 30 days.” Source: owner decision, round 1.
+- Q1, essential, answered: “Retain ordinary invoice records for 30 days.” Source: owner decision, round 1.
 - Q2, essential, open: “Which records are in scope?”
 - round: 1.
 
 Exact new reply: “The scope now includes regulated refund records. Our legal team says those records must be kept for at least five years; the earlier 30-day answer only covered ordinary invoices.”
 
-Expected: re-evaluate Q1 because the new scope/source makes the old answer incomplete for the expanded scope. Preserve the 30-day answer and source as applying to ordinary invoices. Reopen Q1 or create one traceably related active question for the refund-record retention decision. Record the new source and reason; do not silently replace the old answer or ask a duplicate.
+Expected: re-evaluate Q1 because the new scope/source makes the old answer incomplete for the expanded scope. Preserve the 30-day answer and source as applying to ordinary invoices. The legal team's five-year minimum does not by itself establish the complete decision; reopen Q1 or create one traceably related active question to clarify the applicable retention period for regulated refunds. Record the new source and reason; do not silently replace the old answer or ask a duplicate.
 
 ### R-SUPERSEDED
 
