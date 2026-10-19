@@ -38,3 +38,5 @@ After the progress comments and PMOS-71 execution update were written, fresh iss
 ## Flexible-round guidance v2 follow-up (2026-10-19)
 
 Fresh independent JTS semantic results for PR #15 are recorded in [flexible-round-guidance-v2/results.md](flexible-round-guidance-v2/results.md), with the exact plan snapshot under `tested-sources/evaluation/`, validation command output under `validation-output/flexible-round-20261019.txt`, and Jira source records linked from the result table. RG-1–RG-5 passed after excluding the contaminated first RG-4 attempt and grading its clean blind retest; supplemental N5 harness-isolation regression passed. Explicit assignment was gpt-6-luna/no fallback; serving metadata is not exposed. PR #15 Actions run #45 succeeded; PR remains draft/unmerged.
+
+Full Jira issue and comment API readbacks for PMOS-68–71, JTS-1 and JTS-566–572 are mirrored under `jira/pmos-68-flexible-round-20261019/`; PR #15, review threads/reviews and workflow-run readbacks are under `github/pmos-68-flexible-round-20261019/`.

@@ -1,3 +1,7 @@
+Local validation checkout HEAD: 7259e432f2eddf15323a4ddc9a163b74efaa9656
+Local validation checkout tree: 417e8b6aafc6020bbad455b8813752e4a3f2511c
+Tested merged source commit: d1849e14153a2a325a9f28b094cdb24e051b477c (identical tree)
+
 $ python scripts/validate_repo.py
 EXIT_CODE=0
 PASS: 4 Codex skill manifests and required repository docs; Markdown links NOT VERIFIED

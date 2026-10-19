@@ -8,6 +8,7 @@ Execution date: 2026-10-19. Synthetic cases only.
 - PR #15 test plan branch: `feature/pmos-68-ba-round-guidance-regression-20261019`, exact HEAD `1ed4f254ed2f5ec7047be18622e10d4ad16d191f`; tree `7463bceab97ca2bd9f55adb7afe6f74baa2cec12`.
 - BA skill and required references were loaded directly from the current checkout at the source SHA. The full file SHA-256 list is in `SHA256SUMS`.
 - The frozen 13-case benchmark was not changed. PR #15 adds a separate, versioned follow-up plan.
+- Local structural/unit validation ran from checkout HEAD `7259e432f2eddf15323a4ddc9a163b74efaa9656`, whose tree `417e8b6aafc6020bbad455b8813752e4a3f2511c` is byte-identical to the tested merged source tree at `d1849e14153a2a325a9f28b094cdb24e051b477c`.
 
 ## Results
 
@@ -23,11 +24,11 @@ Execution date: 2026-10-19. Synthetic cases only.
 
 All eligible runs were explicitly assigned `gpt-6-luna` with no fallback by the coordinator's subagent spawn requests. Platform serving-model/version telemetry was unavailable. This evidence claims requested assignment, not independent verification of the backend that served a response.
 
-The raw responses, initial/after states, exact inputs, run markers, operation/readback logs and grader notes remain in the linked JTS fixtures. Only those fixtures were written by their own test agents; JTS-1 and PMOS data were not used as synthetic test records.
+The raw responses, initial/after states, exact inputs, run markers, operation/readback logs and grader notes remain in the linked JTS fixtures. Full current Jira issue/comment API readbacks are also mirrored under `jira/pmos-68-flexible-round-20261019/`. Only the fixtures were written by their own test agents; JTS-1 and PMOS data were not used as synthetic test records.
 
 ## Source and reuse review
 
-The CEOX entrypoint and three references were inspected directly and compared with the Teleprompter Business Analyst pattern. CEOX reuses its existing authorized living record and the source pattern's research-first checklist, read-before-ask, one-question turn, provenance/history and bounded discovery. No second persistence flow, parser, extra model call, mandatory Jira/Linear/Confluence artifact, or stakeholder/assignee discovery is introduced. Reconciliation after every answer is explicit; `superseded` and `skipped` close a question only for the current scope and do not alter `open`/`asked`/`answered` meanings. No demonstrated skill defect was found, so no skill or policy content changed.
+The CEOX entrypoint and three references were inspected directly and compared with the Teleprompter Business Analyst pattern. The separate independent static review is in `static-review.md` (reviewer read source HEAD `7259e432f2eddf15323a4ddc9a163b74efaa9656`, same tree as tested merged source). CEOX reuses its existing authorized living record and the source pattern's research-first checklist, read-before-ask, one-question turn, provenance/history and bounded discovery. No second persistence flow, parser, extra model call, mandatory Jira/Linear/Confluence artifact, or stakeholder/assignee discovery is introduced. Reconciliation after every answer is explicit; `superseded` and `skipped` close a question only for the current scope and do not alter `open`/`asked`/`answered` meanings. No demonstrated skill defect was found, so no skill or policy content changed.
 
 A non-blocking maintenance risk remains: some guidance is summarized in the entrypoint and discovery protocol and expanded in the canonical record, creating possible wording drift. No duplicate behavior system or contradiction was found. “Major round” remains intentionally nonnumeric under the plan; tests judge necessity, not count.
 

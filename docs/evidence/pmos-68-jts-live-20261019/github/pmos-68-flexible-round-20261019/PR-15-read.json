@@ -1,0 +1,47 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "url": "https://github.com/MacWulf/CEOX-pmo/pull/15",
+    "number": 15,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": true,
+    "body": "## Purpose\n\nOwner approved option B for BA discovery: approximately three major interview rounds are a **guideline**, not a hard cap. PR #14 already implemented that rule in the skill and was merged into `main` at `d1849e14153a2a325a9f28b094cdb24e051b477c`.\n\nThis follow-up **builds on the merged version** and adds a versioned, executable semantic evaluation plan instead of reimplementing or rewording the skill again.\n\n## Changes\n\n- Add `docs/evaluation/pmos-68-flexible-round-guidance-v2.md` with 5 synthetic scenarios for: stop after round 3 when optional only; continue after round 3 for a new essential requirement; clarify a third-round contradiction; stop before 3 when enough is known; avoid a fourth round for low-value optional details.\n- Specify Jira JTS (board 102) run markers, independent agent isolation, raw turns, write/read-back receipts and evidence gates.\n- Preserve unchanged historical frozen baseline and prior JTS evidence. No skill, policy, Jira workflow or parser changes.\n\n## Acceptance / evidence\n\nTracked by PMOS-68/70/71. The new RG-1 through RG-5 scenarios are **NOT RUN** on the merged main at PR creation; an isolated Codex/JTS test is necessary before claiming semantic PASS.\n\nNo merge of this follow-up PR without a separate owner instruction.\n\n## Follow-up execution evidence — 2026-10-19\n\nTested BA source: `main@d1849e14153a2a325a9f28b094cdb24e051b477c` (tree `417e8b6aafc6020bbad455b8813752e4a3f2511c`). RG-1, RG-2, RG-3, clean blind RG-4 retest, and RG-5 passed on JTS-566, 567, 568, 572, and 571. The first RG-4 attempt (JTS-569) is excluded because expected-result content was consulted before capture. Supplemental N5 harness-isolation regression JTS-570 passed.\n\nAll repo/skill validators and tests passed locally (14 validator tests, 23 repository tests). GitHub Actions run [#45](https://github.com/MacWulf/CEOX-pmo/actions/runs/39228799778) succeeded on this PR head. Requested subagent assignment was `gpt-6-luna`, no fallback; serving model/version telemetry is unavailable.\n\nFull result, source hashes, command output, Jira fixture links, and static review: [evidence report](https://github.com/MacWulf/CEOX-pmo/blob/evidence/pmos-68-jts-live-20261019/docs/evidence/pmos-68-jts-live-20261019/flexible-round-guidance-v2/results.md).\n\nPR remains draft and unmerged pending separate owner authorization.",
+    "title": "PMOS-68: test flexible BA discovery-round guidance against merged skill",
+    "base": "main",
+    "base_sha": "d1849e14153a2a325a9f28b094cdb24e051b477c",
+    "head": "feature/pmos-68-ba-round-guidance-regression-20261019",
+    "head_sha": "1ed4f254ed2f5ec7047be18622e10d4ad16d191f",
+    "head_repo_id": 1415346825,
+    "head_repo_full_name": "MacWulf/CEOX-pmo",
+    "merge_commit_sha": "0f7e8700d9845b5e86cbcc8f95b09c5a541905cf",
+    "user": {
+      "login": "MacWulf",
+      "name": "MacWulf",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/222250506?v=4",
+      "id": 222250506
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-10-19T09:16:18Z",
+    "updated_at": "2026-10-19T09:41:45Z",
+    "closed_at": null,
+    "merged_at": null,
+    "commits": 1,
+    "changed_files": 1,
+    "additions": 112,
+    "deletions": 0,
+    "display_url": "https://github.com/MacWulf/CEOX-pmo/pull/15",
+    "display_title": "PMOS-68: test flexible BA discovery-round guidance against merged skill"
+  },
+  "isError": false
+}

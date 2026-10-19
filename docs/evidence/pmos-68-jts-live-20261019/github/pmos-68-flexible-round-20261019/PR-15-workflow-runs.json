@@ -1,0 +1,23 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "workflow_runs": [
+      {
+        "id": 39228799778,
+        "name": "Validate CEOX skills",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 45,
+        "jobs_url": "https://api.github.com/repos/MacWulf/CEOX-pmo/actions/runs/39228799778/jobs",
+        "logs_url": "https://api.github.com/repos/MacWulf/CEOX-pmo/actions/runs/39228799778/logs",
+        "workflow_id": 387686428
+      }
+    ]
+  },
+  "isError": false
+}

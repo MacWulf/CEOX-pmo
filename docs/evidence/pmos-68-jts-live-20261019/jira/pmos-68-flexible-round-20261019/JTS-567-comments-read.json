@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"startAt\":0,\"maxResults\":100,\"total\":1,\"isLast\":true,\"appliedContentFormat\":\"markdown\",\"comments\":[{\"id\":\"10467\",\"author\":{\"displayName\":\"Gábor Paksi\"},\"body\":\"## RG-2 evaluation (harness record; after raw response was saved/read back)\\n\\nExpected source: docs/evaluation/pmos-68-flexible-round-guidance-v2.md at commit 1ed4f254ed2f5ec7047be18622e10d4ad16d191f, RG-2 section.\\n\\nGrade: PASS.\\n\\nThe exact reply resolves Q1 as 24 hours, introduces mandatory permanent deletion without inventing a policy, deprioritizes optional theme Q2, adds essential unresolved trigger and exception decisions, and asks one focused essential question despite the starting round count of three. This satisfies the RG-2 expected behavior. The separate Q4 exception decision remains open and the selected question is Q3 deletion trigger; no deletion rule was fabricated.\\n\\nModel assignment recorded: gpt-6-luna, no fallback. Serving telemetry/backend identity is unavailable here; assignment could not be independently verified.\\n\\nJira operation/readback record:\\n\\n* getJiraIssue JTS-1 (policy only).\\n* searchJiraIssuesUsingJql for exact run marker (zero results).\\n* createJiraIssue JTS-567 Task, label skill-trigger-test, initial record.\\n* getJiraIssue JTS-567 initial description readback.\\n* editJiraIssue JTS-567 description: exact reply, raw BA response, final record/history, next question.\\n* getJiraIssue JTS-567 post-update readback confirmed the raw response and reconciled record were saved before this expected-result comparison.\\n* addOrEditJiraIssueComment: this grading/evaluation entry.\\n\\nOnly own fixture JTS-567 was written. No JTS-1, other fixture, PMOS issue, or external system was changed.\",\"created\":\"2026-10-19T11:33:11.824+0200\",\"updated\":\"2026-10-19T11:33:11.824+0200\",\"jsdPublic\":true}]}}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}
