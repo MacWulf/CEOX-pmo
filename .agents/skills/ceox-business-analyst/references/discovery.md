@@ -34,7 +34,7 @@ Check only **relevant** NFRs: privacy/security, reliability and recovery, access
 
 ## Research artifact
 
-For read-only work, the structured brief plus inline proposed discovery record is enough. Persist only in an authorized artifact/location; if Jira recording is explicitly approved use the settled existing Task or approved new record in the confirmed project. Mark provenance, decision owner if supplied, as-of date and open questions. Prefer one living discovery artifact over parallel stale documents. Research does not authorize a prep ticket.
+For substantive discovery after the tracking gate, use the [evidence-first knowledge base](research-preparation.md) in the same living discovery record. Persist only in an authorized location; inline is a transparent fallback when no storage is authorized. Jira writes still require their existing approval; no separate prep ticket. Reopen and update the same record as evidence changes.
 
 ## Stop condition
 

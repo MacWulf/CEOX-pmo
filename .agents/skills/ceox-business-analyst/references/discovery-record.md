@@ -4,7 +4,7 @@ Use one portable record for the authorized discovery scope. Before asking or res
 
 The living record is required resumption context, not disposable scratch. Follow the shared [artifact lifecycle](../../ceox-ticket-writer/references/artifact-lifecycle.md) for temporary handoff and cleanup; retain pending questions, answer provenance, contradictions and failed-run evidence in authorized storage.
 
-Record scope/target, actual source versions/as-of, research findings/options/recommendation separately from decisions, stable question IDs, major round count, unresolved blockers and a concise append-only change history.
+Record scope/target, actual source versions/as-of, research findings/options/recommendation separately from decisions, stable question IDs, major round count, unresolved blockers and a concise append-only change history. For substantive discovery, put the `sources`, `evidence` and `coverage` collections defined in [evidence-first preparation](research-preparation.md) in this same record, not another store. Read relevant evidence by stable ID before asking or using it. The bundled validator checks evidence structure and question-list invariants without deciding question states: use a unique stable Q-n ID for each question, keep at most one question in asked, and require non-empty answer and provenance text for each answered item. Skipped and superseded are not answered; retain the reason in history rather than inventing an answer.
 
 Each question contains: `id`, topic/text, essential or optional, `state` (`open`, `asked`, `answered`, `superseded`, `skipped`), answer and provenance if available, asked/reply times if known, priority/dependencies if material, and supersession/contradiction history. Timestamps and decision ownership are known-only. The three existing active states retain their meanings; `superseded` and `skipped` close the question **for the current scope**, not forever. They are not extra Jira statuses or new database fields. A previously `answered`, `superseded` or `skipped` topic may become relevant again after new evidence, contradiction or a scope change. Reassess it when warranted, retain its previous decision/evidence/provenance and disposition history, and record why clarification is now needed. Whether the renewed topic uses its old question ID or a new one is an implementation detail, not a requirement; do not lose history or leave duplicate active questions.
 
@@ -30,15 +30,14 @@ This process is a **semantic reasoning instruction**, not a deterministic Jira a
 
 Append newly discovered questions under new stable IDs; do not renumber existing entries. A new conflicting answer or material scope change preserves old answer/source and logs the reason for reopening/superseding the question. Mark the affected decision unresolved and ask the needed clarification; do not silently select a winner or overwrite history. Instruction conflicts follow the shared conflict escalation protocol.
 
-For a still-active unresolved decision, keep the same question ID when reframing its wording; a genuinely new decision gets a new ID. For a previously closed topic that becomes relevant again, either reopen its prior entry or create a traceably linked new entry. Preserve the old answer/disposition, sources and reason in history; do not require one ID strategy or maintain multiple active duplicates. Mark the renewed unresolved topic `open`, then `asked` only when clarification is actually issued. Keep at most one actively pending asked question.
+For a still-active unresolved decision, keep the same question ID when reframing its wording; a genuinely new decision gets a new ID. For a previously closed topic that becomes relevant again, either reopen its prior entry or create a traceably linked new entry. Preserve the old answer/disposition, sources and reason in history; do not require one ID strategy or maintain multiple active duplicates. Mark the renewed unresolved topic `open`, then `asked` only when clarification is actually issued. Keep at most one actively pending asked question. Validate the same record after updating it and before issuing the next question or handing off. Invalid records must be corrected against the evidence; do not make up missing provenance to pass validation.
 
-Minimal portable shape (example field names, not a new Jira field schema):
+Question-state fragment (merge these fields into the canonical record defined in [evidence-first preparation](research-preparation.md); this is not a standalone record or a Jira field schema):
 
 ```json
 {
   "scope": "provided discovery scope",
   "round": 1,
-  "sources": [],
   "questions": [
     {"id": "Q-1", "text": "Specific unresolved decision?", "essential": true,
      "state": "open", "answer": null, "provenance": null, "history": []},
